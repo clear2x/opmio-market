@@ -1,0 +1,667 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": {
+        "x": -80,
+        "y": -350,
+        "w": 160,
+        "h": 50
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "提交代码",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": -90,
+        "y": -260,
+        "w": 180,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8902,
+          "g": 0.9412,
+          "b": 0.9608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "自动构建",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": -105,
+        "y": -155,
+        "w": 210,
+        "h": 100
+      },
+      "shape": "diamond",
+      "style": {
+        "fill": {
+          "r": 1,
+          "g": 0.9412,
+          "b": 0.7608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "测试通过？",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": -90,
+        "y": -15,
+        "w": 180,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "灰度发布",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": -105,
+        "y": 95,
+        "w": 210,
+        "h": 100
+      },
+      "shape": "diamond",
+      "style": {
+        "fill": {
+          "r": 1,
+          "g": 0.9412,
+          "b": 0.7608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "指标稳定？",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": -90,
+        "y": 245,
+        "w": 180,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "全量发布",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 7,
+      "rect": {
+        "x": -80,
+        "y": 350,
+        "w": 160,
+        "h": 50
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "完成",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 8,
+      "rect": {
+        "x": -330,
+        "y": 95,
+        "w": 170,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9686,
+          "g": 0.8706,
+          "b": 0.8431,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "回滚",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": 100,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 2,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 101,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 3,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 102,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 4,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3725,
+            "g": 0.5412,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "是",
+      "label_along": null
+    },
+    {
+      "id": 103,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 8,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": "否",
+      "label_along": null
+    },
+    {
+      "id": 104,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 5,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 105,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3725,
+            "g": 0.5412,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "稳定",
+      "label_along": null
+    },
+    {
+      "id": 106,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 8,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "异常",
+      "label_along": null
+    },
+    {
+      "id": 107,
+      "from": {
+        "node": 6,
+        "port": null
+      },
+      "to": {
+        "node": 7,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 108,
+      "from": {
+        "node": 8,
+        "port": null
+      },
+      "to": {
+        "node": 1,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": "修复后重试",
+      "label_along": null
+    }
+  ]
+}

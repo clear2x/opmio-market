@@ -1,0 +1,246 @@
+# 贡献指南 · Contributing
+
+感谢你为 opmio market 添内容。这个仓库只收**原创、可校验、跨平台**的文本内容和小型
+wasm 包；所有改动都要能通过 `npm run validate`。
+
+## 内容准则
+
+- **原创**：主题、配色、模版、贴纸组合与插件代码都应是原创或有权再分发。不要复制他人的
+  主题、商业图标包或截图。
+- **中文优先**：面向人的名字、说明与 README 用简洁中文；技术字段、枚举和代码注释可以用英文。
+- **id 稳定**：`id` 一旦发布就不要再改；它同时是文件名、安装后的文件夹名和设置里的键。
+  只使用 ASCII 小写字母、数字与 `-`，不能以 `.` 开头。
+- **不提交秘密**：没有 token、cookie、私钥、个人路径或内网地址。所有下载 URL 必须是 https。
+- **小**：不提交字体、图片、录屏或 `node_modules`。仓库只保留 JSON、Markdown、WAT、wasm
+  与插件 zip。
+- **可复现**：每个 wasm 都要有对应的 `.wat` 与重新汇编的命令；每个包都要能由
+  `npm run build` 重新算出相同的 `sha256` 与 `size`（zip 允许时间戳不同，哈希以当前文件为准）。
+- **三平台**：不要把效果做成只有 macOS 成立。主题只使用应用已有的材质与枚举；插件只做
+  与平台无关的几何计算。
+
+## 主题
+
+在 `themes/` 新增一个 `<id>.json`，字段与 `opmio_theme::ThemeFile` 一致：
+
+```json
+{
+  "id": "sea-salt",
+  "name": "海盐",
+  "summary": "薄荷白画布 · 毛玻璃 · 玻璃形状",
+  "dark": false,
+  "tint": "mint",
+  "interface": "glass",
+  "canvas": "dots",
+  "shape": "glass",
+  "font": null
+}
+```
+
+允许的枚举拼写：
+
+| 字段 | 值 |
+| --- | --- |
+| `tint` | `plain` `soft` `mint` `navy` `linen` |
+| `interface` | `matte` `glass` `liquid` `fluent` `skeuo` `brushed` `linen` |
+| `canvas` | `dots` `grid` `blank` |
+| `shape` | `flat` `glass` `paper` `metal` `neon` `soft` |
+| `font` | 字体家族名字符串，或 `null` |
+
+- `id` 必须与文件名一致，且不能与内置主题（`light`、`fluent`、`fluent-dark`、`skeuo`、
+  `skeuo-dark`、`soft`、`mint`、`clear`、`liquid`、`steel`、`paper`、`dark`、`navy`）重名。
+- `name` 要短；`summary` 用「材质 · 画布 · 形状」的短句。
+- 深色主题把 `dark` 设为 `true`。新增主题时请保持仓库整体 5 浅 / 3 深的平衡，或说明理由。
+- `font` 是可选的：只有系统或 `<设置目录>/fonts` 里有该字体时才生效，缺字体时应用会回退。
+  不要假设某个平台一定装了某个字体。
+
+新增后运行 `npm run validate`。也可以把文件拖进 opmio 窗口预览，或用
+`OPMIO_SETTINGS_HOME` 指向一个临时目录启动应用。
+
+## 配色
+
+`palettes/<id>.json` 固定 8 组填充与 8 条描边，颜色写 `#rrggbb` 小写十六进制：
+
+```json
+{
+  "id": "coast",
+  "name": "海岸",
+  "summary": "雾蓝、海盐绿与沙色",
+  "fills": ["#dcebf4", "…8 个…"],
+  "lines": ["#4d7f9c", "…8 个…"],
+  "order": 1
+}
+```
+
+- 填充应足够浅，能承托深色文字；描边是同色系更深的一档，而不是纯黑。
+- 同时考虑浅色与深色画布：颜色放在白底和深灰底上都不应刺眼。
+- `lines` 可省略（`null` 或删掉），此时形状用文字色的半透明描边；但推荐显式给出。
+- `order` 只影响展示顺序，可省略。
+
+## 图表模版
+
+`templates/diagram/<id>.json` 是**纯 `Diagram`**，没有 `format`/`document` 外层：
+
+```json
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": { "x": -80, "y": -28, "w": 160, "h": 56 },
+      "shape": "rounded_rectangle",
+      "style": { "fill": { "r": 0.86, "g": 0.92, "b": 0.97, "a": 1 }, "stroke": { "color": { "r": 0.3, "g": 0.5, "b": 0.62, "a": 1 }, "width": 1.5 }, "opacity": 1 },
+      "text": {
+        "text": "开始",
+        "align": { "horizontal": "center", "vertical": "middle" },
+        "style": { "font_size": 14, "color": { "r": 0.1, "g": 0.1, "b": 0.1, "a": 1 } }
+      }
+    }
+  ],
+  "edges": []
+}
+```
+
+- `id` 在文件内唯一；节点和边共用一个编号空间更省心。
+- `rect` 的 `w`/`h` 必须为正；坐标可以为负，模版会按内容整体阅读。
+- `shape` 是字符串（`rectangle`、`ellipse`、`diamond`、`pill`、`cylinder`、`note` …），
+  或带参数的对象：`{ "rounded_rectangle": { "radius": 8 } }`。
+- 颜色是 sRGB 的 `{r,g,b,a}`，每项 0–1，不是 `#rrggbb`。
+- 边的两端写成 `{ "node": 3, "port": null }`，或自由点 `{ "at": { "x": 0, "y": 0 } }`。
+- 保持文字简短、留白充足；一个模版只表达一个结构（旅程、架构、象限、流程）。
+
+## 思维导图模版
+
+`templates/mind/<id>.json` 是纯 `Mind`：
+
+```json
+{
+  "root": {
+    "id": 1,
+    "text": "项目路线图",
+    "children": [
+      { "id": 2, "text": "阶段一 · 启动", "children": [] }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": []
+}
+```
+
+- 每个 `Topic` 的 `id` 唯一，建议从 1 递增。
+- `relations` 的 `from`/`to` 必须指向存在的主题，不能自连。
+- `frame`：`rounded` `pill` `underline` `none`；`routing`：`curve` `elbow` `straight`；
+  `background`：`follow` `dots` `blank`。
+- 可选的 `marker`（`star` `flag` `one` `two` `three`）、`sticker`、`note`、`link`
+  按 `Topic` 的字段写；没有就省略。
+
+## 贴纸
+
+`stickers/index.json` 只收 **Lucide 图标名**（PascalCase，例如 `Lightbulb`、`GitBranch`），
+按用途分组，每组 8–16 个，总数不少于 40。每一项：
+
+```json
+{ "icon": "Rocket", "color": "#0f6cbd", "label": "发布" }
+```
+
+- `color` 用 `#rrggbb`；同一组可以有多个颜色，但整体要协调。
+- 不复制 SVG；应用与插件按名字取图标。
+- 新增图标名必须真的存在于 Lucide 目录中，且拼写与 `IconName` 一致。
+
+## 插件
+
+### 目录与清单
+
+```text
+plugins/<id>/
+├── manifest.json
+├── <id>.wat
+├── plugin.wasm
+├── <id>.opmio-plugin
+├── README.md
+└── market.json
+```
+
+`manifest.json`（会进入安装包，也是宿主实际读取的权限来源）：
+
+```json
+{
+  "name": "<id>",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "一句中文说明。",
+  "permissions": ["read_diagram", "place_nodes"]
+}
+```
+
+- `name` 必须与文件夹同名；`api` 必须是 `1`；`version` 目前统一 `0.1.0`。
+- 排布插件必须同时声明 `read_diagram` 与 `place_nodes`，不能多要权限。
+- `market.json` 只用于生成目录，包含 `name`（展示名）、`author`、`category`、
+  `categoryKey`、`icon`、`color`、`license`、`description` 与 `permissions` 的标题/说明，
+  不进入安装包。
+
+### ABI
+
+- 只允许导入 `opmio.api_version`；导出 `memory`、`alloc`、`free`、`handle`。
+- `handle(ptr, len)` 的低 32 位返回回答指针，高 32 位返回回答长度。
+- 请求/回答使用 postcard；布局请求是 variant `1`，节点依次是 `id`、`x y w h`（4 个
+  little-endian f32）、文本长度、文本；回答是 variant `1`、数量、每个 `id` 与四个 f32。
+- 宿主有指令数、时间、内存与消息大小限制；不要做无界循环，也不要读写越界。
+- 从 `examples/plugins/grid-layout/grid-layout.wat` 的骨架开始最稳妥：bump allocator、
+  varint 读写、只读节点不读边。
+
+汇编 WAT（不要在仓库里加 Rust 依赖）：
+
+```bash
+mkdir -p /tmp/watbuild/src
+cd /tmp/watbuild
+cargo init --bin --name watbuild
+cargo add wat
+cat > src/main.rs <<'RS'
+fn main() {
+    let src = std::env::args().nth(1).unwrap();
+    let out = std::env::args().nth(2).unwrap();
+    let wat = std::fs::read_to_string(&src).unwrap();
+    std::fs::write(&out, wat::parse_str(&wat).unwrap()).unwrap();
+}
+RS
+cargo run --release -- plugins/<id>/<id>.wat plugins/<id>/plugin.wasm
+```
+
+打完 wasm 后，把 `manifest.json`、`plugin.wasm`、`README.md` 压成 `<id>.opmio-plugin`
+（zip，根目录就是这三个文件），再运行：
+
+```bash
+npm run build
+npm run validate
+```
+
+`build-index.mjs` 会重算包的 `sha256` 与 `size`；`validate.mjs` 会检查 zip 内容、清单、
+目录是否一致。
+
+## 提交前检查
+
+```bash
+npm run validate
+npm run check
+git status
+```
+
+- 一个 PR 只做一类内容（例如只加主题），便于审查。
+- 说明新增/修改了什么、为什么适合 opmio 的现有材质与三平台。
+- CI 必须全绿；`catalog` 任务会拒绝没有更新 `index.json` 的插件改动。
+- 提交即表示你同意以 MIT 许可发布这些内容。
+
+---
+
+**English.** Keep content original and small. All ids are stable ASCII slugs; all network URLs
+are HTTPS. Themes must use the app's enum spellings. Diagram files are plain `Diagram` JSON;
+mind files are plain `Mind` JSON. Plugins are WAT compiled to wasm, import only
+`opmio.api_version`, export `memory`/`alloc`/`free`/`handle`, and declare exactly
+`read_diagram` + `place_nodes`. Run `npm run validate` and `npm run check` before opening a PR.

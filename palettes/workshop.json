@@ -1,0 +1,8 @@
+{
+  "id": "workshop",
+  "name": "工坊",
+  "summary": "纸、木、橄榄与砖红，像一本手工笔记",
+  "fills": ["#f2e4d5", "#e7d9c6", "#dfe5d2", "#d9e4e7", "#f0dcdc", "#e6e0d4", "#d5dfeb", "#ecd9e5"],
+  "lines": ["#9a6b45", "#8a6f4f", "#6f7d4f", "#52707a", "#a05a5a", "#7d7463", "#4f6b8a", "#8a5b78"],
+  "order": 2
+}

@@ -1,0 +1,11 @@
+{
+  "id": "indigo",
+  "name": "靛青",
+  "summary": "靛蓝 Mica · Fluent 深色 · 玻璃",
+  "dark": true,
+  "tint": "navy",
+  "interface": "fluent",
+  "canvas": "dots",
+  "shape": "glass",
+  "font": "Inter"
+}

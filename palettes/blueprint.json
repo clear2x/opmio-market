@@ -1,0 +1,8 @@
+{
+  "id": "blueprint",
+  "name": "蓝图",
+  "summary": "一组工程蓝，深浅有序，适合架构图",
+  "fills": ["#dfeaf7", "#cfe0f2", "#c4d9ee", "#d7e6f5", "#e6eef8", "#bacfe6", "#e3e9f2", "#d0e0e8"],
+  "lines": ["#2f5f8f", "#35689a", "#2a5680", "#3a6f9e", "#4a7196", "#2c4f73", "#4d6380", "#3d6b78"],
+  "order": 3
+}

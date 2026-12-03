@@ -1,0 +1,572 @@
+#!/usr/bin/env node
+// Validates every file in the market. Only Node built-ins are used.
+//
+// Checks, in order: JSON syntax, the six schemas, ids and cross-references,
+// palette contrast, sticker names, plugin manifests/wasm/WAT, the contents and
+// hashes of each .opmio-plugin zip, and that index.json agrees with the folders.
+// Any error exits non-zero; warnings do not.
+
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import zlib from 'node:zlib';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const errors = [];
+const warnings = [];
+const error = (message) => errors.push(message);
+const warn = (message) => warnings.push(message);
+
+function readText(relative) {
+  return fs.readFileSync(path.join(ROOT, relative), 'utf8');
+}
+
+function readJson(relative) {
+  try {
+    return JSON.parse(readText(relative));
+  } catch (failure) {
+    error(`${relative}: ${failure.message}`);
+    return undefined;
+  }
+}
+
+function filesIn(relative, extension) {
+  const folder = path.join(ROOT, relative);
+  if (!fs.existsSync(folder)) return [];
+  return fs
+    .readdirSync(folder, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && !entry.name.startsWith('.') && entry.name.endsWith(extension))
+    .map((entry) => entry.name)
+    .sort();
+}
+
+function canonical(value) {
+  if (Array.isArray(value)) return `[${value.map(canonical).join(',')}]`;
+  if (value && typeof value === 'object') {
+    return `{${Object.keys(value)
+      .sort()
+      .map((key) => `${JSON.stringify(key)}:${canonical(value[key])}`)
+      .join(',')}}`;
+  }
+  return JSON.stringify(value);
+}
+
+function same(a, b) {
+  return canonical(a) === canonical(b);
+}
+
+// ---- A small JSON Schema validator -----------------------------------------
+
+function resolveRef(reference, root) {
+  if (!reference.startsWith('#/')) throw new Error(`unsupported $ref ${reference}`);
+  return reference
+    .slice(2)
+    .split('/')
+    .reduce((node, key) => node?.[key.replaceAll('~1', '/').replaceAll('~0', '~')], root);
+}
+
+function typeOf(value) {
+  if (value === null) return 'null';
+  if (Array.isArray(value)) return 'array';
+  if (Number.isInteger(value)) return 'integer';
+  if (typeof value === 'number' && Number.isFinite(value)) return 'number';
+  return typeof value;
+}
+
+function passes(value, type) {
+  if (type === 'number') return typeof value === 'number' && Number.isFinite(value);
+  return typeOf(value) === type;
+}
+
+function validate(value, schema, at, root) {
+  const found = [];
+  if (!schema || typeof schema !== 'object') return found;
+
+  if (schema.$ref) return validate(value, resolveRef(schema.$ref, root), at, root);
+
+  if (schema.oneOf) {
+    const outcomes = schema.oneOf.map((branch) => validate(value, branch, at, root));
+    const passing = outcomes.filter((outcome) => outcome.length === 0).length;
+    if (passing !== 1) {
+      const hint = outcomes.flat()[0] ? ` (${outcomes.flat()[0]})` : '';
+      found.push(`${at}: must match exactly one allowed form, matched ${passing}${hint}`);
+    }
+    return found;
+  }
+
+  if (schema.type) {
+    const types = Array.isArray(schema.type) ? schema.type : [schema.type];
+    if (!types.some((type) => passes(value, type))) {
+      found.push(`${at}: expected ${types.join(' or ')}, got ${typeOf(value)}`);
+      return found;
+    }
+  }
+
+  if (Object.hasOwn(schema, 'const') && !same(value, schema.const)) {
+    found.push(`${at}: must be ${JSON.stringify(schema.const)}`);
+  }
+  if (schema.enum && !schema.enum.some((option) => same(value, option))) {
+    found.push(`${at}: ${JSON.stringify(value)} is not one of ${schema.enum.map((option) => JSON.stringify(option)).join(', ')}`);
+  }
+
+  if (typeof value === 'string') {
+    if (schema.minLength !== undefined && value.length < schema.minLength) found.push(`${at}: shorter than ${schema.minLength}`);
+    if (schema.maxLength !== undefined && value.length > schema.maxLength) found.push(`${at}: longer than ${schema.maxLength}`);
+    if (schema.pattern && !new RegExp(schema.pattern).test(value)) found.push(`${at}: does not match ${schema.pattern}`);
+  }
+
+  if (typeof value === 'number' && Number.isFinite(value)) {
+    if (schema.minimum !== undefined && value < schema.minimum) found.push(`${at}: below ${schema.minimum}`);
+    if (schema.maximum !== undefined && value > schema.maximum) found.push(`${at}: above ${schema.maximum}`);
+    if (schema.exclusiveMinimum !== undefined && value <= schema.exclusiveMinimum) found.push(`${at}: must be above ${schema.exclusiveMinimum}`);
+    if (schema.exclusiveMaximum !== undefined && value >= schema.exclusiveMaximum) found.push(`${at}: must be below ${schema.exclusiveMaximum}`);
+  }
+
+  if (Array.isArray(value)) {
+    if (schema.minItems !== undefined && value.length < schema.minItems) found.push(`${at}: needs at least ${schema.minItems} items`);
+    if (schema.maxItems !== undefined && value.length > schema.maxItems) found.push(`${at}: allows at most ${schema.maxItems} items`);
+    if (schema.uniqueItems === true) {
+      const seen = new Set();
+      for (const item of value) {
+        const key = canonical(item);
+        if (seen.has(key)) found.push(`${at}: has a duplicate item`);
+        seen.add(key);
+      }
+    }
+    if (schema.items) value.forEach((item, index) => found.push(...validate(item, schema.items, `${at}[${index}]`, root)));
+  }
+
+  if (value && typeof value === 'object' && !Array.isArray(value)) {
+    for (const key of schema.required ?? []) {
+      if (!Object.hasOwn(value, key)) found.push(`${at}: missing required key ${JSON.stringify(key)}`);
+    }
+    for (const [key, child] of Object.entries(schema.properties ?? {})) {
+      if (Object.hasOwn(value, key)) found.push(...validate(value[key], child, `${at}.${key}`, root));
+    }
+    if (schema.additionalProperties === false) {
+      for (const key of Object.keys(value)) {
+        if (!Object.hasOwn(schema.properties ?? {}, key)) found.push(`${at}: unexpected key ${JSON.stringify(key)}`);
+      }
+    } else if (schema.additionalProperties && typeof schema.additionalProperties === 'object') {
+      for (const key of Object.keys(value)) {
+        if (!Object.hasOwn(schema.properties ?? {}, key)) {
+          found.push(...validate(value[key], schema.additionalProperties, `${at}.${key}`, root));
+        }
+      }
+    }
+  }
+
+  return found;
+}
+
+const schemas = {};
+for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index']) {
+  const relative = `schema/${name}.schema.json`;
+  const schema = readJson(relative);
+  if (!schema) continue;
+  if (typeof schema.$schema !== 'string') error(`${relative}: missing $schema`);
+  schemas[name] = schema;
+}
+
+function checkSchema(relative, value, schemaName) {
+  if (!value || !schemas[schemaName]) return;
+  for (const message of validate(value, schemas[schemaName], relative, schemas[schemaName])) error(message);
+}
+
+// ---- Themes ----------------------------------------------------------------
+
+const themeIds = new Set();
+let lightThemes = 0;
+let darkThemes = 0;
+for (const file of filesIn('themes', '.json')) {
+  const relative = `themes/${file}`;
+  const theme = readJson(relative);
+  if (!theme) continue;
+  checkSchema(relative, theme, 'theme');
+  const id = file.slice(0, -5);
+  if (theme.id !== id) error(`${relative}: id ${JSON.stringify(theme.id)} must match the file name`);
+  if (themeIds.has(theme.id)) error(`${relative}: duplicate theme id ${JSON.stringify(theme.id)}`);
+  themeIds.add(theme.id);
+  if (theme.dark) darkThemes += 1;
+  else lightThemes += 1;
+}
+if (themeIds.size < 8) error(`themes: need at least 8, found ${themeIds.size}`);
+if (lightThemes < 5 || darkThemes < 3) warn(`themes: expected at least 5 light and 3 dark, found ${lightThemes} light and ${darkThemes} dark`);
+
+const BUILT_IN_THEMES = ['light', 'fluent', 'fluent-dark', 'skeuo', 'skeuo-dark', 'soft', 'mint', 'clear', 'liquid', 'steel', 'paper', 'dark', 'navy'];
+for (const id of themeIds) {
+  if (BUILT_IN_THEMES.includes(id)) error(`themes: ${id} collides with a built-in theme`);
+}
+
+// ---- Palettes --------------------------------------------------------------
+
+function relativeLuminance(hex) {
+  const channels = [1, 3, 5].map((at) => parseInt(hex.slice(at, at + 2), 16) / 255);
+  const linear = channels.map((value) => (value <= 0.03928 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+}
+
+function contrast(a, b) {
+  const x = relativeLuminance(a) + 0.05;
+  const y = relativeLuminance(b) + 0.05;
+  return Math.max(x, y) / Math.min(x, y);
+}
+
+const paletteIds = new Set();
+for (const file of filesIn('palettes', '.json')) {
+  const relative = `palettes/${file}`;
+  const palette = readJson(relative);
+  if (!palette) continue;
+  checkSchema(relative, palette, 'palette');
+  const id = file.slice(0, -5);
+  if (palette.id !== id) error(`${relative}: id ${JSON.stringify(palette.id)} must match the file name`);
+  if (paletteIds.has(palette.id)) error(`${relative}: duplicate palette id ${JSON.stringify(palette.id)}`);
+  paletteIds.add(palette.id);
+  for (const [index, fill] of (palette.fills ?? []).entries()) {
+    if (typeof fill !== 'string') continue;
+    const best = Math.max(contrast(fill, '#1f2933'), contrast(fill, '#ffffff'));
+    if (best < 4.5) error(`${relative}: fills[${index}] ${fill} has only ${best.toFixed(2)}:1 text contrast`);
+    if (palette.lines?.[index] && palette.lines[index].toLowerCase() === fill.toLowerCase()) {
+      error(`${relative}: fills[${index}] and lines[${index}] are the same colour`);
+    }
+  }
+}
+if (paletteIds.size < 5) error(`palettes: need at least 5, found ${paletteIds.size}`);
+
+// ---- Diagram templates -----------------------------------------------------
+
+for (const file of filesIn('templates/diagram', '.json')) {
+  const relative = `templates/diagram/${file}`;
+  const diagram = readJson(relative);
+  if (!diagram) continue;
+  checkSchema(relative, diagram, 'diagram-template');
+  if (!Array.isArray(diagram.nodes) || !Array.isArray(diagram.edges)) continue;
+  const ids = new Set();
+  const nodes = new Set();
+  for (const node of diagram.nodes) {
+    if (ids.has(node.id)) error(`${relative}: id ${node.id} is used twice`);
+    ids.add(node.id);
+    nodes.add(node.id);
+    if (!node.text?.text?.trim()) error(`${relative}: node ${node.id} has no text`);
+    if (node.rect && (node.rect.w <= 0 || node.rect.h <= 0)) error(`${relative}: node ${node.id} has an empty rect`);
+  }
+  for (const edge of diagram.edges) {
+    if (ids.has(edge.id)) error(`${relative}: id ${edge.id} is used twice`);
+    ids.add(edge.id);
+    for (const [side, end] of [
+      ['from', edge.from],
+      ['to', edge.to]
+    ]) {
+      if (end && Object.hasOwn(end, 'node') && !nodes.has(end.node)) {
+        error(`${relative}: edge ${edge.id} ${side} names missing node ${end.node}`);
+      }
+      if (end && Object.hasOwn(end, 'node') && end.node === (side === 'from' ? edge.to?.node : edge.from?.node)) {
+        warn(`${relative}: edge ${edge.id} joins a node to itself`);
+      }
+    }
+  }
+  if (diagram.nodes.length < 3) warn(`${relative}: fewer than three nodes`);
+  if (diagram.edges.length < 1) warn(`${relative}: no edges`);
+}
+
+// ---- Mind templates --------------------------------------------------------
+
+function walkTopics(topic, visit) {
+  visit(topic);
+  for (const child of topic.children ?? []) walkTopics(child, visit);
+}
+
+for (const file of filesIn('templates/mind', '.json')) {
+  const relative = `templates/mind/${file}`;
+  const mind = readJson(relative);
+  if (!mind) continue;
+  checkSchema(relative, mind, 'mind-template');
+  if (!mind.root || typeof mind.root !== 'object') continue;
+  const ids = new Set();
+  walkTopics(mind.root, (topic) => {
+    if (!topic || typeof topic !== 'object') return;
+    if (ids.has(topic.id)) error(`${relative}: topic id ${topic.id} is used twice`);
+    ids.add(topic.id);
+    if (typeof topic.text !== 'string' || topic.text.trim() === '') error(`${relative}: topic ${topic.id} has no text`);
+  });
+  for (const relation of mind.relations ?? []) {
+    if (!ids.has(relation.from)) error(`${relative}: relation starts at missing topic ${relation.from}`);
+    if (!ids.has(relation.to)) error(`${relative}: relation ends at missing topic ${relation.to}`);
+    if (relation.from === relation.to) error(`${relative}: relation joins topic ${relation.from} to itself`);
+  }
+}
+if (filesIn('templates/mind', '.json').length < 3) error('templates/mind: need at least 3 files');
+if (filesIn('templates/diagram', '.json').length < 4) error('templates/diagram: need at least 4 files');
+
+// ---- Stickers --------------------------------------------------------------
+
+{
+  const relative = 'stickers/index.json';
+  const index = readJson(relative);
+  if (index) {
+    checkSchema(relative, index, 'sticker-index');
+    const categories = new Set();
+    const icons = new Set();
+    let count = 0;
+    for (const category of index.categories ?? []) {
+      if (categories.has(category.id)) error(`${relative}: duplicate category ${category.id}`);
+      categories.add(category.id);
+      for (const sticker of category.stickers ?? []) {
+        count += 1;
+        if (icons.has(sticker.icon)) error(`${relative}: sticker ${sticker.icon} appears twice`);
+        icons.add(sticker.icon);
+      }
+    }
+    if (count < 40) error(`${relative}: need at least 40 stickers, found ${count}`);
+    for (const category of index.categories ?? []) {
+      if ((category.stickers ?? []).length < 8) warn(`${relative}: ${category.id} has fewer than 8 stickers`);
+    }
+  }
+}
+
+// ---- Plugins ---------------------------------------------------------------
+
+const REQUIRED_PERMISSIONS = ['read_diagram', 'place_nodes'];
+const SUPPORTED_ICONS = ['palette', 'type', 'code', 'cloud', 'workflow', 'presentation', 'layout-grid', 'plug'];
+
+function utf8Has(bytes, text) {
+  return bytes.includes(Buffer.from(text, 'utf8'));
+}
+
+// A small ZIP reader: central directory, then each local entry, deflate or store.
+function readPackage(file) {
+  const bytes = fs.readFileSync(file);
+  if (bytes.length < 22) throw new Error('file is too short to be a zip');
+  let eocd = -1;
+  for (let at = bytes.length - 22; at >= Math.max(0, bytes.length - 65557); at -= 1) {
+    if (bytes.readUInt32LE(at) === 0x06054b50) {
+      eocd = at;
+      break;
+    }
+  }
+  if (eocd < 0) throw new Error('no zip end-of-central-directory record');
+  const count = bytes.readUInt16LE(eocd + 10);
+  const start = bytes.readUInt32LE(eocd + 16);
+  if (count === 0) throw new Error('zip is empty');
+  if (count > 256) throw new Error(`zip has ${count} entries, more than 256`);
+  let at = start;
+  let total = 0;
+  const entries = new Map();
+  for (let index = 0; index < count; index += 1) {
+    if (at + 46 > bytes.length || bytes.readUInt32LE(at) !== 0x02014b50) throw new Error('broken central directory');
+    const method = bytes.readUInt16LE(at + 10);
+    const compressed = bytes.readUInt32LE(at + 20);
+    const plain = bytes.readUInt32LE(at + 24);
+    const nameLength = bytes.readUInt16LE(at + 28);
+    const extraLength = bytes.readUInt16LE(at + 30);
+    const commentLength = bytes.readUInt16LE(at + 32);
+    const local = bytes.readUInt32LE(at + 42);
+    const name = bytes.toString('utf8', at + 46, at + 46 + nameLength);
+    at += 46 + nameLength + extraLength + commentLength;
+    if (name.startsWith('/') || name.includes('\\') || name.split('/').includes('..')) {
+      throw new Error(`zip path escapes its folder: ${name}`);
+    }
+    if (name === '' || entries.has(name)) throw new Error(`zip has an empty or duplicate entry: ${name}`);
+    if (local + 30 > bytes.length || bytes.readUInt32LE(local) !== 0x04034b50) throw new Error(`broken local header for ${name}`);
+    const localName = bytes.readUInt16LE(local + 26);
+    const localExtra = bytes.readUInt16LE(local + 28);
+    const dataAt = local + 30 + localName + localExtra;
+    const data = bytes.subarray(dataAt, dataAt + compressed);
+    let value;
+    if (method === 0) value = Buffer.from(data);
+    else if (method === 8) value = zlib.inflateRawSync(data);
+    else throw new Error(`unsupported zip method ${method} for ${name}`);
+    if (value.length !== plain) throw new Error(`unpacked size of ${name} does not match the zip`);
+    total += value.length;
+    if (total > 64 * 1024 * 1024) throw new Error('unpacked package is larger than 64 MiB');
+    entries.set(name, value);
+  }
+  return entries;
+}
+
+const pluginIds = [];
+for (const id of fs.existsSync(path.join(ROOT, 'plugins'))
+  ? fs
+      .readdirSync(path.join(ROOT, 'plugins'), { withFileTypes: true })
+      .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
+      .map((entry) => entry.name)
+      .sort()
+  : []) {
+  pluginIds.push(id);
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) error(`plugins/${id}: folder name is not a safe id`);
+  const folder = `plugins/${id}`;
+  for (const name of ['manifest.json', 'market.json', 'README.md', `${id}.wat`, 'plugin.wasm', `${id}.opmio-plugin`]) {
+    if (!fs.existsSync(path.join(ROOT, folder, name))) error(`${folder}: missing ${name}`);
+  }
+
+  const manifest = readJson(`${folder}/manifest.json`);
+  const market = readJson(`${folder}/market.json`);
+  if (manifest) {
+    if (manifest.name !== id) error(`${folder}: manifest.name must equal the folder name`);
+    if (manifest.api !== 1) error(`${folder}: manifest.api must be 1`);
+    if (manifest.version !== '0.1.0') error(`${folder}: manifest.version must be 0.1.0`);
+    if (typeof manifest.description !== 'string' || manifest.description.trim() === '') error(`${folder}: manifest.description is empty`);
+    if (!same(manifest.permissions, REQUIRED_PERMISSIONS)) error(`${folder}: manifest.permissions must be exactly ${REQUIRED_PERMISSIONS.join(' + ')}`);
+  }
+  if (market) {
+    for (const key of ['name', 'author', 'category', 'categoryKey', 'icon', 'color', 'license', 'description']) {
+      if (typeof market[key] !== 'string' || market[key].trim() === '') error(`${folder}: market.${key} is missing`);
+    }
+    if (market.category !== '演示') error(`${folder}: market.category must be 演示`);
+    if (market.categoryKey !== 'demo') error(`${folder}: market.categoryKey must be demo`);
+    if (!SUPPORTED_ICONS.includes(market.icon)) warn(`${folder}: market.icon ${market.icon} is not one the store maps; it will show a plug`);
+    if (!/^#[0-9a-f]{6}$/.test(market.color ?? '')) error(`${folder}: market.color must be lowercase #rrggbb`);
+    if (!Array.isArray(market.permissions) || !same(market.permissions.map((permission) => permission.key), REQUIRED_PERMISSIONS)) {
+      error(`${folder}: market.permissions must describe ${REQUIRED_PERMISSIONS.join(' and ')}`);
+    }
+    for (const permission of market.permissions ?? []) {
+      if (!permission.title || typeof permission.detail !== 'string') error(`${folder}: every market permission needs a title and detail`);
+    }
+  }
+
+  const wasmPath = path.join(ROOT, folder, 'plugin.wasm');
+  if (fs.existsSync(wasmPath)) {
+    const wasm = fs.readFileSync(wasmPath);
+    if (wasm.length < 100) error(`${folder}: plugin.wasm is too small`);
+    if (wasm.subarray(0, 4).toString('hex') !== '0061736d') error(`${folder}: plugin.wasm does not begin with the wasm magic`);
+    if (!WebAssembly.validate(wasm)) error(`${folder}: plugin.wasm is not a valid WebAssembly module`);
+    if (!utf8Has(wasm, 'opmio')) warn(`${folder}: plugin.wasm has no \`opmio\` import name in its bytes`);
+  }
+  const watPath = path.join(ROOT, folder, `${id}.wat`);
+  if (fs.existsSync(watPath)) {
+    const wat = fs.readFileSync(watPath, 'utf8');
+    for (const marker of ['(import "opmio" "api_version"', '(export "alloc")', '(export "free")', '(export "handle")', '(export "memory")']) {
+      if (!wat.includes(marker)) error(`${folder}: ${id}.wat is missing ${marker}`);
+    }
+    if (!wat.includes('call $api_version')) warn(`${folder}: ${id}.wat never calls opmio.api_version`);
+  }
+
+  const packagePath = path.join(ROOT, folder, `${id}.opmio-plugin`);
+  if (fs.existsSync(packagePath)) {
+    try {
+      const entries = readPackage(packagePath);
+      for (const name of ['manifest.json', 'plugin.wasm', 'README.md']) {
+        if (!entries.has(name)) error(`${folder}: package has no ${name}`);
+      }
+      if (entries.has('manifest.json') && manifest) {
+        let inside;
+        try {
+          inside = JSON.parse(entries.get('manifest.json').toString('utf8'));
+        } catch (failure) {
+          error(`${folder}: package manifest.json is not JSON: ${failure.message}`);
+        }
+        if (inside && !same(inside, manifest)) error(`${folder}: package manifest.json differs from the folder's`);
+      }
+      if (entries.has('plugin.wasm') && fs.existsSync(wasmPath)) {
+        if (!entries.get('plugin.wasm').equals(fs.readFileSync(wasmPath))) error(`${folder}: package plugin.wasm differs from the folder's`);
+      }
+      const readmePath = path.join(ROOT, folder, 'README.md');
+      if (entries.has('README.md') && fs.existsSync(readmePath)) {
+        if (!entries.get('README.md').equals(fs.readFileSync(readmePath))) error(`${folder}: package README.md differs from the folder's`);
+      }
+    } catch (failure) {
+      error(`${folder}: package is not a readable zip: ${failure.message}`);
+    }
+  }
+}
+
+if (pluginIds.length < 6) error(`plugins: need at least 6, found ${pluginIds.length}`);
+
+// ---- index.json ------------------------------------------------------------
+
+const index = readJson('index.json');
+if (index) {
+  checkSchema('index.json', index, 'catalog');
+  if (!Array.isArray(index.plugins)) {
+    error('index.json: plugins is not an array');
+  } else {
+    const seen = new Set();
+    const byId = new Map(index.plugins.map((entry) => [entry.id, entry]));
+    for (const entry of index.plugins) {
+      if (seen.has(entry.id)) error(`index.json: duplicate id ${entry.id}`);
+      seen.add(entry.id);
+      if (!pluginIds.includes(entry.id)) error(`index.json: ${entry.id} has no plugin folder`);
+      const folder = `plugins/${entry.id}`;
+      const manifest = fs.existsSync(path.join(ROOT, folder, 'manifest.json')) ? readJson(`${folder}/manifest.json`) : undefined;
+      const market = fs.existsSync(path.join(ROOT, folder, 'market.json')) ? readJson(`${folder}/market.json`) : undefined;
+      const packagePath = path.join(ROOT, folder, `${entry.id}.opmio-plugin`);
+      if (manifest) {
+        if (entry.version !== manifest.version) error(`index.json: ${entry.id} version does not match its manifest`);
+        if (!same(entry.permissions?.map((permission) => permission.key), manifest.permissions)) {
+          error(`index.json: ${entry.id} permissions do not match its manifest`);
+        }
+      }
+      if (market) {
+        for (const key of ['name', 'author', 'category', 'categoryKey', 'icon', 'color', 'license', 'description']) {
+          if (entry[key] !== market[key]) error(`index.json: ${entry.id}.${key} does not match market.json`);
+        }
+        if (!same(entry.permissions, market.permissions)) error(`index.json: ${entry.id}.permissions do not match market.json`);
+      }
+      const expectedDownload = `https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/${entry.id}/${entry.id}.opmio-plugin`;
+      if (entry.download !== expectedDownload) error(`index.json: ${entry.id}.download must be ${expectedDownload}`);
+      if (fs.existsSync(packagePath)) {
+        const bytes = fs.readFileSync(packagePath);
+        const sha256 = createHash('sha256').update(bytes).digest('hex');
+        if (entry.sha256 !== sha256) error(`index.json: ${entry.id}.sha256 does not match the package (${sha256})`);
+        if (entry.size !== bytes.length) error(`index.json: ${entry.id}.size is ${entry.size}, package is ${bytes.length}`);
+      }
+    }
+    for (const id of pluginIds) {
+      if (!byId.has(id)) error(`index.json: missing plugin ${id}; run \`npm run build\``);
+    }
+    if (index.plugins.length !== pluginIds.length) error(`index.json: has ${index.plugins.length} entries, found ${pluginIds.length} plugin folders`);
+  }
+}
+
+// ---- Secrets and size ------------------------------------------------------
+
+const SECRET_PATTERNS = [
+  /gh[pousr]_[A-Za-z0-9]{20,}/,
+  /github_pat_[A-Za-z0-9_]{20,}/,
+  /AKIA[0-9A-Z]{16}/,
+  /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/
+];
+const textExtensions = new Set(['.md', '.json', '.mjs', '.yml', '.yaml', '.wat']);
+let totalBytes = 0;
+function walk(folder) {
+  for (const entry of fs.readdirSync(folder, { withFileTypes: true })) {
+    if (entry.name === '.git') continue;
+    const full = path.join(folder, entry.name);
+    if (entry.isDirectory()) {
+      walk(full);
+      continue;
+    }
+    if (!entry.isFile()) continue;
+    const size = fs.statSync(full).size;
+    totalBytes += size;
+    if (textExtensions.has(path.extname(entry.name))) {
+      const text = fs.readFileSync(full, 'utf8');
+      for (const pattern of SECRET_PATTERNS) {
+        if (pattern.test(text)) error(`${path.relative(ROOT, full)}: looks like it contains a credential`);
+      }
+    }
+  }
+}
+walk(ROOT);
+if (totalBytes > 5 * 1024 * 1024) warn(`repository is ${(totalBytes / 1024 / 1024).toFixed(1)} MiB; keep it small`);
+
+// ---- Report ----------------------------------------------------------------
+
+for (const message of warnings) console.warn(`warning: ${message}`);
+const shown = errors.slice(0, 80);
+for (const message of shown) console.error(`error: ${message}`);
+if (errors.length > shown.length) console.error(`error: ... and ${errors.length - shown.length} more`);
+
+if (errors.length > 0) {
+  console.error(`\nvalidation failed: ${errors.length} error(s), ${warnings.length} warning(s)`);
+  process.exit(1);
+}
+
+console.log(
+  `validation passed: ${themeIds.size} themes, ${paletteIds.size} palettes, ` +
+    `${filesIn('templates/diagram', '.json').length} diagram templates, ` +
+    `${filesIn('templates/mind', '.json').length} mind templates, ` +
+    `${pluginIds.length} plugins, ${(totalBytes / 1024).toFixed(1)} KiB`
+);
+for (const message of warnings) console.log(`  note: ${message}`);

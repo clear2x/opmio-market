@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clear2x/opmio-market/schema/theme.schema.json",
+  "title": "opmio theme file",
+  "description": "A ThemeFile as opmio_theme reads it. The three materials and the tint are enum names, not colours.",
+  "type": "object",
+  "required": ["id", "name", "summary", "dark", "tint", "interface", "canvas", "shape", "font"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Must match the file name and must not collide with a built-in theme."
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "dark": { "type": "boolean" },
+    "tint": {
+      "type": "string",
+      "enum": ["plain", "soft", "mint", "navy", "linen"]
+    },
+    "interface": {
+      "type": "string",
+      "enum": ["matte", "glass", "liquid", "fluent", "skeuo", "brushed", "linen"]
+    },
+    "canvas": {
+      "type": "string",
+      "enum": ["dots", "grid", "blank"]
+    },
+    "shape": {
+      "type": "string",
+      "enum": ["flat", "glass", "paper", "metal", "neon", "soft"]
+    },
+    "font": {
+      "type": ["string", "null"],
+      "description": "A family name, used only where the system or <settings>/fonts has it."
+    }
+  },
+  "additionalProperties": false
+}

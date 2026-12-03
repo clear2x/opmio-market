@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clear2x/opmio-market/schema/mind-template.schema.json",
+  "title": "opmio mind map template",
+  "description": "A plain Mind tree: the root topic, optional style and cross-branch relations. Positions are laid out by the app, never stored.",
+  "type": "object",
+  "required": ["root"],
+  "properties": {
+    "root": { "$ref": "#/$defs/topic" },
+    "style": { "$ref": "#/$defs/style" },
+    "relations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/relation" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "color": {
+      "type": "object",
+      "required": ["r", "g", "b", "a"],
+      "properties": {
+        "r": { "type": "number", "minimum": 0, "maximum": 1 },
+        "g": { "type": "number", "minimum": 0, "maximum": 1 },
+        "b": { "type": "number", "minimum": 0, "maximum": 1 },
+        "a": { "type": "number", "minimum": 0, "maximum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "sticker": {
+      "type": "object",
+      "required": ["icon", "color"],
+      "properties": {
+        "icon": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Za-z0-9]*$",
+          "description": "A Lucide name, as IconName spells it."
+        },
+        "color": { "$ref": "#/$defs/color" }
+      },
+      "additionalProperties": false
+    },
+    "topic": {
+      "type": "object",
+      "required": ["id", "text"],
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "text": { "type": "string" },
+        "note": { "type": "string" },
+        "marker": {
+          "oneOf": [
+            {
+              "type": "string",
+              "enum": ["star", "flag", "one", "two", "three"]
+            },
+            { "type": "null" }
+          ]
+        },
+        "boundary": { "type": "boolean" },
+        "link": {
+          "oneOf": [{ "type": "string" }, { "type": "null" }]
+        },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/topic" }
+        },
+        "collapsed": { "type": "boolean" },
+        "bold": { "type": "boolean" },
+        "italic": { "type": "boolean" },
+        "color": {
+          "oneOf": [{ "$ref": "#/$defs/color" }, { "type": "null" }]
+        },
+        "sticker": {
+          "oneOf": [{ "$ref": "#/$defs/sticker" }, { "type": "null" }]
+        }
+      },
+      "additionalProperties": false
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "frame": {
+          "type": "string",
+          "enum": ["rounded", "pill", "underline", "none"]
+        },
+        "routing": {
+          "type": "string",
+          "enum": ["curve", "elbow", "straight"]
+        },
+        "width": { "type": "number", "exclusiveMinimum": 0, "maximum": 12 },
+        "font_size": { "type": "number", "exclusiveMinimum": 0, "maximum": 72 },
+        "bold": { "type": "boolean" },
+        "italic": { "type": "boolean" },
+        "background": {
+          "type": "string",
+          "enum": ["follow", "dots", "blank"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "relation": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "type": "integer", "minimum": 1 },
+        "to": { "type": "integer", "minimum": 1 },
+        "label": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

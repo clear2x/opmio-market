@@ -1,0 +1,11 @@
+{
+  "id": "morning-mist",
+  "name": "晨雾",
+  "summary": "雾灰底 · Fluent 内容层 · 软塑",
+  "dark": false,
+  "tint": "soft",
+  "interface": "fluent",
+  "canvas": "blank",
+  "shape": "soft",
+  "font": null
+}

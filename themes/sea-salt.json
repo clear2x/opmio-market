@@ -1,0 +1,11 @@
+{
+  "id": "sea-salt",
+  "name": "海盐",
+  "summary": "薄荷白画布 · 毛玻璃 · 玻璃形状",
+  "dark": false,
+  "tint": "mint",
+  "interface": "glass",
+  "canvas": "dots",
+  "shape": "glass",
+  "font": null
+}

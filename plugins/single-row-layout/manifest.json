@@ -1,0 +1,10 @@
+{
+  "name": "single-row-layout",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "把一页的图形排成一行，间距 200，尺寸不变，适合时间线。",
+  "permissions": [
+    "read_diagram",
+    "place_nodes"
+  ]
+}

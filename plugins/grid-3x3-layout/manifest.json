@@ -1,0 +1,10 @@
+{
+  "name": "grid-3x3-layout",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "把图形每九个一组排成 3 × 3 九宫格，列距 280、行距 140，尺寸不变。",
+  "permissions": [
+    "read_diagram",
+    "place_nodes"
+  ]
+}

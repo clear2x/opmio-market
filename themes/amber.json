@@ -1,0 +1,11 @@
+{
+  "id": "amber",
+  "name": "琥珀",
+  "summary": "暖琥珀 · 拟物软塑 · 凹槽面板",
+  "dark": false,
+  "tint": "plain",
+  "interface": "skeuo",
+  "canvas": "dots",
+  "shape": "soft",
+  "font": "Georgia"
+}

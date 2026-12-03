@@ -1,0 +1,22 @@
+{
+  "name": "九宫格",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "layout-grid",
+  "color": "#c55a11",
+  "license": "MIT",
+  "description": "每九个图形一组，排成 3 × 3 的九宫格，列距 280、行距 140。",
+  "permissions": [
+    {
+      "key": "read_diagram",
+      "title": "读取文档内容",
+      "detail": "读取图形的位置与尺寸"
+    },
+    {
+      "key": "place_nodes",
+      "title": "摆放图形",
+      "detail": "作为一步可以撤销的编辑"
+    }
+  ]
+}

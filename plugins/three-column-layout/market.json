@@ -1,0 +1,22 @@
+{
+  "name": "三列排布",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "layout-grid",
+  "color": "#8764b8",
+  "license": "MIT",
+  "description": "把图形按顺序排成三列，列距 240、行距 110，适合看板与分组。",
+  "permissions": [
+    {
+      "key": "read_diagram",
+      "title": "读取文档内容",
+      "detail": "读取图形的位置与尺寸"
+    },
+    {
+      "key": "place_nodes",
+      "title": "摆放图形",
+      "detail": "作为一步可以撤销的编辑"
+    }
+  ]
+}

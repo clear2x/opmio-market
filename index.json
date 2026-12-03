@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "source": "opmio-market 公共市场",
+  "plugins": [
+    {
+      "id": "align-left-layout",
+      "name": "左对齐整理",
+      "author": "opmio-market",
+      "version": "0.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "plug",
+      "color": "#515151",
+      "license": "MIT",
+      "description": "把图形左边缘对齐，按高度依次向下堆叠，间距 24，快速整理散乱的页面。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形的位置与尺寸"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "作为一步可以撤销的编辑"
+        }
+      ],
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/align-left-layout/align-left-layout.opmio-plugin",
+      "sha256": "2ed11787a0a3bad6fd6eb013e799a36976b304017796abbc099e125f393bd0ef",
+      "size": 2281
+    },
+    {
+      "id": "circle-layout",
+      "name": "环形排布",
+      "author": "opmio-market",
+      "version": "0.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "workflow",
+      "color": "#0f8b8b",
+      "license": "MIT",
+      "description": "把图形均匀放在一个圆环上，数量越多半径越大，适合关系与生态图。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形的位置与尺寸"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "作为一步可以撤销的编辑"
+        }
+      ],
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/circle-layout/circle-layout.opmio-plugin",
+      "sha256": "212d628bb390507865a0614b9c2efeb4ff481639fc6852272242987e2e88118a",
+      "size": 2543
+    },
+    {
+      "id": "grid-3x3-layout",
+      "name": "九宫格",
+      "author": "opmio-market",
+      "version": "0.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "layout-grid",
+      "color": "#c55a11",
+      "license": "MIT",
+      "description": "每九个图形一组，排成 3 × 3 的九宫格，列距 280、行距 140。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形的位置与尺寸"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "作为一步可以撤销的编辑"
+        }
+      ],
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/grid-3x3-layout/grid-3x3-layout.opmio-plugin",
+      "sha256": "27a9e737620a9ca77b45627acb970ba8c0a3c18ce7b425d309540d2026338fdb",
+      "size": 2286
+    },
+    {
+      "id": "single-row-layout",
+      "name": "单行横排",
+      "author": "opmio-market",
+      "version": "0.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "workflow",
+      "color": "#0c680c",
+      "license": "MIT",
+      "description": "把所有图形排成一行，间距 200，适合时间线与步骤条。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形的位置与尺寸"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "作为一步可以撤销的编辑"
+        }
+      ],
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/single-row-layout/single-row-layout.opmio-plugin",
+      "sha256": "d7d40a6625dedf4e80db033e927e4306df6486e288fc4832c636b90500a6a75a",
+      "size": 2225
+    },
+    {
+      "id": "three-column-layout",
+      "name": "三列排布",
+      "author": "opmio-market",
+      "version": "0.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "layout-grid",
+      "color": "#8764b8",
+      "license": "MIT",
+      "description": "把图形按顺序排成三列，列距 240、行距 110，适合看板与分组。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形的位置与尺寸"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "作为一步可以撤销的编辑"
+        }
+      ],
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/three-column-layout/three-column-layout.opmio-plugin",
+      "sha256": "872b22545bb580746b923315466b1b97d868106203296997047b8d335018db7c",
+      "size": 2263
+    },
+    {
+      "id": "two-column-layout",
+      "name": "双列排布",
+      "author": "opmio-market",
+      "version": "0.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "layout-grid",
+      "color": "#0f6cbd",
+      "license": "MIT",
+      "description": "把图形按顺序排成两列，列距 260、行距 100，图形尺寸不变。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形的位置与尺寸"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "作为一步可以撤销的编辑"
+        }
+      ],
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/two-column-layout/two-column-layout.opmio-plugin",
+      "sha256": "70e46e2685e588582df0ceabf755c0edd2b2f606999c5cd75bb28542c169923d",
+      "size": 2269
+    }
+  ]
+}

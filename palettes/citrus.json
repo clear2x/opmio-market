@@ -1,0 +1,8 @@
+{
+  "id": "citrus",
+  "name": "柑橘",
+  "summary": "柠黄、橘皮与薄荷，适合演示与便签",
+  "fills": ["#fff0c2", "#ffe0cc", "#e5f0c8", "#cfece4", "#dce8fa", "#f3dcf0", "#f7e3d6", "#e8e8e0"],
+  "lines": ["#b08a1f", "#c06a35", "#7f9a3f", "#3f8f7d", "#4a76a8", "#9a6397", "#a86f4a", "#7d7d6e"],
+  "order": 6
+}

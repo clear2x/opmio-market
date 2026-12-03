@@ -1,0 +1,116 @@
+{
+  "root": {
+    "id": 1,
+    "text": "读书笔记",
+    "note": "读完之后，只留下能复述的观点和能开始的行动。",
+    "sticker": {
+      "icon": "Bookmark",
+      "color": {
+        "r": 0.4863,
+        "g": 0.302,
+        "b": 0.7412,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "作者与背景",
+        "marker": "one",
+        "children": [
+          {
+            "id": 7,
+            "text": "时代背景",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "作者经历",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "核心观点",
+        "marker": "star",
+        "children": [
+          {
+            "id": 9,
+            "text": "观点一",
+            "children": []
+          },
+          {
+            "id": 10,
+            "text": "观点二",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "观点三",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "证据与例子",
+        "children": [
+          {
+            "id": 12,
+            "text": "案例",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "数据",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "我的行动",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 14,
+            "text": "本周实践",
+            "children": []
+          },
+          {
+            "id": 15,
+            "text": "长期习惯",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "pill",
+    "routing": "elbow",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "follow"
+  },
+  "relations": [
+    {
+      "from": 9,
+      "to": 12,
+      "label": "例证"
+    },
+    {
+      "from": 10,
+      "to": 14,
+      "label": "可实践"
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "label": "长期"
+    }
+  ]
+}

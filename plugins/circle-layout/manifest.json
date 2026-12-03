@@ -1,0 +1,10 @@
+{
+  "name": "circle-layout",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "把图形均匀放在一个圆环上，数量越多半径越大，尺寸不变。",
+  "permissions": [
+    "read_diagram",
+    "place_nodes"
+  ]
+}

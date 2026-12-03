@@ -1,0 +1,11 @@
+{
+  "id": "sakura-paper",
+  "name": "樱纸",
+  "summary": "樱粉灰 · 哑光界面 · 纸片形状",
+  "dark": false,
+  "tint": "soft",
+  "interface": "matte",
+  "canvas": "blank",
+  "shape": "paper",
+  "font": "Georgia"
+}

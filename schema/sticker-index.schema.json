@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clear2x/opmio-market/schema/sticker-index.schema.json",
+  "title": "opmio sticker index",
+  "description": "Curated Lucide icon names, grouped for the mind-map sticker panel. Names only: no SVG assets are redistributed.",
+  "type": "object",
+  "required": ["version", "source", "license", "categories"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "source": { "type": "string", "const": "Lucide" },
+    "license": { "type": "string", "const": "ISC" },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/category" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "category": {
+      "type": "object",
+      "required": ["id", "name", "stickers"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "stickers": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/sticker" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sticker": {
+      "type": "object",
+      "required": ["icon", "color"],
+      "properties": {
+        "icon": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Za-z0-9]*$"
+        },
+        "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+        "label": { "type": "string", "maxLength": 24 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

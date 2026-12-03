@@ -1,0 +1,11 @@
+{
+  "id": "forest-study",
+  "name": "森林书房",
+  "summary": "亚麻纸 · 网格画布 · 纸片形状",
+  "dark": false,
+  "tint": "linen",
+  "interface": "linen",
+  "canvas": "grid",
+  "shape": "paper",
+  "font": "Palatino"
+}

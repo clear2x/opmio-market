@@ -1,0 +1,101 @@
+{
+  "root": {
+    "id": 1,
+    "text": "项目路线图",
+    "note": "从启动到复盘的三段式计划。",
+    "sticker": {
+      "icon": "Rocket",
+      "color": {
+        "r": 0.0588,
+        "g": 0.4235,
+        "b": 0.7412,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "阶段一 · 启动",
+        "marker": "one",
+        "note": "把「为什么做」说清楚，再谈怎么做。",
+        "children": [
+          {
+            "id": 5,
+            "text": "目标",
+            "children": []
+          },
+          {
+            "id": 6,
+            "text": "范围",
+            "children": []
+          },
+          {
+            "id": 7,
+            "text": "人员",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "阶段二 · 实现",
+        "marker": "two",
+        "children": [
+          {
+            "id": 8,
+            "text": "设计",
+            "children": []
+          },
+          {
+            "id": 9,
+            "text": "开发",
+            "children": []
+          },
+          {
+            "id": 10,
+            "text": "测试",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "阶段三 · 上线",
+        "marker": "three",
+        "children": [
+          {
+            "id": 11,
+            "text": "发布",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "复盘",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 9,
+      "to": 10,
+      "label": "质量前置"
+    },
+    {
+      "from": 12,
+      "to": 2,
+      "label": "经验回流"
+    }
+  ]
+}

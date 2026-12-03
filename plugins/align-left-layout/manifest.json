@@ -1,0 +1,10 @@
+{
+  "name": "align-left-layout",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "把图形左边缘对齐，按高度依次向下堆叠，间距 24，快速整理散页。",
+  "permissions": [
+    "read_diagram",
+    "place_nodes"
+  ]
+}

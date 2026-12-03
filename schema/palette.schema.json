@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clear2x/opmio-market/schema/palette.schema.json",
+  "title": "opmio palette file",
+  "description": "Eight fill/line pairs. Colours are #rrggbb; lines may be omitted, in which case a shape is outlined in a third of its text colour.",
+  "type": "object",
+  "required": ["id", "name", "fills"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+    "summary": { "type": "string", "maxLength": 80 },
+    "fills": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/hex" }
+    },
+    "lines": {
+      "oneOf": [
+        {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "items": { "$ref": "#/$defs/hex" }
+        },
+        { "type": "null" }
+      ]
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Display order hint; optional."
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9a-f]{6}$"
+    }
+  }
+}

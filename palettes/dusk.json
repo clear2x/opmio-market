@@ -1,0 +1,8 @@
+{
+  "id": "dusk",
+  "name": "暮色",
+  "summary": "灰紫、豆沙与暮蓝，安静的和声",
+  "fills": ["#e6dfee", "#ecdde4", "#dfe3ef", "#e9dfd7", "#d8e2e6", "#e4dce9", "#efe3d2", "#dde1e8"],
+  "lines": ["#6f5b8c", "#96637a", "#596b94", "#8b6b55", "#51747c", "#7c6390", "#a17a4e", "#656e7e"],
+  "order": 5
+}

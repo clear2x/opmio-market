@@ -1,0 +1,8 @@
+{
+  "id": "coast",
+  "name": "海岸",
+  "summary": "雾蓝、海盐绿与沙色，适合流程与旅程",
+  "fills": ["#e3f0f5", "#d6eadf", "#f4e7d3", "#cfe3ee", "#e8dff0", "#dce8e2", "#f7ded7", "#e9ece8"],
+  "lines": ["#4d7f9c", "#4f8a74", "#a67c45", "#4a7895", "#7a6a94", "#607f70", "#b06a5c", "#7b837d"],
+  "order": 1
+}

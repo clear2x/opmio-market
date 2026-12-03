@@ -1,0 +1,117 @@
+{
+  "root": {
+    "id": 1,
+    "text": "周回顾",
+    "note": "一周一次，不评判，只记录，然后挑一件事继续。",
+    "sticker": {
+      "icon": "Sprout",
+      "color": {
+        "r": 0.1804,
+        "g": 0.5451,
+        "b": 0.3412,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "本周完成",
+        "marker": "one",
+        "children": [
+          {
+            "id": 6,
+            "text": "交付 A",
+            "children": []
+          },
+          {
+            "id": 7,
+            "text": "交付 B",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "文档整理",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "未完成与原因",
+        "marker": "two",
+        "children": [
+          {
+            "id": 9,
+            "text": "阻塞",
+            "children": []
+          },
+          {
+            "id": 10,
+            "text": "延期",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "下周计划",
+        "marker": "three",
+        "children": [
+          {
+            "id": 11,
+            "text": "优先事项",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "会议",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "留白",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "状态",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 14,
+            "text": "精力",
+            "children": []
+          },
+          {
+            "id": 15,
+            "text": "情绪",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "straight",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "blank"
+  },
+  "relations": [
+    {
+      "from": 9,
+      "to": 11,
+      "label": "先解决"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": "重新排期"
+    }
+  ]
+}

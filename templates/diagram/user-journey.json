@@ -1,0 +1,1885 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": {
+        "x": -582,
+        "y": -210,
+        "w": 164,
+        "h": 46
+      },
+      "shape": "pill",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "认知",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 15,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": -595,
+        "y": -105,
+        "w": 190,
+        "h": 54
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8902,
+          "g": 0.9412,
+          "b": 0.9608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "看到介绍",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": -595,
+        "y": 5,
+        "w": 190,
+        "h": 54
+      },
+      "shape": "rectangle",
+      "style": {
+        "fill": {
+          "r": 0.9569,
+          "g": 0.9059,
+          "b": 0.8275,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "官网 / 内容",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": -578,
+        "y": 115,
+        "w": 156,
+        "h": 56
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.9686,
+          "g": 0.8706,
+          "b": 0.8431,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "好奇",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": -332,
+        "y": -210,
+        "w": 164,
+        "h": 46
+      },
+      "shape": "pill",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "考虑",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 15,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": -345,
+        "y": -105,
+        "w": 190,
+        "h": 54
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8902,
+          "g": 0.9412,
+          "b": 0.9608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "比较方案",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 7,
+      "rect": {
+        "x": -345,
+        "y": 5,
+        "w": 190,
+        "h": 54
+      },
+      "shape": "rectangle",
+      "style": {
+        "fill": {
+          "r": 0.9569,
+          "g": 0.9059,
+          "b": 0.8275,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "评测 / 客服",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 8,
+      "rect": {
+        "x": -328,
+        "y": 115,
+        "w": 156,
+        "h": 56
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.9686,
+          "g": 0.8706,
+          "b": 0.8431,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "犹豫",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 9,
+      "rect": {
+        "x": -82,
+        "y": -210,
+        "w": 164,
+        "h": 46
+      },
+      "shape": "pill",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "购买",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 15,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 10,
+      "rect": {
+        "x": -95,
+        "y": -105,
+        "w": 190,
+        "h": 54
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8902,
+          "g": 0.9412,
+          "b": 0.9608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "完成下单",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 11,
+      "rect": {
+        "x": -95,
+        "y": 5,
+        "w": 190,
+        "h": 54
+      },
+      "shape": "rectangle",
+      "style": {
+        "fill": {
+          "r": 0.9569,
+          "g": 0.9059,
+          "b": 0.8275,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "结算页",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 12,
+      "rect": {
+        "x": -78,
+        "y": 115,
+        "w": 156,
+        "h": 56
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.9686,
+          "g": 0.8706,
+          "b": 0.8431,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "期待",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 13,
+      "rect": {
+        "x": 168,
+        "y": -210,
+        "w": 164,
+        "h": 46
+      },
+      "shape": "pill",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "使用",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 15,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 14,
+      "rect": {
+        "x": 155,
+        "y": -105,
+        "w": 190,
+        "h": 54
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8902,
+          "g": 0.9412,
+          "b": 0.9608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "开始使用",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 15,
+      "rect": {
+        "x": 155,
+        "y": 5,
+        "w": 190,
+        "h": 54
+      },
+      "shape": "rectangle",
+      "style": {
+        "fill": {
+          "r": 0.9569,
+          "g": 0.9059,
+          "b": 0.8275,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "新手引导",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 16,
+      "rect": {
+        "x": 172,
+        "y": 115,
+        "w": 156,
+        "h": 56
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.9686,
+          "g": 0.8706,
+          "b": 0.8431,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "满意",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 17,
+      "rect": {
+        "x": 418,
+        "y": -210,
+        "w": 164,
+        "h": 46
+      },
+      "shape": "pill",
+      "style": {
+        "fill": {
+          "r": 0.8353,
+          "g": 0.8745,
+          "b": 0.9216,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "复购",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 15,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 18,
+      "rect": {
+        "x": 405,
+        "y": -105,
+        "w": 190,
+        "h": 54
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8902,
+          "g": 0.9412,
+          "b": 0.9608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "推荐朋友",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 19,
+      "rect": {
+        "x": 405,
+        "y": 5,
+        "w": 190,
+        "h": 54
+      },
+      "shape": "rectangle",
+      "style": {
+        "fill": {
+          "r": 0.9569,
+          "g": 0.9059,
+          "b": 0.8275,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "社区 / 活动",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 20,
+      "rect": {
+        "x": 422,
+        "y": 115,
+        "w": 156,
+        "h": 56
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.9686,
+          "g": 0.8706,
+          "b": 0.8431,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "信任",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": 100,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 5,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 101,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 102,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 7,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 103,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 8,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 104,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 9,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 105,
+      "from": {
+        "node": 6,
+        "port": null
+      },
+      "to": {
+        "node": 10,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 106,
+      "from": {
+        "node": 7,
+        "port": null
+      },
+      "to": {
+        "node": 11,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 107,
+      "from": {
+        "node": 8,
+        "port": null
+      },
+      "to": {
+        "node": 12,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 108,
+      "from": {
+        "node": 9,
+        "port": null
+      },
+      "to": {
+        "node": 13,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 109,
+      "from": {
+        "node": 10,
+        "port": null
+      },
+      "to": {
+        "node": 14,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 110,
+      "from": {
+        "node": 11,
+        "port": null
+      },
+      "to": {
+        "node": 15,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 111,
+      "from": {
+        "node": 12,
+        "port": null
+      },
+      "to": {
+        "node": 16,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 112,
+      "from": {
+        "node": 13,
+        "port": null
+      },
+      "to": {
+        "node": 17,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3098,
+            "g": 0.4196,
+            "b": 0.5412,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 113,
+      "from": {
+        "node": 14,
+        "port": null
+      },
+      "to": {
+        "node": 18,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.302,
+            "g": 0.498,
+            "b": 0.6118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 114,
+      "from": {
+        "node": 15,
+        "port": null
+      },
+      "to": {
+        "node": 19,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.651,
+            "g": 0.4863,
+            "b": 0.2706,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 115,
+      "from": {
+        "node": 16,
+        "port": null
+      },
+      "to": {
+        "node": 20,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 116,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 2,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 117,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 3,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 118,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 4,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 119,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 120,
+      "from": {
+        "node": 6,
+        "port": null
+      },
+      "to": {
+        "node": 7,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 121,
+      "from": {
+        "node": 7,
+        "port": null
+      },
+      "to": {
+        "node": 8,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 122,
+      "from": {
+        "node": 9,
+        "port": null
+      },
+      "to": {
+        "node": 10,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 123,
+      "from": {
+        "node": 10,
+        "port": null
+      },
+      "to": {
+        "node": 11,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 124,
+      "from": {
+        "node": 11,
+        "port": null
+      },
+      "to": {
+        "node": 12,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 125,
+      "from": {
+        "node": 13,
+        "port": null
+      },
+      "to": {
+        "node": 14,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 126,
+      "from": {
+        "node": 14,
+        "port": null
+      },
+      "to": {
+        "node": 15,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 127,
+      "from": {
+        "node": 15,
+        "port": null
+      },
+      "to": {
+        "node": 16,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 128,
+      "from": {
+        "node": 17,
+        "port": null
+      },
+      "to": {
+        "node": 18,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 129,
+      "from": {
+        "node": 18,
+        "port": null
+      },
+      "to": {
+        "node": 19,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 130,
+      "from": {
+        "node": 19,
+        "port": null
+      },
+      "to": {
+        "node": 20,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4824,
+            "g": 0.5294,
+            "b": 0.5804,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dotted",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    }
+  ]
+}

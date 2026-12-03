@@ -1,0 +1,11 @@
+{
+  "id": "graphite",
+  "name": "石墨",
+  "summary": "石墨灰 · 哑光 · 网格画布",
+  "dark": true,
+  "tint": "plain",
+  "interface": "matte",
+  "canvas": "grid",
+  "shape": "flat",
+  "font": null
+}

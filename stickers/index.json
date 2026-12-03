@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "source": "Lucide",
+  "license": "ISC",
+  "categories": [
+    {
+      "id": "ideas",
+      "name": "想法与灵感",
+      "description": "开题、发散、定方向时最先用到的几个。",
+      "stickers": [
+        { "icon": "Lightbulb", "color": "#d9730d", "label": "灵感" },
+        { "icon": "Brain", "color": "#7c4dbd", "label": "思考" },
+        { "icon": "Sparkles", "color": "#d6b656", "label": "亮点" },
+        { "icon": "Rocket", "color": "#0f6cbd", "label": "发布" },
+        { "icon": "Target", "color": "#c0392b", "label": "目标" },
+        { "icon": "Compass", "color": "#0f8b8b", "label": "方向" },
+        { "icon": "Telescope", "color": "#515151", "label": "探索" },
+        { "icon": "Flag", "color": "#c55a11", "label": "里程碑" },
+        { "icon": "Star", "color": "#d6b656", "label": "重点" },
+        { "icon": "Heart", "color": "#c0392b", "label": "喜欢" },
+        { "icon": "Zap", "color": "#0f8b8b", "label": "加速" },
+        { "icon": "Trophy", "color": "#d9730d", "label": "成果" }
+      ]
+    },
+    {
+      "id": "work",
+      "name": "工作与计划",
+      "description": "任务、节奏、交付和归档。",
+      "stickers": [
+        { "icon": "Briefcase", "color": "#0f6cbd", "label": "工作" },
+        { "icon": "Calendar", "color": "#c0392b", "label": "日程" },
+        { "icon": "Clock", "color": "#515151", "label": "时间" },
+        { "icon": "ListChecks", "color": "#2e8b57", "label": "清单" },
+        { "icon": "FileText", "color": "#0f6cbd", "label": "文档" },
+        { "icon": "Folder", "color": "#d79b00", "label": "目录" },
+        { "icon": "Archive", "color": "#616161", "label": "归档" },
+        { "icon": "Inbox", "color": "#0f6cbd", "label": "收件箱" },
+        { "icon": "ClipboardCheck", "color": "#2e8b57", "label": "验收" },
+        { "icon": "Pin", "color": "#c0392b", "label": "置顶" },
+        { "icon": "Paperclip", "color": "#616161", "label": "附件" },
+        { "icon": "Bookmark", "color": "#7c4dbd", "label": "书签" }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "技术与系统",
+      "description": "代码、服务、数据与安全。",
+      "stickers": [
+        { "icon": "Code", "color": "#0f6cbd", "label": "代码" },
+        { "icon": "Terminal", "color": "#1f1f1f", "label": "终端" },
+        { "icon": "Cpu", "color": "#8764b8", "label": "计算" },
+        { "icon": "Database", "color": "#0f6cbd", "label": "数据" },
+        { "icon": "Server", "color": "#515151", "label": "服务" },
+        { "icon": "Cloud", "color": "#479ef5", "label": "云" },
+        { "icon": "Wifi", "color": "#0f8b8b", "label": "网络" },
+        { "icon": "Shield", "color": "#2e8b57", "label": "安全" },
+        { "icon": "Lock", "color": "#d9730d", "label": "权限" },
+        { "icon": "Bug", "color": "#c0392b", "label": "缺陷" },
+        { "icon": "GitBranch", "color": "#d9730d", "label": "分支" },
+        { "icon": "Workflow", "color": "#8764b8", "label": "流程" }
+      ]
+    },
+    {
+      "id": "data-comms",
+      "name": "数据与沟通",
+      "description": "看数、筛选、把结论讲给别人听。",
+      "stickers": [
+        { "icon": "ChartLine", "color": "#0f6cbd", "label": "趋势" },
+        { "icon": "ChartPie", "color": "#8764b8", "label": "占比" },
+        { "icon": "Table", "color": "#2e8b57", "label": "表格" },
+        { "icon": "Search", "color": "#515151", "label": "搜索" },
+        { "icon": "Funnel", "color": "#d79b00", "label": "筛选" },
+        { "icon": "MessageCircle", "color": "#0f6cbd", "label": "讨论" },
+        { "icon": "Send", "color": "#479ef5", "label": "发送" },
+        { "icon": "Mail", "color": "#c55a11", "label": "邮件" },
+        { "icon": "Users", "color": "#2e8b57", "label": "团队" },
+        { "icon": "Globe", "color": "#0f8b8b", "label": "全球" },
+        { "icon": "Link", "color": "#616161", "label": "链接" },
+        { "icon": "Share2", "color": "#7c4dbd", "label": "分享" }
+      ]
+    }
+  ]
+}

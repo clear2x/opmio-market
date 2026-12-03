@@ -1,0 +1,10 @@
+{
+  "name": "two-column-layout",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "把一页的图形按顺序排成两列，列距 260、行距 100，尺寸不变。",
+  "permissions": [
+    "read_diagram",
+    "place_nodes"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "polar-night",
+  "name": "极夜",
+  "summary": "极夜黑 · 液态玻璃 · 霓虹形状",
+  "dark": true,
+  "tint": "plain",
+  "interface": "liquid",
+  "canvas": "grid",
+  "shape": "neon",
+  "font": "JetBrains Mono"
+}
