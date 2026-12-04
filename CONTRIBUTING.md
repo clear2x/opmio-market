@@ -140,6 +140,27 @@ wasm 包；所有改动都要能通过 `npm run validate`。
 - 可选的 `marker`（`star` `flag` `one` `two` `three`）、`sticker`、`note`、`link`
   按 `Topic` 的字段写；没有就省略。
 
+## 商店里的模版
+
+每张模版都要在 `templates/catalog.json` 里有一项，商店靠它显示名字、简介与图标：
+
+```json
+{
+  "id": "release-flow",
+  "kind": "diagram",
+  "name": "发布流程",
+  "summary": "从提交到灰度：五个环节、两次判断，适合工程团队",
+  "icon": "workflow",
+  "color": "#0f6cbd"
+}
+```
+
+- `id` 必须与 `templates/<kind>/<id>.json` 的文件名一致；`kind` 是 `diagram` 或 `mind`。
+- `icon` 用商店认识的 Lucide 别名：`palette` `type` `code` `cloud` `workflow`
+  `presentation` `layout-grid` `plug`。
+- `color` 用 `#rrggbb`。`summary` 一句话说清这张图适合什么。
+- `npm run build` 会统计图形/主题数并写进 `index.json`，不需要手填。
+
 ## 贴纸
 
 `stickers/index.json` 只收 **Lucide 图标名**（PascalCase，例如 `Lightbulb`、`GitBranch`），
@@ -234,7 +255,7 @@ git status
 
 - 一个 PR 只做一类内容（例如只加主题），便于审查。
 - 说明新增/修改了什么、为什么适合 opmio 的现有材质与三平台。
-- CI 必须全绿；`catalog` 任务会拒绝没有更新 `index.json` 的插件改动。
+- CI 必须全绿；`catalog` 任务会拒绝没有更新 `index.json` 的内容改动。
 - 提交即表示你同意以 MIT 许可发布这些内容。
 
 ---

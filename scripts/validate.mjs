@@ -95,6 +95,10 @@ function validate(value, schema, at, root) {
     return found;
   }
 
+  if (schema.allOf) {
+    for (const branch of schema.allOf) found.push(...validate(value, branch, at, root));
+  }
+
   if (schema.type) {
     const types = Array.isArray(schema.type) ? schema.type : [schema.type];
     if (!types.some((type) => passes(value, type))) {
@@ -298,6 +302,33 @@ for (const file of filesIn('templates/mind', '.json')) {
 }
 if (filesIn('templates/mind', '.json').length < 3) error('templates/mind: need at least 3 files');
 if (filesIn('templates/diagram', '.json').length < 4) error('templates/diagram: need at least 4 files');
+
+const templateIds = new Set();
+{
+  const relative = 'templates/catalog.json';
+  const catalog = readJson(relative);
+  if (!Array.isArray(catalog)) error(`${relative}: must be an array`);
+  else {
+    for (const template of catalog) {
+      if (!/^[a-z0-9][a-z0-9-]*$/.test(template.id ?? '')) error(`${relative}: unsafe id ${JSON.stringify(template.id)}`);
+      if (templateIds.has(template.id)) error(`${relative}: duplicate id ${template.id}`);
+      templateIds.add(template.id);
+      if (!['diagram', 'mind'].includes(template.kind)) error(`${relative}: ${template.id} has an unknown kind`);
+      for (const key of ['name', 'summary', 'icon', 'color']) {
+        if (typeof template[key] !== 'string' || template[key].trim() === '') error(`${relative}: ${template.id}.${key} is missing`);
+      }
+      if (!/^#[0-9a-f]{6}$/.test(template.color ?? '')) error(`${relative}: ${template.id}.color must be #rrggbb`);
+      const file = `templates/${template.kind}/${template.id}.json`;
+      if (!fs.existsSync(path.join(ROOT, file))) error(`${relative}: ${template.id} has no ${file}`);
+    }
+    for (const file of filesIn('templates/diagram', '.json')) {
+      if (!templateIds.has(file.slice(0, -5))) error(`templates/diagram/${file}: missing from templates/catalog.json`);
+    }
+    for (const file of filesIn('templates/mind', '.json')) {
+      if (!templateIds.has(file.slice(0, -5))) error(`templates/mind/${file}: missing from templates/catalog.json`);
+    }
+  }
+}
 
 // ---- Stickers --------------------------------------------------------------
 
@@ -516,6 +547,80 @@ if (index) {
       if (!byId.has(id)) error(`index.json: missing plugin ${id}; run \`npm run build\``);
     }
     if (index.plugins.length !== pluginIds.length) error(`index.json: has ${index.plugins.length} entries, found ${pluginIds.length} plugin folders`);
+  }
+
+  const metadata = readJson('templates/catalog.json');
+  const templateMeta = new Map((Array.isArray(metadata) ? metadata : []).map((template) => [template.id, template]));
+  const assets = [
+    {
+      key: 'themes',
+      ids: themeIds,
+      relative: (id) => `themes/${id}.json`,
+      compare: (entry, source) => {
+        if (entry.name !== source.name || entry.summary !== source.summary) error(`index.json: ${entry.id} theme text does not match its file`);
+        for (const key of ['dark', 'tint', 'interface', 'canvas', 'shape']) {
+          if (!same(entry[key], source[key])) error(`index.json: ${entry.id}.${key} does not match its file`);
+        }
+        if (!same(entry.font ?? null, source.font ?? null)) error(`index.json: ${entry.id}.font does not match its file`);
+      }
+    },
+    {
+      key: 'palettes',
+      ids: paletteIds,
+      relative: (id) => `palettes/${id}.json`,
+      compare: (entry, source) => {
+        if (entry.name !== source.name || (entry.summary ?? '') !== (source.summary ?? '')) error(`index.json: ${entry.id} palette text does not match its file`);
+        if (!same(entry.fills, source.fills) || !same(entry.lines ?? null, source.lines ?? null)) error(`index.json: ${entry.id} colours do not match its file`);
+      }
+    },
+    {
+      key: 'templates',
+      ids: templateIds,
+      relative: (id) => {
+        const meta = templateMeta.get(id);
+        return meta ? `templates/${meta.kind}/${id}.json` : '';
+      },
+      compare: (entry, source) => {
+        const meta = templateMeta.get(entry.id);
+        if (!meta) return;
+        for (const key of ['kind', 'name', 'summary', 'icon', 'color']) {
+          if (entry[key] !== meta[key]) error(`index.json: ${entry.id}.${key} does not match templates/catalog.json`);
+        }
+        let nodes = 0;
+        if (meta.kind === 'mind') walkTopics(source.root, () => (nodes += 1));
+        else nodes = (source.nodes ?? []).length;
+        if (entry.nodes !== nodes) error(`index.json: ${entry.id}.nodes is ${entry.nodes}, ${meta.kind === 'mind' ? 'the mind file' : 'the diagram file'} has ${nodes}`);
+      }
+    }
+  ];
+
+  for (const asset of assets) {
+    const list = index[asset.key];
+    if (!Array.isArray(list)) {
+      error(`index.json: ${asset.key} is not an array`);
+      continue;
+    }
+    asset.ids ??= new Set();
+    const seen = new Set();
+    for (const entry of list) {
+      if (seen.has(entry.id)) error(`index.json: duplicate ${asset.key} id ${entry.id}`);
+      seen.add(entry.id);
+      if (!asset.ids.has(entry.id)) error(`index.json: ${asset.key} ${entry.id} has no source file`);
+      const relative = asset.relative(entry.id);
+      if (!relative || !fs.existsSync(path.join(ROOT, relative))) continue;
+      const expectedDownload = `https://raw.githubusercontent.com/clear2x/opmio-market/main/${relative}`;
+      if (entry.download !== expectedDownload) error(`index.json: ${entry.id}.download must be ${expectedDownload}`);
+      const bytes = fs.readFileSync(path.join(ROOT, relative));
+      const sha256 = createHash('sha256').update(bytes).digest('hex');
+      if (entry.sha256 !== sha256) error(`index.json: ${entry.id}.sha256 does not match ${relative}`);
+      if (entry.size !== bytes.length) error(`index.json: ${entry.id}.size is ${entry.size}, ${relative} is ${bytes.length}`);
+      const source = readJson(relative);
+      if (source) asset.compare(entry, source);
+    }
+    for (const id of asset.ids) {
+      if (!seen.has(id)) error(`index.json: missing ${asset.key} ${id}; run \`npm run build\``);
+    }
+    if (list.length !== asset.ids.size) error(`index.json: has ${list.length} ${asset.key}, found ${asset.ids.size} files`);
   }
 }
 

@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/clear2x/opmio-market/schema/catalog.schema.json",
-  "title": "opmio plugin catalog",
-  "description": "The Catalog the opmio plugin store reads from index.json. Categories use the app's Category::name() values; categoryKey is an English alias for tooling and is ignored by the app.",
+  "title": "opmio market catalog",
+  "description": "The Catalog the opmio store reads from index.json: plugins plus the themes, palettes and templates shown on its other tabs. Categories use the app's Category::name() values; categoryKey is an English alias for tooling and is ignored by the app.",
   "type": "object",
-  "required": ["source", "plugins"],
+  "required": ["source", "plugins", "themes", "palettes", "templates"],
   "properties": {
     "version": {
       "type": "integer",
@@ -20,6 +20,18 @@
       "type": "array",
       "minItems": 1,
       "items": { "$ref": "#/$defs/entry" }
+    },
+    "themes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/theme" }
+    },
+    "palettes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/palette" }
+    },
+    "templates": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/template" }
     }
   },
   "additionalProperties": false,
@@ -101,6 +113,68 @@
         "detail": { "type": "string" }
       },
       "additionalProperties": false
+    },
+    "asset": {
+      "type": "object",
+      "required": ["id", "name", "author", "version", "download", "sha256", "size"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "author": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "download": {
+          "type": "string",
+          "pattern": "^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/(themes|palettes|templates)/[a-z0-9-]+\\.json$|^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/templates/(diagram|mind)/[a-z0-9-]+\\.json$"
+        },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "size": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "theme": {
+      "allOf": [{ "$ref": "#/$defs/asset" }],
+      "required": ["dark", "tint", "interface", "canvas", "shape"],
+      "properties": {
+        "dark": { "type": "boolean" },
+        "tint": { "type": "string", "enum": ["plain", "soft", "mint", "navy", "linen"] },
+        "interface": { "type": "string", "enum": ["matte", "glass", "liquid", "fluent", "skeuo", "brushed", "linen"] },
+        "canvas": { "type": "string", "enum": ["dots", "grid", "blank"] },
+        "shape": { "type": "string", "enum": ["flat", "glass", "paper", "metal", "neon", "soft"] },
+        "font": { "type": ["string", "null"] }
+      }
+    },
+    "palette": {
+      "allOf": [{ "$ref": "#/$defs/asset" }],
+      "required": ["fills", "lines"],
+      "properties": {
+        "fills": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "items": { "type": "string", "pattern": "^#[0-9a-f]{6}$" }
+        },
+        "lines": {
+          "oneOf": [
+            {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": { "type": "string", "pattern": "^#[0-9a-f]{6}$" }
+            },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "template": {
+      "allOf": [{ "$ref": "#/$defs/asset" }],
+      "required": ["kind", "icon", "color", "nodes"],
+      "properties": {
+        "kind": { "type": "string", "enum": ["diagram", "mind"] },
+        "icon": { "type": "string", "minLength": 1 },
+        "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+        "nodes": { "type": "integer", "minimum": 1 }
+      }
     }
   }
 }

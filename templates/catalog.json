@@ -1,0 +1,58 @@
+[
+  {
+    "id": "release-flow",
+    "kind": "diagram",
+    "name": "发布流程",
+    "summary": "从提交到灰度：五个环节、两次判断，适合工程团队",
+    "icon": "workflow",
+    "color": "#0f6cbd"
+  },
+  {
+    "id": "retro-quadrant",
+    "kind": "diagram",
+    "name": "迭代复盘四象限",
+    "summary": "做得好、可改进、行动项与感谢，一张图开完复盘会",
+    "icon": "layout-grid",
+    "color": "#c55a11"
+  },
+  {
+    "id": "system-architecture",
+    "kind": "diagram",
+    "name": "系统架构",
+    "summary": "用户、客户端、CDN、网关与服务层的分层架构",
+    "icon": "cloud",
+    "color": "#548235"
+  },
+  {
+    "id": "user-journey",
+    "kind": "diagram",
+    "name": "用户旅程",
+    "summary": "认知、考虑、购买、使用、推荐五个阶段的体验地图",
+    "icon": "presentation",
+    "color": "#8764b8"
+  },
+  {
+    "id": "reading-notes",
+    "kind": "mind",
+    "name": "读书笔记",
+    "summary": "作者与背景、核心观点、证据和我的行动",
+    "icon": "type",
+    "color": "#8a5a2b"
+  },
+  {
+    "id": "roadmap",
+    "kind": "mind",
+    "name": "项目路线图",
+    "summary": "启动、实现、上线三个阶段，每个阶段带目标与交付",
+    "icon": "workflow",
+    "color": "#0f6cbd"
+  },
+  {
+    "id": "weekly-review",
+    "kind": "mind",
+    "name": "周回顾",
+    "summary": "本周完成、未完成与原因、下周计划，按状态标出",
+    "icon": "layout-grid",
+    "color": "#548235"
+  }
+]

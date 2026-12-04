@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Rebuilds index.json from the plugin folders. Only Node built-ins are used.
+// Rebuilds index.json from the folders a store page reads: plugins, themes,
+// palettes and templates. Only Node built-ins are used.
 //
 //   node scripts/build-index.mjs          write index.json
 //   node scripts/build-index.mjs --check  fail when index.json is out of date
@@ -16,7 +17,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PLUGINS = path.join(ROOT, 'plugins');
 const INDEX = path.join(ROOT, 'index.json');
 const DEFAULT_SOURCE = 'opmio-market 公共市场';
-const DOWNLOAD = (id) => `https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/${id}/${id}.opmio-plugin`;
+const RAW = (relative) => `https://raw.githubusercontent.com/clear2x/opmio-market/main/${relative}`;
+const DOWNLOAD = (id) => RAW(`plugins/${id}/${id}.opmio-plugin`);
 const REQUIRED = ['read_diagram', 'place_nodes'];
 const CHECK = process.argv.includes('--check');
 
@@ -33,6 +35,16 @@ function readJson(file) {
   }
 }
 
+function filesIn(relative, extension) {
+  const folder = path.join(ROOT, relative);
+  if (!fs.existsSync(folder)) return [];
+  return fs
+    .readdirSync(folder, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && !entry.name.startsWith('.') && entry.name.endsWith(extension))
+    .map((entry) => entry.name)
+    .sort();
+}
+
 function pluginFolders() {
   if (!fs.existsSync(PLUGINS)) return [];
   return fs
@@ -40,6 +52,11 @@ function pluginFolders() {
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
     .map((entry) => entry.name)
     .sort();
+}
+
+function digest(relative) {
+  const bytes = fs.readFileSync(path.join(ROOT, relative));
+  return { sha256: createHash('sha256').update(bytes).digest('hex'), size: bytes.length };
 }
 
 function entryFor(id) {
@@ -76,7 +93,6 @@ function entryFor(id) {
   }
 
   const bytes = fs.readFileSync(packageFile);
-  const sha256 = createHash('sha256').update(bytes).digest('hex');
 
   return {
     id,
@@ -91,9 +107,98 @@ function entryFor(id) {
     description: market.description,
     permissions: market.permissions,
     download: DOWNLOAD(id),
-    sha256,
+    sha256: createHash('sha256').update(bytes).digest('hex'),
     size: bytes.length
   };
+}
+
+function themeEntries() {
+  return filesIn('themes', '.json').map((file) => {
+    const id = file.slice(0, -5);
+    const relative = `themes/${file}`;
+    const theme = readJson(path.join(ROOT, relative));
+    if (theme.id !== id) fail(`${relative}: id must match the file name`);
+    for (const key of ['name', 'summary']) {
+      if (typeof theme[key] !== 'string' || theme[key].trim() === '') fail(`${relative}: ${key} is missing`);
+    }
+    return {
+      id,
+      name: theme.name,
+      summary: theme.summary,
+      author: 'opmio-market',
+      version: '1.0.0',
+      dark: Boolean(theme.dark),
+      tint: theme.tint,
+      interface: theme.interface,
+      canvas: theme.canvas,
+      shape: theme.shape,
+      font: theme.font ?? null,
+      download: RAW(relative),
+      ...digest(relative)
+    };
+  });
+}
+
+function paletteEntries() {
+  const entries = filesIn('palettes', '.json').map((file) => {
+    const id = file.slice(0, -5);
+    const relative = `palettes/${file}`;
+    const palette = readJson(path.join(ROOT, relative));
+    if (palette.id !== id) fail(`${relative}: id must match the file name`);
+    if (!Array.isArray(palette.fills) || palette.fills.length !== 8) fail(`${relative}: fills must be 8 colours`);
+    return {
+      id,
+      name: palette.name,
+      summary: palette.summary ?? '',
+      author: 'opmio-market',
+      version: '1.0.0',
+      fills: palette.fills,
+      lines: palette.lines ?? null,
+      order: Number.isInteger(palette.order) ? palette.order : 0,
+      download: RAW(relative),
+      ...digest(relative)
+    };
+  });
+  entries.sort((one, two) => one.order - two.order || one.id.localeCompare(two.id));
+  return entries.map(({ order, ...entry }) => entry);
+}
+
+function topicCount(topic) {
+  return 1 + (topic.children ?? []).reduce((sum, child) => sum + topicCount(child), 0);
+}
+
+function templateEntries() {
+  const metaFile = 'templates/catalog.json';
+  const metadata = readJson(path.join(ROOT, metaFile));
+  if (!Array.isArray(metadata) || metadata.length === 0) fail(`${metaFile}: must list at least one template`);
+  const seen = new Set();
+  return metadata.map((template) => {
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(template.id)) fail(`${metaFile}: unsafe template id ${template.id}`);
+    if (seen.has(template.id)) fail(`${metaFile}: duplicate template id ${template.id}`);
+    seen.add(template.id);
+    if (!['diagram', 'mind'].includes(template.kind)) fail(`${metaFile}: ${template.id} has an unknown kind`);
+    for (const key of ['name', 'summary', 'icon', 'color']) {
+      if (typeof template[key] !== 'string' || template[key].trim() === '') fail(`${metaFile}: ${template.id}.${key} is missing`);
+    }
+    const relative = `templates/${template.kind}/${template.id}.json`;
+    if (!fs.existsSync(path.join(ROOT, relative))) fail(`${metaFile}: ${template.id} has no ${relative}`);
+    const content = readJson(path.join(ROOT, relative));
+    const nodes = template.kind === 'mind' ? topicCount(content.root) : (content.nodes ?? []).length;
+    if (nodes === 0) fail(`${relative}: template is empty`);
+    return {
+      id: template.id,
+      name: template.name,
+      kind: template.kind,
+      summary: template.summary,
+      author: 'opmio-market',
+      version: '1.0.0',
+      icon: template.icon,
+      color: template.color,
+      nodes,
+      download: RAW(relative),
+      ...digest(relative)
+    };
+  });
 }
 
 let source = DEFAULT_SOURCE;
@@ -109,11 +214,20 @@ if (fs.existsSync(INDEX)) {
 const ids = pluginFolders();
 if (ids.length === 0) fail('no plugins found');
 const plugins = ids.map(entryFor);
-const catalog = { version: 1, source, plugins };
+const themes = themeEntries();
+const palettes = paletteEntries();
+const templates = templateEntries();
+if (themes.length === 0) fail('no themes found');
+if (palettes.length === 0) fail('no palettes found');
+if (templates.length === 0) fail('no templates found');
+const catalog = { version: 1, source, plugins, themes, palettes, templates };
 const text = `${JSON.stringify(catalog, null, 2)}\n`;
 
 for (const plugin of plugins) {
   console.log(`${plugin.id.padEnd(22)} ${plugin.sha256}  ${plugin.size} bytes`);
+}
+for (const asset of [...themes, ...palettes, ...templates]) {
+  console.log(`${asset.id.padEnd(22)} ${asset.sha256}  ${asset.size} bytes`);
 }
 
 if (CHECK) {
@@ -125,5 +239,5 @@ if (CHECK) {
   console.log('index.json is up to date');
 } else {
   fs.writeFileSync(INDEX, text);
-  console.log(`wrote index.json with ${plugins.length} plugins`);
+  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates`);
 }
