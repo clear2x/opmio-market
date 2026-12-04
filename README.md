@@ -22,6 +22,7 @@ plugins. The app's plugin store reads [`index.json`](index.json) from this repos
 | `templates/mind/` | 可直接读成 `Mind` 的思维导图树 | 3 |
 | `stickers/` | 按用途分组的 Lucide 图标名 | 48 |
 | `plugins/` | 可安装的 `.opmio-plugin` 包与 WAT 源码 | 6 |
+| `locales/` | 语言文件（键是应用里的中文，值是译文） | 1 |
 | `schema/` | 上述每种文件的 JSON Schema | 6 |
 
 ## 目录
@@ -42,6 +43,7 @@ opmio-market/
 │   ├── diagram/               # opmio_model::Diagram JSON
 │   └── mind/                  # Mind JSON
 ├── stickers/index.json        # 分组贴纸目录
+├── locales/                   # 语言文件（en.json 与贡献规则）
 ├── plugins/
 │   └── <id>/
 │       ├── manifest.json      # 插件清单（api 1）
