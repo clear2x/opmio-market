@@ -1,0 +1,1535 @@
+{
+  "format": 1,
+  "id": "atlas",
+  "name": "Atlas 架构图标",
+  "en": "Atlas Architecture Icons",
+  "tagline": "把互联网的骨与脉络，画成同一种语言。",
+  "summary": "88 枚原创架构图标：网络、计算、数据、消息、可观测、安全与架构概念。",
+  "description": "一套为系统架构图、技术方案与白板讨论而作的原创线描图标。统一的 24 × 24 网格、1.75 描边与圆角端点；7 个类别，88 枚图标，覆盖 Redis、S3、Kafka、Kubernetes 等常见中间件、云服务与架构概念。",
+  "note": "图标均为原创线描，不是各品牌的官方标识；出现的产品名称仅用于说明用途，商标归各自所有者。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "layers",
+  "color": "#2f6fed",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "network",
+      "name": "网络与接入",
+      "en": "Network & Edge",
+      "color": "#2f6fed",
+      "description": "从域名到边缘，把请求送进系统的那一层。"
+    },
+    {
+      "id": "compute",
+      "name": "计算与编排",
+      "en": "Compute & Orchestration",
+      "color": "#7a5af8",
+      "description": "容器、虚拟机与集群：代码真正运行的地方。"
+    },
+    {
+      "id": "data",
+      "name": "数据与存储",
+      "en": "Data & Storage",
+      "color": "#0e9f87",
+      "description": "缓存、数据库、对象与文件：记住一切。"
+    },
+    {
+      "id": "messaging",
+      "name": "消息与集成",
+      "en": "Messaging & Integration",
+      "color": "#d9822b",
+      "description": "把事件送达，把系统连成一张网。"
+    },
+    {
+      "id": "observability",
+      "name": "可观测与治理",
+      "en": "Observability & Reliability",
+      "color": "#0d9bb5",
+      "description": "看得见指标、日志与追踪，也守得住限流与熔断。"
+    },
+    {
+      "id": "security",
+      "name": "安全与身份",
+      "en": "Security & Identity",
+      "color": "#d94f6d",
+      "description": "每一次访问，都要先回答「你是谁」。"
+    },
+    {
+      "id": "concepts",
+      "name": "架构与概念",
+      "en": "Architecture & Concepts",
+      "color": "#64708a",
+      "description": "分片、共识、边车：画在框与框之间的词。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "internet",
+      "name": "互联网",
+      "en": "Internet",
+      "category": "network",
+      "summary": "全球互联的公网入口。",
+      "keywords": [
+        "internet",
+        "web",
+        "www",
+        "互联网",
+        "公网",
+        "网络"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.6\"/> <ellipse cx=\"12\" cy=\"12\" rx=\"3.8\" ry=\"8.6\"/> <path d=\"M3.4 12h17.2\"/>\n</svg>"
+    },
+    {
+      "id": "dns",
+      "name": "域名解析",
+      "en": "DNS",
+      "category": "network",
+      "summary": "把域名解析成地址。",
+      "keywords": [
+        "dns",
+        "域名",
+        "解析",
+        "domain",
+        "nameserver",
+        "route53"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3v18\"/> <path d=\"M12 5.8h6.8l2 2-2 2H12\"/> <path d=\"M12 12.4H5.2l-2 2 2 2H12\"/>\n</svg>"
+    },
+    {
+      "id": "cdn",
+      "name": "CDN 加速",
+      "en": "CDN",
+      "category": "network",
+      "summary": "靠近用户的静态内容分发。",
+      "keywords": [
+        "cdn",
+        "加速",
+        "分发",
+        "edge cache",
+        "cloudflare",
+        "akamai"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <ellipse cx=\"12\" cy=\"12\" rx=\"2.9\" ry=\"6.6\"/> <path d=\"M5.4 12h13.2\"/> <ellipse cx=\"12\" cy=\"12\" rx=\"10.4\" ry=\"3.6\" transform=\"rotate(-24 12 12)\"/> <circle cx=\"16.25\" cy=\"6.88\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "load-balancer",
+      "name": "负载均衡",
+      "en": "Load Balancer",
+      "category": "network",
+      "summary": "把入口流量分给多个后端。",
+      "keywords": [
+        "load balancer",
+        "lb",
+        "负载均衡",
+        "分流",
+        "nginx",
+        "haproxy",
+        "slb"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 12h4.5\"/> <path d=\"M7.5 12c2.4 0 2-6 4.8-6h5.9\"/> <path d=\"M7.5 12h10.7\"/> <path d=\"M7.5 12c2.4 0 2 6 4.8 6h5.9\"/> <circle cx=\"19.4\" cy=\"6\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.4\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.4\" cy=\"18\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "reverse-proxy",
+      "name": "反向代理",
+      "en": "Reverse Proxy",
+      "category": "network",
+      "summary": "代理客户端请求，转发给后端服务。",
+      "keywords": [
+        "reverse proxy",
+        "反向代理",
+        "proxy",
+        "代理",
+        "转发",
+        "nginx",
+        "envoy"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"8.2\" width=\"6.4\" height=\"7.6\" rx=\"1.8\"/> <rect x=\"14.8\" y=\"3.6\" width=\"6.4\" height=\"6.4\" rx=\"1.8\"/> <rect x=\"14.8\" y=\"14\" width=\"6.4\" height=\"6.4\" rx=\"1.8\"/> <path d=\"M9.2 12h3M12 12V6.8h2.8M12 12v5.2h2.8\"/>\n</svg>"
+    },
+    {
+      "id": "api-gateway",
+      "name": "API 网关",
+      "en": "API Gateway",
+      "category": "network",
+      "summary": "统一的 API 入口：路由、鉴权与限流。",
+      "keywords": [
+        "api gateway",
+        "网关",
+        "api",
+        "gateway",
+        "kong",
+        "apisix"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.2 19.8 7.7v8.6L12 20.8 4.2 16.3V7.7z\"/> <path d=\"m10.2 9.2-3 2.8 3 2.8\"/> <path d=\"m13.8 9.2 3 2.8-3 2.8\"/>\n</svg>"
+    },
+    {
+      "id": "firewall",
+      "name": "防火墙",
+      "en": "Firewall",
+      "category": "network",
+      "summary": "按规则放行或拦截网络流量。",
+      "keywords": [
+        "firewall",
+        "防火墙",
+        "安全组",
+        "security group",
+        "iptables",
+        "过滤"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3.2\" y=\"5\" width=\"17.6\" height=\"14\" rx=\"2.2\"/> <path d=\"M3.2 9.67h17.6M3.2 14.33h17.6\"/> <path d=\"M9.2 5v4.67M15.2 5v4.67M6.2 9.67v4.66M12 9.67v4.66M17.8 9.67v4.66M9.2 14.33V19M15.2 14.33V19\"/>\n</svg>"
+    },
+    {
+      "id": "vpn",
+      "name": "VPN 隧道",
+      "en": "VPN",
+      "category": "network",
+      "summary": "在公网上建立一条加密隧道。",
+      "keywords": [
+        "vpn",
+        "隧道",
+        "tunnel",
+        "加密隧道",
+        "专线",
+        "ipsec",
+        "wireguard"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.6 20v-6.2a8.4 8.4 0 0 1 16.8 0V20\"/> <path d=\"M8 20v-5.2a4 4 0 0 1 8 0V20\"/> <path d=\"M12 16.8v3.2\"/>\n</svg>"
+    },
+    {
+      "id": "router",
+      "name": "路由器",
+      "en": "Router",
+      "category": "network",
+      "summary": "在不同网络之间转发数据包。",
+      "keywords": [
+        "router",
+        "路由器",
+        "路由",
+        "routing",
+        "网关"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"11\" width=\"18\" height=\"8\" rx=\"2.5\"/> <path d=\"m7 11-2.2-5.4M17 11l2.2-5.4\"/> <circle cx=\"4.8\" cy=\"5.6\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.2\" cy=\"5.6\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"7.2\" cy=\"15\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"10.4\" cy=\"15\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M14 15h3.3\"/>\n</svg>"
+    },
+    {
+      "id": "switch",
+      "name": "交换机",
+      "en": "Switch",
+      "category": "network",
+      "summary": "在同一网络内交换流量。",
+      "keywords": [
+        "switch",
+        "交换机",
+        "二层",
+        "lan",
+        "交换"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.6\" y=\"6.4\" width=\"18.8\" height=\"11.2\" rx=\"3\"/> <path d=\"M6.2 9.5h6.6m-2.2-1.5 2.2 1.5-2.2 1.5\"/> <path d=\"M17.8 14.5h-6.6m2.2-1.5-2.2 1.5 2.2 1.5\"/>\n</svg>"
+    },
+    {
+      "id": "waf",
+      "name": "WAF 应用防火墙",
+      "en": "Web Application Firewall",
+      "category": "network",
+      "summary": "识别并拦截 Web 应用层的攻击。",
+      "keywords": [
+        "waf",
+        "web 应用防火墙",
+        "firewall",
+        "web application firewall",
+        "安全",
+        "应用防火墙"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/> <circle cx=\"12\" cy=\"11.4\" r=\"3.8\"/> <path d=\"M8.2 11.4h7.6\"/> <ellipse cx=\"12\" cy=\"11.4\" rx=\"1.7\" ry=\"3.8\"/>\n</svg>"
+    },
+    {
+      "id": "vpc",
+      "name": "私有网络",
+      "en": "VPC",
+      "category": "network",
+      "summary": "隔离的私有虚拟网络。",
+      "keywords": [
+        "vpc",
+        "私有网络",
+        "private network",
+        "虚拟私有云",
+        "子网",
+        "subnet",
+        "隔离"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3.2\" y=\"4.4\" width=\"17.6\" height=\"15.2\" rx=\"3.6\" stroke-dasharray=\"2.8 2.9\"/> <circle cx=\"12\" cy=\"8.9\" r=\"1.7\"/> <circle cx=\"7.3\" cy=\"15.1\" r=\"1.7\"/> <circle cx=\"16.7\" cy=\"15.1\" r=\"1.7\"/> <path d=\"M12 10.6v2M8.9 14.1l2.3-1.4M15.1 14.1 12.8 12.7M9 15.1h6\"/>\n</svg>"
+    },
+    {
+      "id": "edge",
+      "name": "边缘节点",
+      "en": "Edge Node",
+      "category": "network",
+      "summary": "靠近用户的边缘计算节点。",
+      "keywords": [
+        "edge",
+        "边缘节点",
+        "edge node",
+        "边缘计算",
+        "边缘",
+        "近源"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 8.4V6a2 2 0 0 1 2-2h2.4M15.6 4H18a2 2 0 0 1 2 2v2.4M20 15.6V18a2 2 0 0 1-2 2h-2.4M8.4 20H6a2 2 0 0 1-2-2v-2.4\"/> <circle cx=\"12\" cy=\"12\" r=\"4.2\"/> <path d=\"M7.8 12h8.4\"/> <ellipse cx=\"12\" cy=\"12\" rx=\"1.8\" ry=\"4.2\"/>\n</svg>"
+    },
+    {
+      "id": "browser",
+      "name": "浏览器",
+      "en": "Browser",
+      "category": "network",
+      "summary": "浏览器里的 Web 客户端。",
+      "keywords": [
+        "browser",
+        "浏览器",
+        "前端",
+        "web client",
+        "客户端"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"4.2\" width=\"18.4\" height=\"15.6\" rx=\"2.8\"/> <path d=\"M2.8 8.4h18.4\"/> <circle cx=\"6.1\" cy=\"6.3\" r=\".85\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"8.6\" cy=\"6.3\" r=\".85\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"11.1\" cy=\"6.3\" r=\".85\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M6.2 12.4h6M6.2 15.8h4\"/> <rect x=\"14.9\" y=\"11.6\" width=\"3.4\" height=\"5.4\" rx=\"1\"/>\n</svg>"
+    },
+    {
+      "id": "mobile",
+      "name": "移动端",
+      "en": "Mobile Client",
+      "category": "network",
+      "summary": "手机上的移动客户端。",
+      "keywords": [
+        "mobile",
+        "移动端",
+        "app",
+        "手机",
+        "客户端",
+        "ios",
+        "android"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"7.4\" y=\"2.4\" width=\"9.2\" height=\"19.2\" rx=\"2.8\"/> <path d=\"M10.6 18.3h2.8M11 4.9h2\"/>\n</svg>"
+    },
+    {
+      "id": "cloud-server",
+      "name": "云服务器",
+      "en": "Cloud Server",
+      "category": "compute",
+      "summary": "云上的计算实例：弹性、按需。",
+      "keywords": [
+        "cloud server",
+        "云服务器",
+        "ecs",
+        "vm",
+        "虚拟机",
+        "实例",
+        "instance"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"/> <rect x=\"8.1\" y=\"11.2\" width=\"8.6\" height=\"6.4\" rx=\"1.3\"/> <path d=\"M8.1 14.4h8.6\"/> <circle cx=\"10.5\" cy=\"12.8\" r=\".75\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "container",
+      "name": "容器",
+      "en": "Container",
+      "category": "compute",
+      "summary": "打包应用与依赖的轻量运行单元。",
+      "keywords": [
+        "container",
+        "容器",
+        "docker",
+        "pod",
+        "镜像",
+        "image"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.8 19.8 7.2v9.6L12 21.2 4.2 16.8V7.2z\"/> <path d=\"M4.2 7.2 12 12l7.8-4.8M12 12v9.2\"/>\n</svg>"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "en": "Kubernetes",
+      "category": "compute",
+      "summary": "声明式地编排与管理容器。",
+      "keywords": [
+        "kubernetes",
+        "k8s",
+        "kube",
+        "编排",
+        "orchestration",
+        "helm",
+        "集群"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.7\"/> <circle cx=\"12\" cy=\"12\" r=\"2.6\"/> <path d=\"M12.00 9.40 L12.00 3.30\"/> <path d=\"M14.03 10.38 L18.80 6.58\"/> <path d=\"M14.53 12.58 L20.48 13.94\"/> <path d=\"M13.13 14.34 L15.77 19.84\"/> <path d=\"M10.87 14.34 L8.23 19.84\"/> <path d=\"M9.47 12.58 L3.52 13.94\"/> <path d=\"M9.97 10.38 L5.20 6.58\"/>\n</svg>"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "en": "Docker",
+      "category": "compute",
+      "summary": "构建、分发和运行容器镜像。",
+      "keywords": [
+        "docker",
+        "容器",
+        "container",
+        "镜像",
+        "image",
+        "compose"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.2\" y=\"9.2\" width=\"4.9\" height=\"3.6\" rx=\".8\"/> <rect x=\"10.1\" y=\"9.2\" width=\"4.9\" height=\"3.6\" rx=\".8\"/> <rect x=\"16\" y=\"9.2\" width=\"4.9\" height=\"3.6\" rx=\".8\"/> <rect x=\"4.2\" y=\"13.7\" width=\"4.9\" height=\"3.6\" rx=\".8\"/> <rect x=\"10.1\" y=\"13.7\" width=\"4.9\" height=\"3.6\" rx=\".8\"/> <rect x=\"16\" y=\"13.7\" width=\"4.9\" height=\"3.6\" rx=\".8\"/> <path d=\"M2.8 19.4c1.4 1.2 2.7 1.2 4.1 0s2.7-1.2 4.1 0 2.7 1.2 4.1 0 2.7-1.2 4.1 0 2.7 1.2 4.1 0\"/>\n</svg>"
+    },
+    {
+      "id": "serverless",
+      "name": "无服务器",
+      "en": "Serverless",
+      "category": "compute",
+      "summary": "只管函数，不关心服务器。",
+      "keywords": [
+        "serverless",
+        "无服务器",
+        "faas",
+        "lambda",
+        "云函数"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"/> <path d=\"M12.9 8.9 10 13h2.9l-.8 3.8\"/>\n</svg>"
+    },
+    {
+      "id": "auto-scaling",
+      "name": "自动扩缩容",
+      "en": "Auto Scaling",
+      "category": "compute",
+      "summary": "按负载自动扩容与缩容。",
+      "keywords": [
+        "auto scaling",
+        "扩缩容",
+        "弹性",
+        "autoscaling",
+        "hpa",
+        "扩容"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"9.2\" y=\"9.2\" width=\"5.6\" height=\"5.6\" rx=\"1.5\"/> <path d=\"M15 9 19.3 4.7M15.5 4.7h3.8v3.8M9 9 4.7 4.7M4.7 8.5V4.7h3.8M15 15l4.3 4.3M15.5 19.3h3.8v-3.8M9 15l-4.3 4.3M4.7 15.5v3.8h3.8\"/>\n</svg>"
+    },
+    {
+      "id": "gpu",
+      "name": "GPU 算力",
+      "en": "GPU",
+      "category": "compute",
+      "summary": "为并行计算和模型推理加速的算力。",
+      "keywords": [
+        "gpu",
+        "显卡",
+        "cuda",
+        "算力",
+        "ai",
+        "推理",
+        "训练"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"5\" y=\"5\" width=\"14\" height=\"14\" rx=\"2.2\"/> <path d=\"M8 2.4V5M12 2.4V5M16 2.4V5M8 19v2.6M12 19v2.6M16 19v2.6M2.4 8H5M2.4 12H5M2.4 16H5M19 8h2.6M19 12h2.6M19 16h2.6\"/> <rect x=\"8.3\" y=\"8.3\" width=\"3\" height=\"3\" rx=\".9\"/> <rect x=\"12.7\" y=\"8.3\" width=\"3\" height=\"3\" rx=\".9\"/> <rect x=\"8.3\" y=\"12.7\" width=\"3\" height=\"3\" rx=\".9\"/> <rect x=\"12.7\" y=\"12.7\" width=\"3\" height=\"3\" rx=\".9\"/>\n</svg>"
+    },
+    {
+      "id": "cluster",
+      "name": "集群",
+      "en": "Cluster",
+      "category": "compute",
+      "summary": "一组协同工作的计算节点。",
+      "keywords": [
+        "cluster",
+        "集群",
+        "节点",
+        "node",
+        "高可用",
+        "ha"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"8.6\" y=\"2.6\" width=\"6.8\" height=\"6.6\" rx=\"2\"/> <rect x=\"2.6\" y=\"14.8\" width=\"7\" height=\"6.6\" rx=\"2\"/> <rect x=\"14.4\" y=\"14.8\" width=\"7\" height=\"6.6\" rx=\"2\"/> <path d=\"M12 9.2v2.6M12 11.8H6.1v3M12 11.8h5.9v3\"/>\n</svg>"
+    },
+    {
+      "id": "function",
+      "name": "函数计算",
+      "en": "Function",
+      "category": "compute",
+      "summary": "事件驱动的函数计算。",
+      "keywords": [
+        "function",
+        "函数",
+        "faas",
+        "lambda",
+        "函数计算",
+        "serverless"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.3 19 13 5\"/> <path d=\"M10.6 11.6 17.7 19\"/>\n</svg>"
+    },
+    {
+      "id": "batch",
+      "name": "批处理",
+      "en": "Batch",
+      "category": "compute",
+      "summary": "成批任务的调度与执行。",
+      "keywords": [
+        "batch",
+        "批处理",
+        "任务",
+        "job",
+        "离线",
+        "调度"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.1\" y=\"2.1\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"9.3\" y=\"2.1\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"16.5\" y=\"2.1\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"2.1\" y=\"9.3\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"9.3\" y=\"9.3\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"16.5\" y=\"9.3\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"2.1\" y=\"16.5\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"9.3\" y=\"16.5\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/> <rect x=\"16.5\" y=\"16.5\" width=\"5.4\" height=\"5.4\" rx=\"1.4\"/>\n</svg>"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "en": "Redis",
+      "category": "data",
+      "summary": "内存里的键值缓存与数据结构。",
+      "keywords": [
+        "redis",
+        "缓存",
+        "cache",
+        "内存数据库",
+        "memory",
+        "key-value",
+        "kv"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"5.4\" rx=\"8\" ry=\"2.7\"/> <path d=\"M4 5.4V18.4A8 2.7 0 0 0 20 18.4V5.4\"/> <path d=\"M13.3 8.1 10.2 12h2.7l-.8 4\"/>\n</svg>"
+    },
+    {
+      "id": "s3",
+      "name": "S3 对象存储",
+      "en": "Amazon S3",
+      "category": "data",
+      "summary": "可无限扩展的对象存储。",
+      "keywords": [
+        "s3",
+        "对象存储",
+        "object storage",
+        "bucket",
+        "桶",
+        "aws",
+        "minio",
+        "oss",
+        "cos"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"6.6\" rx=\"7.4\" ry=\"2.4\"/> <path d=\"M4.6 6.6 6.5 19.2a1.4 1.4 0 0 0 1.4 1.2h8.2a1.4 1.4 0 0 0 1.4-1.2L19.4 6.6\"/> <path d=\"M8.6 6.3a3.4 3.4 0 0 1 6.8 0\"/>\n</svg>"
+    },
+    {
+      "id": "relational-db",
+      "name": "关系型数据库",
+      "en": "Relational Database",
+      "category": "data",
+      "summary": "带表、行与事务的关系型数据库。",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "mysql",
+        "mariadb",
+        "sql",
+        "关系型数据库",
+        "rdbms",
+        "oracle",
+        "数据库"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"5.6\" rx=\"8\" ry=\"2.7\"/> <path d=\"M4 5.6V18.4A8 2.7 0 0 0 20 18.4V5.6\"/> <path d=\"M4 12c0 1.5 3.6 2.7 8 2.7s8-1.2 8-2.7\"/> <path d=\"M12 8.3v9.7\"/>\n</svg>"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "en": "MongoDB",
+      "category": "data",
+      "summary": "面向文档的 NoSQL 数据库。",
+      "keywords": [
+        "mongodb",
+        "mongo",
+        "文档数据库",
+        "document",
+        "nosql",
+        "数据库"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.8c3.4 3.9 5.4 7.3 5.4 10.5a5.4 5.4 0 0 1-10.8 0c0-3.2 2-6.6 5.4-10.5z\"/> <path d=\"M12 9.4v11.8\"/>\n</svg>"
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "en": "Elasticsearch",
+      "category": "data",
+      "summary": "全文检索与日志分析引擎。",
+      "keywords": [
+        "elasticsearch",
+        "es",
+        "全文检索",
+        "搜索",
+        "search",
+        "elk",
+        "opensearch",
+        "lucene"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"10.6\" cy=\"10.6\" r=\"6.6\"/> <path d=\"m15.5 15.5 4.3 4.3\"/> <path d=\"M7.6 8.6h6M7.6 10.9h6M7.6 13.2h4\"/>\n</svg>"
+    },
+    {
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "en": "ClickHouse",
+      "category": "data",
+      "summary": "面向分析的列式数据库。",
+      "keywords": [
+        "clickhouse",
+        "olap",
+        "列式数据库",
+        "columnar",
+        "分析",
+        "analytics"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.7 20v-7.2M9.2 20V6M13.7 20v-9M18.2 20V4\"/>\n</svg>"
+    },
+    {
+      "id": "object-storage",
+      "name": "对象存储",
+      "en": "Object Storage",
+      "category": "data",
+      "summary": "以对象为单位的海量存储。",
+      "keywords": [
+        "object storage",
+        "对象存储",
+        "oss",
+        "cos",
+        "bucket",
+        "对象"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3.5\" y=\"5.8\" width=\"17\" height=\"14.7\" rx=\"3\"/> <path d=\"m12 9 3.9 2.2v4.4L12 17.8l-3.9-2.2v-4.4z\"/> <path d=\"m8.1 11.2 3.9 2.1 3.9-2.1M12 13.3v4.5\"/>\n</svg>"
+    },
+    {
+      "id": "block-storage",
+      "name": "块存储",
+      "en": "Block Storage",
+      "category": "data",
+      "summary": "给服务器挂载的块设备。",
+      "keywords": [
+        "block storage",
+        "块存储",
+        "ebs",
+        "云盘",
+        "磁盘",
+        "disk",
+        "volume",
+        "卷"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"3\"/> <circle cx=\"8.6\" cy=\"12\" r=\"3.1\"/> <circle cx=\"8.6\" cy=\"12\" r=\".85\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M14.2 9.6h3.4M14.2 12h3.4M14.2 14.4h2.2\"/>\n</svg>"
+    },
+    {
+      "id": "file-storage",
+      "name": "文件存储",
+      "en": "File Storage",
+      "category": "data",
+      "summary": "多节点共享的文件系统。",
+      "keywords": [
+        "file storage",
+        "文件存储",
+        "nfs",
+        "nas",
+        "共享存储",
+        "文件系统"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 7.6a2.4 2.4 0 0 1 2.4-2.4h3.6l2.1 2.5h7.1a2.4 2.4 0 0 1 2.4 2.4v7.3a2.4 2.4 0 0 1-2.4 2.4H5.6a2.4 2.4 0 0 1-2.4-2.4z\"/> <path d=\"M7.5 12.2h6M7.5 15.3h4\"/>\n</svg>"
+    },
+    {
+      "id": "data-lake",
+      "name": "数据湖",
+      "en": "Data Lake",
+      "category": "data",
+      "summary": "原样存放海量原始数据的湖。",
+      "keywords": [
+        "data lake",
+        "数据湖",
+        "海量数据",
+        "hudi",
+        "iceberg",
+        "hdfs"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"5.4\" rx=\"8\" ry=\"2.7\"/> <path d=\"M4 5.4V18.4A8 2.7 0 0 0 20 18.4V5.4\"/> <path d=\"M7.3 12.5c1.4.9 2.5.9 3.8 0s2.4-.9 3.8 0 2.4.9 3.8 0\" transform=\"translate(0 1.2)\"/> <path d=\"M7.3 15.6c1.4.9 2.5.9 3.8 0s2.4-.9 3.8 0 2.4.9 3.8 0\" transform=\"translate(0 1.2)\"/>\n</svg>"
+    },
+    {
+      "id": "vector-db",
+      "name": "向量数据库",
+      "en": "Vector Database",
+      "category": "data",
+      "summary": "存储与检索向量 embedding。",
+      "keywords": [
+        "vector db",
+        "向量数据库",
+        "embedding",
+        "向量",
+        "rag",
+        "milvus",
+        "pinecone",
+        "pgvector"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"5.4\" rx=\"8\" ry=\"2.7\"/> <path d=\"M4 5.4V18.4A8 2.7 0 0 0 20 18.4V5.4\"/> <path d=\"M8.8 14.6 14.8 9.6m-4.1-.05 4.1.05-.05 4.1\"/> <circle cx=\"8.8\" cy=\"14.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "cache",
+      "name": "缓存",
+      "en": "Cache",
+      "category": "data",
+      "summary": "用一份更快的副本挡住重复计算。",
+      "keywords": [
+        "cache",
+        "缓存",
+        "cache aside",
+        "redis",
+        "memcached",
+        "热点"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.8 20.5 7.5 12 12.2 3.5 7.5z\"/> <path d=\"M3.5 12.1 12 16.8l8.5-4.7M3.5 16.6 12 21.3l8.5-4.7\"/> <path d=\"M12.9 4.9 10.2 8.1h2.7l-.9 2.7\"/>\n</svg>"
+    },
+    {
+      "id": "time-series-db",
+      "name": "时序数据库",
+      "en": "Time-series Database",
+      "category": "data",
+      "summary": "为带时间戳的指标而生的数据库。",
+      "keywords": [
+        "time series",
+        "时序数据库",
+        "tsdb",
+        "指标",
+        "influxdb",
+        "prometheus",
+        "iot"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"5.4\" rx=\"8\" ry=\"2.7\"/> <path d=\"M4 5.4V18.4A8 2.7 0 0 0 20 18.4V5.4\"/> <path d=\"M6.5 14.1h2.3l1.4-3.3 2 5.9 1.5-3.5h3.8\"/>\n</svg>"
+    },
+    {
+      "id": "sharding",
+      "name": "数据分片",
+      "en": "Sharding",
+      "category": "data",
+      "summary": "把数据水平切成多片分别存储。",
+      "keywords": [
+        "sharding",
+        "分片",
+        "shard",
+        "分区",
+        "partition",
+        "水平拆分",
+        "hash"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4.4\" width=\"5.1\" height=\"15.2\" rx=\"2\"/> <rect x=\"9.45\" y=\"4.4\" width=\"5.1\" height=\"15.2\" rx=\"2\"/> <rect x=\"15.9\" y=\"4.4\" width=\"5.1\" height=\"15.2\" rx=\"2\"/> <circle cx=\"5.55\" cy=\"8.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"8.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.45\" cy=\"8.5\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M4.6 13.4h1.9M11.05 13.4h1.9M17.5 13.4h1.9M4.6 16.2h1.9M11.05 16.2h1.9M17.5 16.2h1.9\"/>\n</svg>"
+    },
+    {
+      "id": "replication",
+      "name": "主从复制",
+      "en": "Replication",
+      "category": "data",
+      "summary": "把数据复制出多个副本。",
+      "keywords": [
+        "replication",
+        "复制",
+        "主从",
+        "副本",
+        "replica",
+        "同步",
+        "master slave"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"6.4\" cy=\"6.4\" rx=\"3.7\" ry=\"1.7\"/> <path d=\"M2.7 6.4v9.4a3.7 1.7 0 0 0 7.4 0V6.4\"/> <ellipse cx=\"17.6\" cy=\"6.4\" rx=\"3.7\" ry=\"1.7\"/> <path d=\"M13.9 6.4v9.4a3.7 1.7 0 0 0 7.4 0V6.4\"/> <path d=\"M10.6 12h2.8m-1.2-1.2 1.2 1.2-1.2 1.2\"/>\n</svg>"
+    },
+    {
+      "id": "data-warehouse",
+      "name": "数据仓库",
+      "en": "Data Warehouse",
+      "category": "data",
+      "summary": "面向报表与分析的结构化数据仓。",
+      "keywords": [
+        "data warehouse",
+        "数据仓库",
+        "数仓",
+        "olap",
+        "bi",
+        "报表",
+        "hive",
+        "snowflake"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 10.4 12 4l9 6.4V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z\"/> <path d=\"M7.2 17v-3M12 17v-5.2M16.8 17v-2\"/>\n</svg>"
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "en": "Apache Kafka",
+      "category": "messaging",
+      "summary": "高吞吐的分布式事件流平台。",
+      "keywords": [
+        "kafka",
+        "消息",
+        "消息队列",
+        "stream",
+        "事件流",
+        "日志",
+        "pulsar"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"2.3\"/> <circle cx=\"4.6\" cy=\"5.4\" r=\"2.1\"/> <circle cx=\"4.6\" cy=\"18.6\" r=\"2.1\"/> <circle cx=\"19.4\" cy=\"5.4\" r=\"2.1\"/> <circle cx=\"19.4\" cy=\"18.6\" r=\"2.1\"/> <path d=\"M10.4 10.4 6.3 7.2M13.6 10.4l4.1-3.2M10.4 13.6l-4.1 3.2M13.6 13.6l4.1 3.2\"/>\n</svg>"
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "en": "RabbitMQ",
+      "category": "messaging",
+      "summary": "基于 AMQP 的消息代理与队列。",
+      "keywords": [
+        "rabbitmq",
+        "消息队列",
+        "mq",
+        "amqp",
+        "消息代理",
+        "broker",
+        "队列"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"8\" width=\"16\" height=\"12\" rx=\"2.5\"/> <path d=\"m4.6 9.4 7.4 5.4 7.4-5.4\"/> <path d=\"M9 8C7.8 5.6 8.4 3.2 10 3.2c1.1 0 1.8 1.4 2 3.4\"/> <path d=\"M15 8c1.2-2.4.6-4.8-1-4.8-1.1 0-1.8 1.4-2 3.4\"/>\n</svg>"
+    },
+    {
+      "id": "message-queue",
+      "name": "消息队列",
+      "en": "Message Queue",
+      "category": "messaging",
+      "summary": "先把消息排好队，再慢慢消费。",
+      "keywords": [
+        "message queue",
+        "消息队列",
+        "mq",
+        "队列",
+        "queue",
+        "异步",
+        "amqp"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3.2\" y=\"6.4\" width=\"17.6\" height=\"11.2\" rx=\"2.6\"/> <path d=\"M9.1 6.4v11.2M14.9 6.4v11.2\"/> <circle cx=\"6.15\" cy=\"12\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"12\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"17.85\" cy=\"12\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "pub-sub",
+      "name": "发布订阅",
+      "en": "Pub/Sub",
+      "category": "messaging",
+      "summary": "发布者发一次，订阅者各收一份。",
+      "keywords": [
+        "pub sub",
+        "发布订阅",
+        "publish subscribe",
+        "topic",
+        "主题",
+        "广播",
+        "事件"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"4.8\" r=\"2.1\"/> <circle cx=\"4.8\" cy=\"19\" r=\"1.9\"/> <circle cx=\"12\" cy=\"19\" r=\"1.9\"/> <circle cx=\"19.2\" cy=\"19\" r=\"1.9\"/> <path d=\"M10.5 6.5C7.5 9 5.4 13 5.2 16.9M12 6.9v10M13.5 6.5c3 2.5 5.1 6.5 5.3 10.4\"/>\n</svg>"
+    },
+    {
+      "id": "event-bus",
+      "name": "事件总线",
+      "en": "Event Bus",
+      "category": "messaging",
+      "summary": "系统之间传递事件的公共总线。",
+      "keywords": [
+        "event bus",
+        "事件总线",
+        "bus",
+        "事件",
+        "event",
+        "消息总线"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M2.8 12h18.4\"/> <circle cx=\"6.3\" cy=\"6.2\" r=\"1.8\"/> <circle cx=\"12\" cy=\"17.8\" r=\"1.8\"/> <circle cx=\"17.7\" cy=\"6.2\" r=\"1.8\"/> <path d=\"M6.3 8v4M12 12v4M17.7 8v4\"/>\n</svg>"
+    },
+    {
+      "id": "event-stream",
+      "name": "事件流",
+      "en": "Event Stream",
+      "category": "messaging",
+      "summary": "持续流动、可回放的事件序列。",
+      "keywords": [
+        "event stream",
+        "事件流",
+        "streaming",
+        "流",
+        "实时",
+        "流式"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 7.5c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0\"/> <path d=\"M3 16.5c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0\"/> <path d=\"M3 12h17.2m-2.8-2.6L20.2 12l-2.8 2.6\"/>\n</svg>"
+    },
+    {
+      "id": "webhook",
+      "name": "Webhook",
+      "en": "Webhook",
+      "category": "messaging",
+      "summary": "事件发生时，主动回调一个 URL。",
+      "keywords": [
+        "webhook",
+        "回调",
+        "callback",
+        "http",
+        "事件通知",
+        "钩子"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M18.4 4.2v8a6.4 6.4 0 0 1-12.8 0V9.6\"/> <path d=\"m2.8 12.2 2.8 3 2.9-3\"/> <circle cx=\"18.4\" cy=\"4.2\" r=\"1.7\"/>\n</svg>"
+    },
+    {
+      "id": "etl",
+      "name": "ETL 管道",
+      "en": "ETL Pipeline",
+      "category": "messaging",
+      "summary": "抽取、转换，再装载进目标库。",
+      "keywords": [
+        "etl",
+        "数据管道",
+        "pipeline",
+        "抽取",
+        "转换",
+        "装载",
+        "数据集成"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 4.8h9.2l-3.4 4.8v5.2l-2.4 1.5v-6.7z\"/> <ellipse cx=\"17.2\" cy=\"5.6\" rx=\"3.6\" ry=\"1.5\"/> <path d=\"M13.6 5.6v6.6a3.6 1.5 0 0 0 7.2 0V5.6\"/> <path d=\"M3.6 17h16.5m-2.4-2.1 2.4 2.1-2.4 2.1\"/>\n</svg>"
+    },
+    {
+      "id": "scheduler",
+      "name": "定时调度",
+      "en": "Scheduler",
+      "category": "messaging",
+      "summary": "按时间或周期触发任务。",
+      "keywords": [
+        "scheduler",
+        "定时调度",
+        "调度",
+        "cron",
+        "定时任务",
+        "quartz",
+        "周期"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M19.4 12a7.4 7.4 0 1 1-2.2-5.3\"/> <path d=\"M19.4 3.8v3.4h-3.4\"/> <path d=\"M12 8.4v4l2.6 1.5\"/>\n</svg>"
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "en": "GraphQL",
+      "category": "messaging",
+      "summary": "按需取字段的 API 查询语言。",
+      "keywords": [
+        "graphql",
+        "api",
+        "查询语言",
+        "query",
+        "schema",
+        "apollo"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.8 19.9 7.4v9.2L12 21.2 4.1 16.6V7.4z\"/> <circle cx=\"12\" cy=\"2.8\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.9\" cy=\"7.4\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.9\" cy=\"16.6\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"21.2\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.1\" cy=\"16.6\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.1\" cy=\"7.4\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "rpc",
+      "name": "RPC 远程调用",
+      "en": "RPC",
+      "category": "messaging",
+      "summary": "像调用本地函数一样调用远端服务。",
+      "keywords": [
+        "rpc",
+        "远程调用",
+        "grpc",
+        "dubbo",
+        "thrift",
+        "远程过程调用"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7 4H5.2A2.2 2.2 0 0 0 3 6.2v11.6A2.2 2.2 0 0 0 5.2 20H7\"/> <path d=\"M17 4h1.8A2.2 2.2 0 0 1 21 6.2v11.6a2.2 2.2 0 0 1-2.2 2.2H17\"/> <path d=\"M8.8 12h6.4m-2.3-2.3L15.2 12l-2.3 2.3M11 9.7 8.8 12l2.2 2.3\"/>\n</svg>"
+    },
+    {
+      "id": "integration",
+      "name": "系统集成",
+      "en": "Integration",
+      "category": "messaging",
+      "summary": "把两个系统接起来。",
+      "keywords": [
+        "integration",
+        "集成",
+        "系统集成",
+        "连接",
+        "connector",
+        "对接"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"7.4\" width=\"7\" height=\"9.2\" rx=\"2\"/> <rect x=\"14.2\" y=\"7.4\" width=\"7\" height=\"9.2\" rx=\"2\"/> <path d=\"M11.9 12H9.8m1.6-1.6L9.8 12l1.6 1.6M12.1 12h2.1m-1.6-1.6 1.6 1.6-1.6 1.6\"/>\n</svg>"
+    },
+    {
+      "id": "monitoring",
+      "name": "监控",
+      "en": "Monitoring",
+      "category": "observability",
+      "summary": "盯着系统，出问题第一时间知道。",
+      "keywords": [
+        "monitoring",
+        "监控",
+        "监测",
+        "observability",
+        "可观测",
+        "uptime"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.6\" y=\"3.4\" width=\"18.8\" height=\"13\" rx=\"2.5\"/> <path d=\"M6 10.2h2.3l1.6-3.4 2.3 6.6 1.6-3.2H18\"/> <path d=\"M12 16.4V20M8.6 20h6.8\"/>\n</svg>"
+    },
+    {
+      "id": "metrics",
+      "name": "指标",
+      "en": "Metrics",
+      "category": "observability",
+      "summary": "可聚合、可告警的数值指标。",
+      "keywords": [
+        "metrics",
+        "指标",
+        "计量",
+        "统计",
+        "prometheus",
+        "grafana",
+        "监控"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 20v-5.4M9.3 20V9.4M14.7 20v-8M20 20V4.6\"/>\n</svg>"
+    },
+    {
+      "id": "logging",
+      "name": "日志",
+      "en": "Logging",
+      "category": "observability",
+      "summary": "按时间记录系统发生了什么。",
+      "keywords": [
+        "logging",
+        "日志",
+        "log",
+        "elk",
+        "采集",
+        "追踪"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3.2\" y=\"4\" width=\"17.6\" height=\"16\" rx=\"2.8\"/> <circle cx=\"7.2\" cy=\"8.3\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M10.2 8.3h6.4\"/> <circle cx=\"7.2\" cy=\"12\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M10.2 12h6.4\"/> <circle cx=\"7.2\" cy=\"15.7\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M10.2 15.7h4\"/>\n</svg>"
+    },
+    {
+      "id": "tracing",
+      "name": "链路追踪",
+      "en": "Tracing",
+      "category": "observability",
+      "summary": "顺着一条请求，看它走过了哪些服务。",
+      "keywords": [
+        "tracing",
+        "链路追踪",
+        "trace",
+        "调用链",
+        "span",
+        "jaeger",
+        "zipkin",
+        "skywalking"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 4.2v15.6\"/> <rect x=\"7\" y=\"5.2\" width=\"13.2\" height=\"3.3\" rx=\"1.5\"/> <rect x=\"10.4\" y=\"10.35\" width=\"9.8\" height=\"3.3\" rx=\"1.5\"/> <rect x=\"8.2\" y=\"15.5\" width=\"6.2\" height=\"3.3\" rx=\"1.5\"/>\n</svg>"
+    },
+    {
+      "id": "alerting",
+      "name": "告警",
+      "en": "Alerting",
+      "category": "observability",
+      "summary": "指标越线时通知到人。",
+      "keywords": [
+        "alerting",
+        "告警",
+        "报警",
+        "alert",
+        "通知",
+        "on call"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.3 20.6a2 2 0 0 0 3.4 0\"/> <path d=\"M3.3 16.5a1 1 0 0 0 .8 1.2h15.8a1 1 0 0 0 .8-1.2c-1.3-1.8-2.7-3.4-2.7-7.8a6 6 0 0 0-12 0c0 4.4-1.4 6-2.7 7.8z\"/> <circle cx=\"19.6\" cy=\"4.4\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "dashboard",
+      "name": "仪表盘",
+      "en": "Dashboard",
+      "category": "observability",
+      "summary": "把关键数据放在一屏里。",
+      "keywords": [
+        "dashboard",
+        "仪表盘",
+        "看板",
+        "大盘",
+        "grafana",
+        "概览"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3.6\" width=\"7.6\" height=\"9.2\" rx=\"2.1\"/> <rect x=\"13.4\" y=\"3.6\" width=\"7.6\" height=\"5.4\" rx=\"2.1\"/> <rect x=\"13.4\" y=\"11.4\" width=\"7.6\" height=\"9\" rx=\"2.1\"/> <rect x=\"3\" y=\"15.3\" width=\"7.6\" height=\"5.1\" rx=\"2.1\"/> <path d=\"m5.2 10 1.9-2.2 1.6 1.2 2-2.4\"/> <path d=\"M15.8 18.2v-2.4M17.8 18.2v-3.8M19.8 18.2v-1.4\"/>\n</svg>"
+    },
+    {
+      "id": "apm",
+      "name": "APM 应用性能",
+      "en": "APM",
+      "category": "observability",
+      "summary": "应用性能管理：延迟、吞吐与错误率。",
+      "keywords": [
+        "apm",
+        "应用性能",
+        "性能监控",
+        "latency",
+        "延迟",
+        "性能"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.7 16.2a8.3 8.3 0 0 1 16.6 0\"/> <path d=\"M12 16.2 16.4 10.5\"/> <circle cx=\"12\" cy=\"16.2\" r=\"1.8\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M12 7.6v1.5M5.7 11.2l1.3.8M18.3 11.2l-1.3.8\"/>\n</svg>"
+    },
+    {
+      "id": "feature-flag",
+      "name": "特性开关",
+      "en": "Feature Flag",
+      "category": "observability",
+      "summary": "不改代码，打开或关掉一个功能。",
+      "keywords": [
+        "feature flag",
+        "特性开关",
+        "开关",
+        "灰度",
+        "toggle",
+        "ff"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"7.6\" width=\"18.4\" height=\"8.8\" rx=\"4.4\"/> <circle cx=\"15.8\" cy=\"12\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "config",
+      "name": "配置中心",
+      "en": "Config Center",
+      "category": "observability",
+      "summary": "集中管理各环境的配置。",
+      "keywords": [
+        "config",
+        "配置中心",
+        "配置",
+        "settings",
+        "nacos",
+        "apollo",
+        "config center"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 7h3.1M10.6 7h10.3M3.2 12h9.6M17.2 12h3.6M3.2 17h1.7M9.2 17h11.6\"/> <circle cx=\"8.4\" cy=\"7\" r=\"2.2\"/> <circle cx=\"15\" cy=\"12\" r=\"2.2\"/> <circle cx=\"7\" cy=\"17\" r=\"2.2\"/>\n</svg>"
+    },
+    {
+      "id": "service-mesh",
+      "name": "服务网格",
+      "en": "Service Mesh",
+      "category": "observability",
+      "summary": "把服务间通信的治理下沉到网格。",
+      "keywords": [
+        "service mesh",
+        "服务网格",
+        "istio",
+        "envoy",
+        "sidecar",
+        "mesh",
+        "linkerd"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"5.2\" cy=\"5.2\" r=\"2.1\"/> <circle cx=\"18.8\" cy=\"5.2\" r=\"2.1\"/> <circle cx=\"5.2\" cy=\"18.8\" r=\"2.1\"/> <circle cx=\"18.8\" cy=\"18.8\" r=\"2.1\"/> <circle cx=\"12\" cy=\"12\" r=\"2.3\"/> <path d=\"m10.6 10.6-3.4-3.4M13.4 10.6l3.4-3.4M10.6 13.4l-3.4 3.4M13.4 13.4l3.4 3.4M7.3 5.2h9.4M7.3 18.8h9.4M5.2 7.3v9.4M18.8 7.3v9.4\"/>\n</svg>"
+    },
+    {
+      "id": "circuit-breaker",
+      "name": "熔断器",
+      "en": "Circuit Breaker",
+      "category": "observability",
+      "summary": "故障时及时断开，别让雪崩发生。",
+      "keywords": [
+        "circuit breaker",
+        "熔断",
+        "熔断器",
+        "降级",
+        "hystrix",
+        "resilience",
+        "容错"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"4.4\" cy=\"15.7\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.6\" cy=\"15.7\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M6 15.7h2.4M16.1 15.7h1.9\"/> <path d=\"m8.4 15.7 7.4-6.4\"/> <path d=\"m16.4 12.3 2.2 2.4M17.5 9.4l2.3-1M18.6 12.2l1.6.7\"/>\n</svg>"
+    },
+    {
+      "id": "rate-limit",
+      "name": "限流",
+      "en": "Rate Limit",
+      "category": "observability",
+      "summary": "给每个入口一个流量上限。",
+      "keywords": [
+        "rate limit",
+        "限流",
+        "限速",
+        "流量控制",
+        "throttle",
+        "令牌桶",
+        "漏桶"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.6 6h16.8l-6.4 7.8v5.9l-4 2v-7.9z\"/> <circle cx=\"8.6\" cy=\"3\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"3\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"15.4\" cy=\"3\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "retry",
+      "name": "重试",
+      "en": "Retry",
+      "category": "observability",
+      "summary": "失败了，退避后再试一次。",
+      "keywords": [
+        "retry",
+        "重试",
+        "backoff",
+        "退避",
+        "重试机制",
+        "容错"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M20 12a8 8 0 1 1-2.34-5.66\"/> <path d=\"M20 4.8v3.8h-3.8\"/> <circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "health-check",
+      "name": "健康检查",
+      "en": "Health Check",
+      "category": "observability",
+      "summary": "探一探服务还活着没有。",
+      "keywords": [
+        "health check",
+        "健康检查",
+        "探活",
+        "存活",
+        "liveness",
+        "readiness",
+        "心跳"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M19 13.9c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.4c0 2.3 1.5 4 3 5.5l7 7z\"/> <path d=\"M6.2 11.7h2.7l1.4-2.9 2.2 5.6 1.5-2.7h3.8\"/>\n</svg>"
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "en": "Prometheus",
+      "category": "observability",
+      "summary": "指标采集与告警的开源监控系统。",
+      "keywords": [
+        "prometheus",
+        "监控",
+        "metrics",
+        "告警",
+        "promql"
+      ],
+      "brand": true,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.6c.8 2 2.6 3.3 3.9 5 1.4 1.8 2 3.3 2 5.1a5.9 5.9 0 0 1-11.8 0c0-1.7.6-3.1 1.6-4.4.4.9.9 1.4 1.7 1.7.2-2.8.8-5.2 2.6-7.4z\"/> <path d=\"M12 12.4c1.2 1.2 2 2.2 2 3.5a2 2 0 0 1-4 0c0-1.3.8-2.3 2-3.5z\"/>\n</svg>"
+    },
+    {
+      "id": "iam",
+      "name": "IAM 身份访问",
+      "en": "Identity & Access",
+      "category": "security",
+      "summary": "谁，可以访问什么。",
+      "keywords": [
+        "iam",
+        "身份",
+        "身份与访问",
+        "identity",
+        "access management",
+        "权限",
+        "账号",
+        "rbac"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4.4\" width=\"18\" height=\"15.2\" rx=\"3\"/> <circle cx=\"8.6\" cy=\"10\" r=\"2.4\"/> <path d=\"M5 16.4c.6-1.9 2-2.8 3.6-2.8s3 .9 3.6 2.8\"/> <path d=\"M14 9.2h3.8M14 12.4h3.8M14 15.6h2.4\"/>\n</svg>"
+    },
+    {
+      "id": "auth",
+      "name": "身份认证",
+      "en": "Authentication",
+      "category": "security",
+      "summary": "证明你是你说的那个人。",
+      "keywords": [
+        "auth",
+        "认证",
+        "登录",
+        "login",
+        "authentication",
+        "校验",
+        "密码"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.6\"/> <circle cx=\"12\" cy=\"10.1\" r=\"2.4\"/> <path d=\"M12 12.5v4.8\"/>\n</svg>"
+    },
+    {
+      "id": "oauth",
+      "name": "OAuth 授权",
+      "en": "OAuth",
+      "category": "security",
+      "summary": "不用交密码，也能授权第三方访问。",
+      "keywords": [
+        "oauth",
+        "oauth2",
+        "授权",
+        "authorization",
+        "sso",
+        "openid",
+        "oidc"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M14 4.2h3.2A2.6 2.6 0 0 1 19.8 6.8v10.4a2.6 2.6 0 0 1-2.6 2.6H14\"/> <path d=\"M3.6 12h10.2m-3-3 3 3-3 3\"/>\n</svg>"
+    },
+    {
+      "id": "jwt",
+      "name": "JWT 令牌",
+      "en": "JSON Web Token",
+      "category": "security",
+      "summary": "自包含、可验签的访问令牌。",
+      "keywords": [
+        "jwt",
+        "token",
+        "令牌",
+        "json web token",
+        "access token",
+        "认证"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 6.2h16a1.8 1.8 0 0 1 1.8 1.8v1.5a2.2 2.2 0 0 0 0 4.4v1.5a1.8 1.8 0 0 1-1.8 1.8H4a1.8 1.8 0 0 1-1.8-1.8v-1.5a2.2 2.2 0 0 0 0-4.4V8A1.8 1.8 0 0 1 4 6.2z\"/> <path d=\"M7.2 8.4v7.2\" stroke-dasharray=\"1.2 2.4\"/> <path d=\"M10.6 9.9h5.6M10.6 12.2h5.6M10.6 14.5h3.4\"/>\n</svg>"
+    },
+    {
+      "id": "key",
+      "name": "密钥",
+      "en": "Key",
+      "category": "security",
+      "summary": "加密与签名用的密钥。",
+      "keywords": [
+        "key",
+        "密钥",
+        "keypair",
+        "私钥",
+        "公钥",
+        "secret",
+        "签名"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"8\" cy=\"8\" r=\"3.6\"/> <path d=\"M10.6 10.6 19.2 19.2\"/> <path d=\"M15.8 15.8 18.2 13.4M13.2 13.2 15.2 11.2\"/>\n</svg>"
+    },
+    {
+      "id": "encryption",
+      "name": "加密",
+      "en": "Encryption",
+      "category": "security",
+      "summary": "把数据锁起来，只有密钥能打开。",
+      "keywords": [
+        "encryption",
+        "加密",
+        "解密",
+        "cipher",
+        "aes",
+        "rsa",
+        "安全"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.6\" y=\"10.6\" width=\"14.8\" height=\"10.4\" rx=\"2.8\"/> <path d=\"M8 10.6V7.6a4 4 0 0 1 8 0v3\"/> <circle cx=\"12\" cy=\"15.4\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M12 16.4v1.6\"/>\n</svg>"
+    },
+    {
+      "id": "tls",
+      "name": "TLS 证书",
+      "en": "TLS Certificate",
+      "category": "security",
+      "summary": "为连接签发并验证证书。",
+      "keywords": [
+        "tls",
+        "ssl",
+        "证书",
+        "certificate",
+        "https",
+        "ca",
+        "mtls"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"3.4\" width=\"16\" height=\"10\" rx=\"2.4\"/> <path d=\"M7.4 7h9.2M7.4 9.7h5.6\"/> <circle cx=\"16.6\" cy=\"17.2\" r=\"2.7\"/> <path d=\"m15 19.4-.9 2.4 2.5-1.3 2.5 1.3-.9-2.4\"/>\n</svg>"
+    },
+    {
+      "id": "zero-trust",
+      "name": "零信任",
+      "en": "Zero Trust",
+      "category": "security",
+      "summary": "从不默认信任，每次访问都验证。",
+      "keywords": [
+        "zero trust",
+        "零信任",
+        "安全",
+        "验证",
+        "access",
+        "ztna"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.2 4.2 6.2v5.6c0 4.6 3.2 7.7 7.8 9.2 4.6-1.5 7.8-4.6 7.8-9.2V6.2z\"/> <path d=\"m8.6 11.7 2.4 2.4 4.5-4.6\"/>\n</svg>"
+    },
+    {
+      "id": "vault",
+      "name": "保险库",
+      "en": "Vault",
+      "category": "security",
+      "summary": "集中保管密钥与敏感凭据。",
+      "keywords": [
+        "vault",
+        "保险库",
+        "保险箱",
+        "secret",
+        "secrets",
+        "kms",
+        "密钥管理",
+        "hashicorp"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3.6\" width=\"18\" height=\"16.8\" rx=\"3\"/> <circle cx=\"12\" cy=\"12\" r=\"4\"/> <circle cx=\"12\" cy=\"12\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M12 8v1.7M12 14.3V16M8 12h1.7M14.3 12H16\"/>\n</svg>"
+    },
+    {
+      "id": "audit",
+      "name": "审计",
+      "en": "Audit",
+      "category": "security",
+      "summary": "留下谁在何时做了什么。",
+      "keywords": [
+        "audit",
+        "审计",
+        "合规",
+        "日志",
+        "compliance",
+        "audit log"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"5\" y=\"4.6\" width=\"14\" height=\"16.4\" rx=\"2.4\"/> <rect x=\"8.6\" y=\"2.8\" width=\"6.8\" height=\"3.6\" rx=\"1.4\"/> <path d=\"m8.8 13.4 2.2 2.2 4.2-4.4\"/>\n</svg>"
+    },
+    {
+      "id": "ddos",
+      "name": "DDoS 防护",
+      "en": "DDoS Protection",
+      "category": "security",
+      "summary": "挡住洪水般的恶意流量。",
+      "keywords": [
+        "ddos",
+        "防护",
+        "攻击",
+        "attack",
+        "cc",
+        "清洗",
+        "高防"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M15 5.8 8.9 8.1v4.4c0 3.2 2.1 5.4 6.1 6.8 4-1.4 6.1-3.6 6.1-6.8V8.1z\"/> <path d=\"M2.4 8h4.6m-1.7-1.7L7 8l-1.7 1.7M2.4 12h4.6m-1.7-1.7L7 12l-1.7 1.7M2.4 16h3.2m-1.5-1.7L5.6 16l-1.5 1.7\"/>\n</svg>"
+    },
+    {
+      "id": "microservice",
+      "name": "微服务",
+      "en": "Microservice",
+      "category": "concepts",
+      "summary": "把大系统拆成一组小服务。",
+      "keywords": [
+        "microservice",
+        "微服务",
+        "service",
+        "拆分",
+        "spring cloud",
+        "服务"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.6\" y=\"2.8\" width=\"7.6\" height=\"7.6\" rx=\"2\"/> <rect x=\"13.8\" y=\"2.8\" width=\"7.6\" height=\"7.6\" rx=\"2\"/> <rect x=\"8.2\" y=\"13.8\" width=\"7.6\" height=\"7.6\" rx=\"2\"/> <path d=\"M10.2 6.6h3.6M8.1 10.4l2.8 3.4M15.9 10.4l-2.8 3.4\"/>\n</svg>"
+    },
+    {
+      "id": "monolith",
+      "name": "单体应用",
+      "en": "Monolith",
+      "category": "concepts",
+      "summary": "一个进程、一次部署的整体应用。",
+      "keywords": [
+        "monolith",
+        "单体",
+        "单体应用",
+        "monolithic",
+        "传统架构"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"5.8\" y=\"2.8\" width=\"12.4\" height=\"18.4\" rx=\"3\"/> <path d=\"M5.8 9.2h12.4M5.8 15.2h12.4\"/> <circle cx=\"9.2\" cy=\"6\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"9.2\" cy=\"12.2\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"9.2\" cy=\"18.2\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "consensus",
+      "name": "共识",
+      "en": "Consensus",
+      "category": "concepts",
+      "summary": "多个节点就同一件事达成一致。",
+      "keywords": [
+        "consensus",
+        "共识",
+        "quorum",
+        "raft",
+        "paxos",
+        "选举",
+        "一致性"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"5.4\" r=\"2.6\"/> <circle cx=\"5.4\" cy=\"18\" r=\"2.6\"/> <circle cx=\"18.6\" cy=\"18\" r=\"2.6\"/> <path d=\"M10.2 7.6 7 15.7M13.8 7.6 17 15.7M8 18h8\"/>\n</svg>"
+    },
+    {
+      "id": "distributed-lock",
+      "name": "分布式锁",
+      "en": "Distributed Lock",
+      "category": "concepts",
+      "summary": "多个节点之间只剩一个人能拿到锁。",
+      "keywords": [
+        "distributed lock",
+        "分布式锁",
+        "lock",
+        "锁",
+        "zookeeper",
+        "etcd",
+        "redlock"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"8.6\" y=\"8.2\" width=\"6.8\" height=\"6.8\" rx=\"1.9\"/> <path d=\"M10.3 8.2V6.6a1.7 1.7 0 0 1 3.4 0v1.6\"/> <circle cx=\"12\" cy=\"11.4\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"5\" cy=\"19\" r=\"1.9\"/> <circle cx=\"12\" cy=\"19\" r=\"1.9\"/> <circle cx=\"19\" cy=\"19\" r=\"1.9\"/> <path d=\"M10.4 14.6 6.4 17.4M12 15v2.1M13.6 14.6l4 2.8\"/>\n</svg>"
+    },
+    {
+      "id": "sidecar",
+      "name": "边车模式",
+      "en": "Sidecar",
+      "category": "concepts",
+      "summary": "与服务同行，却不属于服务的辅助容器。",
+      "keywords": [
+        "sidecar",
+        "边车",
+        "边车模式",
+        "istio",
+        "envoy",
+        "代理",
+        "辅助容器"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"3.4\" width=\"10.8\" height=\"17.2\" rx=\"2.6\"/> <rect x=\"16\" y=\"8.6\" width=\"5.2\" height=\"6.8\" rx=\"1.8\"/> <path d=\"M13.6 12h2.4\"/>\n</svg>"
+    },
+    {
+      "id": "idempotency",
+      "name": "幂等",
+      "en": "Idempotency",
+      "category": "concepts",
+      "summary": "做一次和做很多次，结果一样。",
+      "keywords": [
+        "idempotency",
+        "幂等",
+        "idempotent",
+        "重复",
+        "去重"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.6\"/> <path d=\"M8.4 10.2h7.2M8.4 13.8h7.2\"/>\n</svg>"
+    },
+    {
+      "id": "eventual-consistency",
+      "name": "最终一致",
+      "en": "Eventual Consistency",
+      "category": "concepts",
+      "summary": "先各说各的，最后总会一致。",
+      "keywords": [
+        "eventual consistency",
+        "最终一致",
+        "一致性",
+        "consistency",
+        "cap",
+        "同步"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"5.6\" cy=\"12\" r=\"2.8\"/> <circle cx=\"18.4\" cy=\"12\" r=\"2.8\"/> <path d=\"M9.4 10.3h5.2m-1.7-1.6 1.7 1.6-1.7 1.6\"/> <path d=\"M14.6 13.7h-5.2m1.7-1.6-1.7 1.6 1.7 1.6\"/>\n</svg>"
+    },
+    {
+      "id": "middleware",
+      "name": "中间件",
+      "en": "Middleware",
+      "category": "concepts",
+      "summary": "夹在请求与响应之间的一层。",
+      "keywords": [
+        "middleware",
+        "中间件",
+        "middle",
+        "layer",
+        "拦截器"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.2\" y=\"2.8\" width=\"15.6\" height=\"4.6\" rx=\"1.6\"/> <rect x=\"4.2\" y=\"16.6\" width=\"15.6\" height=\"4.6\" rx=\"1.6\"/> <path d=\"M12 7.4v3.2M12 13.4v3.2\"/> <path d=\"M8.2 11.8 12 9.4l3.8 2.4-3.8 2.4z\"/>\n</svg>"
+    },
+    {
+      "id": "multi-region",
+      "name": "多地域",
+      "en": "Multi-region",
+      "category": "concepts",
+      "summary": "把服务部署到多个地域。",
+      "keywords": [
+        "multi region",
+        "多地域",
+        "多活",
+        "异地多活",
+        "region",
+        "global",
+        "容灾"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"7\" cy=\"16.6\" r=\"4.4\"/> <path d=\"M2.6 16.6h8.8\"/> <ellipse cx=\"7\" cy=\"16.6\" rx=\"2\" ry=\"4.4\"/> <circle cx=\"17\" cy=\"7.8\" r=\"4.4\"/> <path d=\"M12.6 7.8h8.8\"/> <ellipse cx=\"17\" cy=\"7.8\" rx=\"2\" ry=\"4.4\"/>\n</svg>"
+    }
+  ]
+}

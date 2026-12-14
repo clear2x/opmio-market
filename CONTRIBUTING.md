@@ -174,6 +174,43 @@ wasm 包；所有改动都要能通过 `npm run validate`。
 - 不复制 SVG；应用与插件按名字取图标。
 - 新增图标名必须真的存在于 Lucide 目录中，且拼写与 `IconName` 一致。
 
+## 图标包
+
+`icons/` 收原创的 24 × 24 描边图标。一套图标包是 `icons/<id>/`：一个 `pack.json` 加
+`svg/<icon>.svg`。带 SVG 的构建包 `icons/<id>.json` 与 `icons/gallery.html` 都由
+`npm run build` 生成，不要手改。
+
+```text
+icons/<id>/
+├── pack.json          # 名称、类别、图标元数据（schema/icon-pack.schema.json）
+└── svg/<icon>.svg     # 每枚图标一个文件，文件名就是 id
+```
+
+- `pack.json` 的 `id` 必须与文件夹同名；`categories` 与 `icons` 的 `id` 各自唯一。
+- 每枚图标是一个纯描边的 24 × 24 SVG：根元素固定为 24 × 24、`fill="none"`、
+  `stroke="currentColor"`、`stroke-width="1.75"`、`stroke-linecap="round"`、
+  `stroke-linejoin="round"`，`viewBox="0 0 24 24"`。
+- 只允许 `path` `circle` `ellipse` `rect` `line` `polyline` `polygon`；`fill` / `stroke`
+  只能用 `none` 或 `currentColor`，小圆点可以用 `fill="currentColor" stroke="none"`。
+  不能带脚本、样式、外链、图片、事件属性或 `url(...)`。
+- 一个图标只讲一个概念，缩到 16–24 px 也要读得出来。不要临摹品牌的官方标识：画自己的线稿；
+  `brand: true` 只表示这个名字是产品名，`note` 里写明商标归各自所有者。
+- `name`（中文）、`en`、`summary`（一句话）、`keywords`（中英文与常见别名，1–12 个）都要填。
+  `category` 必须指向 `categories` 里的一项。
+- 一套图标包不少于 16 枚；新类别要带 `name`、`en`、`color`（`#rrggbb`）与 `description`。
+
+新增或修改之后：
+
+```bash
+npm run build       # 生成 icons/<id>.json 与 icons/gallery.html，再写 index.json
+npm run validate    # 校验 schema、SVG 规则、构建包与哈希
+npm run check
+```
+
+`index.json` 的 `icons` 由 `build-index.mjs` 生成：`count` 与 `categories` 来自构建包，
+`sha256` / `size` 量的是 `icons/<id>.json`。改图标请改 `icons/<id>/svg/<icon>.svg` 后重新
+`npm run build`；不要直接改构建包或画廊。
+
 ## 插件
 
 ### 目录与清单
@@ -262,6 +299,7 @@ git status
 
 **English.** Keep content original and small. All ids are stable ASCII slugs; all network URLs
 are HTTPS. Themes must use the app's enum spellings. Diagram files are plain `Diagram` JSON;
-mind files are plain `Mind` JSON. Plugins are WAT compiled to wasm, import only
+mind files are plain `Mind` JSON. Icon packs are original 24 × 24 stroke SVGs with a pack.json;
+run `npm run build` to rebuild their bundles and gallery. Plugins are WAT compiled to wasm, import only
 `opmio.api_version`, export `memory`/`alloc`/`free`/`handle`, and declare exactly
 `read_diagram` + `place_nodes`. Run `npm run validate` and `npm run check` before opening a PR.

@@ -32,6 +32,11 @@
     "templates": {
       "type": "array",
       "items": { "$ref": "#/$defs/template" }
+    },
+    "icons": {
+      "type": "array",
+      "description": "Original icon packs (Atlas …). Each entry points at icons/<id>.json, the built bundle with inline SVG and metadata.",
+      "items": { "$ref": "#/$defs/iconPack" }
     }
   },
   "additionalProperties": false,
@@ -125,7 +130,7 @@
         "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
         "download": {
           "type": "string",
-          "pattern": "^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/(themes|palettes|templates)/[a-z0-9-]+\\.json$|^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/templates/(diagram|mind)/[a-z0-9-]+\\.json$"
+          "pattern": "^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/(themes|palettes|templates|icons)/[a-z0-9-]+\\.json$|^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/templates/(diagram|mind)/[a-z0-9-]+\\.json$"
         },
         "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
         "size": { "type": "integer", "minimum": 1 }
@@ -174,6 +179,19 @@
         "icon": { "type": "string", "minLength": 1 },
         "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
         "nodes": { "type": "integer", "minimum": 1 }
+      }
+    }
+,
+    "iconPack": {
+      "allOf": [{ "$ref": "#/$defs/asset" }],
+      "required": ["english", "license", "icon", "color", "count", "categories"],
+      "properties": {
+        "english": { "type": "string", "minLength": 1 },
+        "license": { "type": "string", "minLength": 1 },
+        "icon": { "type": "string", "minLength": 1, "description": "A Lucide alias the store card uses." },
+        "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+        "count": { "type": "integer", "minimum": 1 },
+        "categories": { "type": "integer", "minimum": 1 }
       }
     }
   }

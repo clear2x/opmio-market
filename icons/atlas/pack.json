@@ -1,0 +1,1447 @@
+{
+  "format": 1,
+  "id": "atlas",
+  "name": "Atlas 架构图标",
+  "en": "Atlas Architecture Icons",
+  "tagline": "把互联网的骨与脉络，画成同一种语言。",
+  "summary": "88 枚原创架构图标：网络、计算、数据、消息、可观测、安全与架构概念。",
+  "description": "一套为系统架构图、技术方案与白板讨论而作的原创线描图标。统一的 24 × 24 网格、1.75 描边与圆角端点；7 个类别，88 枚图标，覆盖 Redis、S3、Kafka、Kubernetes 等常见中间件、云服务与架构概念。",
+  "note": "图标均为原创线描，不是各品牌的官方标识；出现的产品名称仅用于说明用途，商标归各自所有者。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "layers",
+  "color": "#2f6fed",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "network",
+      "name": "网络与接入",
+      "en": "Network & Edge",
+      "color": "#2f6fed",
+      "description": "从域名到边缘，把请求送进系统的那一层。"
+    },
+    {
+      "id": "compute",
+      "name": "计算与编排",
+      "en": "Compute & Orchestration",
+      "color": "#7a5af8",
+      "description": "容器、虚拟机与集群：代码真正运行的地方。"
+    },
+    {
+      "id": "data",
+      "name": "数据与存储",
+      "en": "Data & Storage",
+      "color": "#0e9f87",
+      "description": "缓存、数据库、对象与文件：记住一切。"
+    },
+    {
+      "id": "messaging",
+      "name": "消息与集成",
+      "en": "Messaging & Integration",
+      "color": "#d9822b",
+      "description": "把事件送达，把系统连成一张网。"
+    },
+    {
+      "id": "observability",
+      "name": "可观测与治理",
+      "en": "Observability & Reliability",
+      "color": "#0d9bb5",
+      "description": "看得见指标、日志与追踪，也守得住限流与熔断。"
+    },
+    {
+      "id": "security",
+      "name": "安全与身份",
+      "en": "Security & Identity",
+      "color": "#d94f6d",
+      "description": "每一次访问，都要先回答「你是谁」。"
+    },
+    {
+      "id": "concepts",
+      "name": "架构与概念",
+      "en": "Architecture & Concepts",
+      "color": "#64708a",
+      "description": "分片、共识、边车：画在框与框之间的词。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "internet",
+      "name": "互联网",
+      "en": "Internet",
+      "category": "network",
+      "summary": "全球互联的公网入口。",
+      "keywords": [
+        "internet",
+        "web",
+        "www",
+        "互联网",
+        "公网",
+        "网络"
+      ]
+    },
+    {
+      "id": "dns",
+      "name": "域名解析",
+      "en": "DNS",
+      "category": "network",
+      "summary": "把域名解析成地址。",
+      "keywords": [
+        "dns",
+        "域名",
+        "解析",
+        "domain",
+        "nameserver",
+        "route53"
+      ]
+    },
+    {
+      "id": "cdn",
+      "name": "CDN 加速",
+      "en": "CDN",
+      "category": "network",
+      "summary": "靠近用户的静态内容分发。",
+      "keywords": [
+        "cdn",
+        "加速",
+        "分发",
+        "edge cache",
+        "cloudflare",
+        "akamai"
+      ]
+    },
+    {
+      "id": "load-balancer",
+      "name": "负载均衡",
+      "en": "Load Balancer",
+      "category": "network",
+      "summary": "把入口流量分给多个后端。",
+      "keywords": [
+        "load balancer",
+        "lb",
+        "负载均衡",
+        "分流",
+        "nginx",
+        "haproxy",
+        "slb"
+      ]
+    },
+    {
+      "id": "reverse-proxy",
+      "name": "反向代理",
+      "en": "Reverse Proxy",
+      "category": "network",
+      "summary": "代理客户端请求，转发给后端服务。",
+      "keywords": [
+        "reverse proxy",
+        "反向代理",
+        "proxy",
+        "代理",
+        "转发",
+        "nginx",
+        "envoy"
+      ]
+    },
+    {
+      "id": "api-gateway",
+      "name": "API 网关",
+      "en": "API Gateway",
+      "category": "network",
+      "summary": "统一的 API 入口：路由、鉴权与限流。",
+      "keywords": [
+        "api gateway",
+        "网关",
+        "api",
+        "gateway",
+        "kong",
+        "apisix"
+      ]
+    },
+    {
+      "id": "firewall",
+      "name": "防火墙",
+      "en": "Firewall",
+      "category": "network",
+      "summary": "按规则放行或拦截网络流量。",
+      "keywords": [
+        "firewall",
+        "防火墙",
+        "安全组",
+        "security group",
+        "iptables",
+        "过滤"
+      ]
+    },
+    {
+      "id": "vpn",
+      "name": "VPN 隧道",
+      "en": "VPN",
+      "category": "network",
+      "summary": "在公网上建立一条加密隧道。",
+      "keywords": [
+        "vpn",
+        "隧道",
+        "tunnel",
+        "加密隧道",
+        "专线",
+        "ipsec",
+        "wireguard"
+      ]
+    },
+    {
+      "id": "router",
+      "name": "路由器",
+      "en": "Router",
+      "category": "network",
+      "summary": "在不同网络之间转发数据包。",
+      "keywords": [
+        "router",
+        "路由器",
+        "路由",
+        "routing",
+        "网关"
+      ]
+    },
+    {
+      "id": "switch",
+      "name": "交换机",
+      "en": "Switch",
+      "category": "network",
+      "summary": "在同一网络内交换流量。",
+      "keywords": [
+        "switch",
+        "交换机",
+        "二层",
+        "lan",
+        "交换"
+      ]
+    },
+    {
+      "id": "waf",
+      "name": "WAF 应用防火墙",
+      "en": "Web Application Firewall",
+      "category": "network",
+      "summary": "识别并拦截 Web 应用层的攻击。",
+      "keywords": [
+        "waf",
+        "web 应用防火墙",
+        "firewall",
+        "web application firewall",
+        "安全",
+        "应用防火墙"
+      ]
+    },
+    {
+      "id": "vpc",
+      "name": "私有网络",
+      "en": "VPC",
+      "category": "network",
+      "summary": "隔离的私有虚拟网络。",
+      "keywords": [
+        "vpc",
+        "私有网络",
+        "private network",
+        "虚拟私有云",
+        "子网",
+        "subnet",
+        "隔离"
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "边缘节点",
+      "en": "Edge Node",
+      "category": "network",
+      "summary": "靠近用户的边缘计算节点。",
+      "keywords": [
+        "edge",
+        "边缘节点",
+        "edge node",
+        "边缘计算",
+        "边缘",
+        "近源"
+      ]
+    },
+    {
+      "id": "browser",
+      "name": "浏览器",
+      "en": "Browser",
+      "category": "network",
+      "summary": "浏览器里的 Web 客户端。",
+      "keywords": [
+        "browser",
+        "浏览器",
+        "前端",
+        "web client",
+        "客户端"
+      ]
+    },
+    {
+      "id": "mobile",
+      "name": "移动端",
+      "en": "Mobile Client",
+      "category": "network",
+      "summary": "手机上的移动客户端。",
+      "keywords": [
+        "mobile",
+        "移动端",
+        "app",
+        "手机",
+        "客户端",
+        "ios",
+        "android"
+      ]
+    },
+    {
+      "id": "cloud-server",
+      "name": "云服务器",
+      "en": "Cloud Server",
+      "category": "compute",
+      "summary": "云上的计算实例：弹性、按需。",
+      "keywords": [
+        "cloud server",
+        "云服务器",
+        "ecs",
+        "vm",
+        "虚拟机",
+        "实例",
+        "instance"
+      ]
+    },
+    {
+      "id": "container",
+      "name": "容器",
+      "en": "Container",
+      "category": "compute",
+      "summary": "打包应用与依赖的轻量运行单元。",
+      "keywords": [
+        "container",
+        "容器",
+        "docker",
+        "pod",
+        "镜像",
+        "image"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "en": "Kubernetes",
+      "category": "compute",
+      "summary": "声明式地编排与管理容器。",
+      "keywords": [
+        "kubernetes",
+        "k8s",
+        "kube",
+        "编排",
+        "orchestration",
+        "helm",
+        "集群"
+      ],
+      "brand": true
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "en": "Docker",
+      "category": "compute",
+      "summary": "构建、分发和运行容器镜像。",
+      "keywords": [
+        "docker",
+        "容器",
+        "container",
+        "镜像",
+        "image",
+        "compose"
+      ],
+      "brand": true
+    },
+    {
+      "id": "serverless",
+      "name": "无服务器",
+      "en": "Serverless",
+      "category": "compute",
+      "summary": "只管函数，不关心服务器。",
+      "keywords": [
+        "serverless",
+        "无服务器",
+        "faas",
+        "lambda",
+        "云函数"
+      ]
+    },
+    {
+      "id": "auto-scaling",
+      "name": "自动扩缩容",
+      "en": "Auto Scaling",
+      "category": "compute",
+      "summary": "按负载自动扩容与缩容。",
+      "keywords": [
+        "auto scaling",
+        "扩缩容",
+        "弹性",
+        "autoscaling",
+        "hpa",
+        "扩容"
+      ]
+    },
+    {
+      "id": "gpu",
+      "name": "GPU 算力",
+      "en": "GPU",
+      "category": "compute",
+      "summary": "为并行计算和模型推理加速的算力。",
+      "keywords": [
+        "gpu",
+        "显卡",
+        "cuda",
+        "算力",
+        "ai",
+        "推理",
+        "训练"
+      ]
+    },
+    {
+      "id": "cluster",
+      "name": "集群",
+      "en": "Cluster",
+      "category": "compute",
+      "summary": "一组协同工作的计算节点。",
+      "keywords": [
+        "cluster",
+        "集群",
+        "节点",
+        "node",
+        "高可用",
+        "ha"
+      ]
+    },
+    {
+      "id": "function",
+      "name": "函数计算",
+      "en": "Function",
+      "category": "compute",
+      "summary": "事件驱动的函数计算。",
+      "keywords": [
+        "function",
+        "函数",
+        "faas",
+        "lambda",
+        "函数计算",
+        "serverless"
+      ]
+    },
+    {
+      "id": "batch",
+      "name": "批处理",
+      "en": "Batch",
+      "category": "compute",
+      "summary": "成批任务的调度与执行。",
+      "keywords": [
+        "batch",
+        "批处理",
+        "任务",
+        "job",
+        "离线",
+        "调度"
+      ]
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "en": "Redis",
+      "category": "data",
+      "summary": "内存里的键值缓存与数据结构。",
+      "keywords": [
+        "redis",
+        "缓存",
+        "cache",
+        "内存数据库",
+        "memory",
+        "key-value",
+        "kv"
+      ],
+      "brand": true
+    },
+    {
+      "id": "s3",
+      "name": "S3 对象存储",
+      "en": "Amazon S3",
+      "category": "data",
+      "summary": "可无限扩展的对象存储。",
+      "keywords": [
+        "s3",
+        "对象存储",
+        "object storage",
+        "bucket",
+        "桶",
+        "aws",
+        "minio",
+        "oss",
+        "cos"
+      ],
+      "brand": true
+    },
+    {
+      "id": "relational-db",
+      "name": "关系型数据库",
+      "en": "Relational Database",
+      "category": "data",
+      "summary": "带表、行与事务的关系型数据库。",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "mysql",
+        "mariadb",
+        "sql",
+        "关系型数据库",
+        "rdbms",
+        "oracle",
+        "数据库"
+      ]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "en": "MongoDB",
+      "category": "data",
+      "summary": "面向文档的 NoSQL 数据库。",
+      "keywords": [
+        "mongodb",
+        "mongo",
+        "文档数据库",
+        "document",
+        "nosql",
+        "数据库"
+      ],
+      "brand": true
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "en": "Elasticsearch",
+      "category": "data",
+      "summary": "全文检索与日志分析引擎。",
+      "keywords": [
+        "elasticsearch",
+        "es",
+        "全文检索",
+        "搜索",
+        "search",
+        "elk",
+        "opensearch",
+        "lucene"
+      ],
+      "brand": true
+    },
+    {
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "en": "ClickHouse",
+      "category": "data",
+      "summary": "面向分析的列式数据库。",
+      "keywords": [
+        "clickhouse",
+        "olap",
+        "列式数据库",
+        "columnar",
+        "分析",
+        "analytics"
+      ],
+      "brand": true
+    },
+    {
+      "id": "object-storage",
+      "name": "对象存储",
+      "en": "Object Storage",
+      "category": "data",
+      "summary": "以对象为单位的海量存储。",
+      "keywords": [
+        "object storage",
+        "对象存储",
+        "oss",
+        "cos",
+        "bucket",
+        "对象"
+      ]
+    },
+    {
+      "id": "block-storage",
+      "name": "块存储",
+      "en": "Block Storage",
+      "category": "data",
+      "summary": "给服务器挂载的块设备。",
+      "keywords": [
+        "block storage",
+        "块存储",
+        "ebs",
+        "云盘",
+        "磁盘",
+        "disk",
+        "volume",
+        "卷"
+      ]
+    },
+    {
+      "id": "file-storage",
+      "name": "文件存储",
+      "en": "File Storage",
+      "category": "data",
+      "summary": "多节点共享的文件系统。",
+      "keywords": [
+        "file storage",
+        "文件存储",
+        "nfs",
+        "nas",
+        "共享存储",
+        "文件系统"
+      ]
+    },
+    {
+      "id": "data-lake",
+      "name": "数据湖",
+      "en": "Data Lake",
+      "category": "data",
+      "summary": "原样存放海量原始数据的湖。",
+      "keywords": [
+        "data lake",
+        "数据湖",
+        "海量数据",
+        "hudi",
+        "iceberg",
+        "hdfs"
+      ]
+    },
+    {
+      "id": "vector-db",
+      "name": "向量数据库",
+      "en": "Vector Database",
+      "category": "data",
+      "summary": "存储与检索向量 embedding。",
+      "keywords": [
+        "vector db",
+        "向量数据库",
+        "embedding",
+        "向量",
+        "rag",
+        "milvus",
+        "pinecone",
+        "pgvector"
+      ]
+    },
+    {
+      "id": "cache",
+      "name": "缓存",
+      "en": "Cache",
+      "category": "data",
+      "summary": "用一份更快的副本挡住重复计算。",
+      "keywords": [
+        "cache",
+        "缓存",
+        "cache aside",
+        "redis",
+        "memcached",
+        "热点"
+      ]
+    },
+    {
+      "id": "time-series-db",
+      "name": "时序数据库",
+      "en": "Time-series Database",
+      "category": "data",
+      "summary": "为带时间戳的指标而生的数据库。",
+      "keywords": [
+        "time series",
+        "时序数据库",
+        "tsdb",
+        "指标",
+        "influxdb",
+        "prometheus",
+        "iot"
+      ]
+    },
+    {
+      "id": "sharding",
+      "name": "数据分片",
+      "en": "Sharding",
+      "category": "data",
+      "summary": "把数据水平切成多片分别存储。",
+      "keywords": [
+        "sharding",
+        "分片",
+        "shard",
+        "分区",
+        "partition",
+        "水平拆分",
+        "hash"
+      ]
+    },
+    {
+      "id": "replication",
+      "name": "主从复制",
+      "en": "Replication",
+      "category": "data",
+      "summary": "把数据复制出多个副本。",
+      "keywords": [
+        "replication",
+        "复制",
+        "主从",
+        "副本",
+        "replica",
+        "同步",
+        "master slave"
+      ]
+    },
+    {
+      "id": "data-warehouse",
+      "name": "数据仓库",
+      "en": "Data Warehouse",
+      "category": "data",
+      "summary": "面向报表与分析的结构化数据仓。",
+      "keywords": [
+        "data warehouse",
+        "数据仓库",
+        "数仓",
+        "olap",
+        "bi",
+        "报表",
+        "hive",
+        "snowflake"
+      ]
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "en": "Apache Kafka",
+      "category": "messaging",
+      "summary": "高吞吐的分布式事件流平台。",
+      "keywords": [
+        "kafka",
+        "消息",
+        "消息队列",
+        "stream",
+        "事件流",
+        "日志",
+        "pulsar"
+      ],
+      "brand": true
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "en": "RabbitMQ",
+      "category": "messaging",
+      "summary": "基于 AMQP 的消息代理与队列。",
+      "keywords": [
+        "rabbitmq",
+        "消息队列",
+        "mq",
+        "amqp",
+        "消息代理",
+        "broker",
+        "队列"
+      ],
+      "brand": true
+    },
+    {
+      "id": "message-queue",
+      "name": "消息队列",
+      "en": "Message Queue",
+      "category": "messaging",
+      "summary": "先把消息排好队，再慢慢消费。",
+      "keywords": [
+        "message queue",
+        "消息队列",
+        "mq",
+        "队列",
+        "queue",
+        "异步",
+        "amqp"
+      ]
+    },
+    {
+      "id": "pub-sub",
+      "name": "发布订阅",
+      "en": "Pub/Sub",
+      "category": "messaging",
+      "summary": "发布者发一次，订阅者各收一份。",
+      "keywords": [
+        "pub sub",
+        "发布订阅",
+        "publish subscribe",
+        "topic",
+        "主题",
+        "广播",
+        "事件"
+      ]
+    },
+    {
+      "id": "event-bus",
+      "name": "事件总线",
+      "en": "Event Bus",
+      "category": "messaging",
+      "summary": "系统之间传递事件的公共总线。",
+      "keywords": [
+        "event bus",
+        "事件总线",
+        "bus",
+        "事件",
+        "event",
+        "消息总线"
+      ]
+    },
+    {
+      "id": "event-stream",
+      "name": "事件流",
+      "en": "Event Stream",
+      "category": "messaging",
+      "summary": "持续流动、可回放的事件序列。",
+      "keywords": [
+        "event stream",
+        "事件流",
+        "streaming",
+        "流",
+        "实时",
+        "流式"
+      ]
+    },
+    {
+      "id": "webhook",
+      "name": "Webhook",
+      "en": "Webhook",
+      "category": "messaging",
+      "summary": "事件发生时，主动回调一个 URL。",
+      "keywords": [
+        "webhook",
+        "回调",
+        "callback",
+        "http",
+        "事件通知",
+        "钩子"
+      ]
+    },
+    {
+      "id": "etl",
+      "name": "ETL 管道",
+      "en": "ETL Pipeline",
+      "category": "messaging",
+      "summary": "抽取、转换，再装载进目标库。",
+      "keywords": [
+        "etl",
+        "数据管道",
+        "pipeline",
+        "抽取",
+        "转换",
+        "装载",
+        "数据集成"
+      ]
+    },
+    {
+      "id": "scheduler",
+      "name": "定时调度",
+      "en": "Scheduler",
+      "category": "messaging",
+      "summary": "按时间或周期触发任务。",
+      "keywords": [
+        "scheduler",
+        "定时调度",
+        "调度",
+        "cron",
+        "定时任务",
+        "quartz",
+        "周期"
+      ]
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "en": "GraphQL",
+      "category": "messaging",
+      "summary": "按需取字段的 API 查询语言。",
+      "keywords": [
+        "graphql",
+        "api",
+        "查询语言",
+        "query",
+        "schema",
+        "apollo"
+      ],
+      "brand": true
+    },
+    {
+      "id": "rpc",
+      "name": "RPC 远程调用",
+      "en": "RPC",
+      "category": "messaging",
+      "summary": "像调用本地函数一样调用远端服务。",
+      "keywords": [
+        "rpc",
+        "远程调用",
+        "grpc",
+        "dubbo",
+        "thrift",
+        "远程过程调用"
+      ]
+    },
+    {
+      "id": "integration",
+      "name": "系统集成",
+      "en": "Integration",
+      "category": "messaging",
+      "summary": "把两个系统接起来。",
+      "keywords": [
+        "integration",
+        "集成",
+        "系统集成",
+        "连接",
+        "connector",
+        "对接"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": "监控",
+      "en": "Monitoring",
+      "category": "observability",
+      "summary": "盯着系统，出问题第一时间知道。",
+      "keywords": [
+        "monitoring",
+        "监控",
+        "监测",
+        "observability",
+        "可观测",
+        "uptime"
+      ]
+    },
+    {
+      "id": "metrics",
+      "name": "指标",
+      "en": "Metrics",
+      "category": "observability",
+      "summary": "可聚合、可告警的数值指标。",
+      "keywords": [
+        "metrics",
+        "指标",
+        "计量",
+        "统计",
+        "prometheus",
+        "grafana",
+        "监控"
+      ]
+    },
+    {
+      "id": "logging",
+      "name": "日志",
+      "en": "Logging",
+      "category": "observability",
+      "summary": "按时间记录系统发生了什么。",
+      "keywords": [
+        "logging",
+        "日志",
+        "log",
+        "elk",
+        "采集",
+        "追踪"
+      ]
+    },
+    {
+      "id": "tracing",
+      "name": "链路追踪",
+      "en": "Tracing",
+      "category": "observability",
+      "summary": "顺着一条请求，看它走过了哪些服务。",
+      "keywords": [
+        "tracing",
+        "链路追踪",
+        "trace",
+        "调用链",
+        "span",
+        "jaeger",
+        "zipkin",
+        "skywalking"
+      ]
+    },
+    {
+      "id": "alerting",
+      "name": "告警",
+      "en": "Alerting",
+      "category": "observability",
+      "summary": "指标越线时通知到人。",
+      "keywords": [
+        "alerting",
+        "告警",
+        "报警",
+        "alert",
+        "通知",
+        "on call"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "name": "仪表盘",
+      "en": "Dashboard",
+      "category": "observability",
+      "summary": "把关键数据放在一屏里。",
+      "keywords": [
+        "dashboard",
+        "仪表盘",
+        "看板",
+        "大盘",
+        "grafana",
+        "概览"
+      ]
+    },
+    {
+      "id": "apm",
+      "name": "APM 应用性能",
+      "en": "APM",
+      "category": "observability",
+      "summary": "应用性能管理：延迟、吞吐与错误率。",
+      "keywords": [
+        "apm",
+        "应用性能",
+        "性能监控",
+        "latency",
+        "延迟",
+        "性能"
+      ]
+    },
+    {
+      "id": "feature-flag",
+      "name": "特性开关",
+      "en": "Feature Flag",
+      "category": "observability",
+      "summary": "不改代码，打开或关掉一个功能。",
+      "keywords": [
+        "feature flag",
+        "特性开关",
+        "开关",
+        "灰度",
+        "toggle",
+        "ff"
+      ]
+    },
+    {
+      "id": "config",
+      "name": "配置中心",
+      "en": "Config Center",
+      "category": "observability",
+      "summary": "集中管理各环境的配置。",
+      "keywords": [
+        "config",
+        "配置中心",
+        "配置",
+        "settings",
+        "nacos",
+        "apollo",
+        "config center"
+      ]
+    },
+    {
+      "id": "service-mesh",
+      "name": "服务网格",
+      "en": "Service Mesh",
+      "category": "observability",
+      "summary": "把服务间通信的治理下沉到网格。",
+      "keywords": [
+        "service mesh",
+        "服务网格",
+        "istio",
+        "envoy",
+        "sidecar",
+        "mesh",
+        "linkerd"
+      ]
+    },
+    {
+      "id": "circuit-breaker",
+      "name": "熔断器",
+      "en": "Circuit Breaker",
+      "category": "observability",
+      "summary": "故障时及时断开，别让雪崩发生。",
+      "keywords": [
+        "circuit breaker",
+        "熔断",
+        "熔断器",
+        "降级",
+        "hystrix",
+        "resilience",
+        "容错"
+      ]
+    },
+    {
+      "id": "rate-limit",
+      "name": "限流",
+      "en": "Rate Limit",
+      "category": "observability",
+      "summary": "给每个入口一个流量上限。",
+      "keywords": [
+        "rate limit",
+        "限流",
+        "限速",
+        "流量控制",
+        "throttle",
+        "令牌桶",
+        "漏桶"
+      ]
+    },
+    {
+      "id": "retry",
+      "name": "重试",
+      "en": "Retry",
+      "category": "observability",
+      "summary": "失败了，退避后再试一次。",
+      "keywords": [
+        "retry",
+        "重试",
+        "backoff",
+        "退避",
+        "重试机制",
+        "容错"
+      ]
+    },
+    {
+      "id": "health-check",
+      "name": "健康检查",
+      "en": "Health Check",
+      "category": "observability",
+      "summary": "探一探服务还活着没有。",
+      "keywords": [
+        "health check",
+        "健康检查",
+        "探活",
+        "存活",
+        "liveness",
+        "readiness",
+        "心跳"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "en": "Prometheus",
+      "category": "observability",
+      "summary": "指标采集与告警的开源监控系统。",
+      "keywords": [
+        "prometheus",
+        "监控",
+        "metrics",
+        "告警",
+        "promql"
+      ],
+      "brand": true
+    },
+    {
+      "id": "iam",
+      "name": "IAM 身份访问",
+      "en": "Identity & Access",
+      "category": "security",
+      "summary": "谁，可以访问什么。",
+      "keywords": [
+        "iam",
+        "身份",
+        "身份与访问",
+        "identity",
+        "access management",
+        "权限",
+        "账号",
+        "rbac"
+      ]
+    },
+    {
+      "id": "auth",
+      "name": "身份认证",
+      "en": "Authentication",
+      "category": "security",
+      "summary": "证明你是你说的那个人。",
+      "keywords": [
+        "auth",
+        "认证",
+        "登录",
+        "login",
+        "authentication",
+        "校验",
+        "密码"
+      ]
+    },
+    {
+      "id": "oauth",
+      "name": "OAuth 授权",
+      "en": "OAuth",
+      "category": "security",
+      "summary": "不用交密码，也能授权第三方访问。",
+      "keywords": [
+        "oauth",
+        "oauth2",
+        "授权",
+        "authorization",
+        "sso",
+        "openid",
+        "oidc"
+      ]
+    },
+    {
+      "id": "jwt",
+      "name": "JWT 令牌",
+      "en": "JSON Web Token",
+      "category": "security",
+      "summary": "自包含、可验签的访问令牌。",
+      "keywords": [
+        "jwt",
+        "token",
+        "令牌",
+        "json web token",
+        "access token",
+        "认证"
+      ]
+    },
+    {
+      "id": "key",
+      "name": "密钥",
+      "en": "Key",
+      "category": "security",
+      "summary": "加密与签名用的密钥。",
+      "keywords": [
+        "key",
+        "密钥",
+        "keypair",
+        "私钥",
+        "公钥",
+        "secret",
+        "签名"
+      ]
+    },
+    {
+      "id": "encryption",
+      "name": "加密",
+      "en": "Encryption",
+      "category": "security",
+      "summary": "把数据锁起来，只有密钥能打开。",
+      "keywords": [
+        "encryption",
+        "加密",
+        "解密",
+        "cipher",
+        "aes",
+        "rsa",
+        "安全"
+      ]
+    },
+    {
+      "id": "tls",
+      "name": "TLS 证书",
+      "en": "TLS Certificate",
+      "category": "security",
+      "summary": "为连接签发并验证证书。",
+      "keywords": [
+        "tls",
+        "ssl",
+        "证书",
+        "certificate",
+        "https",
+        "ca",
+        "mtls"
+      ]
+    },
+    {
+      "id": "zero-trust",
+      "name": "零信任",
+      "en": "Zero Trust",
+      "category": "security",
+      "summary": "从不默认信任，每次访问都验证。",
+      "keywords": [
+        "zero trust",
+        "零信任",
+        "安全",
+        "验证",
+        "access",
+        "ztna"
+      ]
+    },
+    {
+      "id": "vault",
+      "name": "保险库",
+      "en": "Vault",
+      "category": "security",
+      "summary": "集中保管密钥与敏感凭据。",
+      "keywords": [
+        "vault",
+        "保险库",
+        "保险箱",
+        "secret",
+        "secrets",
+        "kms",
+        "密钥管理",
+        "hashicorp"
+      ]
+    },
+    {
+      "id": "audit",
+      "name": "审计",
+      "en": "Audit",
+      "category": "security",
+      "summary": "留下谁在何时做了什么。",
+      "keywords": [
+        "audit",
+        "审计",
+        "合规",
+        "日志",
+        "compliance",
+        "audit log"
+      ]
+    },
+    {
+      "id": "ddos",
+      "name": "DDoS 防护",
+      "en": "DDoS Protection",
+      "category": "security",
+      "summary": "挡住洪水般的恶意流量。",
+      "keywords": [
+        "ddos",
+        "防护",
+        "攻击",
+        "attack",
+        "cc",
+        "清洗",
+        "高防"
+      ]
+    },
+    {
+      "id": "microservice",
+      "name": "微服务",
+      "en": "Microservice",
+      "category": "concepts",
+      "summary": "把大系统拆成一组小服务。",
+      "keywords": [
+        "microservice",
+        "微服务",
+        "service",
+        "拆分",
+        "spring cloud",
+        "服务"
+      ]
+    },
+    {
+      "id": "monolith",
+      "name": "单体应用",
+      "en": "Monolith",
+      "category": "concepts",
+      "summary": "一个进程、一次部署的整体应用。",
+      "keywords": [
+        "monolith",
+        "单体",
+        "单体应用",
+        "monolithic",
+        "传统架构"
+      ]
+    },
+    {
+      "id": "consensus",
+      "name": "共识",
+      "en": "Consensus",
+      "category": "concepts",
+      "summary": "多个节点就同一件事达成一致。",
+      "keywords": [
+        "consensus",
+        "共识",
+        "quorum",
+        "raft",
+        "paxos",
+        "选举",
+        "一致性"
+      ]
+    },
+    {
+      "id": "distributed-lock",
+      "name": "分布式锁",
+      "en": "Distributed Lock",
+      "category": "concepts",
+      "summary": "多个节点之间只剩一个人能拿到锁。",
+      "keywords": [
+        "distributed lock",
+        "分布式锁",
+        "lock",
+        "锁",
+        "zookeeper",
+        "etcd",
+        "redlock"
+      ]
+    },
+    {
+      "id": "sidecar",
+      "name": "边车模式",
+      "en": "Sidecar",
+      "category": "concepts",
+      "summary": "与服务同行，却不属于服务的辅助容器。",
+      "keywords": [
+        "sidecar",
+        "边车",
+        "边车模式",
+        "istio",
+        "envoy",
+        "代理",
+        "辅助容器"
+      ]
+    },
+    {
+      "id": "idempotency",
+      "name": "幂等",
+      "en": "Idempotency",
+      "category": "concepts",
+      "summary": "做一次和做很多次，结果一样。",
+      "keywords": [
+        "idempotency",
+        "幂等",
+        "idempotent",
+        "重复",
+        "去重"
+      ]
+    },
+    {
+      "id": "eventual-consistency",
+      "name": "最终一致",
+      "en": "Eventual Consistency",
+      "category": "concepts",
+      "summary": "先各说各的，最后总会一致。",
+      "keywords": [
+        "eventual consistency",
+        "最终一致",
+        "一致性",
+        "consistency",
+        "cap",
+        "同步"
+      ]
+    },
+    {
+      "id": "middleware",
+      "name": "中间件",
+      "en": "Middleware",
+      "category": "concepts",
+      "summary": "夹在请求与响应之间的一层。",
+      "keywords": [
+        "middleware",
+        "中间件",
+        "middle",
+        "layer",
+        "拦截器"
+      ]
+    },
+    {
+      "id": "multi-region",
+      "name": "多地域",
+      "en": "Multi-region",
+      "category": "concepts",
+      "summary": "把服务部署到多个地域。",
+      "keywords": [
+        "multi region",
+        "多地域",
+        "多活",
+        "异地多活",
+        "region",
+        "global",
+        "容灾"
+      ]
+    }
+  ]
+}

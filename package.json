@@ -3,15 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Public themes, palettes, templates, stickers and WebAssembly plugins for opmio.",
+  "description": "Public themes, palettes, templates, sticker index, original Atlas icon pack and WebAssembly plugins for opmio.",
   "license": "MIT",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "build": "node scripts/build-index.mjs",
-    "check": "node scripts/build-index.mjs --check",
+    "build": "node scripts/build-icons.mjs && node scripts/build-index.mjs",
+    "check": "node scripts/build-icons.mjs --check && node scripts/build-index.mjs --check",
     "validate": "node scripts/validate.mjs",
-    "test": "node scripts/validate.mjs"
+    "test": "node scripts/validate.mjs",
+    "icons": "node scripts/build-icons.mjs"
   }
 }

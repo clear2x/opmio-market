@@ -576,5 +576,23 @@
       "sha256": "4b5cc65ffda6b0ea19e4f47a108d95146e44048399bf1f0c57d39908bba8a8c6",
       "size": 2200
     }
+  ],
+  "icons": [
+    {
+      "id": "atlas",
+      "name": "Atlas 架构图标",
+      "english": "Atlas Architecture Icons",
+      "summary": "88 枚原创架构图标：网络、计算、数据、消息、可观测、安全与架构概念。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "layers",
+      "color": "#2f6fed",
+      "count": 88,
+      "categories": 7,
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/icons/atlas.json",
+      "sha256": "d4cfc2a409904dd9ae4124f7cd8f294b4948ab98ea73f929c2062d1870e2b295",
+      "size": 72417
+    }
   ]
 }

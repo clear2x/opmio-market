@@ -4,14 +4,16 @@
 ![plugins](https://img.shields.io/badge/plugins-6-0f6cbd)
 ![themes](https://img.shields.io/badge/themes-8-8764b8)
 ![palettes](https://img.shields.io/badge/palettes-6-c55a11)
+![icons](https://img.shields.io/badge/icons-88-2f6fed)
 
-opmio 的公共内容仓库：主题、配色、图表与思维导图模版、贴纸索引，以及可以直接安装的
-WebAssembly 排布插件。仓库只放文本与小型 wasm，不放大字体、图片或构建产物。
+opmio 的公共内容仓库：主题、配色、图表与思维导图模版、贴纸索引，一套原创的 **Atlas 架构图标**，
+以及可以直接安装的 WebAssembly 排布插件。仓库只放文本与小型 wasm，不放大字体、图片或构建产物。
 
 The public content repository for [opmio](https://github.com/clear2x/opmio): themes, palettes,
-diagram and mind-map templates, a curated Lucide sticker index, and six small WebAssembly layout
-plugins. The app's store reads [`index.json`](index.json) and shows plugins, themes, palettes and
-templates on four tabs.
+diagram and mind-map templates, a curated Lucide sticker index, the original Atlas architecture
+icon pack, and six small WebAssembly layout plugins. The app's store reads [`index.json`](index.json)
+and shows plugins, themes, palettes and templates on four tabs; the catalog also carries an `icons`
+array for icon packs.
 
 ## 内容一览
 
@@ -22,22 +24,24 @@ templates on four tabs.
 | `templates/diagram/` | 可直接读成 `opmio_model::Diagram` 的图表 | 4 |
 | `templates/mind/` | 可直接读成 `Mind` 的思维导图树 | 3 |
 | `stickers/` | 按用途分组的 Lucide 图标名 | 48 |
+| `icons/` | Atlas 架构图标：原创 24 × 24 SVG、分类清单、构建包与画廊 | 88 |
 | `plugins/` | 可安装的 `.opmio-plugin` 包与 WAT 源码 | 6 |
 | `locales/` | 语言文件（键是应用里的中文，值是译文） | 1 |
-| `schema/` | 上述每种文件的 JSON Schema | 6 |
+| `schema/` | 上述每种文件的 JSON Schema | 7 |
 
 ## 目录
 
 ```text
 opmio-market/
-├── index.json                 # 应用商店读取的目录（插件、主题、配色、模版）
+├── index.json                 # 应用商店读取的目录（插件、主题、配色、模版、图标包）
 ├── schema/                    # JSON Schema（2020-12）
 │   ├── catalog.schema.json
 │   ├── theme.schema.json
 │   ├── palette.schema.json
 │   ├── diagram-template.schema.json
 │   ├── mind-template.schema.json
-│   └── sticker-index.schema.json
+│   ├── sticker-index.schema.json
+│   └── icon-pack.schema.json
 ├── themes/                    # ThemeFile JSON
 ├── palettes/                  # id / name / fills[8] / lines[8]
 ├── templates/
@@ -45,6 +49,11 @@ opmio-market/
 │   ├── diagram/               # opmio_model::Diagram JSON
 │   └── mind/                  # Mind JSON
 ├── stickers/index.json        # 分组贴纸目录
+├── icons/
+│   ├── atlas/pack.json        # 图标名、类别、关键词与摘要
+│   ├── atlas/svg/*.svg        # 88 枚原创 24 × 24 SVG 源
+│   ├── atlas.json             # 构建包：带 SVG 与元数据的完整图标包
+│   └── gallery.html           # 可搜索、可切换深浅色的图标画廊
 ├── locales/                   # 语言文件（en.json 与贡献规则）
 ├── plugins/
 │   └── <id>/
@@ -55,8 +64,10 @@ opmio-market/
 │       ├── README.md
 │       └── market.json        # 商店展示信息（不进安装包）
 ├── scripts/
+│   ├── build-icons.mjs        # 由 SVG 与 pack.json 生成图标包和画廊
+│   ├── gallery.template.html  # 画廊模板（图标、数据由构建注入）
 │   ├── build-index.mjs        # 重算 sha256 / size，生成 index.json
-│   └── validate.mjs           # 校验 schema、id、包内容与哈希
+│   └── validate.mjs           # 校验 schema、id、SVG、包内容与哈希
 └── .github/workflows/validate.yml
 ```
 
@@ -68,8 +79,9 @@ opmio 的商店从下面的地址读取目录，也可以用 `OPMIO_PLUGIN_STORE
 https://raw.githubusercontent.com/clear2x/opmio-market/main/index.json
 ```
 
-目录是应用中的 `opmio::plugins::Catalog`。四个数组分别对应商店的四个页签；旧目录只有
-`plugins` 时，其余三项按空数组读入：
+目录是应用中的 `opmio::plugins::Catalog`。`plugins`、`themes`、`palettes`、`templates` 四个数组
+分别对应商店的四个页签；旧目录只有 `plugins` 时，其余三项按空数组读入。`icons` 是新增的
+图标包数组——`Catalog` 会忽略不认识的字段，所以旧版应用照常工作：
 
 ```json
 {
@@ -142,6 +154,24 @@ https://raw.githubusercontent.com/clear2x/opmio-market/main/index.json
       "sha256": "…",
       "size": 12713
     }
+  ],
+  "icons": [
+    {
+      "id": "atlas",
+      "name": "Atlas 架构图标",
+      "english": "Atlas Architecture Icons",
+      "summary": "88 枚原创架构图标：网络、计算、数据、消息、可观测、安全与架构概念。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "layers",
+      "color": "#2f6fed",
+      "count": 88,
+      "categories": 7,
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/icons/atlas.json",
+      "sha256": "…",
+      "size": 72417
+    }
   ]
 }
 ```
@@ -162,9 +192,12 @@ https://raw.githubusercontent.com/clear2x/opmio-market/main/index.json
 - `file:///…/index.json` 也可以作为来源，便于离线或本地镜像；包同样支持 `file://`。
 - 远程请求只走 http/https，并在连接前解析主机名；本机、回环、内网、链路本地与保留地址
   一律拒绝，重定向也不跟随。
+- `icons` 是图标包的目录：`download` 指向 `icons/<id>.json`（带每枚 SVG 与元数据的构建包），
+  `count`、`categories` 是图标与类别的数量。它是普通 JSON，不依赖应用版本，任何工具都能直接读。
 
 `npm run build` 会从插件文件夹与主题、配色、模版文件重新计算哈希和大小并写回
-`index.json`；`npm run check` 只比较、不写文件，CI 用它确认目录没有过期。
+`index.json`，再由图标源的 SVG 与 `pack.json` 生成 `icons/atlas.json` 和画廊；`npm run check`
+只比较、不写文件，CI 用它确认目录、图标包与画廊都没有过期。
 
 ## 安装与使用
 
@@ -208,6 +241,28 @@ https://raw.githubusercontent.com/clear2x/opmio-market/main/index.json
 - `stickers/index.json` 只记录 Lucide 图标名与建议颜色，不包含 SVG 资源；应用和插件都按
   名字取图标。图标名来自 Lucide（ISC 许可）。
 
+### 图标包 · Atlas 架构图标
+
+一套为系统架构图、技术方案与白板讨论而作的原创线描图标：88 枚、7 个类别，覆盖
+网络与接入、计算与编排、数据与存储、消息与集成、可观测与治理、安全与身份、架构与概念。
+从 DNS、CDN、负载均衡到 Redis、S3、Kafka、Kubernetes、Elasticsearch 与服务网格，都有同名可搜的图标。
+
+- [`icons/gallery.html`](icons/gallery.html) 是画廊：搜索、按类别筛选、深浅色、分尺寸预览与复制 SVG。
+- [`icons/atlas.json`](icons/atlas.json) 是构建包：`icons[]` 里每项带 `id`、中文名、英文名、`category`、
+  `keywords`、`summary` 与完整的 `svg` 字符串。
+- 源码在 `icons/atlas/`：`pack.json` 管名称、类别、关键词与摘要，`svg/<id>.svg` 是 24 × 24、
+  1.75 描边、`currentColor` 的纯描边 SVG。格式、字段与贡献规则见 [`icons/README.md`](icons/README.md)。
+
+```js
+// index.json → icons[] → icons/<id>.json → 一枚图标的 svg
+const pack = await fetch('https://raw.githubusercontent.com/clear2x/opmio-market/main/icons/atlas.json').then((r) => r.json());
+const redis = pack.icons.find((icon) => icon.id === 'redis');
+document.body.insertAdjacentHTML('beforeend', redis.svg);
+```
+
+Atlas 图标为原创作品，随仓库以 MIT 发布；其中的产品名称仅用于说明用途，不是官方标识，
+商标归各自所有者。
+
 ## 插件 ABI（摘要）
 
 每个排布插件是一个 WebAssembly 模块，导出一个 32 位线性内存和三个函数：
@@ -234,9 +289,9 @@ https://raw.githubusercontent.com/clear2x/opmio-market/main/index.json
 只需要 Node 22+，脚本只用内置模块：
 
 ```bash
-npm run validate   # schema、JSON、id、包内容、哈希，失败时非零退出
-npm run build      # 重算 sha256/size 并写 index.json
-npm run check      # CI：确认 index.json 与源文件一致
+npm run validate   # schema、JSON、id、SVG、包内容、哈希，失败时非零退出
+npm run build      # 重算 sha256/size 并写 index.json，生成图标包与画廊
+npm run check      # CI：确认 index.json、图标包与画廊都与源文件一致
 ```
 
 GitHub Actions 在每次 push 与 PR 上运行 `validate`，另有一个 `catalog` 任务运行
@@ -244,19 +299,22 @@ GitHub Actions 在每次 push 与 PR 上运行 `validate`，另有一个 `catalo
 
 ## 贡献
 
-新增主题、配色、模版、贴纸或插件前，请读 [CONTRIBUTING.md](CONTRIBUTING.md)。内容规则很短：
+新增主题、配色、模版、贴纸、图标包或插件前，请读 [CONTRIBUTING.md](CONTRIBUTING.md)。内容规则很短：
 原创、可复现、id 唯一、下载地址 https、包可校验、三平台不降级。
 
 ## 许可
 
 仓库内容以 [MIT](LICENSE) 发布。Lucide 图标名属于 [Lucide](https://lucide.dev)，
-其图标以 ISC 许可发布；本仓库不重新分发图标文件。
+其图标以 ISC 许可发布；本仓库不重新分发图标文件。Atlas 架构图标为原创线描，同样以 MIT 发布；
+其中提及的产品名称只用于说明用途，商标归各自所有者。
 
 ---
 
 **English.** This repository is the public catalog for opmio's store. It contains
-original theme/palette JSON, diagram and mind-map templates, a Lucide sticker index, and six
-hand-written WAT layout plugins compiled to WASM. `index.json` follows the app's `Catalog`
-shape with `plugins`, `themes`, `palettes` and `templates`; every file is content-addressed with
-SHA-256 and served over HTTPS. Run `npm run validate` before sending a pull request. Content is
-MIT licensed.
+original theme/palette JSON, diagram and mind-map templates, a Lucide sticker index, the original
+Atlas architecture icon pack (88 24 × 24 stroke icons in 7 categories, browsable in
+[`icons/gallery.html`](icons/gallery.html)), and six hand-written WAT layout plugins compiled to
+WASM. `index.json` follows the app's `Catalog` shape with `plugins`, `themes`, `palettes` and
+`templates`, plus an `icons` array pointing at the built icon bundle; every file is
+content-addressed with SHA-256 and served over HTTPS. Run `npm run validate` before sending a
+pull request. Content is MIT licensed.

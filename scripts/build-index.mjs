@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Rebuilds index.json from the folders a store page reads: plugins, themes,
-// palettes and templates. Only Node built-ins are used.
+// palettes, templates and icon packs. Only Node built-ins are used.
 //
 //   node scripts/build-index.mjs          write index.json
 //   node scripts/build-index.mjs --check  fail when index.json is out of date
@@ -201,6 +201,42 @@ function templateEntries() {
   });
 }
 
+
+function iconEntries() {
+  const folder = path.join(ROOT, 'icons');
+  if (!fs.existsSync(folder)) return [];
+  const packs = fs.readdirSync(folder, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name.endsWith('.json'))
+    .map((entry) => entry.name.slice(0, -5))
+    .sort();
+  return packs.map((id) => {
+    const relative = `icons/${id}.json`;
+    const bundle = readJson(path.join(ROOT, relative));
+    if (bundle.id !== id) fail(`${relative}: id must match the file name`);
+    if (!fs.existsSync(path.join(folder, id, 'pack.json'))) fail(`${relative}: missing icons/${id}/pack.json`);
+    for (const key of ['name', 'en', 'summary', 'author', 'version', 'license', 'icon', 'color']) {
+      if (typeof bundle[key] !== 'string' || bundle[key].trim() === '') fail(`${relative}: ${key} is missing`);
+    }
+    if (!Array.isArray(bundle.icons) || bundle.icons.length === 0) fail(`${relative}: no icons`);
+    if (!Array.isArray(bundle.categories) || bundle.categories.length === 0) fail(`${relative}: no categories`);
+    return {
+      id,
+      name: bundle.name,
+      english: bundle.en,
+      summary: bundle.summary,
+      author: bundle.author,
+      version: bundle.version,
+      license: bundle.license,
+      icon: bundle.icon,
+      color: bundle.color,
+      count: bundle.icons.length,
+      categories: bundle.categories.length,
+      download: RAW(relative),
+      ...digest(relative)
+    };
+  });
+}
+
 let source = DEFAULT_SOURCE;
 if (fs.existsSync(INDEX)) {
   try {
@@ -217,16 +253,18 @@ const plugins = ids.map(entryFor);
 const themes = themeEntries();
 const palettes = paletteEntries();
 const templates = templateEntries();
+const icons = iconEntries();
 if (themes.length === 0) fail('no themes found');
 if (palettes.length === 0) fail('no palettes found');
 if (templates.length === 0) fail('no templates found');
-const catalog = { version: 1, source, plugins, themes, palettes, templates };
+if (icons.length === 0) fail('no icon packs found');
+const catalog = { version: 1, source, plugins, themes, palettes, templates, icons };
 const text = `${JSON.stringify(catalog, null, 2)}\n`;
 
 for (const plugin of plugins) {
   console.log(`${plugin.id.padEnd(22)} ${plugin.sha256}  ${plugin.size} bytes`);
 }
-for (const asset of [...themes, ...palettes, ...templates]) {
+for (const asset of [...themes, ...palettes, ...templates, ...icons]) {
   console.log(`${asset.id.padEnd(22)} ${asset.sha256}  ${asset.size} bytes`);
 }
 
@@ -239,5 +277,5 @@ if (CHECK) {
   console.log('index.json is up to date');
 } else {
   fs.writeFileSync(INDEX, text);
-  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates`);
+  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s)`);
 }

@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Validates every file in the market. Only Node built-ins are used.
 //
-// Checks, in order: JSON syntax, the six schemas, ids and cross-references,
-// palette contrast, sticker names, plugin manifests/wasm/WAT, the contents and
-// hashes of each .opmio-plugin zip, and that index.json agrees with the folders.
+// Checks, in order: JSON syntax, the seven schemas, ids and cross-references,
+// palette contrast, sticker names, icon pack SVGs, plugin manifests/wasm/WAT,
+// the contents and hashes of each .opmio-plugin zip, and that index.json
+// agrees with the folders.
 // Any error exits non-zero; warnings do not.
 
 import { createHash } from 'node:crypto';
@@ -165,7 +166,7 @@ function validate(value, schema, at, root) {
 }
 
 const schemas = {};
-for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index']) {
+for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index', 'icon-pack']) {
   const relative = `schema/${name}.schema.json`;
   const schema = readJson(relative);
   if (!schema) continue;
@@ -353,6 +354,77 @@ const templateIds = new Set();
     for (const category of index.categories ?? []) {
       if ((category.stickers ?? []).length < 8) warn(`${relative}: ${category.id} has fewer than 8 stickers`);
     }
+  }
+}
+
+// ---- Icon packs ------------------------------------------------------------
+
+const ICON_SVG_ELEMENTS = new Set(['svg', 'path', 'circle', 'ellipse', 'rect', 'line', 'polyline', 'polygon']);
+const ATLAS_ROOT = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">';
+
+function checkIconSvg(relative, svg) {
+  if (!svg.startsWith(ATLAS_ROOT)) error(`${relative}: root must be the Atlas <svg> header (24 × 24, fill none, stroke currentColor, width 1.75, round caps)`);
+  if (!svg.trimEnd().endsWith('</svg>')) error(`${relative}: missing closing </svg>`);
+  if (/<script|<style|<foreignObject|<image|<use\b|<a\b|<iframe|\son[a-z]+\s*=|\shref\s*=|\sxlink:href\s*=|javascript:|url\(/i.test(svg)) {
+    error(`${relative}: only plain strokes are allowed (no scripts, styles, links, images or events)`);
+  }
+  for (const tag of new Set([...svg.matchAll(/<\/?([a-zA-Z][\w:-]*)/g)].map((match) => match[1].toLowerCase()))) {
+    if (!ICON_SVG_ELEMENTS.has(tag)) error(`${relative}: <${tag}> is not an Atlas drawing element`);
+  }
+  if (!/<(path|circle|ellipse|rect|line|polyline|polygon)\b/.test(svg)) error(`${relative}: no drawing element`);
+  for (const match of svg.matchAll(/\b(fill|stroke)="([^"]*)"/g)) {
+    if (!['none', 'currentColor'].includes(match[2])) error(`${relative}: ${match[1]}="${match[2]}" — icons use none or currentColor only`);
+  }
+  if (/NaN|undefined|Infinity/.test(svg)) error(`${relative}: bad number in the drawing`);
+}
+
+const iconPackIds = new Set();
+const iconFolder = path.join(ROOT, 'icons');
+const iconPackFolders = fs.existsSync(iconFolder)
+  ? fs.readdirSync(iconFolder, { withFileTypes: true }).filter((entry) => entry.isDirectory() && !entry.name.startsWith('.')).map((entry) => entry.name).sort()
+  : [];
+for (const id of iconPackFolders) {
+  iconPackIds.add(id);
+  const base = `icons/${id}`;
+  const pack = readJson(`${base}/pack.json`);
+  if (!pack) continue;
+  checkSchema(`${base}/pack.json`, pack, 'icon-pack');
+  if (pack.id !== id) error(`${base}/pack.json: id ${JSON.stringify(pack.id)} must match its folder name`);
+  const categoryIds = new Set();
+  for (const category of pack.categories ?? []) {
+    if (categoryIds.has(category.id)) error(`${base}/pack.json: duplicate category ${category.id}`);
+    categoryIds.add(category.id);
+  }
+  const iconIds = new Set();
+  for (const icon of pack.icons ?? []) {
+    if (iconIds.has(icon.id)) error(`${base}/pack.json: duplicate icon ${icon.id}`);
+    iconIds.add(icon.id);
+    if (!categoryIds.has(icon.category)) error(`${base}/pack.json: ${icon.id} is in unknown category ${JSON.stringify(icon.category)}`);
+    if (icon.keywords.length < 3) warn(`${base}/pack.json: ${icon.id} has only ${icon.keywords.length} keyword(s)`);
+  }
+  for (const icon of pack.icons ?? []) {
+    const relative = `${base}/svg/${icon.id}.svg`;
+    if (!fs.existsSync(path.join(ROOT, relative))) {
+      error(`${relative}: missing; add the SVG or remove ${icon.id} from pack.json`);
+      continue;
+    }
+    checkIconSvg(relative, readText(relative));
+  }
+  const svgFolder = path.join(ROOT, base, 'svg');
+  for (const file of fs.existsSync(svgFolder) ? fs.readdirSync(svgFolder).filter((name) => name.endsWith('.svg')) : []) {
+    if (!iconIds.has(file.slice(0, -4))) error(`${base}/svg/${file}: not listed in pack.json`);
+  }
+  if (iconIds.size < 16) error(`${base}: an icon pack needs at least 16 icons, found ${iconIds.size}`);
+  const bundle = readJson(`icons/${id}.json`);
+  if (bundle) {
+    if (bundle.id !== id) error(`icons/${id}.json: id must be ${id}`);
+    for (const icon of pack.icons ?? []) {
+      const built = (bundle.icons ?? []).find((entry) => entry.id === icon.id);
+      if (!built) { error(`icons/${id}.json: missing ${icon.id}; run npm run build`); continue; }
+      const svgFile = `${base}/svg/${icon.id}.svg`;
+      if (fs.existsSync(path.join(ROOT, svgFile)) && built.svg !== readText(svgFile).trim()) error(`icons/${id}.json: ${icon.id} does not match ${svgFile}; run npm run build`);
+    }
+    if ((bundle.icons ?? []).length !== iconIds.size) error(`icons/${id}.json: has ${(bundle.icons ?? []).length} icons, pack.json lists ${iconIds.size}; run npm run build`);
   }
 }
 
@@ -590,6 +662,19 @@ if (index) {
         if (meta.kind === 'mind') walkTopics(source.root, () => (nodes += 1));
         else nodes = (source.nodes ?? []).length;
         if (entry.nodes !== nodes) error(`index.json: ${entry.id}.nodes is ${entry.nodes}, ${meta.kind === 'mind' ? 'the mind file' : 'the diagram file'} has ${nodes}`);
+      }
+    },
+    {
+      key: 'icons',
+      ids: iconPackIds,
+      relative: (id) => `icons/${id}.json`,
+      compare: (entry, source) => {
+        if (entry.name !== source.name || entry.english !== source.en || entry.summary !== source.summary) error(`index.json: ${entry.id} icon pack text does not match its bundle`);
+        for (const key of ['author', 'version', 'license', 'icon', 'color']) {
+          if (entry[key] !== source[key]) error(`index.json: ${entry.id}.${key} does not match its bundle`);
+        }
+        if (entry.count !== (source.icons ?? []).length) error(`index.json: ${entry.id}.count is ${entry.count}, the bundle has ${(source.icons ?? []).length}`);
+        if (entry.categories !== (source.categories ?? []).length) error(`index.json: ${entry.id}.categories is ${entry.categories}, the bundle has ${(source.categories ?? []).length}`);
       }
     }
   ];
