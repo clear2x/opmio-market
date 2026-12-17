@@ -20,7 +20,10 @@ wasm 包；所有改动都要能通过 `npm run validate`。
 
 ## 主题
 
-在 `themes/` 新增一个 `<id>.json`，字段与 `opmio_theme::ThemeFile` 一致：
+一个主题是一个文件，管到应用的每个地方：它要的三种材质、它的颜色，以及画它的一切——圆角、间距、
+每个部件在每种界面材质里的画法，图形、思维导图和 Markdown 正文的画法也在里面。所以
+`themes/<id>.json` 就是应用「导出当前主题…」写出来的那个文件：前九个字段给人看，`data` 接近 1 MB，
+由应用生成、由应用校验，**不要手写**。
 
 ```json
 {
@@ -32,9 +35,32 @@ wasm 包；所有改动都要能通过 `npm run validate`。
   "interface": "glass",
   "canvas": "dots",
   "shape": "glass",
-  "font": null
+  "font": null,
+  "data": { "paints": [ … ], "theme": { … }, "layers": { … }, "gradients": { … } }
 }
 ```
+
+### 从应用到商店
+
+1. **起一个 id。** 小写字母、数字和 `-`，不能与内置主题重名。它同时是文件名、安装后的文件名和设置里的键。
+2. **做主题。** 从任意一个导出的文件开始：改 `id`、`name`、`summary`、三种材质和 `tint`；要自己的颜色与
+   画法，就改 `data`（`data.theme.palette` 是颜色，`data.layers.<材质>` 是那种界面材质里的画法）。文件是
+   一行 JSON，用任何 JSON 工具格式化后再改。
+3. **在应用里看。** 设置 → 「外观」→ 「导入主题…」→ 「选择文件…」把文件装进去，回到「外观」选上它，
+   三个编辑器和各种材质都过一遍。
+4. **导出。** 用着你的主题时，设置 → 「外观」→ 「导入主题…」→ 「导出当前主题…」。文件写在
+   「导出位置」（设置 → 「文件」里改的那个），名字是 `<id>.json`，应用会把它一直借着的画法也写进去，
+   整份是完整的。
+5. **检查。** 把文件放进 `themes/`，跑 `npm run validate`：查 schema、`data` 里每个状态点名的画法都在
+   文件自己的表里、每一层是一种界面材质。再用应用仓库查一遍——
+   `cargo run -p opmio-theme --example complete_theme -- themes/<id>.json`，说 `complete` 才算完：
+   应用读得进，写出来和文件一字不差。
+6. **提 PR。** `npm run build` 更新 `index.json` 里的 `sha256` 与 `size`，`npm run validate` 与
+   `npm run check` 都过之后提交；一个 PR 只做一类内容。
+
+没有 `data` 的旧格式文件（2026-12-17 之前的）现在不收：装进应用再导出，或者在应用仓库里跑
+`cargo run -p opmio-theme --example complete_theme -- --write <文件>`，它会把主题一直借着的那个内置主题的
+画法写进去。已发布的旧版应用读到带 `data` 的文件会忽略这部分，照旧借内置主题的画法，不会出错。
 
 允许的枚举拼写：
 
@@ -52,9 +78,9 @@ wasm 包；所有改动都要能通过 `npm run validate`。
 - 深色主题把 `dark` 设为 `true`。新增主题时请保持仓库整体 5 浅 / 3 深的平衡，或说明理由。
 - `font` 是可选的：只有系统或 `<设置目录>/fonts` 里有该字体时才生效，缺字体时应用会回退。
   不要假设某个平台一定装了某个字体。
+- 一个完整的主题接近 1 MB，这是正常的；超过 2 MB 会被提醒——多半是格式化过的，按上面的命令写回一行。
 
-新增后运行 `npm run validate`。也可以把文件拖进 opmio 窗口预览，或用
-`OPMIO_SETTINGS_HOME` 指向一个临时目录启动应用。
+也可以把文件拖进 opmio 窗口预览，或用 `OPMIO_SETTINGS_HOME` 指向一个临时目录启动应用。
 
 ## 配色
 
@@ -298,7 +324,8 @@ git status
 ---
 
 **English.** Keep content original and small. All ids are stable ASCII slugs; all network URLs
-are HTTPS. Themes must use the app's enum spellings. Diagram files are plain `Diagram` JSON;
+are HTTPS. Themes must use the app's enum spellings and carry `data`: export a theme from the
+app rather than write one by hand (see 主题 above). Diagram files are plain `Diagram` JSON;
 mind files are plain `Mind` JSON. Icon packs are original 24 × 24 stroke SVGs with a pack.json;
 run `npm run build` to rebuild their bundles and gallery. Plugins are WAT compiled to wasm, import only
 `opmio.api_version`, export `memory`/`alloc`/`free`/`handle`, and declare exactly

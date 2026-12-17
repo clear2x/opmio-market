@@ -2,9 +2,9 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/clear2x/opmio-market/schema/theme.schema.json",
   "title": "opmio theme file",
-  "description": "A ThemeFile as opmio_theme reads it. The three materials and the tint are enum names, not colours.",
+  "description": "A ThemeFile as opmio_theme reads it: one file that paints the whole app — the three materials and the tint are enum names, not colours, and `data` is everything the theme is painted with. Export a theme from the app's settings to get a file like this; a file that brings no `data` is not accepted here.",
   "type": "object",
-  "required": ["id", "name", "summary", "dark", "tint", "interface", "canvas", "shape", "font"],
+  "required": ["id", "name", "summary", "dark", "tint", "interface", "canvas", "shape", "font", "data"],
   "properties": {
     "id": {
       "type": "string",
@@ -33,7 +33,119 @@
     "font": {
       "type": ["string", "null"],
       "description": "A family name, used only where the system or <settings>/fonts has it."
+    },
+    "data": {
+      "type": "object",
+      "description": "Everything the theme is painted with, as the app writes it: the paints its states name, the theme's palette, corners, heights and controls, its layer in each interface material, and the gradients its shapes name. It is close to a megabyte and is written on one line; it is checked by the app (CONTRIBUTING.md, 主题), not read by eye.",
+      "required": ["paints", "theme", "layers"],
+      "additionalProperties": false,
+      "properties": {
+        "paints": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/paint" }
+        },
+        "theme": { "$ref": "#/$defs/theme" },
+        "layers": {
+          "type": "object",
+          "description": "By interface material: `matte`, `glass`, `liquid`, `fluent`, `skeuo`, `brushed`, `linen`.",
+          "additionalProperties": { "$ref": "#/$defs/layer" }
+        },
+        "gradients": { "type": "object" }
+      }
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "$defs": {
+    "rgba": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "number" }
+    },
+    "states": {
+      "type": "object",
+      "additionalProperties": { "type": ["object", "null"] }
+    },
+    "measures": {
+      "type": "object",
+      "description": "What each part measures, each written as one short array.",
+      "additionalProperties": { "type": ["array", "null"] }
+    },
+    "paint": {
+      "type": "object",
+      "required": ["fill"],
+      "properties": {
+        "fill": { "$ref": "#/$defs/rgba" },
+        "image": { "type": "array" },
+        "blur": { "type": ["object", "null"] },
+        "shadow": { "type": "array" },
+        "line": { "type": ["object", "array", "null"] },
+        "outline": { "type": ["object", "null"] },
+        "opacity": { "type": ["number", "null"] }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "required": ["name", "dark", "palette", "radii", "controlHeight", "heights"],
+      "properties": {
+        "name": { "type": "string" },
+        "dark": { "type": "boolean" },
+        "palette": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/rgba" }
+        },
+        "radii": {
+          "type": "object",
+          "additionalProperties": { "type": "number" }
+        },
+        "controlHeight": { "type": "number" },
+        "heights": {
+          "type": "object",
+          "additionalProperties": { "type": "number" }
+        },
+        "controls": { "$ref": "#/$defs/states" },
+        "home": { "$ref": "#/$defs/states" },
+        "homeBoxes": { "$ref": "#/$defs/measures" },
+        "controlBoxes": { "$ref": "#/$defs/measures" }
+      }
+    },
+    "layer": {
+      "type": "object",
+      "required": ["r-win", "r-panel", "r-float", "r-ctl", "ctl-h", "tokens", "levels", "shell", "floats", "home", "homeBoxes", "shapes"],
+      "properties": {
+        "r-win": { "type": "number" },
+        "r-panel": { "type": "number" },
+        "r-float": { "type": "number" },
+        "r-ctl": { "type": "number" },
+        "ctl-h": { "type": "number" },
+        "tokens": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/rgba" }
+        },
+        "levels": {
+          "type": "object",
+          "additionalProperties": { "type": ["integer", "null"] }
+        },
+        "shell": { "$ref": "#/$defs/states" },
+        "floats": { "$ref": "#/$defs/states" },
+        "home": { "$ref": "#/$defs/states" },
+        "homeBoxes": { "$ref": "#/$defs/measures" },
+        "shellBoxes": { "$ref": "#/$defs/measures" },
+        "floatBoxes": { "$ref": "#/$defs/measures" },
+        "settings": { "$ref": "#/$defs/states" },
+        "settingsBoxes": { "$ref": "#/$defs/measures" },
+        "mind": { "$ref": "#/$defs/states" },
+        "mindBoxes": { "$ref": "#/$defs/measures" },
+        "md": { "$ref": "#/$defs/states" },
+        "mdBoxes": { "$ref": "#/$defs/measures" },
+        "page": { "$ref": "#/$defs/states" },
+        "pageBoxes": { "$ref": "#/$defs/measures" },
+        "look": { "$ref": "#/$defs/states" },
+        "lookBoxes": { "$ref": "#/$defs/measures" },
+        "shapes": { "type": "object" },
+        "mindMap": { "type": ["object", "null"] }
+      }
+    }
+  }
 }

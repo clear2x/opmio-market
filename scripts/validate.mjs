@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Validates every file in the market. Only Node built-ins are used.
 //
-// Checks, in order: JSON syntax, the seven schemas, ids and cross-references,
-// palette contrast, sticker names, icon pack SVGs, plugin manifests/wasm/WAT,
-// the contents and hashes of each .opmio-plugin zip, and that index.json
-// agrees with the folders.
+// Checks, in order: JSON syntax, the seven schemas, what a theme's data names,
+// ids and cross-references, palette contrast, sticker names, icon pack SVGs,
+// plugin manifests/wasm/WAT, the contents and hashes of each .opmio-plugin zip,
+// and that index.json agrees with the folders.
 // Any error exits non-zero; warnings do not.
 
 import { createHash } from 'node:crypto';
@@ -179,6 +179,49 @@ function checkSchema(relative, value, schemaName) {
   for (const message of validate(value, schemas[schemaName], relative, schemas[schemaName])) error(message);
 }
 
+// A theme's data is everything it is painted with. Its shape is the schema's; that every paint a state names is in the
+// file's own table, and that each layer is one of the interface materials, is said here. Whether the app takes the file
+// is said by the app: CONTRIBUTING.md, 主题. A number under `paint`, and each of a layer's six levels, is a place in the
+// file's own table of paints; a shape says `paint` too, but with a colour or a gradient's name.
+const INTERFACE_MATERIALS = ['matte', 'glass', 'liquid', 'fluent', 'skeuo', 'brushed', 'linen'];
+
+function checkThemeData(relative, theme) {
+  const data = theme.data;
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return;
+  const count = Array.isArray(data.paints) ? data.paints.length : 0;
+  if (count === 0) return;
+  let named = 0;
+  const walk = (node, at) => {
+    if (Array.isArray(node)) {
+      node.forEach((child, index) => walk(child, `${at}[${index}]`));
+    } else if (node && typeof node === 'object') {
+      for (const [key, value] of Object.entries(node)) {
+        const places = key === 'levels' ? Object.values(value ?? {}) : key === 'paint' ? [value] : null;
+        if (places) {
+          for (const place of places) {
+            if (!Number.isInteger(place)) continue;
+            named += 1;
+            if (place < 0 || place >= count) {
+              error(`${relative}: ${at}.${key} names paint ${place}, and the file brings ${count}`);
+            }
+          }
+        } else {
+          walk(value, `${at}.${key}`);
+        }
+      }
+    }
+  };
+  walk(data, 'data');
+  if (named === 0) error(`${relative}: data names no paint`);
+  if (data.layers && typeof data.layers === 'object' && !Array.isArray(data.layers)) {
+    for (const material of Object.keys(data.layers)) {
+      if (!INTERFACE_MATERIALS.includes(material)) {
+        error(`${relative}: data.layers has ${JSON.stringify(material)}, which is not an interface material`);
+      }
+    }
+  }
+}
+
 // ---- Themes ----------------------------------------------------------------
 
 const themeIds = new Set();
@@ -189,6 +232,8 @@ for (const file of filesIn('themes', '.json')) {
   const theme = readJson(relative);
   if (!theme) continue;
   checkSchema(relative, theme, 'theme');
+  checkThemeData(relative, theme);
+  if (readText(relative).length > 2_000_000) warn(`${relative}: larger than 2 MB; a complete theme is near a megabyte`);
   const id = file.slice(0, -5);
   if (theme.id !== id) error(`${relative}: id ${JSON.stringify(theme.id)} must match the file name`);
   if (themeIds.has(theme.id)) error(`${relative}: duplicate theme id ${JSON.stringify(theme.id)}`);
@@ -718,7 +763,11 @@ const SECRET_PATTERNS = [
   /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/
 ];
 const textExtensions = new Set(['.md', '.json', '.mjs', '.yml', '.yaml', '.wat']);
+// A complete theme is near a megabyte: it carries everything the app paints it with, by design. The rest of the market
+// is held to a few megabytes, and the themes are counted on their own.
+const THEMES_FOLDER = path.join(ROOT, 'themes') + path.sep;
 let totalBytes = 0;
+let themeBytes = 0;
 function walk(folder) {
   for (const entry of fs.readdirSync(folder, { withFileTypes: true })) {
     if (entry.name === '.git') continue;
@@ -730,6 +779,7 @@ function walk(folder) {
     if (!entry.isFile()) continue;
     const size = fs.statSync(full).size;
     totalBytes += size;
+    if (full.startsWith(THEMES_FOLDER)) themeBytes += size;
     if (textExtensions.has(path.extname(entry.name))) {
       const text = fs.readFileSync(full, 'utf8');
       for (const pattern of SECRET_PATTERNS) {
@@ -739,7 +789,8 @@ function walk(folder) {
   }
 }
 walk(ROOT);
-if (totalBytes > 5 * 1024 * 1024) warn(`repository is ${(totalBytes / 1024 / 1024).toFixed(1)} MiB; keep it small`);
+const otherBytes = totalBytes - themeBytes;
+if (otherBytes > 5 * 1024 * 1024) warn(`repository is ${(otherBytes / 1024 / 1024).toFixed(1)} MiB without its themes; keep it small`);
 
 // ---- Report ----------------------------------------------------------------
 
@@ -757,6 +808,6 @@ console.log(
   `validation passed: ${themeIds.size} themes, ${paletteIds.size} palettes, ` +
     `${filesIn('templates/diagram', '.json').length} diagram templates, ` +
     `${filesIn('templates/mind', '.json').length} mind templates, ` +
-    `${pluginIds.length} plugins, ${(totalBytes / 1024).toFixed(1)} KiB`
+    `${pluginIds.length} plugins, ${(otherBytes / 1024).toFixed(1)} KiB and ${(themeBytes / 1024 / 1024).toFixed(1)} MiB of themes`
 );
 for (const message of warnings) console.log(`  note: ${message}`);

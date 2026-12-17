@@ -19,7 +19,7 @@ array for icon packs.
 
 | 目录 | 内容 | 数量 |
 | --- | --- | --- |
-| `themes/` | 完整 `ThemeFile`，5 个浅色、3 个深色 | 8 |
+| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——5 个浅色、3 个深色 | 8 |
 | `palettes/` | 8 组「填充 + 描边」配色 | 6 |
 | `templates/diagram/` | 可直接读成 `opmio_model::Diagram` 的图表 | 4 |
 | `templates/mind/` | 可直接读成 `Mind` 的思维导图树 | 3 |
@@ -42,7 +42,7 @@ opmio-market/
 │   ├── mind-template.schema.json
 │   ├── sticker-index.schema.json
 │   └── icon-pack.schema.json
-├── themes/                    # ThemeFile JSON
+├── themes/                    # 完整的 ThemeFile JSON（带 data）
 ├── palettes/                  # id / name / fills[8] / lines[8]
 ├── templates/
 │   ├── catalog.json           # 商店里的名字、简介、图标与颜色
@@ -227,6 +227,10 @@ https://raw.githubusercontent.com/clear2x/opmio-market/main/index.json
 `<设置目录>/themes/<id>.json` 并立刻换上。也可以把 `themes/*.json` 拖到 opmio 窗口，或复制到
 `<设置目录>/themes/<id>.json`，下次启动会自动读取。主题 `id` 必须唯一且不能与内置主题重名
 （`light`、`fluent`、`dark`、`paper`、`navy` 等）。
+
+主题是一个文件，管到应用的每个地方：颜色、圆角、间距，以及图形、思维导图和 Markdown 正文的画法。
+想把自己的主题放上来：在应用里做好并「导出当前主题…」，照 [CONTRIBUTING.md 的「主题」](CONTRIBUTING.md#主题)
+提 PR；仓库只收带 `data` 的完整文件。
 
 ### 配色、模版与贴纸
 

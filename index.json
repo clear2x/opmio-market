@@ -179,8 +179,8 @@
       "shape": "soft",
       "font": "Georgia",
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/amber.json",
-      "sha256": "c055399706df535cb74788dac4bf2d499f7a0143dcf5a28606fb9b213fea3704",
-      "size": 218
+      "sha256": "fcde85e039503825df44b0b0fc231b1277d848e3b08f803c8176cca9d547f9ca",
+      "size": 1012722
     },
     {
       "id": "forest-study",
@@ -195,8 +195,8 @@
       "shape": "paper",
       "font": "Palatino",
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/forest-study.json",
-      "sha256": "60661b9a3cfd1ae377433845c91ccfa58e3c47460fb2defc69bb84be34330380",
-      "size": 233
+      "sha256": "f61aa826016384ccba944cd40bfd6da2a8b71c66f3197e492b8ff380cb4caf5f",
+      "size": 1012750
     },
     {
       "id": "graphite",
@@ -211,8 +211,8 @@
       "shape": "flat",
       "font": null,
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/graphite.json",
-      "sha256": "0118f93f16a8cb9c7495cd58f2e22760c77e080316e0db92af26d5480bab1df6",
-      "size": 209
+      "sha256": "1cf138706597b16b1b529aa163d02996b26a2608dc554433513aeb7c4da424be",
+      "size": 1031865
     },
     {
       "id": "indigo",
@@ -227,8 +227,8 @@
       "shape": "glass",
       "font": "Inter",
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/indigo.json",
-      "sha256": "821ee27a91f3915bf2c50a47497aabb6e93e7699d60a0906f48fb37213a38274",
-      "size": 214
+      "sha256": "8861e0813d2c6cc6ce7622eb4c5324b82a9c75c7480c9594dd4b3f6c85f3c645",
+      "size": 1062161
     },
     {
       "id": "morning-mist",
@@ -243,8 +243,8 @@
       "shape": "soft",
       "font": null,
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/morning-mist.json",
-      "sha256": "f1c76c7e6123167e103757242df3b2b7db141b9c9a829e8f160f1f37b3fafb29",
-      "size": 219
+      "sha256": "b8e929d7eba218bfe048cccff59f55ba7c40769ce2c391023f79be57b57d147d",
+      "size": 1014300
     },
     {
       "id": "polar-night",
@@ -259,8 +259,8 @@
       "shape": "neon",
       "font": "JetBrains Mono",
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/polar-night.json",
-      "sha256": "d80ad71184a6e9454c911511eb6fb1b0a801329d6d357a40a8f233bc2ff409e7",
-      "size": 231
+      "sha256": "6cfa6de6054c73c07bfa5fb316501b93c22736298831cd3c96f778c5f3f8f263",
+      "size": 1059880
     },
     {
       "id": "sakura-paper",
@@ -275,8 +275,8 @@
       "shape": "paper",
       "font": "Georgia",
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/sakura-paper.json",
-      "sha256": "db68a4988586bb55d23133159355f81e415276363cc943c8830929da3c87f90c",
-      "size": 226
+      "sha256": "0b0bc1352412c9622c5b03f0a30cb89f6c577918d8e213ed42229415c2664954",
+      "size": 1014307
     },
     {
       "id": "sea-salt",
@@ -291,8 +291,8 @@
       "shape": "glass",
       "font": null,
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/sea-salt.json",
-      "sha256": "1ada4d026a792a6faf9de6b23fd2a42eadc2fe07ec3004fda15ff7a6dade5f2e",
-      "size": 219
+      "sha256": "7ca25f797683476966556b59876cac22e51aa6ae8560f5c6af384360e6271e1d",
+      "size": 1013442
     }
   ],
   "palettes": [
