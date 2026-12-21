@@ -2,7 +2,7 @@
 
 ![license](https://img.shields.io/badge/license-MIT-2ea44f)
 ![plugins](https://img.shields.io/badge/plugins-6-0f6cbd)
-![themes](https://img.shields.io/badge/themes-9-8764b8)
+![themes](https://img.shields.io/badge/themes-12-8764b8)
 ![palettes](https://img.shields.io/badge/palettes-6-c55a11)
 ![icons](https://img.shields.io/badge/icons-88-2f6fed)
 
@@ -19,7 +19,7 @@ array for icon packs.
 
 | 目录 | 内容 | 数量 |
 | --- | --- | --- |
-| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——6 个浅色、3 个深色 | 9 |
+| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——9 个浅色、3 个深色 | 12 |
 | `palettes/` | 8 组「填充 + 描边」配色 | 6 |
 | `templates/diagram/` | 可直接读成 `opmio_model::Diagram` 的图表 | 4 |
 | `templates/mind/` | 可直接读成 `Mind` 的思维导图树 | 3 |

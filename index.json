@@ -247,6 +247,22 @@
       "size": 1062161
     },
     {
+      "id": "manuscript",
+      "name": "手稿",
+      "summary": "手稿 · 象牙纸 · 楷体",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "soft",
+      "interface": "matte",
+      "canvas": "blank",
+      "shape": "paper",
+      "font": "Kaiti SC",
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/manuscript.json",
+      "sha256": "7d7644b9dbd99f0e0ee4dc9ae7cb884bd02f5efb72bb8e9e3995725397db0410",
+      "size": 1014154
+    },
+    {
       "id": "morning-mist",
       "name": "晨雾",
       "summary": "雾灰底 · Fluent 内容层 · 软塑",
@@ -261,6 +277,22 @@
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/morning-mist.json",
       "sha256": "b8e929d7eba218bfe048cccff59f55ba7c40769ce2c391023f79be57b57d147d",
       "size": 1014300
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "summary": "微软 Office 风 · Fluent 扁平 · Arial",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "plain",
+      "interface": "fluent",
+      "canvas": "blank",
+      "shape": "flat",
+      "font": "Arial",
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/office.json",
+      "sha256": "6330bccae906523642c255c9f6393a44c5cf7e6ed192bed811dae4cd2eacb19b",
+      "size": 1013962
     },
     {
       "id": "polar-night",
@@ -293,6 +325,22 @@
       "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/sakura-paper.json",
       "sha256": "0b0bc1352412c9622c5b03f0a30cb89f6c577918d8e213ed42229415c2664954",
       "size": 1014307
+    },
+    {
+      "id": "scholar",
+      "name": "学术",
+      "summary": "论文白 · 宋体 · 墨蓝链接",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "plain",
+      "interface": "matte",
+      "canvas": "blank",
+      "shape": "flat",
+      "font": "Songti SC",
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/scholar.json",
+      "sha256": "7714340d968ef5a6f5c59dec4bf6f1e517d8af878c05734ededd1f54ef1ad176",
+      "size": 1014100
     },
     {
       "id": "sea-salt",

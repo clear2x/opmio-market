@@ -75,7 +75,7 @@ wasm 包；所有改动都要能通过 `npm run validate`。
 - `id` 必须与文件名一致，且不能与内置主题（`light`、`fluent`、`fluent-dark`、`skeuo`、
   `skeuo-dark`、`soft`、`mint`、`clear`、`liquid`、`steel`、`paper`、`dark`、`navy`）重名。
 - `name` 要短；`summary` 用「材质 · 画布 · 形状」的短句。
-- 深色主题把 `dark` 设为 `true`。新增主题时请保持仓库整体 6 浅 / 3 深的平衡，或说明理由。
+- 深色主题把 `dark` 设为 `true`。新增主题时请保持仓库整体 9 浅 / 3 深的平衡，或说明理由。
 - `font` 是可选的：只有系统或 `<设置目录>/fonts` 里有该字体时才生效，缺字体时应用会回退。
   不要假设某个平台一定装了某个字体。
 - 一个完整的主题接近 1 MB，这是正常的；超过 2 MB 会被提醒——多半是格式化过的，按上面的命令写回一行。
