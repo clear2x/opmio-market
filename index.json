@@ -183,6 +183,22 @@
       "size": 1012722
     },
     {
+      "id": "atelier",
+      "name": "画室",
+      "summary": "鼠尾草纸 · 宋体 · 朱砂与钴蓝",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "linen",
+      "interface": "linen",
+      "canvas": "grid",
+      "shape": "paper",
+      "font": "Songti SC",
+      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/atelier.json",
+      "sha256": "832395e7c67840e9570a717f45426047160cb97fed1863ab8ad697e621f0a43a",
+      "size": 1012628
+    },
+    {
       "id": "forest-study",
       "name": "森林书房",
       "summary": "亚麻纸 · 网格画布 · 纸片形状",
