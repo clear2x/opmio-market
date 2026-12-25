@@ -295,7 +295,8 @@ npm run deploy:cf  # = build + site + wrangler deploy -c wrangler.jsonc
   `CLOUDFLARE_ACCOUNT_ID`，`deploy-cf.mjs` 会按 `$WRANGLER_BIN` → 本地 `node_modules/.bin/wrangler` →
   同级 `opmio-website` 的 wrangler → `npx wrangler@4.176.2` 的顺序寻找 wrangler。
   `.github/workflows/deploy-cloudflare.yml` 在 `main` push 或手动触发时构建并部署；仓库 Secrets 里配置了
-  `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` 才真正执行，未配置时自动跳过。
+  `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` 才真正执行，未配置时自动跳过；部署成功后自动跑
+  `npm run smoke -- --quick`。
 
 ## 安装与使用
 
