@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "kits": [
+    {
+      "id": "research-paper",
+      "name": "科研论文包",
+      "en": "Research Paper Kit",
+      "summary": "从实验设计到论文插图：学术主题、期刊配色、科研图形与图符一次配齐。",
+      "audience": "研究生、科研人员、论文与开题报告作者",
+      "items": {
+        "themes": ["scholar", "manuscript"],
+        "palettes": ["journal", "okabe-ito"],
+        "templates": ["experiment-design", "rag-pipeline"],
+        "icons": ["research"],
+        "shapes": ["science-figures"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "system-architecture",
+      "name": "系统架构包",
+      "en": "System Architecture Kit",
+      "summary": "画云架构与部署拓扑：架构图符、云与网络图形、蓝图配色和靛青主题。",
+      "audience": "后端与架构师、技术方案与评审作者",
+      "items": {
+        "themes": ["indigo", "graphite"],
+        "palettes": ["blueprint"],
+        "templates": ["system-architecture"],
+        "icons": ["atlas"],
+        "shapes": ["cloud-basic", "network-topology", "devops-data"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "review-okr",
+      "name": "复盘与 OKR 包",
+      "en": "Review & OKR Kit",
+      "summary": "周复盘、季度复盘与目标对齐：一套从记录到行动项的完整结构。",
+      "audience": "团队负责人、项目经理、个人年度复盘者",
+      "items": {
+        "themes": ["office", "atelier"],
+        "palettes": ["print", "coast"],
+        "templates": ["weekly-review", "retro-quadrant", "okr-planning", "annual-review", "incident-review"],
+        "icons": [],
+        "shapes": ["flowchart"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "product-review",
+      "name": "产品评审包",
+      "en": "Product Review Kit",
+      "summary": "用户旅程、发布流程、会议纪要与路线图：把一次产品评审讲清楚。",
+      "audience": "产品经理、设计师、创业团队",
+      "items": {
+        "themes": ["morning-mist"],
+        "palettes": ["citrus"],
+        "templates": ["user-journey", "release-flow", "meeting-notes", "roadmap"],
+        "icons": ["atlas"],
+        "shapes": ["flowchart", "bpmn-core"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "classroom",
+      "name": "教学课堂包",
+      "en": "Classroom Kit",
+      "summary": "从教学设计到课程笔记：让一节课的目标、过程与复习都在同一张图里。",
+      "audience": "教师、教研员、培训讲师与学生",
+      "items": {
+        "themes": ["sakura-paper", "forest-study"],
+        "palettes": ["meadow", "citrus"],
+        "templates": ["lesson-plan", "course-notes", "reading-notes"],
+        "icons": ["research"],
+        "shapes": ["flowchart", "science-figures"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "circuit-lab",
+      "name": "电路实验包",
+      "en": "Circuit Lab Kit",
+      "summary": "电路图符、科研图形、实验设计与终端/蓝图配色，适合电子笔记与实验记录。",
+      "audience": "电子工程师、物理与电子实验教师、硬件爱好者",
+      "items": {
+        "themes": ["graphite"],
+        "palettes": ["blueprint", "terminal"],
+        "templates": ["experiment-design"],
+        "icons": ["circuit", "research"],
+        "shapes": ["science-figures"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "water-engineering",
+      "name": "水利工程包",
+      "en": "Water Engineering Kit",
+      "summary": "水利图符、流程图与网络拓扑图形、青绿山水与蓝图配色，以及海盐主题。",
+      "audience": "水利与水文工程师、生态与地理教师、工程汇报作者",
+      "items": {
+        "themes": ["sea-salt"],
+        "palettes": ["shanshui", "blueprint"],
+        "templates": ["system-architecture"],
+        "icons": ["water"],
+        "shapes": ["flowchart", "network-topology"],
+        "plugins": []
+      }
+    }
+  ]
+}

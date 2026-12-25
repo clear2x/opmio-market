@@ -3,6 +3,50 @@
   "source": "opmio-market 公共市场",
   "plugins": [
     {
+      "id": "add-kanban",
+      "name": "三列看板",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "layout-grid",
+      "color": "#0f6cbd",
+      "license": "MIT",
+      "description": "在当前页插入一个待办 / 进行中 / 已完成的三列看板，三列对齐，每列都有一张可写字的卡片。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "在当前页加入四象限板 / 看板的图形"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/add-kanban/add-kanban.opmio-plugin?v=58d677f3992a",
+      "sha256": "58d677f3992ac7e68f564decbd4fe0fc9f66b3e147b0b812b24f133f2fd47af2",
+      "size": 2446
+    },
+    {
+      "id": "add-quadrant",
+      "name": "四象限板",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "layout-grid",
+      "color": "#c55a11",
+      "license": "MIT",
+      "description": "在当前页插入一个 2×2 的优先级四象限板，把事项按重要与紧急分到四个区域。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "在当前页加入四象限板 / 看板的图形"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/add-quadrant/add-quadrant.opmio-plugin?v=689cdd5a6348",
+      "sha256": "689cdd5a63488df7c0a4ec733bd428f97a35129eee7e97bd7553d1f98af17a17",
+      "size": 2503
+    },
+    {
       "id": "align-left-layout",
       "name": "左对齐整理",
       "author": "opmio-market",

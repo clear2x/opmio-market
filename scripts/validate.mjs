@@ -710,6 +710,43 @@ if (index) {
     if (index.plugins.length !== pluginIds.length) error(`index.json: has ${index.plugins.length} entries, found ${pluginIds.length} plugin folders`);
   }
 
+  // ---- Starter kits: references into the catalog -----------------------------
+  if (fs.existsSync(path.join(ROOT, 'kits.json'))) {
+    const kits = readJson('kits.json');
+    if (kits) {
+      if (kits.format !== 1) error('kits.json: format must be 1');
+      if (!Array.isArray(kits.kits) || kits.kits.length === 0) error('kits.json: kits must be a non-empty array');
+      const kitIds = new Set();
+      const known = {
+        themes: new Set((index.themes ?? []).map((entry) => entry.id)),
+        palettes: new Set((index.palettes ?? []).map((entry) => entry.id)),
+        templates: new Set((index.templates ?? []).map((entry) => entry.id)),
+        icons: new Set((index.icons ?? []).map((entry) => entry.id)),
+        shapes: new Set((index.shapes ?? []).map((entry) => entry.id)),
+        plugins: new Set((index.plugins ?? []).map((entry) => entry.id))
+      };
+      for (const kit of kits.kits ?? []) {
+        if (!kit || typeof kit !== 'object') { error('kits.json: every kit must be an object'); continue; }
+        if (typeof kit.id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(kit.id)) error(`kits.json: unsafe id ${JSON.stringify(kit.id)}`);
+        if (kitIds.has(kit.id)) error(`kits.json: duplicate kit ${kit.id}`);
+        kitIds.add(kit.id);
+        for (const key of ['name', 'en', 'summary', 'audience']) {
+          if (typeof kit[key] !== 'string' || !kit[key].trim()) error(`kits.json: ${kit.id}.${key} is missing`);
+        }
+        const items = kit.items ?? {};
+        let count = 0;
+        for (const key of Object.keys(items)) {
+          if (!known[key]) { error(`kits.json: ${kit.id} has unknown items key ${key}`); continue; }
+          for (const id of Array.isArray(items[key]) ? items[key] : []) {
+            count += 1;
+            if (!known[key].has(id)) error(`kits.json: ${kit.id} references missing ${key} ${id}`);
+          }
+        }
+        if (count < 2) error(`kits.json: ${kit.id} needs at least two referenced items`);
+      }
+    }
+  }
+
   const metadata = readJson('templates/catalog.json');
   const templateMeta = new Map((Array.isArray(metadata) ? metadata : []).map((template) => [template.id, template]));
   const assets = [

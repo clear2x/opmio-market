@@ -52,6 +52,7 @@ fs.mkdirSync(SITE, { recursive: true });
 
 stage('index.json');
 stage('authors.json');
+stage('kits.json');
 stage('LICENSE');
 
 for (const entry of index.themes ?? []) stage(`themes/${entry.id}.json`);

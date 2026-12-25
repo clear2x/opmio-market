@@ -16,6 +16,7 @@
     "icons": "node scripts/build-icons.mjs",
     "shapes": "node scripts/build-shapes.mjs",
     "new": "node scripts/new.mjs",
+    "smoke": "node scripts/smoke.mjs",
     "site": "node scripts/build-site.mjs",
     "deploy:cf": "npm run build && node scripts/build-site.mjs && node scripts/deploy-cf.mjs",
     "deploy:r2": "npm run build && node scripts/build-site.mjs && node scripts/publish-r2.mjs"

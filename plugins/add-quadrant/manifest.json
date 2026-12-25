@@ -1,0 +1,18 @@
+{
+  "name": "add-quadrant",
+  "version": "1.0.0",
+  "api": 2,
+  "description": "在当前页插入一个 2×2 的优先级四象限板。",
+  "permissions": [
+    "add_nodes"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "add-quadrant.insert",
+        "title": "添加四象限板",
+        "description": "在当前页插入一个 2×2 的优先级四象限板。"
+      }
+    ]
+  }
+}

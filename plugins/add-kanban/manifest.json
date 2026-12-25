@@ -1,0 +1,18 @@
+{
+  "name": "add-kanban",
+  "version": "1.0.0",
+  "api": 2,
+  "description": "在当前页插入一个待办 / 进行中 / 已完成的三列看板。",
+  "permissions": [
+    "add_nodes"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "add-kanban.insert",
+        "title": "添加三列看板",
+        "description": "在当前页插入一个待办 / 进行中 / 已完成的三列看板。"
+      }
+    ]
+  }
+}
