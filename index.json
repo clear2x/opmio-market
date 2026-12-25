@@ -401,6 +401,22 @@
       "download": "https://market.opmio.app/themes/sea-salt.json?v=7ca25f797683",
       "sha256": "7ca25f797683476966556b59876cac22e51aa6ae8560f5c6af384360e6271e1d",
       "size": 1013442
+    },
+    {
+      "id": "windy-hill",
+      "name": "风之丘",
+      "summary": "吉卜力式手绘田园 · 亚麻纸 · 纸片形状",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "linen",
+      "interface": "linen",
+      "canvas": "grid",
+      "shape": "paper",
+      "font": "Songti SC",
+      "download": "https://market.opmio.app/themes/windy-hill.json?v=d04d652e037f",
+      "sha256": "d04d652e037f72208147e41ddd6e49f5086df19e494c6e09fc7b5a600132cddc",
+      "size": 1014519
     }
   ],
   "palettes": [

@@ -2,7 +2,7 @@
 
 ![license](https://img.shields.io/badge/license-MIT-2ea44f)
 ![plugins](https://img.shields.io/badge/plugins-8-0f6cbd)
-![themes](https://img.shields.io/badge/themes-12-8764b8)
+![themes](https://img.shields.io/badge/themes-13-8764b8)
 ![palettes](https://img.shields.io/badge/palettes-12-c55a11)
 ![templates](https://img.shields.io/badge/templates-15-548235)
 ![icons](https://img.shields.io/badge/icons-238-2f6fed)
@@ -24,7 +24,7 @@ market format. The app's store reads [`index.json`](index.json); the catalog car
 
 | 目录 | 内容 | 数量 |
 | --- | --- | --- |
-| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——9 个浅色、3 个深色 | 12 |
+| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——10 个浅色、3 个深色；含吉卜力式手绘田园主题「风之丘」 | 13 |
 | `palettes/` | 8 组「填充 + 描边」配色（含 6 组新配色：色觉友好、学术期刊、印刷灰阶、中国色、青绿山水、终端夜色） | 12 |
 | `templates/diagram/` | 可直接读成 `opmio_model::Diagram` 的图表（发布、复盘、架构、旅程、故障复盘、RAG、教学、实验设计） | 8 |
 | `templates/mind/` | 可直接读成 `Mind` 的思维导图树（读书、路线图、周回顾、OKR、会议、课程、年度复盘） | 7 |
@@ -334,6 +334,10 @@ npm run deploy:cf  # = build + site + wrangler deploy -c wrangler.jsonc
 `<设置目录>/themes/<id>.json`，下次启动会自动读取。主题 `id` 必须唯一且不能与内置主题重名
 （`light`、`fluent`、`dark`、`paper`、`navy` 等）。
 
+市场现有 13 套主题：琥珀、画室、森林书房、石墨、靛青、手稿、晨雾、Office、极夜、樱纸、学术、海盐、
+**风之丘**（`windy-hill`，吉卜力式手绘田园：麦秆奶油纸面、松绿墨色、晴空蓝选中态、陶土色提示、
+宋体故事书气质；亚麻界面 · 网格画布 · 纸片形状）。
+
 主题是一个文件，管到应用的每个地方：颜色、圆角、间距，以及图形、思维导图和 Markdown 正文的画法。
 想把自己的主题放上来：在应用里做好并「导出当前主题…」，照 [CONTRIBUTING.md 的「主题」](CONTRIBUTING.md#主题)
 提 PR；仓库只收带 `data` 的完整文件。
@@ -427,7 +431,7 @@ const decision = pack.shapes.find((shape) => shape.id === 'flowchart/decision');
 | `system-architecture` | 系统架构包 | 后端、架构师 | `indigo` `graphite` 主题；`blueprint` 配色；`system-architecture` 模版；`atlas` 图标；`cloud-basic` `network-topology` `devops-data` 图形 |
 | `review-okr` | 复盘与 OKR 包 | 团队负责人、个人复盘 | `office` `atelier` 主题；`print` `coast` 配色；`weekly-review` `retro-quadrant` `okr-planning` `annual-review` `incident-review` 模版；`flowchart` 图形 |
 | `product-review` | 产品评审包 | 产品经理、设计师 | `morning-mist` 主题；`citrus` 配色；`user-journey` `release-flow` `meeting-notes` `roadmap` 模版；`atlas` 图标；`flowchart` `bpmn-core` 图形 |
-| `classroom` | 教学课堂包 | 教师、讲师、学生 | `sakura-paper` `forest-study` 主题；`meadow` `citrus` 配色；`lesson-plan` `course-notes` `reading-notes` 模版；`research` 图标；`flowchart` `science-figures` 图形 |
+| `classroom` | 教学课堂包 | 教师、讲师、学生 | `windy-hill` `sakura-paper` `forest-study` 主题；`meadow` `citrus` 配色；`lesson-plan` `course-notes` `reading-notes` 模版；`research` 图标；`flowchart` `science-figures` 图形 |
 | `circuit-lab` | 电路实验包 | 电子工程师、实验教师 | `graphite` 主题；`blueprint` `terminal` 配色；`experiment-design` 模版；`circuit` `research` 图标；`science-figures` 图形 |
 | `water-engineering` | 水利工程包 | 水利/水文工程师、地理教师 | `sea-salt` 主题；`shanshui` `blueprint` 配色；`system-architecture` 模版；`water` 图标；`flowchart` `network-topology` 图形 |
 

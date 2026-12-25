@@ -68,7 +68,7 @@
       "summary": "从教学设计到课程笔记：让一节课的目标、过程与复习都在同一张图里。",
       "audience": "教师、教研员、培训讲师与学生",
       "items": {
-        "themes": ["sakura-paper", "forest-study"],
+        "themes": ["windy-hill", "sakura-paper", "forest-study"],
         "palettes": ["meadow", "citrus"],
         "templates": ["lesson-plan", "course-notes", "reading-notes"],
         "icons": ["research"],
