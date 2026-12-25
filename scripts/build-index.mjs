@@ -12,13 +12,12 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { MARKET_BASE_URL, assetUrl } from './market-url.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PLUGINS = path.join(ROOT, 'plugins');
 const INDEX = path.join(ROOT, 'index.json');
 const DEFAULT_SOURCE = 'opmio-market 公共市场';
-const RAW = (relative) => `https://raw.githubusercontent.com/clear2x/opmio-market/main/${relative}`;
-const DOWNLOAD = (id) => RAW(`plugins/${id}/${id}.opmio-plugin`);
 const REQUIRED = ['read_diagram', 'place_nodes'];
 const CHECK = process.argv.includes('--check');
 
@@ -93,6 +92,8 @@ function entryFor(id) {
   }
 
   const bytes = fs.readFileSync(packageFile);
+  const relative = `plugins/${id}/${id}.opmio-plugin`;
+  const sha256 = createHash('sha256').update(bytes).digest('hex');
 
   return {
     id,
@@ -106,8 +107,8 @@ function entryFor(id) {
     license: market.license,
     description: market.description,
     permissions: market.permissions,
-    download: DOWNLOAD(id),
-    sha256: createHash('sha256').update(bytes).digest('hex'),
+    download: assetUrl(relative, sha256),
+    sha256,
     size: bytes.length
   };
 }
@@ -121,6 +122,7 @@ function themeEntries() {
     for (const key of ['name', 'summary']) {
       if (typeof theme[key] !== 'string' || theme[key].trim() === '') fail(`${relative}: ${key} is missing`);
     }
+    const digestInfo = digest(relative);
     return {
       id,
       name: theme.name,
@@ -133,8 +135,8 @@ function themeEntries() {
       canvas: theme.canvas,
       shape: theme.shape,
       font: theme.font ?? null,
-      download: RAW(relative),
-      ...digest(relative)
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
     };
   });
 }
@@ -146,6 +148,7 @@ function paletteEntries() {
     const palette = readJson(path.join(ROOT, relative));
     if (palette.id !== id) fail(`${relative}: id must match the file name`);
     if (!Array.isArray(palette.fills) || palette.fills.length !== 8) fail(`${relative}: fills must be 8 colours`);
+    const digestInfo = digest(relative);
     return {
       id,
       name: palette.name,
@@ -155,8 +158,8 @@ function paletteEntries() {
       fills: palette.fills,
       lines: palette.lines ?? null,
       order: Number.isInteger(palette.order) ? palette.order : 0,
-      download: RAW(relative),
-      ...digest(relative)
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
     };
   });
   entries.sort((one, two) => one.order - two.order || one.id.localeCompare(two.id));
@@ -185,6 +188,7 @@ function templateEntries() {
     const content = readJson(path.join(ROOT, relative));
     const nodes = template.kind === 'mind' ? topicCount(content.root) : (content.nodes ?? []).length;
     if (nodes === 0) fail(`${relative}: template is empty`);
+    const digestInfo = digest(relative);
     return {
       id: template.id,
       name: template.name,
@@ -195,8 +199,8 @@ function templateEntries() {
       icon: template.icon,
       color: template.color,
       nodes,
-      download: RAW(relative),
-      ...digest(relative)
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
     };
   });
 }
@@ -219,6 +223,7 @@ function iconEntries() {
     }
     if (!Array.isArray(bundle.icons) || bundle.icons.length === 0) fail(`${relative}: no icons`);
     if (!Array.isArray(bundle.categories) || bundle.categories.length === 0) fail(`${relative}: no categories`);
+    const digestInfo = digest(relative);
     return {
       id,
       name: bundle.name,
@@ -231,8 +236,8 @@ function iconEntries() {
       color: bundle.color,
       count: bundle.icons.length,
       categories: bundle.categories.length,
-      download: RAW(relative),
-      ...digest(relative)
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
     };
   });
 }
@@ -277,5 +282,5 @@ if (CHECK) {
   console.log('index.json is up to date');
 } else {
   fs.writeFileSync(INDEX, text);
-  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s)`);
+  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s) for ${MARKET_BASE_URL}`);
 }

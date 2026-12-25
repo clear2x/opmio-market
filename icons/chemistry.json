@@ -1,0 +1,572 @@
+{
+  "format": 1,
+  "id": "chemistry",
+  "name": "化学图符",
+  "en": "Chemistry Icons",
+  "tagline": "把烧杯里的变化，画成一眼认得的符号。",
+  "summary": "30 枚原创化学线稿图标，覆盖玻璃仪器、实验装置、分子结构、反应机理与分析实验。",
+  "description": "一套为化学笔记、实验手册与科学图解而作的原创线稿图标。统一 24 × 24 网格、1.75 描边与圆角端点；5 个类别共 30 枚，涵盖玻璃仪器、实验装置、分子与结构、反应与机理、分析与实验。图形参考通用实验室制图习惯，在 16 px 下仍保持清晰轮廓。",
+  "note": "原创化学线稿，参考通用实验室制图习惯；不是对任何图库或品牌标识的复制。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "flask-conical",
+  "color": "#c2478f",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "glassware",
+      "name": "玻璃仪器",
+      "en": "Glassware",
+      "color": "#c2478f",
+      "description": "烧杯、锥形瓶到容量瓶：盛放与计量液体的基础器皿。"
+    },
+    {
+      "id": "apparatus",
+      "name": "实验装置",
+      "en": "Apparatus & Setup",
+      "color": "#d97706",
+      "description": "本生灯、冷凝管与滴定台：把反应搭成一套装置。"
+    },
+    {
+      "id": "structure",
+      "name": "分子与结构",
+      "en": "Molecules & Structure",
+      "color": "#7c3aed",
+      "description": "球棍、苯环与晶格：看见原子如何相连与排列。"
+    },
+    {
+      "id": "reaction",
+      "name": "反应与机理",
+      "en": "Reactions & Mechanisms",
+      "color": "#dc2626",
+      "description": "箭头、能垒与沉淀：描述化学反应如何发生。"
+    },
+    {
+      "id": "analysis",
+      "name": "分析与实验",
+      "en": "Analysis & Lab Practice",
+      "color": "#0e7490",
+      "description": "色谱、pH 计与护目镜：分离、测量与安全操作。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "beaker",
+      "name": "烧杯",
+      "en": "Beaker",
+      "category": "glassware",
+      "summary": "敞口平底烧杯，带刻度与液面，用于盛放和粗略量取液体。",
+      "keywords": [
+        "beaker",
+        "烧杯",
+        "实验室烧杯",
+        "量杯",
+        "lab glassware",
+        "graduated beaker",
+        "玻璃仪器"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.2 4.6v13.6a2 2 0 0 0 2 2h9.6a2 2 0 0 0 2-2V4.6\"/> <path d=\"M3.8 5.4 5.2 4.6h14\"/> <path d=\"M5.2 8.8h13.6\"/> <path d=\"M14.2 12.4h2.4M14.2 16h2.4\"/>\n</svg>"
+    },
+    {
+      "id": "erlenmeyer-flask",
+      "name": "锥形瓶",
+      "en": "Erlenmeyer Flask",
+      "category": "glassware",
+      "summary": "上窄下宽的锥形瓶，适合振荡混合与滴定操作。",
+      "keywords": [
+        "erlenmeyer flask",
+        "锥形瓶",
+        "三角烧瓶",
+        "conical flask",
+        "flask",
+        "lab glassware",
+        "滴定容器"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.6 4.4v2.8l-4.7 11.0a1.9 1.9 0 0 0 1.8 2.6h10.6a1.9 1.9 0 0 0 1.8-2.6l-4.7-11.0V4.4\"/> <path d=\"M8.7 4.4h6.6\"/> <path d=\"M6.45 14.6h11.1\"/>\n</svg>"
+    },
+    {
+      "id": "round-bottom-flask",
+      "name": "圆底烧瓶",
+      "en": "Round-Bottom Flask",
+      "category": "glassware",
+      "summary": "球形瓶身配直颈，受热均匀，常用于加热与蒸馏。",
+      "keywords": [
+        "round-bottom flask",
+        "圆底烧瓶",
+        "烧瓶",
+        "flask",
+        "boiling flask",
+        "蒸馏",
+        "加热容器"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.6 4.2v3.46A6.5 6.5 0 1 0 14.4 7.66V4.2\"/> <path d=\"M8.7 4.2h6.6\"/> <path d=\"M5.7 14.9h12.6\"/>\n</svg>"
+    },
+    {
+      "id": "test-tube",
+      "name": "试管",
+      "en": "Test Tube",
+      "category": "glassware",
+      "summary": "细长圆底试管，带液面与气泡，用于少量反应或取样。",
+      "keywords": [
+        "test tube",
+        "试管",
+        "玻璃试管",
+        "reaction tube",
+        "lab glassware",
+        "样品管"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.4 3.8v13.4a3.6 3.6 0 0 0 7.2 0V3.8\"/> <path d=\"M7.4 3.8h9.2\"/> <path d=\"M8.4 10.8h7.2\"/> <circle cx=\"12\" cy=\"15.2\" r=\"1.45\"/>\n</svg>"
+    },
+    {
+      "id": "graduated-cylinder",
+      "name": "量筒",
+      "en": "Graduated Cylinder",
+      "category": "glassware",
+      "summary": "细高量筒配稳固底座与刻度，用于准确量取液体体积。",
+      "keywords": [
+        "graduated cylinder",
+        "量筒",
+        "量液器",
+        "measuring cylinder",
+        "volume",
+        "lab glassware",
+        "量取"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.8 4.0v13.4h6.4V4.0\"/> <path d=\"M7.8 4.0h8.4\"/> <rect x=\"5.6\" y=\"17.4\" width=\"12.8\" height=\"3\" rx=\"1.2\"/> <path d=\"M12.6 7.2h2.6M12.6 10.0h2.6\"/> <path d=\"M8.8 13.6h6.4\"/>\n</svg>"
+    },
+    {
+      "id": "volumetric-flask",
+      "name": "容量瓶",
+      "en": "Volumetric Flask",
+      "category": "glassware",
+      "summary": "梨形瓶身与长颈刻度环，用于配制准确浓度的溶液。",
+      "keywords": [
+        "volumetric flask",
+        "容量瓶",
+        "定容瓶",
+        "measuring flask",
+        "标准溶液",
+        "配制溶液",
+        "lab glassware"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.3 4.2v5.865A5.6 5.6 0 1 0 13.7 10.065V4.2\"/> <path d=\"M9.3 4.2h5.4\"/> <path d=\"M9.2 7.0h5.6\"/>\n</svg>"
+    },
+    {
+      "id": "bunsen-burner",
+      "name": "本生灯",
+      "en": "Bunsen Burner",
+      "category": "apparatus",
+      "summary": "带火焰的本生灯，用于实验室加热与灼烧。",
+      "keywords": [
+        "bunsen burner",
+        "本生灯",
+        "burner",
+        "火焰",
+        "gas burner",
+        "实验室加热",
+        "heating"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.8c.3 2.1 2.5 3.2 2.5 5.2a2.5 2.5 0 0 1-5 0c0-2 2.2-3.1 2.5-5.2z\"/> <path d=\"M7.9 10.5h8.2\"/> <path d=\"M9.6 10.5v7.3M14.4 10.5v7.3\"/> <path d=\"M8.0 17.8h8l2 2.7H6z\"/>\n</svg>"
+    },
+    {
+      "id": "condenser",
+      "name": "冷凝管",
+      "en": "Condenser",
+      "category": "apparatus",
+      "summary": "带夹套与进出水口的冷凝管，用于蒸气冷却回流。",
+      "keywords": [
+        "condenser",
+        "冷凝管",
+        "liebig condenser",
+        "回流",
+        "冷却",
+        "distillation",
+        "lab apparatus"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"7.2\" y=\"6.2\" width=\"9.6\" height=\"11.6\" rx=\"2.8\"/> <path d=\"M10.8 2.8v18.4M13.2 2.8v18.4\"/> <path d=\"M9.8 2.8h4.4M9.8 21.2h4.4\"/> <path d=\"M7.2 9.6H3.9M5.9 8.1 3.1 9.6 5.9 11.1\"/> <path d=\"M16.8 14.4h3.2M20 13.4v2\"/>\n</svg>"
+    },
+    {
+      "id": "separatory-funnel",
+      "name": "分液漏斗",
+      "en": "Separatory Funnel",
+      "category": "apparatus",
+      "summary": "带旋塞的梨形分液漏斗，用于萃取分层与分液。",
+      "keywords": [
+        "separatory funnel",
+        "分液漏斗",
+        "萃取",
+        "extraction",
+        "分液",
+        "stopcock",
+        "lab apparatus"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7.2 4.6C4.3 6.5 4.4 11.7 10.8 14.9\"/> <path d=\"M16.8 4.6C19.7 6.5 19.6 11.7 13.2 14.9\"/> <path d=\"M5.8 4.6h12.4\"/> <path d=\"M5.4 8.0h13.2M6.3 11.1h11.4\"/> <circle cx=\"12\" cy=\"16.3\" r=\"1.8\"/> <path d=\"M13.8 16.3h2.3M16.1 15.0v2.6\"/> <path d=\"M12 18.1v3.1\"/>\n</svg>"
+    },
+    {
+      "id": "filtration",
+      "name": "过滤装置",
+      "en": "Filtration",
+      "category": "apparatus",
+      "summary": "漏斗配滤纸锥与接液烧杯，固液分离的经典装置。",
+      "keywords": [
+        "filtration",
+        "过滤",
+        "过滤装置",
+        "funnel",
+        "filter paper",
+        "固液分离",
+        "gravity filtration"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.0 3.6 11.2 9.8v1.7h1.6v-1.7L20.0 3.6\"/> <path d=\"M2.8 3.6h18.4\"/> <path d=\"M8.0 3.6 12 6.9 16.0 3.6\"/> <circle cx=\"12\" cy=\"13.5\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M6.8 16.0v3.6a1.4 1.4 0 0 0 1.4 1.4h7.6a1.4 1.4 0 0 0 1.4-1.4V16.0\"/> <path d=\"M5.8 16.0h12.4\"/> <path d=\"M6.8 18.7h10.4\"/>\n</svg>"
+    },
+    {
+      "id": "titration",
+      "name": "滴定装置",
+      "en": "Titration",
+      "category": "apparatus",
+      "summary": "滴定管与锥形瓶上下配合，逐滴加入标准溶液。",
+      "keywords": [
+        "titration",
+        "滴定",
+        "滴定装置",
+        "burette",
+        "滴定管",
+        "酸碱滴定",
+        "acid-base titration",
+        "lab apparatus"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.8 2.7h4.4\"/> <path d=\"M10.8 2.7v7.3M13.2 2.7v7.3\"/> <path d=\"M13.2 4.8h1.6M13.2 6.9h1.6\"/> <circle cx=\"12\" cy=\"10.7\" r=\"1.4\"/> <path d=\"M13.4 10.7h2.4M15.8 9.6v2.2\"/> <path d=\"M12 12.1v.9\"/> <circle cx=\"12\" cy=\"14.5\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M8.7 16.8h6.6\"/> <path d=\"M9.6 16.8v1.2L5.6 20.0q-1 1.2.5 1.2h11.8q1.5 0 .5-1.2L14.4 18v-1.2\"/>\n</svg>"
+    },
+    {
+      "id": "evaporating-dish",
+      "name": "蒸发皿",
+      "en": "Evaporating Dish",
+      "category": "apparatus",
+      "summary": "浅口蒸发皿盛放溶液，加热时升起蒸气。",
+      "keywords": [
+        "evaporating dish",
+        "蒸发皿",
+        "evaporation",
+        "蒸发",
+        "瓷皿",
+        "heating",
+        "lab apparatus"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.0 13.4c.5 3.4 3.1 5.8 7.0 5.8s6.5-2.4 7.0-5.8\"/> <path d=\"M4.2 13.4h15.6\"/> <path d=\"M12 10.2c-1.1-1.3 1.1-2.2 0-3.5s1.1-2.2 0-3.5\"/> <path d=\"M7.2 10.2c-1.1-1.1 1.1-1.9 0-3s1.1-1.9 0-3\"/> <path d=\"M16.8 10.2c-1.1-1.1 1.1-1.9 0-3s1.1-1.9 0-3\"/>\n</svg>"
+    },
+    {
+      "id": "molecule",
+      "name": "球棍分子",
+      "en": "Ball-and-Stick Molecule",
+      "category": "structure",
+      "summary": "中心原子与三个配体以球棍相连的分子模型。",
+      "keywords": [
+        "molecule",
+        "分子",
+        "球棍模型",
+        "ball-and-stick",
+        "molecular model",
+        "化学键",
+        "结构"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.2 10.4 6.6 7.3M13.8 10.4l3.6-3.1M12 14.4v3.5\"/> <circle cx=\"12\" cy=\"12\" r=\"2.4\"/> <circle cx=\"5.2\" cy=\"6.0\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.8\" cy=\"6.0\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"19.8\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "benzene",
+      "name": "苯环",
+      "en": "Benzene Ring",
+      "category": "structure",
+      "summary": "六元碳环配交替双键，苯环的经典结构式。",
+      "keywords": [
+        "benzene",
+        "苯",
+        "苯环",
+        "苯环结构",
+        "aromatic",
+        "芳香环",
+        "c6h6",
+        "ring"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 4 18.93 8v8L12 20l-6.93-4V8z\"/> <path d=\"M12.17 7.1 16.16 9.4M16.16 14.6 12.17 16.9M7.67 9.7v4.6\"/>\n</svg>"
+    },
+    {
+      "id": "polymer",
+      "name": "高分子链",
+      "en": "Polymer Chain",
+      "category": "structure",
+      "summary": "方括号内的重复链节与珠链主链，表示高分子聚合物。",
+      "keywords": [
+        "polymer",
+        "高分子",
+        "聚合物",
+        "polymer chain",
+        "repeat unit",
+        "高分子链",
+        "macromolecule",
+        "链节"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.4 4.8H4.2v14.4h2.2M17.6 4.8h2.2v14.4h-2.2\"/> <path d=\"M7.4 14.8 10.55 9.2l2.9 5.6 3.15-5.6\"/> <circle cx=\"7.4\" cy=\"14.8\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"10.55\" cy=\"9.2\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"13.45\" cy=\"14.8\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"16.6\" cy=\"9.2\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "crystal-lattice",
+      "name": "晶体点阵",
+      "en": "Crystal Lattice",
+      "category": "structure",
+      "summary": "立方晶胞的顶点与连线，表示晶体中的周期性点阵。",
+      "keywords": [
+        "crystal lattice",
+        "晶体点阵",
+        "晶格",
+        "晶胞",
+        "unit cell",
+        "crystal structure",
+        "晶体结构",
+        "lattice"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.8 19.1 7.9v8.2L12 20.2l-7.1-4.1V7.9z\"/> <path d=\"M12 12V3.8M12 12 4.9 16.1M12 12l7.1 4.1\"/> <circle cx=\"12\" cy=\"3.8\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.1\" cy=\"7.9\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.1\" cy=\"16.1\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"20.2\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.9\" cy=\"16.1\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.9\" cy=\"7.9\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"12\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "orbital",
+      "name": "原子轨道",
+      "en": "Atomic Orbital",
+      "category": "structure",
+      "summary": "上下两瓣的 p 轨道与中心节点，描绘电子云形状。",
+      "keywords": [
+        "atomic orbital",
+        "原子轨道",
+        "p orbital",
+        "p 轨道",
+        "orbital",
+        "电子云",
+        "节点",
+        "quantum"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.8 12h4.4M15.8 12h4.4\"/> <path d=\"M12 12C9.2 10.6 7.4 8.9 7.6 6.7C7.8 4.5 9.7 3 12 2.8c2.3.2 4.2 1.7 4.4 3.9.2 2.2-1.6 3.9-4.4 5.3z\"/> <path d=\"M12 12C9.2 13.4 7.4 15.1 7.6 17.3C7.8 19.5 9.7 21 12 21.2c2.3-.2 4.2-1.7 4.4-3.9.2-2.2-1.6-3.9-4.4-5.3z\"/> <circle cx=\"12\" cy=\"12\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "covalent-bond",
+      "name": "共价键",
+      "en": "Covalent Bond",
+      "category": "structure",
+      "summary": "两个交叠轨道共享一对电子，表示共价键。",
+      "keywords": [
+        "covalent bond",
+        "共价键",
+        "shared electrons",
+        "共享电子对",
+        "chemical bond",
+        "electron pair",
+        "轨道交叠"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"8.7\" cy=\"12\" r=\"5.8\"/> <circle cx=\"15.3\" cy=\"12\" r=\"5.8\"/> <circle cx=\"12\" cy=\"10.1\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"13.9\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "reaction-arrow",
+      "name": "反应箭头",
+      "en": "Reaction Arrow",
+      "category": "reaction",
+      "summary": "从反应物指向产物的水平箭头，表示化学反应的进行方向。",
+      "keywords": [
+        "reaction arrow",
+        "反应箭头",
+        "化学反应",
+        "reaction",
+        "arrow",
+        "化学方程式",
+        "反应方向"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 13.2h15\"/> <path d=\"M15.4 9.4 19.4 13.2 15.4 17\"/> <circle cx=\"5.4\" cy=\"6.4\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.4\" cy=\"6.4\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "equilibrium",
+      "name": "可逆反应",
+      "en": "Equilibrium",
+      "category": "reaction",
+      "summary": "上下反向的半箭头，表示可逆反应与动态平衡。",
+      "keywords": [
+        "equilibrium",
+        "可逆反应",
+        "化学平衡",
+        "reversible reaction",
+        "equilibrium arrow",
+        "平衡箭头",
+        "dynamic equilibrium"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 8.4h16M16.2 5 20 8.4\"/> <path d=\"M20 15.6H4M7.8 19 4 15.6\"/>\n</svg>"
+    },
+    {
+      "id": "catalyst",
+      "name": "催化剂",
+      "en": "Catalyst",
+      "category": "reaction",
+      "summary": "环绕催化剂颗粒的循环箭头，表示催化循环降低活化能。",
+      "keywords": [
+        "catalyst",
+        "催化剂",
+        "catalysis",
+        "催化",
+        "catalytic cycle",
+        "催化循环",
+        "活化能"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.23 18.86A7.4 7.4 0 1 1 14.77 18.86\"/> <path d=\"M16.7 16.2 14.8 18.9 18 19.4\"/> <circle cx=\"12\" cy=\"12\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "activation-energy",
+      "name": "活化能",
+      "en": "Activation Energy",
+      "category": "reaction",
+      "summary": "能量曲线上的能垒峰与虚线标尺，表示反应所需的活化能。",
+      "keywords": [
+        "activation energy",
+        "活化能",
+        "energy profile",
+        "能量曲线",
+        "能垒",
+        "transition state",
+        "反应机理"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.5 4.6v15.9h17.7\"/> <path d=\"M8 14.4C10.1 14.4 10.6 7 12.8 7 15 7 15.6 17.6 18 17.6h2.7\"/> <path d=\"M6.2 14.4h1.8\"/> <path d=\"M6.2 14.4V7.4M5.2 8.7 6.2 7 7.2 8.7\"/> <path d=\"M8.4 7h1.2M12 7h.8\"/>\n</svg>"
+    },
+    {
+      "id": "precipitate",
+      "name": "沉淀",
+      "en": "Precipitate",
+      "category": "reaction",
+      "summary": "烧杯底部聚集的固体与向下箭头，表示沉淀生成与沉降。",
+      "keywords": [
+        "precipitate",
+        "沉淀",
+        "沉淀反应",
+        "沉淀物",
+        "sediment",
+        "不溶物",
+        "solid"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3v2.4M10.1 4.2 12 5.8 13.9 4.2\"/> <path d=\"M5.6 8.2v10.6a1.8 1.8 0 0 0 1.8 1.8h9.2a1.8 1.8 0 0 0 1.8-1.8V8.2\"/> <path d=\"M4.4 8.2h15.2\"/> <path d=\"M5.6 12.8h12.8\"/> <path d=\"M8.2 18.4C9.2 16.5 10.5 15.5 12 15.5s2.8 1 3.8 2.9\"/>\n</svg>"
+    },
+    {
+      "id": "gas-evolution",
+      "name": "气体生成",
+      "en": "Gas Evolution",
+      "category": "reaction",
+      "summary": "锥形瓶内上升的气泡与向上箭头，表示反应放出气体。",
+      "keywords": [
+        "gas evolution",
+        "气体生成",
+        "气泡",
+        "bubbles",
+        "gas release",
+        "effervescence",
+        "产气"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10 10.6v1.8L5.3 18.9q-1 1.6.7 1.6h12q1.7 0 .7-1.6L14 12.4v-1.8\"/> <path d=\"M9 10.6h6\"/> <path d=\"M12 8V3.3M10.1 4.9 12 3.1 13.9 4.9\"/> <path d=\"M8.6 14.5h6.8\"/> <circle cx=\"9.4\" cy=\"18\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"14.6\" cy=\"18\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"16.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "chromatography",
+      "name": "色谱分析",
+      "en": "Chromatography",
+      "category": "analysis",
+      "summary": "色谱柱内分离的色带、旋塞与洗脱液滴，表示柱色谱分离。",
+      "keywords": [
+        "chromatography",
+        "色谱分析",
+        "色谱",
+        "column chromatography",
+        "柱色谱",
+        "色谱柱",
+        "洗脱",
+        "分离"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8 3v8.3c0 1.4.9 2.2 2.2 2.5l.7.1v.8\"/> <path d=\"M16 3v8.3c0 1.4-.9 2.2-2.2 2.5l-.7.1v.8\"/> <path d=\"M7 3h10\"/> <path d=\"M8 5.4h8\"/> <path d=\"M10.2 7.9h3.6M10.2 10.4h3.6\"/> <circle cx=\"12\" cy=\"14.2\" r=\"1.5\"/> <path d=\"M13.5 14.2h2.2M15.7 13.2v2\"/> <path d=\"M12 15.7v1\"/> <circle cx=\"12\" cy=\"19.3\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "ph-meter",
+      "name": "pH 计",
+      "en": "pH Meter",
+      "category": "analysis",
+      "summary": "仪表与插入烧杯液面的电极探头，用于测量溶液 pH。",
+      "keywords": [
+        "ph meter",
+        "ph计",
+        "ph 计",
+        "ph",
+        "酸度计",
+        "probe",
+        "electrode",
+        "酸碱度"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"6.6\" y=\"2.8\" width=\"10.8\" height=\"9\" rx=\"2.2\"/> <rect x=\"9.2\" y=\"5\" width=\"5.6\" height=\"3.2\" rx=\".8\"/> <path d=\"M10.9 11.8v5.6a1.1 1.1 0 0 0 2.2 0v-5.6\"/> <path d=\"M5.6 14.4v4.8a1.8 1.8 0 0 0 1.8 1.8h9.2a1.8 1.8 0 0 0 1.8-1.8v-4.8\"/> <path d=\"M4.6 14.4h6.3M13.1 14.4h6.3\"/> <path d=\"M5.6 17.1h5.3M13.1 17.1h5.3\"/>\n</svg>"
+    },
+    {
+      "id": "reagent-bottle",
+      "name": "试剂瓶",
+      "en": "Reagent Bottle",
+      "category": "analysis",
+      "summary": "宽口瓶配瓶盖与空白标签，用于盛装和标识试剂。",
+      "keywords": [
+        "reagent bottle",
+        "试剂瓶",
+        "试剂",
+        "reagent",
+        "lab bottle",
+        "标签",
+        "储存瓶"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"8.6\" y=\"2.8\" width=\"6.8\" height=\"2.6\" rx=\".9\"/> <path d=\"M10.2 5.4v1.2C10.2 8 8.8 8.6 7.4 9.2 6 9.8 5.4 10.9 5.4 12.4v6.2a2.2 2.2 0 0 0 2.2 2.2h8.8a2.2 2.2 0 0 0 2.2-2.2v-6.2c0-1.5-.6-2.6-2-3.2-1.4-.6-2.8-1.2-2.8-2.6V5.4\"/> <rect x=\"8\" y=\"12.6\" width=\"8\" height=\"4.8\" rx=\".8\"/>\n</svg>"
+    },
+    {
+      "id": "dropper",
+      "name": "胶头滴管",
+      "en": "Dropper",
+      "category": "analysis",
+      "summary": "橡胶球、玻璃管与下落液滴，用于逐滴取用少量液体。",
+      "keywords": [
+        "dropper",
+        "胶头滴管",
+        "滴管",
+        "pasteur pipette",
+        "pipette",
+        "滴液",
+        "liquid drop"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.8 7.8V6a3.2 3.2 0 0 1 6.4 0v1.8z\"/> <path d=\"M10.7 7.8v6.2l1.3 1.7 1.3-1.7V7.8\"/> <path d=\"M12 18c-.2.8-1.4.9-1.4 1.6a1.4 1.4 0 0 0 2.8 0c0-.7-1.2-.8-1.4-1.6z\"/>\n</svg>"
+    },
+    {
+      "id": "periodic-table",
+      "name": "元素周期表",
+      "en": "Periodic Table",
+      "category": "analysis",
+      "summary": "方形元素格组成的周期表局部，其中一格被高亮标出。",
+      "keywords": [
+        "periodic table",
+        "元素周期表",
+        "周期表",
+        "periodic table of elements",
+        "element",
+        "元素",
+        "化学元素"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"2.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"16.8\" y=\"2.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"2.8\" y=\"9.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"9.8\" y=\"9.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"16.8\" y=\"9.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"2.8\" y=\"16.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"9.8\" y=\"16.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"16.8\" y=\"16.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <circle cx=\"12\" cy=\"12\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "safety-glasses",
+      "name": "护目镜",
+      "en": "Safety Glasses",
+      "category": "analysis",
+      "summary": "连体眉框与双镜片的防护眼镜，用于实验安全防护。",
+      "keywords": [
+        "safety glasses",
+        "护目镜",
+        "实验安全",
+        "goggles",
+        "safety goggles",
+        "eye protection",
+        "实验室防护"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M2.6 11.4V9.6a1 1 0 0 1 1-1h16.8a1 1 0 0 1 1 1v1.8\"/> <path d=\"M5.0 8.6v4.6a2.2 2.2 0 0 0 2.2 2.2h1.2a2.2 2.2 0 0 0 2.2-2.2V8.6\"/> <path d=\"M13.4 8.6v4.6a2.2 2.2 0 0 0 2.2 2.2h1.2a2.2 2.2 0 0 0 2.2-2.2V8.6\"/>\n</svg>"
+    }
+  ]
+}

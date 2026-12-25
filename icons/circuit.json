@@ -1,0 +1,589 @@
+{
+  "format": 1,
+  "id": "circuit",
+  "name": "电路图符",
+  "en": "Circuit Diagram Icons",
+  "tagline": "把电流的路径，画成一套清晰的符号。",
+  "summary": "30 枚原创 24 × 24 电路图符：5 个类别，用 Atlas 线描语言重绘常见电气原理图符号，适合电路图、电子笔记与 PCB / 模块草图。",
+  "description": "一套按 Atlas 线描语言绘制的原创电路图符：涵盖无源元件、半导体与有源器件、电源与参考、开关与保护、信号与测量 5 个类别，共 30 枚。每一枚都遵循常见电气原理图惯例（GB / IEC / US），以 24 × 24 网格、1.75 描边与圆角端点呈现，可用于电路原理图、电子实验笔记、PCB 功能框图与教学材料。",
+  "note": "图形均为原创线描，依据常见电气原理图符号惯例（GB / IEC / US）绘制，未复制任何标准文件、教材或图库；仅作符号示意，不替代正式标准图符。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "zap",
+  "color": "#d97706",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "passive",
+      "name": "无源元件",
+      "en": "Passive Components",
+      "color": "#d97706",
+      "description": "电阻、电容、电感与变压器：电路里最安静的那一层。"
+    },
+    {
+      "id": "semiconductor",
+      "name": "半导体与有源",
+      "en": "Semiconductors & Active",
+      "color": "#c2410c",
+      "description": "二极管、光电管与晶体管：让电流有方向、会开关。"
+    },
+    {
+      "id": "power",
+      "name": "电源与参考",
+      "en": "Power & Reference",
+      "color": "#be123c",
+      "description": "电池、交直流源、电流源、接地与电源轨：电路的起点。"
+    },
+    {
+      "id": "switch-protect",
+      "name": "开关与保护",
+      "en": "Switching & Protection",
+      "color": "#7c3aed",
+      "description": "开关、继电器、熔断器、断路器与热敏电阻：接通，也守住边界。"
+    },
+    {
+      "id": "instrument",
+      "name": "信号与测量",
+      "en": "Signal & Measurement",
+      "color": "#0f766e",
+      "description": "运放、逻辑门、芯片、天线与电表：放大、判断与读数。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "resistor",
+      "name": "电阻器",
+      "en": "Resistor",
+      "category": "passive",
+      "summary": "限制电流、分配电压的基础无源元件。",
+      "keywords": [
+        "电阻",
+        "电阻器",
+        "resistor",
+        "res",
+        "欧姆",
+        "ohm",
+        "限流",
+        "分压"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h3.4M17.5 12h3.4\"/> <rect x=\"6.5\" y=\"9.9\" width=\"11\" height=\"4.2\" rx=\"0.4\"/>\n</svg>"
+    },
+    {
+      "id": "capacitor",
+      "name": "电容器",
+      "en": "Capacitor",
+      "category": "passive",
+      "summary": "储存电荷、隔直通交的两片极板。",
+      "keywords": [
+        "电容",
+        "电容器",
+        "capacitor",
+        "cap",
+        "滤波",
+        "隔直",
+        "储能",
+        "容抗"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h6.3M14.6 12h6.3M9.4 5.2v13.6M14.6 5.2v13.6\"/>\n</svg>"
+    },
+    {
+      "id": "electrolytic-capacitor",
+      "name": "电解电容",
+      "en": "Electrolytic Capacitor",
+      "category": "passive",
+      "summary": "带正负极性的电容器，平直极板为正。",
+      "keywords": [
+        "电解电容",
+        "电解电容器",
+        "electrolytic capacitor",
+        "极性电容",
+        "polarized capacitor",
+        "滤波",
+        "正负极"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h6.3M15.5 12h5.4M9.4 5.2v13.6\"/> <path d=\"M13.6 5.4Q17.4 12 13.6 18.6\"/> <path d=\"M4.5 7.4h2.6M5.8 6.1v2.6\"/>\n</svg>"
+    },
+    {
+      "id": "inductor",
+      "name": "电感器",
+      "en": "Inductor",
+      "category": "passive",
+      "summary": "把电流变成磁场的线圈。",
+      "keywords": [
+        "电感",
+        "电感器",
+        "inductor",
+        "coil",
+        "线圈",
+        "感抗",
+        "扼流",
+        "储能"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 13.1h2.3a2.2 2.2 0 0 1 4.4 0a2.2 2.2 0 0 1 4.4 0a2.2 2.2 0 0 1 4.4 0h2.3\"/>\n</svg>"
+    },
+    {
+      "id": "transformer",
+      "name": "变压器",
+      "en": "Transformer",
+      "category": "passive",
+      "summary": "靠磁耦合升降交流电压的线圈对。",
+      "keywords": [
+        "变压器",
+        "transformer",
+        "xfmr",
+        "线圈",
+        "磁耦合",
+        "升压",
+        "降压",
+        "隔离"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 5.4h5.3a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4h-5.3\"/> <path d=\"M20.9 5.4h-5.3a2.2 2.2 0 0 1 0 4.4a2.2 2.2 0 0 1 0 4.4a2.2 2.2 0 0 1 0 4.4h5.3\"/> <path d=\"M10.8 4.9v14.2M13.2 4.9v14.2\"/>\n</svg>"
+    },
+    {
+      "id": "potentiometer",
+      "name": "电位器",
+      "en": "Potentiometer",
+      "category": "passive",
+      "summary": "带滑动触点的可调电阻，用来分压或调阻。",
+      "keywords": [
+        "电位器",
+        "potentiometer",
+        "pot",
+        "可变电阻",
+        "wiper",
+        "滑动触点",
+        "分压",
+        "调阻"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 15.6h2.5M18.4 15.6h2.5\"/> <rect x=\"5.6\" y=\"13.6\" width=\"12.8\" height=\"4\" rx=\"0.4\"/> <path d=\"M12 4v7.8M10.1 9.8 12 11.8l1.9-2\"/>\n</svg>"
+    },
+    {
+      "id": "diode",
+      "name": "二极管",
+      "en": "Diode",
+      "category": "semiconductor",
+      "summary": "只让电流单向通过的二端器件。",
+      "keywords": [
+        "二极管",
+        "diode",
+        "整流",
+        "rectifier",
+        "单向导电",
+        "阳极",
+        "阴极",
+        "anode",
+        "cathode"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h4.9M16 12h4.9\"/> <path d=\"M8 7.6v8.8l8-4.4z\"/> <path d=\"M16 7.4v9.2\"/>\n</svg>"
+    },
+    {
+      "id": "zener-diode",
+      "name": "稳压二极管",
+      "en": "Zener Diode",
+      "category": "semiconductor",
+      "summary": "反向击穿时仍能稳住电压的二极管。",
+      "keywords": [
+        "稳压二极管",
+        "齐纳二极管",
+        "zener",
+        "zener diode",
+        "稳压",
+        "基准电压",
+        "反向击穿",
+        "clamp"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h4.9M15.6 12h5.3\"/> <path d=\"M8 7.6v8.8l7.6-4.4z\"/> <path d=\"M15.6 7.4v9.2M15.6 7.4h-2M15.6 16.6h2\"/>\n</svg>"
+    },
+    {
+      "id": "led",
+      "name": "发光二极管",
+      "en": "LED",
+      "category": "semiconductor",
+      "summary": "通电时向外发光的二极管。",
+      "keywords": [
+        "发光二极管",
+        "led",
+        "light emitting diode",
+        "指示灯",
+        "发光",
+        "indicator",
+        "照明"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 14.3h4.5M14.4 14.3h6.5\"/> <path d=\"M7.6 10.8v7l6.8-3.5z\"/> <path d=\"M14.4 10.6v7.4\"/> <path d=\"M11.4 8.6 14 6M11.9 6.6 14 6l-.6 2.1\"/> <path d=\"M16.2 8.6 18.8 6M16.7 6.6 18.8 6l-.6 2.1\"/>\n</svg>"
+    },
+    {
+      "id": "photodiode",
+      "name": "光电二极管",
+      "en": "Photodiode",
+      "category": "semiconductor",
+      "summary": "把接收到的光变成电流的二极管。",
+      "keywords": [
+        "光电二极管",
+        "photodiode",
+        "光敏二极管",
+        "光电检测",
+        "光传感器",
+        "photo sensor",
+        "光电流"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 14.3h4.5M14.4 14.3h6.5\"/> <path d=\"M7.6 10.8v7l6.8-3.5z\"/> <path d=\"M14.4 10.6v7.4\"/> <path d=\"M5.3 5.3 8 8M8 6 8 8H6\"/> <path d=\"M10.1 5.3 12.8 8M12.8 6v2h-2\"/>\n</svg>"
+    },
+    {
+      "id": "npn-transistor",
+      "name": "NPN 三极管",
+      "en": "NPN Transistor",
+      "category": "semiconductor",
+      "summary": "用微小基极电流控制大电流的 NPN 双极晶体管。",
+      "keywords": [
+        "NPN 三极管",
+        "三极管",
+        "晶体管",
+        "npn",
+        "bjt",
+        "transistor",
+        "放大",
+        "开关管",
+        "发射极"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"7.8\"/> <path d=\"M3.1 12h5.3M8.4 7.4v9.2\"/> <path d=\"M8.4 10.2 14.4 6.6V3.1M8.4 13.8 14.4 17.4V20.9\"/> <path d=\"M13.2 14.6 13.4 17l-2.2 1\"/>\n</svg>"
+    },
+    {
+      "id": "mosfet",
+      "name": "MOSFET",
+      "en": "MOSFET",
+      "category": "semiconductor",
+      "summary": "用栅极电压控制通断的场效应晶体管。",
+      "keywords": [
+        "mosfet",
+        "场效应管",
+        "mos 管",
+        "n 沟道",
+        "fet",
+        "nmos",
+        "栅极",
+        "开关管"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h6.7M9.8 6.2v11.6\"/> <path d=\"M12.6 5.4v3.2M12.6 11v2M12.6 15.4v3.2\"/> <path d=\"M12.6 7h7.9V3.1M12.6 17h7.9M12.6 12h7.9v8.9\"/> <path d=\"M16.4 10.9 14.6 12l1.8 1.1\"/>\n</svg>"
+    },
+    {
+      "id": "battery",
+      "name": "电池组",
+      "en": "Battery",
+      "category": "power",
+      "summary": "多节电芯串联而成的直流电源。",
+      "keywords": [
+        "电池",
+        "电池组",
+        "battery",
+        "电芯",
+        "cell",
+        "直流电源",
+        "供电",
+        "蓄电池"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h4.9M16 12h4.9\"/> <path d=\"M8 4.8v14.4M10.6 7.6v8.8M13.4 4.8v14.4M16 7.6v8.8\"/>\n</svg>"
+    },
+    {
+      "id": "dc-source",
+      "name": "直流电源",
+      "en": "DC Source",
+      "category": "power",
+      "summary": "提供恒定电压的直流电压源。",
+      "keywords": [
+        "直流电源",
+        "dc source",
+        "电压源",
+        "vdc",
+        "dc voltage",
+        "恒压",
+        "直流电"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M10.7 8.8h2.6M12 7.5v2.6M10.7 15.2h2.6\"/>\n</svg>"
+    },
+    {
+      "id": "ac-source",
+      "name": "交流电源",
+      "en": "AC Source",
+      "category": "power",
+      "summary": "输出正弦交流电压的电源。",
+      "keywords": [
+        "交流电源",
+        "ac source",
+        "电压源",
+        "vac",
+        "ac voltage",
+        "正弦波",
+        "交流电"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M8.4 12c1-2.9 2.4-2.9 3.6 0s2.6 2.9 3.6 0\"/>\n</svg>"
+    },
+    {
+      "id": "current-source",
+      "name": "电流源",
+      "en": "Current Source",
+      "category": "power",
+      "summary": "输出恒定电流的理想电流源。",
+      "keywords": [
+        "电流源",
+        "current source",
+        "恒流源",
+        "恒流",
+        "current",
+        "激励",
+        "偏置"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M8.2 12h6.5M12.8 10.9 14.7 12l-1.9 1.1\"/>\n</svg>"
+    },
+    {
+      "id": "ground",
+      "name": "接地",
+      "en": "Ground",
+      "category": "power",
+      "summary": "电路中的零电位参考点。",
+      "keywords": [
+        "接地",
+        "地",
+        "ground",
+        "gnd",
+        "earth",
+        "参考电位",
+        "零电位",
+        "公共端"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.4v8.6M4.8 12h14.4M7.2 15.7h9.6M9.6 19.4h4.8\"/>\n</svg>"
+    },
+    {
+      "id": "vcc-rail",
+      "name": "电源轨",
+      "en": "Supply Rail",
+      "category": "power",
+      "summary": "用箭头指向电源轨的正供电标记。",
+      "keywords": [
+        "电源轨",
+        "vcc",
+        "电源",
+        "supply rail",
+        "power rail",
+        "供电",
+        "正电源",
+        "vdd"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 4.8h15.2\"/> <path d=\"M12 20.4V8.4M10.2 9.8 12 7.2l1.8 2.6\"/>\n</svg>"
+    },
+    {
+      "id": "switch",
+      "name": "单刀开关",
+      "en": "SPST Switch",
+      "category": "switch-protect",
+      "summary": "手动接通或断开一条支路的单刀单掷开关。",
+      "keywords": [
+        "开关",
+        "单刀开关",
+        "spst",
+        "switch",
+        "通断",
+        "刀开关",
+        "toggle"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"7.4\" cy=\"14.2\" r=\"1.6\"/> <circle cx=\"16.6\" cy=\"14.2\" r=\"1.6\"/> <path d=\"M3.1 14.2h2.7M18.2 14.2h2.7\"/> <path d=\"M8.7 13.3 15.9 8.5\"/>\n</svg>"
+    },
+    {
+      "id": "push-button",
+      "name": "按钮开关",
+      "en": "Push Button",
+      "category": "switch-protect",
+      "summary": "按下接通、松开即断开的瞬时按钮开关。",
+      "keywords": [
+        "按钮开关",
+        "按钮",
+        "push button",
+        "pushbutton",
+        "按键",
+        "momentary",
+        "轻触",
+        "常开"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"7\" cy=\"15.4\" r=\"1.5\"/> <circle cx=\"17\" cy=\"15.4\" r=\"1.5\"/> <path d=\"M3.1 15.4h2.4M18.5 15.4h2.4\"/> <path d=\"M5.8 11.4h12.4M12 11.4V7.6M8.8 7.6h6.4\"/>\n</svg>"
+    },
+    {
+      "id": "relay",
+      "name": "继电器",
+      "en": "Relay",
+      "category": "switch-protect",
+      "summary": "用线圈电流驱动触点动作的电磁开关。",
+      "keywords": [
+        "继电器",
+        "relay",
+        "线圈",
+        "coil",
+        "触点",
+        "电磁开关",
+        "电磁继电器",
+        "自动控制"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 5.4h4.3a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4h-4.3\"/> <circle cx=\"14.2\" cy=\"6.8\" r=\"1.5\"/> <circle cx=\"14.2\" cy=\"16.6\" r=\"1.5\"/> <path d=\"M15.7 6.8h5.2M15.7 16.6h5.2\"/> <path d=\"M14.7 15.2 16.8 9.2\"/> <path d=\"M8.4 12h1.6M12.8 12h1.4\"/>\n</svg>"
+    },
+    {
+      "id": "fuse",
+      "name": "熔断器",
+      "en": "Fuse",
+      "category": "switch-protect",
+      "summary": "过流时熔断以保护电路的熔断器。",
+      "keywords": [
+        "熔断器",
+        "保险丝",
+        "fuse",
+        "过流保护",
+        "熔丝",
+        "overcurrent",
+        "保护"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h17.8\"/> <rect x=\"6.4\" y=\"9.7\" width=\"11.2\" height=\"4.6\" rx=\"0.5\"/>\n</svg>"
+    },
+    {
+      "id": "circuit-breaker",
+      "name": "断路器",
+      "en": "Circuit Breaker",
+      "category": "switch-protect",
+      "summary": "可手动复位、自动分断的过流保护开关。",
+      "keywords": [
+        "断路器",
+        "空气开关",
+        "circuit breaker",
+        "breaker",
+        "mcb",
+        "过载保护",
+        "跳闸",
+        "保护开关"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"6.6\" cy=\"14.5\" r=\"1.5\"/> <circle cx=\"17\" cy=\"14.5\" r=\"1.5\"/> <path d=\"M3.1 14.5h2M18.5 14.5h2.4\"/> <path d=\"M7.8 13.5 13.6 8.7\"/> <path d=\"M15.9 8.2 18.9 11.2M18.9 8.2 15.9 11.2\"/>\n</svg>"
+    },
+    {
+      "id": "thermistor",
+      "name": "热敏电阻",
+      "en": "Thermistor",
+      "category": "switch-protect",
+      "summary": "阻值随温度变化的感温电阻。",
+      "keywords": [
+        "热敏电阻",
+        "thermistor",
+        "ntc",
+        "ptc",
+        "温度传感",
+        "测温",
+        "感温",
+        "热敏"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h3.5M17.4 12h3.5\"/> <rect x=\"6.6\" y=\"9.9\" width=\"10.8\" height=\"4.2\" rx=\"0.4\"/> <path d=\"M3.1 19.2h1.7l14.4-14.4\"/>\n</svg>"
+    },
+    {
+      "id": "op-amp",
+      "name": "运算放大器",
+      "en": "Operational Amplifier",
+      "category": "instrument",
+      "summary": "带差分输入和高增益的模拟放大器。",
+      "keywords": [
+        "运放",
+        "运算放大器",
+        "op amp",
+        "opamp",
+        "operational amplifier",
+        "比较器",
+        "差分放大器",
+        "放大"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.2 4.4v15.2L19.4 12z\"/> <path d=\"M3.1 9.2h3.1M3.1 14.8h3.1M19.4 12h1.5\"/> <path d=\"M8.7 9.4h2M9.7 8.4v2M8.7 14.8h2\"/>\n</svg>"
+    },
+    {
+      "id": "logic-gate",
+      "name": "逻辑门",
+      "en": "Logic Gate",
+      "category": "instrument",
+      "summary": "对二值信号做与运算的数字门电路。",
+      "keywords": [
+        "逻辑门",
+        "logic gate",
+        "与门",
+        "and gate",
+        "数字逻辑",
+        "布尔",
+        "门电路"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.8 5.6h5.4a6.4 6.4 0 0 1 0 12.8H6.8z\"/> <path d=\"M3.1 9.2h3.7M3.1 14.8h3.7M18.6 12h2.3\"/>\n</svg>"
+    },
+    {
+      "id": "integrated-circuit",
+      "name": "集成电路",
+      "en": "Integrated Circuit",
+      "category": "instrument",
+      "summary": "把大量晶体管集成在一颗芯片里的器件。",
+      "keywords": [
+        "集成电路",
+        "芯片",
+        "ic",
+        "chip",
+        "integrated circuit",
+        "微芯片",
+        "封装",
+        "引脚"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"6.6\" y=\"6.6\" width=\"10.8\" height=\"10.8\" rx=\"2\"/> <path d=\"M3.1 7.8h3.5M3.1 10.6h3.5M3.1 13.4h3.5M3.1 16.2h3.5M17.4 7.8h3.5M17.4 10.6h3.5M17.4 13.4h3.5M17.4 16.2h3.5\"/> <circle cx=\"9.7\" cy=\"9.7\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "antenna",
+      "name": "天线",
+      "en": "Antenna",
+      "category": "instrument",
+      "summary": "把电信号与电磁波相互转换的装置。",
+      "keywords": [
+        "天线",
+        "antenna",
+        "aerial",
+        "射频",
+        "rf",
+        "无线",
+        "发射",
+        "接收"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.9 7.2 11.4h9.6zM12 11.4v9.2M9.4 20.6h5.2\"/>\n</svg>"
+    },
+    {
+      "id": "ammeter",
+      "name": "电流表",
+      "en": "Ammeter",
+      "category": "instrument",
+      "summary": "串联在电路中测量电流的仪表。",
+      "keywords": [
+        "电流表",
+        "安培表",
+        "ammeter",
+        "amp meter",
+        "电流测量",
+        "串联",
+        "仪表",
+        "电流"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M9.5 15.5 12 8.5l2.5 7M10.3 13.3h3.4\"/>\n</svg>"
+    },
+    {
+      "id": "voltmeter",
+      "name": "电压表",
+      "en": "Voltmeter",
+      "category": "instrument",
+      "summary": "并联在电路中测量电压的仪表。",
+      "keywords": [
+        "电压表",
+        "伏特表",
+        "voltmeter",
+        "volt meter",
+        "电压测量",
+        "并联",
+        "仪表",
+        "电压"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M9.5 8.5 12 15.5l2.5-7\"/>\n</svg>"
+    }
+  ]
+}

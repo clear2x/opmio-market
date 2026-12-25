@@ -228,14 +228,16 @@ icons/<id>/
 新增或修改之后：
 
 ```bash
-npm run build       # 生成 icons/<id>.json 与 icons/gallery.html，再写 index.json
+npm run build       # 生成 icons/<id>.json、icons/gallery.html 与 icons/science.html，再写 index.json
 npm run validate    # 校验 schema、SVG 规则、构建包与哈希
 npm run check
 ```
 
 `index.json` 的 `icons` 由 `build-index.mjs` 生成：`count` 与 `categories` 来自构建包，
 `sha256` / `size` 量的是 `icons/<id>.json`。改图标请改 `icons/<id>/svg/<icon>.svg` 后重新
-`npm run build`；不要直接改构建包或画廊。
+`npm run build`；不要直接改构建包或画廊。`icons/science.html` 是 `circuit`、`water`、`research`、
+`biology`、`chemistry` 五套学科图符的联合画廊，由 `scripts/science-gallery.template.html` 生成；
+改动这五套中的任意一套后重新 `npm run build`，画廊会一起更新。
 
 ## 插件
 
@@ -320,6 +322,9 @@ git status
 - 说明新增/修改了什么、为什么适合 opmio 的现有材质与三平台。
 - CI 必须全绿；`catalog` 任务会拒绝没有更新 `index.json` 的内容改动。
 - 提交即表示你同意以 MIT 许可发布这些内容。
+- 合并后由维护者发布：`npm run deploy:cf` 把 `build` 成品推到 Cloudflare 的
+  `https://market.opmio.app`（主源）；同时把提交推到 GitHub（备源与源码）。`download` 地址由
+  `build-index.mjs` 自动生成，不要手填。
 
 ---
 

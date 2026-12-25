@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "id": "chemistry",
+  "name": "化学图符",
+  "en": "Chemistry Icons",
+  "tagline": "把烧杯里的变化，画成一眼认得的符号。",
+  "summary": "30 枚原创化学线稿图标，覆盖玻璃仪器、实验装置、分子结构、反应机理与分析实验。",
+  "description": "一套为化学笔记、实验手册与科学图解而作的原创线稿图标。统一 24 × 24 网格、1.75 描边与圆角端点；5 个类别共 30 枚，涵盖玻璃仪器、实验装置、分子与结构、反应与机理、分析与实验。图形参考通用实验室制图习惯，在 16 px 下仍保持清晰轮廓。",
+  "note": "原创化学线稿，参考通用实验室制图习惯；不是对任何图库或品牌标识的复制。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "flask-conical",
+  "color": "#c2478f",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "glassware",
+      "name": "玻璃仪器",
+      "en": "Glassware",
+      "color": "#c2478f",
+      "description": "烧杯、锥形瓶到容量瓶：盛放与计量液体的基础器皿。"
+    },
+    {
+      "id": "apparatus",
+      "name": "实验装置",
+      "en": "Apparatus & Setup",
+      "color": "#d97706",
+      "description": "本生灯、冷凝管与滴定台：把反应搭成一套装置。"
+    },
+    {
+      "id": "structure",
+      "name": "分子与结构",
+      "en": "Molecules & Structure",
+      "color": "#7c3aed",
+      "description": "球棍、苯环与晶格：看见原子如何相连与排列。"
+    },
+    {
+      "id": "reaction",
+      "name": "反应与机理",
+      "en": "Reactions & Mechanisms",
+      "color": "#dc2626",
+      "description": "箭头、能垒与沉淀：描述化学反应如何发生。"
+    },
+    {
+      "id": "analysis",
+      "name": "分析与实验",
+      "en": "Analysis & Lab Practice",
+      "color": "#0e7490",
+      "description": "色谱、pH 计与护目镜：分离、测量与安全操作。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "beaker",
+      "name": "烧杯",
+      "en": "Beaker",
+      "category": "glassware",
+      "summary": "敞口平底烧杯，带刻度与液面，用于盛放和粗略量取液体。",
+      "keywords": ["beaker", "烧杯", "实验室烧杯", "量杯", "lab glassware", "graduated beaker", "玻璃仪器"]
+    },
+    {
+      "id": "erlenmeyer-flask",
+      "name": "锥形瓶",
+      "en": "Erlenmeyer Flask",
+      "category": "glassware",
+      "summary": "上窄下宽的锥形瓶，适合振荡混合与滴定操作。",
+      "keywords": ["erlenmeyer flask", "锥形瓶", "三角烧瓶", "conical flask", "flask", "lab glassware", "滴定容器"]
+    },
+    {
+      "id": "round-bottom-flask",
+      "name": "圆底烧瓶",
+      "en": "Round-Bottom Flask",
+      "category": "glassware",
+      "summary": "球形瓶身配直颈，受热均匀，常用于加热与蒸馏。",
+      "keywords": ["round-bottom flask", "圆底烧瓶", "烧瓶", "flask", "boiling flask", "蒸馏", "加热容器"]
+    },
+    {
+      "id": "test-tube",
+      "name": "试管",
+      "en": "Test Tube",
+      "category": "glassware",
+      "summary": "细长圆底试管，带液面与气泡，用于少量反应或取样。",
+      "keywords": ["test tube", "试管", "玻璃试管", "reaction tube", "lab glassware", "样品管"]
+    },
+    {
+      "id": "graduated-cylinder",
+      "name": "量筒",
+      "en": "Graduated Cylinder",
+      "category": "glassware",
+      "summary": "细高量筒配稳固底座与刻度，用于准确量取液体体积。",
+      "keywords": ["graduated cylinder", "量筒", "量液器", "measuring cylinder", "volume", "lab glassware", "量取"]
+    },
+    {
+      "id": "volumetric-flask",
+      "name": "容量瓶",
+      "en": "Volumetric Flask",
+      "category": "glassware",
+      "summary": "梨形瓶身与长颈刻度环，用于配制准确浓度的溶液。",
+      "keywords": ["volumetric flask", "容量瓶", "定容瓶", "measuring flask", "标准溶液", "配制溶液", "lab glassware"]
+    },
+    {
+      "id": "bunsen-burner",
+      "name": "本生灯",
+      "en": "Bunsen Burner",
+      "category": "apparatus",
+      "summary": "带火焰的本生灯，用于实验室加热与灼烧。",
+      "keywords": ["bunsen burner", "本生灯", "burner", "火焰", "gas burner", "实验室加热", "heating"]
+    },
+    {
+      "id": "condenser",
+      "name": "冷凝管",
+      "en": "Condenser",
+      "category": "apparatus",
+      "summary": "带夹套与进出水口的冷凝管，用于蒸气冷却回流。",
+      "keywords": ["condenser", "冷凝管", "liebig condenser", "回流", "冷却", "distillation", "lab apparatus"]
+    },
+    {
+      "id": "separatory-funnel",
+      "name": "分液漏斗",
+      "en": "Separatory Funnel",
+      "category": "apparatus",
+      "summary": "带旋塞的梨形分液漏斗，用于萃取分层与分液。",
+      "keywords": ["separatory funnel", "分液漏斗", "萃取", "extraction", "分液", "stopcock", "lab apparatus"]
+    },
+    {
+      "id": "filtration",
+      "name": "过滤装置",
+      "en": "Filtration",
+      "category": "apparatus",
+      "summary": "漏斗配滤纸锥与接液烧杯，固液分离的经典装置。",
+      "keywords": ["filtration", "过滤", "过滤装置", "funnel", "filter paper", "固液分离", "gravity filtration"]
+    },
+    {
+      "id": "titration",
+      "name": "滴定装置",
+      "en": "Titration",
+      "category": "apparatus",
+      "summary": "滴定管与锥形瓶上下配合，逐滴加入标准溶液。",
+      "keywords": ["titration", "滴定", "滴定装置", "burette", "滴定管", "酸碱滴定", "acid-base titration", "lab apparatus"]
+    },
+    {
+      "id": "evaporating-dish",
+      "name": "蒸发皿",
+      "en": "Evaporating Dish",
+      "category": "apparatus",
+      "summary": "浅口蒸发皿盛放溶液，加热时升起蒸气。",
+      "keywords": ["evaporating dish", "蒸发皿", "evaporation", "蒸发", "瓷皿", "heating", "lab apparatus"]
+    },
+    {
+      "id": "molecule",
+      "name": "球棍分子",
+      "en": "Ball-and-Stick Molecule",
+      "category": "structure",
+      "summary": "中心原子与三个配体以球棍相连的分子模型。",
+      "keywords": ["molecule", "分子", "球棍模型", "ball-and-stick", "molecular model", "化学键", "结构"]
+    },
+    {
+      "id": "benzene",
+      "name": "苯环",
+      "en": "Benzene Ring",
+      "category": "structure",
+      "summary": "六元碳环配交替双键，苯环的经典结构式。",
+      "keywords": ["benzene", "苯", "苯环", "苯环结构", "aromatic", "芳香环", "c6h6", "ring"]
+    },
+    {
+      "id": "polymer",
+      "name": "高分子链",
+      "en": "Polymer Chain",
+      "category": "structure",
+      "summary": "方括号内的重复链节与珠链主链，表示高分子聚合物。",
+      "keywords": ["polymer", "高分子", "聚合物", "polymer chain", "repeat unit", "高分子链", "macromolecule", "链节"]
+    },
+    {
+      "id": "crystal-lattice",
+      "name": "晶体点阵",
+      "en": "Crystal Lattice",
+      "category": "structure",
+      "summary": "立方晶胞的顶点与连线，表示晶体中的周期性点阵。",
+      "keywords": ["crystal lattice", "晶体点阵", "晶格", "晶胞", "unit cell", "crystal structure", "晶体结构", "lattice"]
+    },
+    {
+      "id": "orbital",
+      "name": "原子轨道",
+      "en": "Atomic Orbital",
+      "category": "structure",
+      "summary": "上下两瓣的 p 轨道与中心节点，描绘电子云形状。",
+      "keywords": ["atomic orbital", "原子轨道", "p orbital", "p 轨道", "orbital", "电子云", "节点", "quantum"]
+    },
+    {
+      "id": "covalent-bond",
+      "name": "共价键",
+      "en": "Covalent Bond",
+      "category": "structure",
+      "summary": "两个交叠轨道共享一对电子，表示共价键。",
+      "keywords": ["covalent bond", "共价键", "shared electrons", "共享电子对", "chemical bond", "electron pair", "轨道交叠"]
+    },
+    {
+      "id": "reaction-arrow",
+      "name": "反应箭头",
+      "en": "Reaction Arrow",
+      "category": "reaction",
+      "summary": "从反应物指向产物的水平箭头，表示化学反应的进行方向。",
+      "keywords": ["reaction arrow", "反应箭头", "化学反应", "reaction", "arrow", "化学方程式", "反应方向"]
+    },
+    {
+      "id": "equilibrium",
+      "name": "可逆反应",
+      "en": "Equilibrium",
+      "category": "reaction",
+      "summary": "上下反向的半箭头，表示可逆反应与动态平衡。",
+      "keywords": ["equilibrium", "可逆反应", "化学平衡", "reversible reaction", "equilibrium arrow", "平衡箭头", "dynamic equilibrium"]
+    },
+    {
+      "id": "catalyst",
+      "name": "催化剂",
+      "en": "Catalyst",
+      "category": "reaction",
+      "summary": "环绕催化剂颗粒的循环箭头，表示催化循环降低活化能。",
+      "keywords": ["catalyst", "催化剂", "catalysis", "催化", "catalytic cycle", "催化循环", "活化能"]
+    },
+    {
+      "id": "activation-energy",
+      "name": "活化能",
+      "en": "Activation Energy",
+      "category": "reaction",
+      "summary": "能量曲线上的能垒峰与虚线标尺，表示反应所需的活化能。",
+      "keywords": ["activation energy", "活化能", "energy profile", "能量曲线", "能垒", "transition state", "反应机理"]
+    },
+    {
+      "id": "precipitate",
+      "name": "沉淀",
+      "en": "Precipitate",
+      "category": "reaction",
+      "summary": "烧杯底部聚集的固体与向下箭头，表示沉淀生成与沉降。",
+      "keywords": ["precipitate", "沉淀", "沉淀反应", "沉淀物", "sediment", "不溶物", "solid"]
+    },
+    {
+      "id": "gas-evolution",
+      "name": "气体生成",
+      "en": "Gas Evolution",
+      "category": "reaction",
+      "summary": "锥形瓶内上升的气泡与向上箭头，表示反应放出气体。",
+      "keywords": ["gas evolution", "气体生成", "气泡", "bubbles", "gas release", "effervescence", "产气"]
+    },
+    {
+      "id": "chromatography",
+      "name": "色谱分析",
+      "en": "Chromatography",
+      "category": "analysis",
+      "summary": "色谱柱内分离的色带、旋塞与洗脱液滴，表示柱色谱分离。",
+      "keywords": ["chromatography", "色谱分析", "色谱", "column chromatography", "柱色谱", "色谱柱", "洗脱", "分离"]
+    },
+    {
+      "id": "ph-meter",
+      "name": "pH 计",
+      "en": "pH Meter",
+      "category": "analysis",
+      "summary": "仪表与插入烧杯液面的电极探头，用于测量溶液 pH。",
+      "keywords": ["ph meter", "ph计", "ph 计", "ph", "酸度计", "probe", "electrode", "酸碱度"]
+    },
+    {
+      "id": "reagent-bottle",
+      "name": "试剂瓶",
+      "en": "Reagent Bottle",
+      "category": "analysis",
+      "summary": "宽口瓶配瓶盖与空白标签，用于盛装和标识试剂。",
+      "keywords": ["reagent bottle", "试剂瓶", "试剂", "reagent", "lab bottle", "标签", "储存瓶"]
+    },
+    {
+      "id": "dropper",
+      "name": "胶头滴管",
+      "en": "Dropper",
+      "category": "analysis",
+      "summary": "橡胶球、玻璃管与下落液滴，用于逐滴取用少量液体。",
+      "keywords": ["dropper", "胶头滴管", "滴管", "pasteur pipette", "pipette", "滴液", "liquid drop"]
+    },
+    {
+      "id": "periodic-table",
+      "name": "元素周期表",
+      "en": "Periodic Table",
+      "category": "analysis",
+      "summary": "方形元素格组成的周期表局部，其中一格被高亮标出。",
+      "keywords": ["periodic table", "元素周期表", "周期表", "periodic table of elements", "element", "元素", "化学元素"]
+    },
+    {
+      "id": "safety-glasses",
+      "name": "护目镜",
+      "en": "Safety Glasses",
+      "category": "analysis",
+      "summary": "连体眉框与双镜片的防护眼镜，用于实验安全防护。",
+      "keywords": ["safety glasses", "护目镜", "实验安全", "goggles", "safety goggles", "eye protection", "实验室防护"]
+    }
+  ]
+}

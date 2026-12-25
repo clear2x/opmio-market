@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "id": "research",
+  "name": "科研图符",
+  "en": "Research & Science Icons",
+  "tagline": "把问题、实验与证据，画成一张图。",
+  "summary": "30 枚原创科研线稿图标：实验仪器、图表语言、物理符号、天文地学与科研方法，适用于论文、科学示意图与实验记录。",
+  "description": "一套为科研论文、实验记录、图形摘要与探索示意图而作的原创线描图标。统一的 24 × 24 网格、1.75 描边与圆角端点；30 枚图标分为实验仪器、图表语言、物理符号、天文与地学、科研方法五类，涵盖显微镜、望远镜、光谱仪、示波器、误差棒、箱线图、等高线图、单摆、滑轮、行星轨道、巡视器、抽样与校准表盘等常用科研符号。",
+  "note": "原创科研线稿，覆盖仪器、图表、物理、探索与方法；不是对任何出版社图库的复制。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "telescope",
+  "color": "#6d5bd0",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "instruments",
+      "name": "实验仪器",
+      "en": "Instruments",
+      "color": "#6d5bd0",
+      "description": "显微镜、望远镜与测量装置：把观察和实验的现场画下来。"
+    },
+    {
+      "id": "figures",
+      "name": "图表语言",
+      "en": "Figures & Plots",
+      "color": "#0e7490",
+      "description": "折线、散点、箱线与等高线：让数据在纸面上说话。"
+    },
+    {
+      "id": "physics",
+      "name": "物理符号",
+      "en": "Physics & Measurement",
+      "color": "#2563eb",
+      "description": "原子、磁铁、波与杠杆：刻度背后的物理直觉。"
+    },
+    {
+      "id": "exploration",
+      "name": "天文与地学",
+      "en": "Astronomy & Earth",
+      "color": "#0f766e",
+      "description": "行星、轨道与地层：把目光投向天空与大地。"
+    },
+    {
+      "id": "method",
+      "name": "科研方法",
+      "en": "Research Methods",
+      "color": "#64748b",
+      "description": "抽样、校准与记录：科研过程中反复出现的方法动作。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "microscope",
+      "name": "显微镜",
+      "en": "Microscope",
+      "category": "instruments",
+      "summary": "用于观察微小样本的光学仪器。",
+      "keywords": ["显微镜", "microscope", "显微", "镜检", "光学仪器", "lab", "微观"]
+    },
+    {
+      "id": "telescope",
+      "name": "望远镜",
+      "en": "Telescope",
+      "category": "instruments",
+      "summary": "架在三脚架上、指向远方的观测仪器。",
+      "keywords": ["望远镜", "telescope", "天文观测", "三脚架", "观测", "光学仪器", "exploration"]
+    },
+    {
+      "id": "centrifuge",
+      "name": "离心机",
+      "en": "Centrifuge",
+      "category": "instruments",
+      "summary": "靠高速旋转分离样本组分的实验设备。",
+      "keywords": ["离心机", "centrifuge", "离心", "分离", "转子", "实验设备", "sample prep"]
+    },
+    {
+      "id": "spectrometer",
+      "name": "光谱仪",
+      "en": "Spectrometer",
+      "category": "instruments",
+      "summary": "把光按波长展开、读取谱线的仪器。",
+      "keywords": ["光谱仪", "spectrometer", "光谱", "棱镜", "分光", "spectrum", "prism"]
+    },
+    {
+      "id": "analytical-balance",
+      "name": "分析天平",
+      "en": "Analytical Balance",
+      "category": "instruments",
+      "summary": "用于精确称量样品质量的分析天平。",
+      "keywords": ["分析天平", "天平", "称量", "balance", "scale", "analysis", "mass", "实验室"]
+    },
+    {
+      "id": "oscilloscope",
+      "name": "示波器",
+      "en": "Oscilloscope",
+      "category": "instruments",
+      "summary": "把电信号显示成波形的测量仪器。",
+      "keywords": ["示波器", "oscilloscope", "波形", "示波", "scope", "signal", "电压"]
+    },
+    {
+      "id": "line-plot",
+      "name": "折线图",
+      "en": "Line Plot",
+      "category": "figures",
+      "summary": "用折线与节点呈现趋势的图表。",
+      "keywords": ["折线图", "line plot", "line chart", "折线", "趋势", "数据图表", "trend"]
+    },
+    {
+      "id": "scatter-plot",
+      "name": "散点图",
+      "en": "Scatter Plot",
+      "category": "figures",
+      "summary": "用离散点展示两个变量关系的图表。",
+      "keywords": ["散点图", "scatter plot", "scatter", "散点", "相关", "correlation", "数据图表"]
+    },
+    {
+      "id": "error-bar",
+      "name": "误差棒",
+      "en": "Error Bar",
+      "category": "figures",
+      "summary": "用须线标出数据波动范围与不确定度。",
+      "keywords": ["误差棒", "误差线", "error bar", "置信区间", "std", "deviation", "不确定度"]
+    },
+    {
+      "id": "box-plot",
+      "name": "箱线图",
+      "en": "Box Plot",
+      "category": "figures",
+      "summary": "用箱体、中位线与须线概括数据分布。",
+      "keywords": ["箱线图", "箱形图", "box plot", "boxplot", "中位数", "四分位", "分布", "quartile"]
+    },
+    {
+      "id": "heatmap",
+      "name": "热图",
+      "en": "Heatmap",
+      "category": "figures",
+      "summary": "用网格色阶表现矩阵数值密度的图表。",
+      "keywords": ["热图", "热力图", "heatmap", "heat map", "矩阵", "色阶", "密度", "matrix"]
+    },
+    {
+      "id": "contour-map",
+      "name": "等高线图",
+      "en": "Contour Map",
+      "category": "figures",
+      "summary": "用嵌套闭合曲线表示高度或强度的图。",
+      "keywords": ["等高线图", "等高线", "contour map", "contour", "等值线", "地形", "topography", "elevation"]
+    },
+    {
+      "id": "atom",
+      "name": "原子",
+      "en": "Atom",
+      "category": "physics",
+      "summary": "原子核与电子轨道构成的基本物理模型。",
+      "keywords": ["原子", "atom", "电子轨道", "原子核", "nucleus", "orbit", "physics"]
+    },
+    {
+      "id": "magnet",
+      "name": "磁铁",
+      "en": "Magnet",
+      "category": "physics",
+      "summary": "两极分明的马蹄形磁铁。",
+      "keywords": ["磁铁", "磁体", "magnet", "horseshoe", "马蹄形磁铁", "磁场", "magnetic"]
+    },
+    {
+      "id": "waveform",
+      "name": "波",
+      "en": "Waveform",
+      "category": "physics",
+      "summary": "光滑连续的正弦波形。",
+      "keywords": ["波", "波形", "wave", "waveform", "正弦波", "sine", "波动", "physics"]
+    },
+    {
+      "id": "pendulum",
+      "name": "单摆",
+      "en": "Pendulum",
+      "category": "physics",
+      "summary": "由悬点、摆杆与摆锤组成的摆动装置。",
+      "keywords": ["单摆", "摆", "pendulum", "摆锤", "摆动", "重力", "oscillation"]
+    },
+    {
+      "id": "pulley",
+      "name": "滑轮",
+      "en": "Pulley",
+      "category": "physics",
+      "summary": "绕过轮缘的绳索与悬挂的重物。",
+      "keywords": ["滑轮", "pulley", "滑轮组", "绳索", "重物", "力学", "mechanics"]
+    },
+    {
+      "id": "lens",
+      "name": "透镜",
+      "en": "Lens",
+      "category": "physics",
+      "summary": "让平行光线汇聚到焦点的凸透镜。",
+      "keywords": ["透镜", "凸透镜", "lens", "convex", "聚焦", "焦点", "光线", "optics"]
+    },
+    {
+      "id": "planet",
+      "name": "行星",
+      "en": "Planet",
+      "category": "exploration",
+      "summary": "带有环带的行星。",
+      "keywords": ["行星", "planet", "土星", "saturn", "ring", "天文", "astronomy"]
+    },
+    {
+      "id": "orbit",
+      "name": "轨道",
+      "en": "Orbit",
+      "category": "exploration",
+      "summary": "中心恒星与沿椭圆轨道运行的天体。",
+      "keywords": ["轨道", "orbit", "椭圆轨道", "恒星", "公转", "天文", "planet", "revolution"]
+    },
+    {
+      "id": "satellite",
+      "name": "人造卫星",
+      "en": "Satellite",
+      "category": "exploration",
+      "summary": "展开太阳能板并发出信号的人造卫星。",
+      "keywords": ["人造卫星", "卫星", "satellite", "solar panel", "太阳能板", "航天", "signal"]
+    },
+    {
+      "id": "rover",
+      "name": "巡视器",
+      "en": "Rover",
+      "category": "exploration",
+      "summary": "带车轮与桅杆相机的行星巡视器。",
+      "keywords": ["巡视器", "火星车", "月球车", "rover", "火星探测", "行星探测", "mast", "wheels"]
+    },
+    {
+      "id": "rocket",
+      "name": "火箭",
+      "en": "Rocket",
+      "category": "exploration",
+      "summary": "带尾翼与尾焰、向上飞行的火箭。",
+      "keywords": ["火箭", "rocket", "发射", "尾焰", "航天", "launch", "space"]
+    },
+    {
+      "id": "strata",
+      "name": "地层",
+      "en": "Strata",
+      "category": "exploration",
+      "summary": "波浪状叠置的地质分层剖面。",
+      "keywords": ["地层", "岩层", "strata", "geology", "地质", "剖面", "sediment", "layers"]
+    },
+    {
+      "id": "data-table",
+      "name": "数据表",
+      "en": "Data Table",
+      "category": "method",
+      "summary": "带表头与行列分隔的数据表。",
+      "keywords": ["数据表", "表格", "data table", "table", "dataset", "表格数据", "rows", "columns"]
+    },
+    {
+      "id": "curve-fit",
+      "name": "曲线拟合",
+      "en": "Curve Fit",
+      "category": "method",
+      "summary": "用平滑拟合曲线穿过散点的分析图。",
+      "keywords": ["曲线拟合", "拟合", "curve fit", "regression", "回归", "平滑曲线", "regression line"]
+    },
+    {
+      "id": "sampling",
+      "name": "抽样",
+      "en": "Sampling",
+      "category": "method",
+      "summary": "从总体点阵中圈出被选中的样本。",
+      "keywords": ["抽样", "采样", "sampling", "sample", "样本", "随机抽样", "sampling method"]
+    },
+    {
+      "id": "calibration",
+      "name": "校准",
+      "en": "Calibration",
+      "category": "method",
+      "summary": "带刻度、指针与合格标记的表盘。",
+      "keywords": ["校准", "标定", "calibration", "calibrate", "表盘", "gauge", "dial", "刻度"]
+    },
+    {
+      "id": "sensor",
+      "name": "传感器",
+      "en": "Sensor",
+      "category": "method",
+      "summary": "带引脚并向四周发出感应弧线的芯片。",
+      "keywords": ["传感器", "传感", "sensor", "芯片", "chip", "感应", "transducer", "detect"]
+    },
+    {
+      "id": "lab-notebook",
+      "name": "实验记录",
+      "en": "Lab Notebook",
+      "category": "method",
+      "summary": "带装订环、横线与书签的实验记录本。",
+      "keywords": ["实验记录", "实验记录本", "notebook", "lab notebook", "记录本", "书签", "笔记本", "protocol"]
+    }
+  ]
+}

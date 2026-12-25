@@ -94,7 +94,7 @@
         },
         "download": {
           "type": "string",
-          "pattern": "^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/plugins/[a-z0-9-]+/[a-z0-9-]+\\.opmio-plugin$"
+          "pattern": "^https://(?:market\\.opmio\\.app|raw\\.githubusercontent\\.com/clear2x/opmio-market/main)/plugins/[a-z0-9-]+/[a-z0-9-]+\\.opmio-plugin(?:\\?v=[a-f0-9]{12})?$"
         },
         "sha256": {
           "type": "string",
@@ -130,7 +130,7 @@
         "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
         "download": {
           "type": "string",
-          "pattern": "^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/(themes|palettes|templates|icons)/[a-z0-9-]+\\.json$|^https://raw\\.githubusercontent\\.com/clear2x/opmio-market/main/templates/(diagram|mind)/[a-z0-9-]+\\.json$"
+          "pattern": "^https://(?:market\\.opmio\\.app|raw\\.githubusercontent\\.com/clear2x/opmio-market/main)/(?:(?:themes|palettes|icons|shapes)/[a-z0-9-]+\\.json|templates/(?:diagram|mind)/[a-z0-9-]+\\.json)(?:\\?v=[a-f0-9]{12})?$"
         },
         "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
         "size": { "type": "integer", "minimum": 1 }

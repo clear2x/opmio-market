@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import zlib from 'node:zlib';
+import { assetUrl } from './market-url.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
@@ -651,11 +652,11 @@ if (index) {
         }
         if (!same(entry.permissions, market.permissions)) error(`index.json: ${entry.id}.permissions do not match market.json`);
       }
-      const expectedDownload = `https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/${entry.id}/${entry.id}.opmio-plugin`;
-      if (entry.download !== expectedDownload) error(`index.json: ${entry.id}.download must be ${expectedDownload}`);
       if (fs.existsSync(packagePath)) {
         const bytes = fs.readFileSync(packagePath);
         const sha256 = createHash('sha256').update(bytes).digest('hex');
+        const expectedDownload = assetUrl(`plugins/${entry.id}/${entry.id}.opmio-plugin`, sha256);
+        if (entry.download !== expectedDownload) error(`index.json: ${entry.id}.download must be ${expectedDownload}`);
         if (entry.sha256 !== sha256) error(`index.json: ${entry.id}.sha256 does not match the package (${sha256})`);
         if (entry.size !== bytes.length) error(`index.json: ${entry.id}.size is ${entry.size}, package is ${bytes.length}`);
       }
@@ -738,10 +739,10 @@ if (index) {
       if (!asset.ids.has(entry.id)) error(`index.json: ${asset.key} ${entry.id} has no source file`);
       const relative = asset.relative(entry.id);
       if (!relative || !fs.existsSync(path.join(ROOT, relative))) continue;
-      const expectedDownload = `https://raw.githubusercontent.com/clear2x/opmio-market/main/${relative}`;
-      if (entry.download !== expectedDownload) error(`index.json: ${entry.id}.download must be ${expectedDownload}`);
       const bytes = fs.readFileSync(path.join(ROOT, relative));
       const sha256 = createHash('sha256').update(bytes).digest('hex');
+      const expectedDownload = assetUrl(relative, sha256);
+      if (entry.download !== expectedDownload) error(`index.json: ${entry.id}.download must be ${expectedDownload}`);
       if (entry.sha256 !== sha256) error(`index.json: ${entry.id}.sha256 does not match ${relative}`);
       if (entry.size !== bytes.length) error(`index.json: ${entry.id}.size is ${entry.size}, ${relative} is ${bytes.length}`);
       const source = readJson(relative);
@@ -766,6 +767,7 @@ const textExtensions = new Set(['.md', '.json', '.mjs', '.yml', '.yaml', '.wat']
 // A complete theme is near a megabyte: it carries everything the app paints it with, by design. The rest of the market
 // is held to a few megabytes, and the themes are counted on their own.
 const THEMES_FOLDER = path.join(ROOT, 'themes') + path.sep;
+const SKIP_FOLDERS = new Set(['.git', 'node_modules', 'site', '.wrangler', '.mimosa', '.v2c', '.video_agent']);
 let totalBytes = 0;
 let themeBytes = 0;
 function walk(folder) {
@@ -773,6 +775,7 @@ function walk(folder) {
     if (entry.name === '.git') continue;
     const full = path.join(folder, entry.name);
     if (entry.isDirectory()) {
+      if (folder === ROOT && SKIP_FOLDERS.has(entry.name)) continue;
       walk(full);
       continue;
     }

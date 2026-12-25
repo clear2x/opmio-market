@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "id": "circuit",
+  "name": "电路图符",
+  "en": "Circuit Diagram Icons",
+  "tagline": "把电流的路径，画成一套清晰的符号。",
+  "summary": "30 枚原创 24 × 24 电路图符：5 个类别，用 Atlas 线描语言重绘常见电气原理图符号，适合电路图、电子笔记与 PCB / 模块草图。",
+  "description": "一套按 Atlas 线描语言绘制的原创电路图符：涵盖无源元件、半导体与有源器件、电源与参考、开关与保护、信号与测量 5 个类别，共 30 枚。每一枚都遵循常见电气原理图惯例（GB / IEC / US），以 24 × 24 网格、1.75 描边与圆角端点呈现，可用于电路原理图、电子实验笔记、PCB 功能框图与教学材料。",
+  "note": "图形均为原创线描，依据常见电气原理图符号惯例（GB / IEC / US）绘制，未复制任何标准文件、教材或图库；仅作符号示意，不替代正式标准图符。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "zap",
+  "color": "#d97706",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "passive",
+      "name": "无源元件",
+      "en": "Passive Components",
+      "color": "#d97706",
+      "description": "电阻、电容、电感与变压器：电路里最安静的那一层。"
+    },
+    {
+      "id": "semiconductor",
+      "name": "半导体与有源",
+      "en": "Semiconductors & Active",
+      "color": "#c2410c",
+      "description": "二极管、光电管与晶体管：让电流有方向、会开关。"
+    },
+    {
+      "id": "power",
+      "name": "电源与参考",
+      "en": "Power & Reference",
+      "color": "#be123c",
+      "description": "电池、交直流源、电流源、接地与电源轨：电路的起点。"
+    },
+    {
+      "id": "switch-protect",
+      "name": "开关与保护",
+      "en": "Switching & Protection",
+      "color": "#7c3aed",
+      "description": "开关、继电器、熔断器、断路器与热敏电阻：接通，也守住边界。"
+    },
+    {
+      "id": "instrument",
+      "name": "信号与测量",
+      "en": "Signal & Measurement",
+      "color": "#0f766e",
+      "description": "运放、逻辑门、芯片、天线与电表：放大、判断与读数。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "resistor",
+      "name": "电阻器",
+      "en": "Resistor",
+      "category": "passive",
+      "summary": "限制电流、分配电压的基础无源元件。",
+      "keywords": ["电阻", "电阻器", "resistor", "res", "欧姆", "ohm", "限流", "分压"]
+    },
+    {
+      "id": "capacitor",
+      "name": "电容器",
+      "en": "Capacitor",
+      "category": "passive",
+      "summary": "储存电荷、隔直通交的两片极板。",
+      "keywords": ["电容", "电容器", "capacitor", "cap", "滤波", "隔直", "储能", "容抗"]
+    },
+    {
+      "id": "electrolytic-capacitor",
+      "name": "电解电容",
+      "en": "Electrolytic Capacitor",
+      "category": "passive",
+      "summary": "带正负极性的电容器，平直极板为正。",
+      "keywords": ["电解电容", "电解电容器", "electrolytic capacitor", "极性电容", "polarized capacitor", "滤波", "正负极"]
+    },
+    {
+      "id": "inductor",
+      "name": "电感器",
+      "en": "Inductor",
+      "category": "passive",
+      "summary": "把电流变成磁场的线圈。",
+      "keywords": ["电感", "电感器", "inductor", "coil", "线圈", "感抗", "扼流", "储能"]
+    },
+    {
+      "id": "transformer",
+      "name": "变压器",
+      "en": "Transformer",
+      "category": "passive",
+      "summary": "靠磁耦合升降交流电压的线圈对。",
+      "keywords": ["变压器", "transformer", "xfmr", "线圈", "磁耦合", "升压", "降压", "隔离"]
+    },
+    {
+      "id": "potentiometer",
+      "name": "电位器",
+      "en": "Potentiometer",
+      "category": "passive",
+      "summary": "带滑动触点的可调电阻，用来分压或调阻。",
+      "keywords": ["电位器", "potentiometer", "pot", "可变电阻", "wiper", "滑动触点", "分压", "调阻"]
+    },
+    {
+      "id": "diode",
+      "name": "二极管",
+      "en": "Diode",
+      "category": "semiconductor",
+      "summary": "只让电流单向通过的二端器件。",
+      "keywords": ["二极管", "diode", "整流", "rectifier", "单向导电", "阳极", "阴极", "anode", "cathode"]
+    },
+    {
+      "id": "zener-diode",
+      "name": "稳压二极管",
+      "en": "Zener Diode",
+      "category": "semiconductor",
+      "summary": "反向击穿时仍能稳住电压的二极管。",
+      "keywords": ["稳压二极管", "齐纳二极管", "zener", "zener diode", "稳压", "基准电压", "反向击穿", "clamp"]
+    },
+    {
+      "id": "led",
+      "name": "发光二极管",
+      "en": "LED",
+      "category": "semiconductor",
+      "summary": "通电时向外发光的二极管。",
+      "keywords": ["发光二极管", "led", "light emitting diode", "指示灯", "发光", "indicator", "照明"]
+    },
+    {
+      "id": "photodiode",
+      "name": "光电二极管",
+      "en": "Photodiode",
+      "category": "semiconductor",
+      "summary": "把接收到的光变成电流的二极管。",
+      "keywords": ["光电二极管", "photodiode", "光敏二极管", "光电检测", "光传感器", "photo sensor", "光电流"]
+    },
+    {
+      "id": "npn-transistor",
+      "name": "NPN 三极管",
+      "en": "NPN Transistor",
+      "category": "semiconductor",
+      "summary": "用微小基极电流控制大电流的 NPN 双极晶体管。",
+      "keywords": ["NPN 三极管", "三极管", "晶体管", "npn", "bjt", "transistor", "放大", "开关管", "发射极"]
+    },
+    {
+      "id": "mosfet",
+      "name": "MOSFET",
+      "en": "MOSFET",
+      "category": "semiconductor",
+      "summary": "用栅极电压控制通断的场效应晶体管。",
+      "keywords": ["mosfet", "场效应管", "mos 管", "n 沟道", "fet", "nmos", "栅极", "开关管"]
+    },
+    {
+      "id": "battery",
+      "name": "电池组",
+      "en": "Battery",
+      "category": "power",
+      "summary": "多节电芯串联而成的直流电源。",
+      "keywords": ["电池", "电池组", "battery", "电芯", "cell", "直流电源", "供电", "蓄电池"]
+    },
+    {
+      "id": "dc-source",
+      "name": "直流电源",
+      "en": "DC Source",
+      "category": "power",
+      "summary": "提供恒定电压的直流电压源。",
+      "keywords": ["直流电源", "dc source", "电压源", "vdc", "dc voltage", "恒压", "直流电"]
+    },
+    {
+      "id": "ac-source",
+      "name": "交流电源",
+      "en": "AC Source",
+      "category": "power",
+      "summary": "输出正弦交流电压的电源。",
+      "keywords": ["交流电源", "ac source", "电压源", "vac", "ac voltage", "正弦波", "交流电"]
+    },
+    {
+      "id": "current-source",
+      "name": "电流源",
+      "en": "Current Source",
+      "category": "power",
+      "summary": "输出恒定电流的理想电流源。",
+      "keywords": ["电流源", "current source", "恒流源", "恒流", "current", "激励", "偏置"]
+    },
+    {
+      "id": "ground",
+      "name": "接地",
+      "en": "Ground",
+      "category": "power",
+      "summary": "电路中的零电位参考点。",
+      "keywords": ["接地", "地", "ground", "gnd", "earth", "参考电位", "零电位", "公共端"]
+    },
+    {
+      "id": "vcc-rail",
+      "name": "电源轨",
+      "en": "Supply Rail",
+      "category": "power",
+      "summary": "用箭头指向电源轨的正供电标记。",
+      "keywords": ["电源轨", "vcc", "电源", "supply rail", "power rail", "供电", "正电源", "vdd"]
+    },
+    {
+      "id": "switch",
+      "name": "单刀开关",
+      "en": "SPST Switch",
+      "category": "switch-protect",
+      "summary": "手动接通或断开一条支路的单刀单掷开关。",
+      "keywords": ["开关", "单刀开关", "spst", "switch", "通断", "刀开关", "toggle"]
+    },
+    {
+      "id": "push-button",
+      "name": "按钮开关",
+      "en": "Push Button",
+      "category": "switch-protect",
+      "summary": "按下接通、松开即断开的瞬时按钮开关。",
+      "keywords": ["按钮开关", "按钮", "push button", "pushbutton", "按键", "momentary", "轻触", "常开"]
+    },
+    {
+      "id": "relay",
+      "name": "继电器",
+      "en": "Relay",
+      "category": "switch-protect",
+      "summary": "用线圈电流驱动触点动作的电磁开关。",
+      "keywords": ["继电器", "relay", "线圈", "coil", "触点", "电磁开关", "电磁继电器", "自动控制"]
+    },
+    {
+      "id": "fuse",
+      "name": "熔断器",
+      "en": "Fuse",
+      "category": "switch-protect",
+      "summary": "过流时熔断以保护电路的熔断器。",
+      "keywords": ["熔断器", "保险丝", "fuse", "过流保护", "熔丝", "overcurrent", "保护"]
+    },
+    {
+      "id": "circuit-breaker",
+      "name": "断路器",
+      "en": "Circuit Breaker",
+      "category": "switch-protect",
+      "summary": "可手动复位、自动分断的过流保护开关。",
+      "keywords": ["断路器", "空气开关", "circuit breaker", "breaker", "mcb", "过载保护", "跳闸", "保护开关"]
+    },
+    {
+      "id": "thermistor",
+      "name": "热敏电阻",
+      "en": "Thermistor",
+      "category": "switch-protect",
+      "summary": "阻值随温度变化的感温电阻。",
+      "keywords": ["热敏电阻", "thermistor", "ntc", "ptc", "温度传感", "测温", "感温", "热敏"]
+    },
+    {
+      "id": "op-amp",
+      "name": "运算放大器",
+      "en": "Operational Amplifier",
+      "category": "instrument",
+      "summary": "带差分输入和高增益的模拟放大器。",
+      "keywords": ["运放", "运算放大器", "op amp", "opamp", "operational amplifier", "比较器", "差分放大器", "放大"]
+    },
+    {
+      "id": "logic-gate",
+      "name": "逻辑门",
+      "en": "Logic Gate",
+      "category": "instrument",
+      "summary": "对二值信号做与运算的数字门电路。",
+      "keywords": ["逻辑门", "logic gate", "与门", "and gate", "数字逻辑", "布尔", "门电路"]
+    },
+    {
+      "id": "integrated-circuit",
+      "name": "集成电路",
+      "en": "Integrated Circuit",
+      "category": "instrument",
+      "summary": "把大量晶体管集成在一颗芯片里的器件。",
+      "keywords": ["集成电路", "芯片", "ic", "chip", "integrated circuit", "微芯片", "封装", "引脚"]
+    },
+    {
+      "id": "antenna",
+      "name": "天线",
+      "en": "Antenna",
+      "category": "instrument",
+      "summary": "把电信号与电磁波相互转换的装置。",
+      "keywords": ["天线", "antenna", "aerial", "射频", "rf", "无线", "发射", "接收"]
+    },
+    {
+      "id": "ammeter",
+      "name": "电流表",
+      "en": "Ammeter",
+      "category": "instrument",
+      "summary": "串联在电路中测量电流的仪表。",
+      "keywords": ["电流表", "安培表", "ammeter", "amp meter", "电流测量", "串联", "仪表", "电流"]
+    },
+    {
+      "id": "voltmeter",
+      "name": "电压表",
+      "en": "Voltmeter",
+      "category": "instrument",
+      "summary": "并联在电路中测量电压的仪表。",
+      "keywords": ["电压表", "伏特表", "voltmeter", "volt meter", "电压测量", "并联", "仪表", "电压"]
+    }
+  ]
+}

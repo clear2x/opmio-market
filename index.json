@@ -25,7 +25,7 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/align-left-layout/align-left-layout.opmio-plugin",
+      "download": "https://market.opmio.app/plugins/align-left-layout/align-left-layout.opmio-plugin?v=2ed11787a0a3",
       "sha256": "2ed11787a0a3bad6fd6eb013e799a36976b304017796abbc099e125f393bd0ef",
       "size": 2281
     },
@@ -52,7 +52,7 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/circle-layout/circle-layout.opmio-plugin",
+      "download": "https://market.opmio.app/plugins/circle-layout/circle-layout.opmio-plugin?v=212d628bb390",
       "sha256": "212d628bb390507865a0614b9c2efeb4ff481639fc6852272242987e2e88118a",
       "size": 2543
     },
@@ -79,7 +79,7 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/grid-3x3-layout/grid-3x3-layout.opmio-plugin",
+      "download": "https://market.opmio.app/plugins/grid-3x3-layout/grid-3x3-layout.opmio-plugin?v=27a9e737620a",
       "sha256": "27a9e737620a9ca77b45627acb970ba8c0a3c18ce7b425d309540d2026338fdb",
       "size": 2286
     },
@@ -106,7 +106,7 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/single-row-layout/single-row-layout.opmio-plugin",
+      "download": "https://market.opmio.app/plugins/single-row-layout/single-row-layout.opmio-plugin?v=d7d40a6625de",
       "sha256": "d7d40a6625dedf4e80db033e927e4306df6486e288fc4832c636b90500a6a75a",
       "size": 2225
     },
@@ -133,7 +133,7 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/three-column-layout/three-column-layout.opmio-plugin",
+      "download": "https://market.opmio.app/plugins/three-column-layout/three-column-layout.opmio-plugin?v=872b22545bb5",
       "sha256": "872b22545bb580746b923315466b1b97d868106203296997047b8d335018db7c",
       "size": 2263
     },
@@ -160,7 +160,7 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/plugins/two-column-layout/two-column-layout.opmio-plugin",
+      "download": "https://market.opmio.app/plugins/two-column-layout/two-column-layout.opmio-plugin?v=70e46e2685e5",
       "sha256": "70e46e2685e588582df0ceabf755c0edd2b2f606999c5cd75bb28542c169923d",
       "size": 2269
     }
@@ -178,7 +178,7 @@
       "canvas": "dots",
       "shape": "soft",
       "font": "Georgia",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/amber.json",
+      "download": "https://market.opmio.app/themes/amber.json?v=fcde85e03950",
       "sha256": "fcde85e039503825df44b0b0fc231b1277d848e3b08f803c8176cca9d547f9ca",
       "size": 1012722
     },
@@ -194,7 +194,7 @@
       "canvas": "grid",
       "shape": "paper",
       "font": "Songti SC",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/atelier.json",
+      "download": "https://market.opmio.app/themes/atelier.json?v=832395e7c678",
       "sha256": "832395e7c67840e9570a717f45426047160cb97fed1863ab8ad697e621f0a43a",
       "size": 1012628
     },
@@ -210,7 +210,7 @@
       "canvas": "grid",
       "shape": "paper",
       "font": "Palatino",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/forest-study.json",
+      "download": "https://market.opmio.app/themes/forest-study.json?v=f61aa8260163",
       "sha256": "f61aa826016384ccba944cd40bfd6da2a8b71c66f3197e492b8ff380cb4caf5f",
       "size": 1012750
     },
@@ -226,7 +226,7 @@
       "canvas": "grid",
       "shape": "flat",
       "font": null,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/graphite.json",
+      "download": "https://market.opmio.app/themes/graphite.json?v=1cf138706597",
       "sha256": "1cf138706597b16b1b529aa163d02996b26a2608dc554433513aeb7c4da424be",
       "size": 1031865
     },
@@ -242,7 +242,7 @@
       "canvas": "dots",
       "shape": "glass",
       "font": "Inter",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/indigo.json",
+      "download": "https://market.opmio.app/themes/indigo.json?v=8861e0813d2c",
       "sha256": "8861e0813d2c6cc6ce7622eb4c5324b82a9c75c7480c9594dd4b3f6c85f3c645",
       "size": 1062161
     },
@@ -258,7 +258,7 @@
       "canvas": "blank",
       "shape": "paper",
       "font": "Kaiti SC",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/manuscript.json",
+      "download": "https://market.opmio.app/themes/manuscript.json?v=7d7644b9dbd9",
       "sha256": "7d7644b9dbd99f0e0ee4dc9ae7cb884bd02f5efb72bb8e9e3995725397db0410",
       "size": 1014154
     },
@@ -274,7 +274,7 @@
       "canvas": "blank",
       "shape": "soft",
       "font": null,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/morning-mist.json",
+      "download": "https://market.opmio.app/themes/morning-mist.json?v=b8e929d7eba2",
       "sha256": "b8e929d7eba218bfe048cccff59f55ba7c40769ce2c391023f79be57b57d147d",
       "size": 1014300
     },
@@ -290,7 +290,7 @@
       "canvas": "blank",
       "shape": "flat",
       "font": "Arial",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/office.json",
+      "download": "https://market.opmio.app/themes/office.json?v=6330bccae906",
       "sha256": "6330bccae906523642c255c9f6393a44c5cf7e6ed192bed811dae4cd2eacb19b",
       "size": 1013962
     },
@@ -306,7 +306,7 @@
       "canvas": "grid",
       "shape": "neon",
       "font": "JetBrains Mono",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/polar-night.json",
+      "download": "https://market.opmio.app/themes/polar-night.json?v=6cfa6de6054c",
       "sha256": "6cfa6de6054c73c07bfa5fb316501b93c22736298831cd3c96f778c5f3f8f263",
       "size": 1059880
     },
@@ -322,7 +322,7 @@
       "canvas": "blank",
       "shape": "paper",
       "font": "Georgia",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/sakura-paper.json",
+      "download": "https://market.opmio.app/themes/sakura-paper.json?v=0b0bc1352412",
       "sha256": "0b0bc1352412c9622c5b03f0a30cb89f6c577918d8e213ed42229415c2664954",
       "size": 1014307
     },
@@ -338,7 +338,7 @@
       "canvas": "blank",
       "shape": "flat",
       "font": "Songti SC",
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/scholar.json",
+      "download": "https://market.opmio.app/themes/scholar.json?v=7714340d968e",
       "sha256": "7714340d968ef5a6f5c59dec4bf6f1e517d8af878c05734ededd1f54ef1ad176",
       "size": 1014100
     },
@@ -354,7 +354,7 @@
       "canvas": "dots",
       "shape": "glass",
       "font": null,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/themes/sea-salt.json",
+      "download": "https://market.opmio.app/themes/sea-salt.json?v=7ca25f797683",
       "sha256": "7ca25f797683476966556b59876cac22e51aa6ae8560f5c6af384360e6271e1d",
       "size": 1013442
     }
@@ -386,7 +386,7 @@
         "#b06a5c",
         "#7b837d"
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/palettes/coast.json",
+      "download": "https://market.opmio.app/palettes/coast.json?v=fb3178ed349e",
       "sha256": "fb3178ed349ebcfed8fd844bfe9e9c3bde715aa359a5d6f655d08241a6e60ace",
       "size": 324
     },
@@ -416,7 +416,7 @@
         "#4f6b8a",
         "#8a5b78"
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/palettes/workshop.json",
+      "download": "https://market.opmio.app/palettes/workshop.json?v=735e6a8f690e",
       "sha256": "735e6a8f690e6ab3a2d8db4e66efd058295ba4b13140fca310d762bef24a472f",
       "size": 327
     },
@@ -446,7 +446,7 @@
         "#4d6380",
         "#3d6b78"
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/palettes/blueprint.json",
+      "download": "https://market.opmio.app/palettes/blueprint.json?v=0556055935c0",
       "sha256": "0556055935c08a98daeab90bd6f86d2d38f303a62db1c09020c6ee80e6038233",
       "size": 325
     },
@@ -476,7 +476,7 @@
         "#577c91",
         "#7e8550"
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/palettes/meadow.json",
+      "download": "https://market.opmio.app/palettes/meadow.json?v=54864ce61089",
       "sha256": "54864ce6108928aa25ddd1f13863923f4aaf3ed37c0821f1db8a59dc597e26c7",
       "size": 322
     },
@@ -506,7 +506,7 @@
         "#a17a4e",
         "#656e7e"
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/palettes/dusk.json",
+      "download": "https://market.opmio.app/palettes/dusk.json?v=4098ce5083d2",
       "sha256": "4098ce5083d23a963c95d48d474a253b9499fbded12cecc9103872e2b0708a9f",
       "size": 314
     },
@@ -536,7 +536,7 @@
         "#a86f4a",
         "#7d7d6e"
       ],
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/palettes/citrus.json",
+      "download": "https://market.opmio.app/palettes/citrus.json?v=ff67282f0caf",
       "sha256": "ff67282f0caf5110d9ff386cbc862b2a4caec8e8755dbf86056574e7b4e8e250",
       "size": 322
     }
@@ -552,7 +552,7 @@
       "icon": "workflow",
       "color": "#0f6cbd",
       "nodes": 8,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/diagram/release-flow.json",
+      "download": "https://market.opmio.app/templates/diagram/release-flow.json?v=17ae90ba62ed",
       "sha256": "17ae90ba62ed7311203a4f8e4bd61ac24fe08b2b22452a8e388544dc92a90c23",
       "size": 12713
     },
@@ -566,7 +566,7 @@
       "icon": "layout-grid",
       "color": "#c55a11",
       "nodes": 6,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/diagram/retro-quadrant.json",
+      "download": "https://market.opmio.app/templates/diagram/retro-quadrant.json?v=b86bde2fb18d",
       "sha256": "b86bde2fb18d07137158d0f5ea13189c39b945c5401ab04834f6d61b07ef0bc0",
       "size": 9499
     },
@@ -580,7 +580,7 @@
       "icon": "cloud",
       "color": "#548235",
       "nodes": 12,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/diagram/system-architecture.json",
+      "download": "https://market.opmio.app/templates/diagram/system-architecture.json?v=58d3d5f5a383",
       "sha256": "58d3d5f5a383ca2f5e78f26d979dd0aa3690daff62a8d6c313587ad596294af8",
       "size": 18128
     },
@@ -594,7 +594,7 @@
       "icon": "presentation",
       "color": "#8764b8",
       "nodes": 20,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/diagram/user-journey.json",
+      "download": "https://market.opmio.app/templates/diagram/user-journey.json?v=239b9f4d3e83",
       "sha256": "239b9f4d3e8369e516c147a30a8a738a8ecda39c02ac8b11c930994033676d78",
       "size": 35980
     },
@@ -608,7 +608,7 @@
       "icon": "type",
       "color": "#8a5a2b",
       "nodes": 14,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/mind/reading-notes.json",
+      "download": "https://market.opmio.app/templates/mind/reading-notes.json?v=e3c2b8187a96",
       "sha256": "e3c2b8187a96414d5252f8546e53431f18549d197e25b9fe31c33f1883054058",
       "size": 2158
     },
@@ -622,7 +622,7 @@
       "icon": "workflow",
       "color": "#0f6cbd",
       "nodes": 12,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/mind/roadmap.json",
+      "download": "https://market.opmio.app/templates/mind/roadmap.json?v=7166337aae37",
       "sha256": "7166337aae374c19ed106db24f44fd0a8470621305974234a5a03f7f7869066f",
       "size": 1921
     },
@@ -636,7 +636,7 @@
       "icon": "layout-grid",
       "color": "#548235",
       "nodes": 15,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/templates/mind/weekly-review.json",
+      "download": "https://market.opmio.app/templates/mind/weekly-review.json?v=4b5cc65ffda6",
       "sha256": "4b5cc65ffda6b0ea19e4f47a108d95146e44048399bf1f0c57d39908bba8a8c6",
       "size": 2200
     }
@@ -654,9 +654,89 @@
       "color": "#2f6fed",
       "count": 88,
       "categories": 7,
-      "download": "https://raw.githubusercontent.com/clear2x/opmio-market/main/icons/atlas.json",
+      "download": "https://market.opmio.app/icons/atlas.json?v=d4cfc2a40990",
       "sha256": "d4cfc2a409904dd9ae4124f7cd8f294b4948ab98ea73f929c2062d1870e2b295",
       "size": 72417
+    },
+    {
+      "id": "biology",
+      "name": "生物图符",
+      "english": "Biology Icons",
+      "summary": "30 枚原创生物线稿图标：细胞与分子、遗传与表达、微生物与免疫、植物与生态、人体与生理，适合论文、教材与科普图。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "dna",
+      "color": "#14966b",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/biology.json?v=cb7f5290c61f",
+      "sha256": "cb7f5290c61f53cf8a8ef0a510f601afd2b575e933bcfa39b806790f6821c2bb",
+      "size": 29011
+    },
+    {
+      "id": "chemistry",
+      "name": "化学图符",
+      "english": "Chemistry Icons",
+      "summary": "30 枚原创化学线稿图标，覆盖玻璃仪器、实验装置、分子结构、反应机理与分析实验。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "flask-conical",
+      "color": "#c2478f",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/chemistry.json?v=5bc35d758944",
+      "sha256": "5bc35d758944783629d933788b9bc13dbff4700a321144d164971b04cded27b9",
+      "size": 29345
+    },
+    {
+      "id": "circuit",
+      "name": "电路图符",
+      "english": "Circuit Diagram Icons",
+      "summary": "30 枚原创 24 × 24 电路图符：5 个类别，用 Atlas 线描语言重绘常见电气原理图符号，适合电路图、电子笔记与 PCB / 模块草图。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "zap",
+      "color": "#d97706",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/circuit.json?v=f0d117f77b68",
+      "sha256": "f0d117f77b689373a0830580bcf943bc5267adbe87feedb5218a3fd05bbd14f9",
+      "size": 24765
+    },
+    {
+      "id": "research",
+      "name": "科研图符",
+      "english": "Research & Science Icons",
+      "summary": "30 枚原创科研线稿图标：实验仪器、图表语言、物理符号、天文地学与科研方法，适用于论文、科学示意图与实验记录。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "telescope",
+      "color": "#6d5bd0",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/research.json?v=1c31ab48e1e0",
+      "sha256": "1c31ab48e1e06648ecf123016f59a7b8787c2186fa0e8d560454191599023d59",
+      "size": 31085
+    },
+    {
+      "id": "water",
+      "name": "水利图符",
+      "english": "Hydraulic & Water Icons",
+      "summary": "30 枚原创水利图符：水文观测、水工建筑、输配水、水处理与利用、风险与生态五大类别，覆盖从雨量站、水坝到湿地与洪水预警的完整水系统词汇。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "waves",
+      "color": "#0e8fa8",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/water.json?v=573e27700a81",
+      "sha256": "573e27700a817bafc065b72aa5d46c920baf6da75c411d510e11c68e4bf2eb89",
+      "size": 30676
     }
   ]
 }

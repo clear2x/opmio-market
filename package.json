@@ -13,6 +13,9 @@
     "check": "node scripts/build-icons.mjs --check && node scripts/build-index.mjs --check",
     "validate": "node scripts/validate.mjs",
     "test": "node scripts/validate.mjs",
-    "icons": "node scripts/build-icons.mjs"
+    "icons": "node scripts/build-icons.mjs",
+    "site": "node scripts/build-site.mjs",
+    "deploy:cf": "npm run build && node scripts/build-site.mjs && node scripts/deploy-cf.mjs",
+    "deploy:r2": "npm run build && node scripts/build-site.mjs && node scripts/publish-r2.mjs"
   }
 }

@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "id": "biology",
+  "name": "生物图符",
+  "en": "Biology Icons",
+  "tagline": "从细胞到生态系统，把生命画成可读的线条。",
+  "summary": "30 枚原创生物线稿图标：细胞与分子、遗传与表达、微生物与免疫、植物与生态、人体与生理，适合论文、教材与科普图。",
+  "description": "一套为生物学论文、教材插图、实验幻灯片与生态示意图而作的原创线稿图标。统一的 24 × 24 网格与 1.75 描边，5 个类别，30 枚图标：从动物细胞、DNA 双螺旋到神经元与食物网，沿用通用生物图示语汇，适合放在图表、卡片与教学材料中。",
+  "note": "图标为原创线稿，为示意图与教学图而作，不是对任何图库、教材或品牌标识的复制；图示经过简化，不用于临床或诊断。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "dna",
+  "color": "#14966b",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "cell",
+      "name": "细胞与分子",
+      "en": "Cell & Molecular",
+      "color": "#14966b",
+      "description": "细胞、细胞器与膜：生命最小的结构单位。"
+    },
+    {
+      "id": "genetics",
+      "name": "遗传与表达",
+      "en": "Genetics & Expression",
+      "color": "#7c3aed",
+      "description": "从双螺旋到基因编辑：遗传信息的储存、复制与表达。"
+    },
+    {
+      "id": "microbes",
+      "name": "微生物与免疫",
+      "en": "Microbes & Immunity",
+      "color": "#b45309",
+      "description": "细菌、病毒与抗体：看不见的世界和身体的防线。"
+    },
+    {
+      "id": "plants",
+      "name": "植物与生态",
+      "en": "Plants & Ecology",
+      "color": "#65a30d",
+      "description": "从叶片到食物网：植物、光合作用与生态关系。"
+    },
+    {
+      "id": "physiology",
+      "name": "人体与生理",
+      "en": "Human Physiology",
+      "color": "#be123c",
+      "description": "心脏、神经元、肺与血管：人体如何运转。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "animal-cell",
+      "name": "动物细胞",
+      "en": "Animal Cell",
+      "category": "cell",
+      "summary": "有细胞核与细胞器、没有细胞壁的动物细胞示意图。",
+      "keywords": ["动物细胞", "animal cell", "cell", "细胞", "真核细胞", "细胞核", "eukaryote"]
+    },
+    {
+      "id": "plant-cell",
+      "name": "植物细胞",
+      "en": "Plant Cell",
+      "category": "cell",
+      "summary": "有细胞壁、液泡与叶绿体的植物细胞示意图。",
+      "keywords": ["植物细胞", "plant cell", "cell wall", "细胞壁", "液泡", "叶绿体", "vacuole"]
+    },
+    {
+      "id": "nucleus",
+      "name": "细胞核",
+      "en": "Nucleus",
+      "category": "cell",
+      "summary": "双层核膜包着核仁与染色质的细胞核。",
+      "keywords": ["细胞核", "nucleus", "核膜", "nuclear envelope", "核仁", "nucleolus", "细胞器"]
+    },
+    {
+      "id": "mitochondrion",
+      "name": "线粒体",
+      "en": "Mitochondrion",
+      "category": "cell",
+      "summary": "有内膜褶皱（嵴）的线粒体，细胞的能量工厂。",
+      "keywords": ["线粒体", "mitochondrion", "mitochondria", "嵴", "cristae", "能量工厂", "细胞器", "atp"]
+    },
+    {
+      "id": "membrane",
+      "name": "细胞膜",
+      "en": "Cell Membrane",
+      "category": "cell",
+      "summary": "磷脂双分子层排成的细胞膜截面。",
+      "keywords": ["细胞膜", "cell membrane", "磷脂双分子层", "lipid bilayer", "phospholipid", "膜", "membrane"]
+    },
+    {
+      "id": "ribosome",
+      "name": "核糖体",
+      "en": "Ribosome",
+      "category": "cell",
+      "summary": "大小两个亚基夹着 mRNA 的核糖体。",
+      "keywords": ["核糖体", "ribosome", "mrna", "翻译", "translation", "亚基", "蛋白质合成"]
+    },
+    {
+      "id": "dna",
+      "name": "双螺旋",
+      "en": "DNA",
+      "category": "genetics",
+      "summary": "两条链缠绕成双螺旋的 DNA 分子。",
+      "keywords": ["dna", "双螺旋", "double helix", "脱氧核糖核酸", "核酸", "遗传", "基因"]
+    },
+    {
+      "id": "rna",
+      "name": "单链 RNA",
+      "en": "RNA",
+      "category": "genetics",
+      "summary": "带碱基短齿的单链 RNA 分子。",
+      "keywords": ["rna", "单链", "single strand", "核糖核酸", "核酸", "转录", "messenger"]
+    },
+    {
+      "id": "chromosome",
+      "name": "染色体",
+      "en": "Chromosome",
+      "category": "genetics",
+      "summary": "在着丝粒处收窄的 X 形复制后染色体。",
+      "keywords": ["染色体", "chromosome", "着丝粒", "centromere", "姐妹染色单体", "chromatid", "基因组"]
+    },
+    {
+      "id": "gene",
+      "name": "基因",
+      "en": "Gene",
+      "category": "genetics",
+      "summary": "在 DNA 片段上高亮标出的一个基因位点。",
+      "keywords": ["基因", "gene", "locus", "位点", "dna", "遗传", "等位基因", "allele"]
+    },
+    {
+      "id": "replication",
+      "name": "复制叉",
+      "en": "Replication Fork",
+      "category": "genetics",
+      "summary": "双链解开、两条子链同时合成的复制叉。",
+      "keywords": ["复制叉", "replication fork", "dna 复制", "replication", "半保留复制", "解旋", "dna"]
+    },
+    {
+      "id": "gene-editing",
+      "name": "基因编辑",
+      "en": "Gene Editing",
+      "category": "genetics",
+      "summary": "一把剪刀剪向 DNA 双链，表示基因编辑。",
+      "keywords": ["基因编辑", "gene editing", "crispr", "基因剪刀", "genome editing", "敲除", "knockout", "cas9"]
+    },
+    {
+      "id": "bacterium",
+      "name": "细菌",
+      "en": "Bacterium",
+      "category": "microbes",
+      "summary": "带鞭毛与拟核的杆状细菌。",
+      "keywords": ["细菌", "bacterium", "bacteria", "杆菌", "鞭毛", "flagella", "原核生物", "prokaryote"]
+    },
+    {
+      "id": "virus",
+      "name": "病毒",
+      "en": "Virus",
+      "category": "microbes",
+      "summary": "表面长满刺突、内部藏着 RNA 的病毒颗粒。",
+      "keywords": ["病毒", "virus", "包膜", "spike", "刺突", "rna", "病原体", "pathogen"]
+    },
+    {
+      "id": "phage",
+      "name": "噬菌体",
+      "en": "Bacteriophage",
+      "category": "microbes",
+      "summary": "有二十面体头部、尾鞘与尾丝的噬菌体。",
+      "keywords": ["噬菌体", "bacteriophage", "phage", "头部", "尾丝", "tail fiber", "病毒"]
+    },
+    {
+      "id": "antibody",
+      "name": "抗体",
+      "en": "Antibody",
+      "category": "microbes",
+      "summary": "由两条重链与两条轻链组成的 Y 形抗体。",
+      "keywords": ["抗体", "antibody", "免疫球蛋白", "immunoglobulin", "igg", "y 形", "免疫"]
+    },
+    {
+      "id": "immune-cell",
+      "name": "免疫细胞",
+      "en": "Immune Cell",
+      "category": "microbes",
+      "summary": "带分叶核与表面受体的免疫细胞。",
+      "keywords": ["免疫细胞", "immune cell", "白细胞", "leukocyte", "淋巴细胞", "lymphocyte", "免疫", "受体"]
+    },
+    {
+      "id": "vaccine",
+      "name": "疫苗",
+      "en": "Vaccine",
+      "category": "microbes",
+      "summary": "药瓶与注射器并置，表示疫苗与接种。",
+      "keywords": ["疫苗", "vaccine", "接种", "vaccination", "注射器", "syringe", "药瓶", "免疫"]
+    },
+    {
+      "id": "leaf",
+      "name": "叶片",
+      "en": "Leaf",
+      "category": "plants",
+      "summary": "带主脉与侧脉的叶片。",
+      "keywords": ["叶片", "leaf", "叶脉", "vein", "光合作用", "photosynthesis", "植物", "叶子"]
+    },
+    {
+      "id": "flower",
+      "name": "花",
+      "en": "Flower",
+      "category": "plants",
+      "summary": "五片花瓣围着花心的花朵。",
+      "keywords": ["花", "flower", "花瓣", "petal", "花心", "blossom", "植物", "被子植物"]
+    },
+    {
+      "id": "root",
+      "name": "根系",
+      "en": "Root System",
+      "category": "plants",
+      "summary": "从根颈分叉向四周与深处伸展的根系。",
+      "keywords": ["根系", "root", "root system", "根", "侧根", "主根", "植物", "地下"]
+    },
+    {
+      "id": "tree",
+      "name": "树木",
+      "en": "Tree",
+      "category": "plants",
+      "summary": "有树冠与树干的阔叶树。",
+      "keywords": ["树木", "tree", "树冠", "canopy", "树干", "trunk", "森林", "植物"]
+    },
+    {
+      "id": "chloroplast",
+      "name": "叶绿体",
+      "en": "Chloroplast",
+      "category": "plants",
+      "summary": "内含类囊体堆叠（基粒）的叶绿体。",
+      "keywords": ["叶绿体", "chloroplast", "类囊体", "thylakoid", "基粒", "grana", "光合作用", "叶绿素"]
+    },
+    {
+      "id": "food-web",
+      "name": "食物网",
+      "en": "Food Web",
+      "category": "plants",
+      "summary": "物种节点与捕食箭头连成的食物网。",
+      "keywords": ["食物网", "food web", "食物链", "food chain", "生态", "ecosystem", "营养级", "trophic"]
+    },
+    {
+      "id": "heart",
+      "name": "心脏",
+      "en": "Heart",
+      "category": "physiology",
+      "summary": "带主动脉与肺血管的解剖心脏。",
+      "keywords": ["心脏", "heart", "解剖", "anatomy", "心室", "心房", "循环系统", "cardiac"]
+    },
+    {
+      "id": "neuron",
+      "name": "神经元",
+      "en": "Neuron",
+      "category": "physiology",
+      "summary": "有树突、胞体、髓鞘轴突与末梢的神经元。",
+      "keywords": ["神经元", "neuron", "神经细胞", "nerve cell", "轴突", "axon", "树突", "dendrite", "髓鞘"]
+    },
+    {
+      "id": "synapse",
+      "name": "突触",
+      "en": "Synapse",
+      "category": "physiology",
+      "summary": "突触前末梢、突触间隙与突触后膜上的受体。",
+      "keywords": ["突触", "synapse", "突触间隙", "synaptic cleft", "神经递质", "neurotransmitter", "受体", "神经"]
+    },
+    {
+      "id": "lung",
+      "name": "肺",
+      "en": "Lungs",
+      "category": "physiology",
+      "summary": "气管分成两支、进入左右两肺的呼吸器官。",
+      "keywords": ["肺", "lungs", "气管", "trachea", "支气管", "bronchus", "呼吸", "respiratory"]
+    },
+    {
+      "id": "brain",
+      "name": "脑",
+      "en": "Brain",
+      "category": "physiology",
+      "summary": "带大脑回沟、小脑与脑干的脑示意图。",
+      "keywords": ["脑", "brain", "大脑", "cerebrum", "小脑", "cerebellum", "脑干", "brainstem", "神经"]
+    },
+    {
+      "id": "blood-vessel",
+      "name": "血管",
+      "en": "Blood Vessel",
+      "category": "physiology",
+      "summary": "有管腔、管壁与分支的血管截面示意。",
+      "keywords": ["血管", "blood vessel", "动脉", "artery", "静脉", "vein", "毛细血管", "capillary", "循环"]
+    }
+  ]
+}

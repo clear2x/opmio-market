@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas 学科图符 — 五个学科，同一种线 · opmio market</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23131a23'/%3E%3Cpath d='M12 4l8 8-8 8-8-8z' fill='none' stroke='%23fff' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="description" content="Atlas 学科图符：电路图符、水利图符、科研图符、生物图符、化学图符，五套共 150 枚原创 24 × 24 线稿图标。">
+<style>
+:root{
+  --paper:#f1eee6; --surface:#faf8f2; --card:#fffdf8; --ink:#131a23; --ink-2:#3d4857; --muted:#6b7687;
+  --line:rgba(19,26,35,.11); --line-2:rgba(19,26,35,.2); --grid-line:rgba(19,26,35,.055);
+  --accent:#6d5bd0; --shadow:0 2px 3px rgba(14,21,31,.04), 0 26px 54px -28px rgba(14,21,31,.32);
+  --sans:"SF Pro Text","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Songti SC",STSong,Georgia,"Times New Roman",serif;
+  --mono:"SF Mono",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+}
+html[data-theme="dark"]{
+  --paper:#080d14; --surface:#0e141e; --card:#121a26; --ink:#eef2f9; --ink-2:#c0cadb; --muted:#8995aa;
+  --line:rgba(230,238,255,.1); --line-2:rgba(230,238,255,.2); --grid-line:rgba(210,225,255,.05);
+  --shadow:0 2px 3px rgba(0,0,0,.4), 0 32px 64px -30px rgba(0,0,0,.8);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size:34px 34px;
+  -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,.85), transparent 62%);
+  mask-image:linear-gradient(to bottom, rgba(0,0,0,.85), transparent 62%);
+}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(46% 44% at 86% 4%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%), radial-gradient(40% 40% at 2% 28%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%);
+  transition:background .5s;
+}
+::selection{background:color-mix(in srgb, var(--accent) 26%, transparent)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+input{font:inherit}
+svg{display:block}
+.wrap{width:min(1260px,calc(100% - 56px));margin-inline:auto;position:relative;z-index:1}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:999px;z-index:60}
+.skip:focus{left:16px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+/* ---------- top bar ---------- */
+.top{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:baseline;gap:9px;font-weight:650;font-size:17px;letter-spacing:-.02em}
+.brand em{font-family:var(--serif);font-style:italic;font-weight:500;font-size:19px;color:var(--muted);letter-spacing:0}
+.brand .mark{width:23px;height:23px;border-radius:7px;background:var(--ink);color:var(--paper);display:grid;place-items:center;align-self:center;margin-right:2px}
+.top nav{display:flex;gap:26px;font-size:13px;color:var(--muted)}
+.top nav a{transition:color .2s}
+.top nav a:hover{color:var(--ink)}
+.top .side{display:flex;align-items:center;gap:12px}
+.ghlink{font-size:12.5px;color:var(--muted);border-bottom:1px solid transparent;transition:.2s}
+.ghlink:hover{color:var(--ink);border-color:var(--line-2)}
+.themebtn{width:36px;height:36px;border:1px solid var(--line-2);border-radius:50%;display:grid;place-items:center;color:var(--ink-2);transition:background .2s, transform .2s}
+.themebtn:hover{background:var(--surface);transform:rotate(12deg)}
+.themebtn svg{width:15px;height:15px}
+html[data-theme="dark"] .sun{display:block}
+html[data-theme="dark"] .moon{display:none}
+html:not([data-theme="dark"]) .sun{display:none}
+html:not([data-theme="dark"]) .moon{display:block}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:52px;align-items:center;padding:30px 0 80px}
+.eyebrow{display:flex;align-items:center;gap:10px;margin:0;font:600 10.5px/1.5 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.dots{display:inline-flex;gap:4px;align-items:center}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--c);display:block}
+.hero h1{margin:25px 0 0;font-weight:600;font-size:clamp(54px,7.5vw,106px);line-height:.99;letter-spacing:-.055em;color:var(--ink)}
+.hero h1 .l1{display:block}
+.hero h1 .l2{display:block;padding-left:.52em;white-space:nowrap}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:-.035em;color:var(--accent);transition:color .45s ease}
+.hero .lede{color:var(--ink-2);font-size:15px;line-height:1.85;max-width:35em;margin:24px 0 0}
+.hero .lede b{font-weight:600;color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 20px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.01em;transition:transform .25s, background .25s, border-color .25s, opacity .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{opacity:.9}
+.btn.ghost{border:1px solid var(--line-2);color:var(--ink-2)}
+.btn.ghost:hover{background:var(--surface);border-color:var(--ink-2)}
+.btn .mono{font:500 10px var(--mono);letter-spacing:.1em;opacity:.65}
+.facts{display:flex;flex-wrap:wrap;gap:20px 32px;margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--line);max-width:580px}
+.facts div{min-width:58px}
+.facts b{display:block;font-family:var(--serif);font-weight:500;font-size:29px;line-height:1;letter-spacing:-.02em}
+.facts span{display:block;margin-top:7px;font:500 9.5px var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+.plate{position:relative;padding:12px;border-radius:32px;background:linear-gradient(152deg,#1c2638 0%,#0b111c 60%,#070b12 100%);
+  box-shadow:0 60px 100px -52px rgba(9,19,40,.78), inset 0 1px 0 rgba(255,255,255,.1), inset 0 0 0 1px rgba(150,175,225,.12);}
+.plate .plate-in{border-radius:22px;overflow:hidden;border:1px solid rgba(160,185,235,.13);background:#0a101c}
+.hero-svg{display:block;width:100%;height:auto}
+.plate .pl-caption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 10px 3px;color:#7d8ca6;font:500 9px var(--mono);letter-spacing:.11em;text-transform:uppercase}
+.plate .pl-caption i{font-style:normal;display:flex;align-items:center;gap:6px}
+.plate .pl-dot{width:5px;height:5px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.h-kicker{font:600 8px var(--mono);letter-spacing:.16em;fill:#7f90ad}
+.h-title{font:500 17px var(--sans);letter-spacing:.01em;fill:#eef3fc}
+.h-sub{font:500 8px var(--mono);letter-spacing:.12em;fill:#7b8ba6}
+.h-num{font:600 7.4px var(--mono);letter-spacing:.14em}
+.h-name{font:600 15px var(--sans);letter-spacing:.02em;fill:#eef3fc}
+.h-en{font:500 7.2px var(--mono);letter-spacing:.06em;fill:#8d9bb4}
+
+/* ---------- library ---------- */
+#library{padding:0 0 84px;scroll-margin-top:12px}
+.libtop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;border-top:1px solid var(--line);padding-top:38px}
+.libtitle{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.libtitle h2{margin:0;font-family:var(--serif);font-size:42px;font-weight:500;letter-spacing:-.02em;line-height:1}
+.libtitle .en{font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.libcount{font:500 11px var(--mono);color:var(--muted);letter-spacing:.03em}
+.packbar{display:flex;gap:8px;margin-top:26px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.packtab{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--surface);white-space:nowrap;font-size:13px;font-weight:600;color:var(--ink-2);transition:transform .2s, border-color .2s, background .2s, color .2s}
+.packtab:hover{border-color:var(--line-2);transform:translateY(-1px)}
+.packtab .dot{width:8px;height:8px;border-radius:50%;background:var(--c,var(--muted));flex:none}
+.packtab .n{font:500 10px var(--mono);color:var(--muted)}
+.packtab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.packtab[aria-pressed="true"] .n{color:color-mix(in srgb, var(--paper) 62%, transparent)}
+.packtab[aria-pressed="true"] .dot{box-shadow:0 0 0 3px color-mix(in srgb, var(--c,var(--accent)) 28%, transparent)}
+.libbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:18px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;min-height:34px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:7px;height:33px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:12.5px;color:var(--ink-2);transition:background .2s,color .2s,border-color .2s,transform .2s}
+.chip:hover{border-color:var(--line-2);transform:translateY(-1px)}
+.chip .dot{width:6px;height:6px;border-radius:50%;background:var(--c,var(--muted))}
+.chip .n{font:500 10px var(--mono);color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip[aria-pressed="true"] .n{color:color-mix(in srgb, var(--paper) 62%, transparent)}
+.packinfo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;min-height:33px;font-size:11.5px;color:var(--muted)}
+.packinfo .dl{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;border:1px solid var(--line-2);border-radius:999px;color:var(--ink-2);font-weight:600;font-size:11.5px;transition:background .2s, border-color .2s}
+.packinfo .dl:hover{background:var(--card);border-color:var(--ink-2)}
+.libhint{font:500 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+.search{display:flex;align-items:center;gap:9px;width:min(320px,100%);height:40px;padding:0 8px 0 14px;margin-left:auto;border:1px solid var(--line-2);border-radius:999px;background:var(--surface);color:var(--muted);transition:border-color .2s, box-shadow .2s}
+.search:focus-within{border-color:var(--ink-2);box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 14%, transparent)}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font-size:13px}
+.search input::placeholder{color:var(--muted)}
+.search kbd{font:500 10px var(--mono);border:1px solid var(--line-2);border-bottom-width:2px;border-radius:6px;padding:2px 7px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(184px,1fr));gap:11px}
+.card{display:flex;flex-direction:column;text-align:left;padding:8px 8px 12px;border-radius:21px;background:var(--card);border:1px solid transparent;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line)}
+.card .tile{display:grid;place-items:center;height:122px;border-radius:14px;
+  background:radial-gradient(125% 125% at 14% 0%, color-mix(in srgb, var(--c) 19%, transparent), transparent 58%), color-mix(in srgb, var(--c) 7%, var(--card));}
+.card .glyph{width:52px;height:52px;color:var(--ink);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.card .glyph svg{width:100%;height:100%}
+.card:hover .glyph{transform:scale(1.08) rotate(-2deg)}
+.card .cardrow{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:11px 8px 0}
+.card .name{display:block;font-size:13.5px;font-weight:600;letter-spacing:-.005em;line-height:1.35}
+.card .id{display:block;margin-top:2px;font:500 10px var(--mono);color:var(--muted);letter-spacing:.01em}
+.card .plus{color:var(--muted);font-size:13px;line-height:1.45;opacity:.3;transition:opacity .2s}
+.card:hover .plus{opacity:.85}
+.card .origin{display:inline-flex;align-items:center;gap:5px;margin:7px 8px 0;font:500 9px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.card .origin i{width:5px;height:5px;border-radius:50%;background:var(--c);display:block}
+.empty{display:flex;flex-direction:column;align-items:center;gap:6px;padding:72px 24px;border:1px dashed var(--line-2);border-radius:24px;color:var(--muted);text-align:center}
+.empty b{color:var(--ink);font-size:18px;font-weight:600}
+.empty button{margin-top:10px;border-bottom:1px solid var(--line-2);color:var(--ink-2);font-size:13px}
+
+/* ---------- system ---------- */
+#system{padding:62px 0 64px;border-top:1px solid var(--line);scroll-margin-top:12px}
+.system-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:48px;align-items:end;margin-bottom:30px}
+.system-top h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4vw,52px);line-height:1.14;letter-spacing:-.025em;margin:17px 0 0}
+.system-top h2 em{font-style:italic;color:var(--accent)}
+.system-top p{color:var(--ink-2);font-size:14.5px;line-height:1.85;margin:0;max-width:31em}
+.system-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:14px;align-items:stretch}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.spec{background:var(--surface);padding:20px 20px 18px}
+.spec b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1;letter-spacing:-.02em}
+.spec span{display:block;margin-top:8px;color:var(--muted);font-size:11.5px;line-height:1.55}
+.packlist{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.packrow{display:grid;grid-template-columns:6px 128px 1fr auto;gap:14px;align-items:center;background:var(--surface);padding:13px 16px 13px 0;text-align:left;transition:background .2s}
+.packrow:hover{background:var(--card)}
+.packrow .bar{width:6px;height:100%;min-height:42px;background:var(--c)}
+.packrow b{display:block;font-size:13.5px;font-weight:600}
+.packrow .en{display:block;font:500 8.5px/1.45 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.packrow p{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.packrow .sample{display:flex;gap:4px;align-items:center}
+.packrow .sample span{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:var(--ink);background:color-mix(in srgb, var(--c) 10%, var(--card));border:1px solid color-mix(in srgb, var(--c) 22%, transparent)}
+.packrow .sample svg{width:20px;height:20px}
+.why{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:34px;align-items:center;margin-top:14px;padding:24px 26px;border-radius:22px;background:color-mix(in srgb, var(--accent) 6%, var(--surface));border:1px solid color-mix(in srgb, var(--accent) 20%, var(--line))}
+.why h3{margin:0;font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.25;letter-spacing:-.015em}
+.why h3 em{font-style:italic;color:var(--accent)}
+.why p{margin:0;color:var(--ink-2);font-size:13px;line-height:1.85}
+.why p b{color:var(--ink);font-weight:600}
+
+/* ---------- use ---------- */
+#use{padding:58px 0 74px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:46px;align-items:center;scroll-margin-top:12px}
+#use > *{min-width:0}
+#use h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.16;letter-spacing:-.02em;margin:16px 0 14px}
+#use p{color:var(--ink-2);font-size:14px;line-height:1.85;margin:0;max-width:29em}
+#use p + p{margin-top:11px}
+.uses{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.uses span{font:500 10px var(--mono);letter-spacing:.05em;border:1px solid var(--line);padding:5px 9px;border-radius:7px;color:var(--muted)}
+.code{background:#0b1320;color:#d9e4f6;border:1px solid rgba(150,180,240,.13);border-radius:22px;overflow:auto;min-width:0;max-width:100%;padding:23px 25px;font:11.5px/1.9 var(--mono);box-shadow:0 40px 70px -45px rgba(8,18,40,.6)}
+.code .cm{color:#657897}.code .k{color:#8ab8ff}.code .s{color:#9fe0b5}.code .f{color:#e7c68f}
+.footer{border-top:1px solid var(--line);padding:26px 0 48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;font-size:12px;color:var(--muted)}
+.footer a{border-bottom:1px solid var(--line-2);transition:.2s}
+.footer a:hover{color:var(--ink)}
+.footer .fine{max-width:60em;line-height:1.8}
+
+/* ---------- detail dialog ---------- */
+dialog.detail{width:min(920px,calc(100vw - 28px));max-height:calc(100vh - 28px);padding:0;border:1px solid var(--line);border-radius:30px;background:var(--surface);color:var(--ink);box-shadow:0 70px 140px -50px rgba(4,10,22,.65);overflow:auto}
+dialog.detail::backdrop{background:rgba(7,11,19,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.detail-shell{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);position:relative}
+.detail-art{position:relative;display:grid;place-items:center;min-height:440px;padding:36px;border-radius:30px 0 0 30px;
+  background:radial-gradient(120% 120% at 18% 0%, color-mix(in srgb, var(--c) 28%, transparent), transparent 56%), color-mix(in srgb, var(--c) 8%, var(--card));}
+.detail-art .plate-tag{position:absolute;left:24px;top:22px;font:600 9px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb, var(--c) 72%, var(--ink))}
+.detail-tile{width:min(210px,60vw);height:min(210px,60vw);border-radius:40px;display:grid;place-items:center;color:var(--ink);
+  background:radial-gradient(120% 120% at 20% 0%, color-mix(in srgb, var(--c) 22%, transparent), transparent 60%), color-mix(in srgb, var(--c) 10%, var(--card));
+  box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--c) 26%, transparent), 0 30px 50px -34px color-mix(in srgb, var(--c) 62%, transparent)}
+.detail-tile svg{width:112px;height:112px}
+.detail-body{padding:38px 36px 30px;min-width:0}
+.detail-body .eyebrow{font-size:9.5px}
+.detail-body h3{margin:17px 0 2px;font-family:var(--serif);font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05;letter-spacing:-.025em;overflow-wrap:anywhere}
+.detail-en{font:500 11px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin:2px 0 0}
+.detail-summary{margin:15px 0 0;color:var(--ink-2);font-size:14.5px;line-height:1.7}
+.detail-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+.detail-tags span{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card)}
+.detail-sizes{display:flex;align-items:flex-end;gap:20px;margin-top:20px;padding:15px 0 13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.detail-sizes .s{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--ink)}
+.detail-sizes .s .box{display:block;line-height:0}
+.detail-sizes .s svg{display:block;width:100%;height:100%}
+.detail-sizes .s small{font:500 9px var(--mono);color:var(--muted)}
+.detail-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+.detail-actions button{height:36px;display:inline-flex;align-items:center;gap:7px;padding:0 15px;border-radius:999px;border:1px solid var(--line-2);font-size:12px;font-weight:600;color:var(--ink-2);transition:background .2s,border-color .2s,transform .2s}
+.detail-actions button:hover{background:var(--card);border-color:var(--ink-2);transform:translateY(-1px)}
+.detail-actions button.pri{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.detail-id{margin:17px 0 0;font:500 10px var(--mono);color:var(--muted);letter-spacing:.03em}
+.detail-x{position:absolute;right:16px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb, var(--card) 78%, transparent);border:1px solid var(--line);color:var(--muted);font-size:15px;transition:.2s;z-index:2}
+.detail-x:hover{color:var(--ink);transform:rotate(90deg)}
+.toast{position:fixed;left:50%;bottom:28px;z-index:99;transform:translate(-50%,16px);opacity:0;pointer-events:none;background:var(--ink);color:var(--paper);padding:9px 18px;border-radius:999px;font-size:12.5px;font-weight:600;transition:opacity .25s, transform .25s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+[hidden]{display:none !important}
+
+@media (max-width:1020px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:10px}
+  .plate{max-width:620px}
+  .system-top{grid-template-columns:1fr;gap:14px}
+  .system-grid{grid-template-columns:1fr}
+  .why{grid-template-columns:1fr;gap:10px}
+  #use{grid-template-columns:1fr;gap:24px}
+  .top nav{display:none}
+  .detail-shell{grid-template-columns:1fr}
+  .detail-art{border-radius:30px 30px 0 0;min-height:250px;padding:26px}
+  .detail-tile{width:160px;height:160px;border-radius:30px}
+  .detail-tile svg{width:86px;height:86px}
+  .detail-body{padding:24px 26px 26px}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .top{height:66px}
+  .ghlink{display:none}
+  .hero h1{font-size:clamp(46px,14vw,72px)}
+  .hero h1 .l2{padding-left:.3em}
+  .facts{gap:18px 22px}
+  .libtitle h2{font-size:34px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:9px}
+  .card .tile{height:104px}
+  .card .glyph{width:44px;height:44px}
+  .specs{grid-template-columns:1fr}
+  .packrow{grid-template-columns:6px 92px 1fr;padding-right:12px}
+  .packrow .sample{display:none}
+  .libbar{gap:10px}
+  .search{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.001ms !important;animation-duration:.001ms !important}
+}
+</style>
+<script>
+try {
+  var savedTheme = localStorage.getItem('atlas-science-theme');
+  var pickedTheme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme
+    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = pickedTheme;
+} catch (error) { document.documentElement.dataset.theme = 'light'; }
+</script>
+</head>
+<body>
+<a class="skip" href="#library">跳到图符库</a>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#" aria-label="opmio market">
+      <span class="mark" aria-hidden="true">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 21 12 12 21 3 12z"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/></svg>
+      </span>
+      opmio <em>market</em>
+    </a>
+    <nav aria-label="页内导航">
+      <a href="#library">图符库</a>
+      <a href="#system">设计语言</a>
+      <a href="#use">使用</a>
+    </nav>
+    <div class="side">
+      <a class="ghlink" href="gallery.html">Atlas 架构图标 ↗</a>
+      <a class="ghlink" href="https://github.com/clear2x/opmio-market" rel="noreferrer">GitHub ↗</a>
+      <button class="themebtn" type="button" data-theme-toggle aria-label="切换深浅色">
+        <svg class="moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8z"/></svg>
+        <svg class="sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="dots" aria-hidden="true">
+            <i style="--c:#d97706"></i><i style="--c:#0e8fa8"></i><i style="--c:#6d5bd0"></i><i style="--c:#14966b"></i><i style="--c:#c2478f"></i>
+          </span>
+          OPMIO MARKET · ATLAS FIELD SERIES
+        </p>
+        <h1 id="hero-title"><span class="l1">五个学科，</span><span class="l2">同一种<em>线</em>。</span></h1>
+        <p class="lede"><b>150 枚原创线稿图标</b>，分属电路、水利、科研、生物、化学五套图符。同一张 24 × 24 网格、同一条 1.75 描边：从一枚电阻到一座水坝，从细胞到苯环，画出来的都像是一家人。</p>
+        <div class="actions">
+          <a class="btn primary" href="#library">逛图符库 <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="#system">看看设计语言 <span class="mono">THE SYSTEM</span></a>
+        </div>
+        <div class="facts" role="list" aria-label="图符系列数据">
+          <div role="listitem"><b>5</b><span>Packs</span></div>
+          <div role="listitem"><b>150</b><span>Icons</span></div>
+          <div role="listitem"><b>25</b><span>Categories</span></div>
+          <div role="listitem"><b>24 × 24</b><span>Grid</span></div>
+          <div role="listitem"><b>1.75</b><span>Stroke</span></div>
+          <div role="listitem"><b>SVG</b><span>Format</span></div>
+        </div>
+      </div>
+      <div class="plate" aria-label="五套图符的样本图版">
+        <div class="plate-in">
+<svg class="hero-svg" viewBox="0 0 560 566" role="img" aria-label="五门学科的样本图版：电路、水利、科研、生物与化学图符各占一行。">
+<defs>
+<linearGradient id="sh-base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#131d2f"/><stop offset=".55" stop-color="#0a101b"/><stop offset="1" stop-color="#070b12"/></linearGradient>
+<pattern id="sh-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9fb2d6" fill-opacity=".2"/></pattern>
+<filter id="sh-soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="42"/></filter>
+</defs>
+<rect width="560" height="566" fill="url(#sh-base)"/>
+<ellipse cx="488" cy="36" rx="200" ry="120" fill="#6d5bd0" fill-opacity=".26" filter="url(#sh-soft)"/>
+<ellipse cx="52" cy="542" rx="190" ry="112" fill="#0e8fa8" fill-opacity=".22" filter="url(#sh-soft)"/>
+<ellipse cx="300" cy="300" rx="220" ry="150" fill="#c2478f" fill-opacity=".08" filter="url(#sh-soft)"/>
+<rect width="560" height="566" fill="url(#sh-dots)"/>
+<text x="24" y="33" class="h-kicker">ATLAS · FIELD SERIES</text>
+<text x="536" y="33" text-anchor="end" class="h-kicker">5 PACKS · 150 ICONS</text>
+<text x="24" y="60" class="h-title">五门学科，一张图版</text>
+<text x="536" y="59" text-anchor="end" class="h-sub">PLATE 01 / 05</text>
+<rect x="20" y="82" width="520" height="86" rx="18" fill="#d97706" fill-opacity=".13" stroke="#d97706" stroke-opacity=".44"/>
+<rect x="32" y="99" width="3.5" height="52" rx="1.75" fill="#d97706"/>
+<text x="47" y="109" class="h-num" fill="#d97706">01 / CIRCUIT</text>
+<text x="47" y="131" class="h-name">电路图符</text>
+<text x="47" y="147" class="h-en">Circuit Diagram Icons</text>
+<rect x="238" y="95" width="60" height="60" rx="15" fill="#d97706" fill-opacity=".2" stroke="#d97706" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="250" y="107" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3.1 12h3.4M17.5 12h3.4"/> <rect x="6.5" y="9.9" width="11" height="4.2" rx="0.4"/>
+</svg>
+<rect x="310" y="95" width="60" height="60" rx="15" fill="#d97706" fill-opacity=".2" stroke="#d97706" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="322" y="107" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="7.8"/> <path d="M3.1 12h5.3M8.4 7.4v9.2"/> <path d="M8.4 10.2 14.4 6.6V3.1M8.4 13.8 14.4 17.4V20.9"/> <path d="M13.2 14.6 13.4 17l-2.2 1"/>
+</svg>
+<rect x="382" y="95" width="60" height="60" rx="15" fill="#d97706" fill-opacity=".2" stroke="#d97706" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="394" y="107" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6.2 4.4v15.2L19.4 12z"/> <path d="M3.1 9.2h3.1M3.1 14.8h3.1M19.4 12h1.5"/> <path d="M8.7 9.4h2M9.7 8.4v2M8.7 14.8h2"/>
+</svg>
+<rect x="454" y="95" width="60" height="60" rx="15" fill="#d97706" fill-opacity=".2" stroke="#d97706" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="466" y="107" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6.8 5.6h5.4a6.4 6.4 0 0 1 0 12.8H6.8z"/> <path d="M3.1 9.2h3.7M3.1 14.8h3.7M18.6 12h2.3"/>
+</svg>
+<rect x="20" y="175" width="520" height="86" rx="18" fill="#0e8fa8" fill-opacity=".13" stroke="#0e8fa8" stroke-opacity=".44"/>
+<rect x="32" y="192" width="3.5" height="52" rx="1.75" fill="#0e8fa8"/>
+<text x="47" y="202" class="h-num" fill="#0e8fa8">02 / WATER</text>
+<text x="47" y="224" class="h-name">水利图符</text>
+<text x="47" y="240" class="h-en">Hydraulic &amp; Water Icons</text>
+<rect x="238" y="188" width="60" height="60" rx="15" fill="#0e8fa8" fill-opacity=".2" stroke="#0e8fa8" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="250" y="200" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 18.4h5.9V5h4.8l5.4 13.4H3z"/>
+  <path d="M3 10.2q1.475-1.6 2.95 0t2.95 0M3 14.4q1.475-1.6 2.95 0t2.95 0"/>
+</svg>
+<rect x="310" y="188" width="60" height="60" rx="15" fill="#0e8fa8" fill-opacity=".2" stroke="#0e8fa8" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="322" y="200" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6.6 19.4V5.2M17.4 19.4V5.2M6.6 5.2h10.8"/>
+  <path d="M12 9.4V3.6M9.9 3.6h4.2"/>
+  <path d="M8.8 9.4h6.4v5H8.8z"/>
+  <path d="M8.8 17.2q1.6-1.2 3.2 0t3.2 0"/>
+</svg>
+<rect x="382" y="188" width="60" height="60" rx="15" fill="#0e8fa8" fill-opacity=".2" stroke="#0e8fa8" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="394" y="200" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 18.2V5.4h3l3 12.8z"/>
+  <path d="M2.8 7.8q1.05-1.1 2.1 0t2.1 0"/>
+  <path d="M10 8h5.9a1.4 1.4 0 0 1 1.4 1.4v0.2"/>
+  <circle cx="17.3" cy="12.4" r="2.8"/>
+  <path d="M17.3 12.4v2.8M17.3 12.4l-2.42-1.4M17.3 12.4l2.42-1.4"/>
+  <circle cx="17.3" cy="12.4" r="1.15" fill="currentColor" stroke="none"/>
+  <path d="M15.2 19.2q1.45-1.25 2.9 0t2.9 0"/>
+</svg>
+<rect x="454" y="188" width="60" height="60" rx="15" fill="#0e8fa8" fill-opacity=".2" stroke="#0e8fa8" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="466" y="200" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3.4c4.2 0 7.6 3.2 8.2 7.2 0.5 3.4-1.2 6.8-4 8.8-1.3 0.9-2.7 1.4-4.2 1.4s-2.9-0.5-4.2-1.4c-2.8-2-4.5-5.4-4-8.8 0.6-4 4-7.2 8.2-7.2z"/>
+  <path d="M12 20.8C12 19.4 11.6 18.2 11.8 16.8 12 15.4 12.4 14.6 12.4 13.6"/>
+  <path d="M12.4 13.6C12.2 11.6 10.8 10.2 9.8 9 9 8 8.4 7.2 7.8 6.6M12.4 13.6C13 11.8 13.9 10.8 15 9.9 16 9.1 16.2 7.8 16 6.8"/>
+  <path d="M6.8 11.6C7.9 11.2 8.8 10.4 9.7 9.1M17.6 12.2C16.8 11.5 16 10.7 15.1 9.9M15.4 15.4C14.2 15.7 12.9 16.2 11.85 16.75"/>
+</svg>
+<rect x="20" y="268" width="520" height="86" rx="18" fill="#6d5bd0" fill-opacity=".13" stroke="#6d5bd0" stroke-opacity=".44"/>
+<rect x="32" y="285" width="3.5" height="52" rx="1.75" fill="#6d5bd0"/>
+<text x="47" y="295" class="h-num" fill="#6d5bd0">03 / RESEARCH</text>
+<text x="47" y="317" class="h-name">科研图符</text>
+<text x="47" y="333" class="h-en">Research &amp; Science Icons</text>
+<rect x="238" y="281" width="60" height="60" rx="15" fill="#6d5bd0" fill-opacity=".2" stroke="#6d5bd0" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="250" y="293" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="9.3" y="2.8" width="4.2" height="6.2" rx="1.2"/> <path d="M10.2 9v1.4l.5 1h2.6l.5-1V9"/> <path d="M4.8 14.4h12M16.8 20.2v-9.9a3.8 3.8 0 0 0-3.8-3.8h.5"/> <path d="M4 20.2h16"/>
+</svg>
+<rect x="310" y="281" width="60" height="60" rx="15" fill="#6d5bd0" fill-opacity=".2" stroke="#6d5bd0" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="322" y="293" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4.2 3.4v16h16.8"/> <path d="M10.4 19.4v1.1M15 19.4v1.1M4.2 8.4H3.1M4.2 14H3.1"/> <path d="M12.6 5.2v11.6M11.2 5.2h2.8M11.2 16.8h2.8M6.2 11h12.8M6.2 9.8v2.4M19 9.8v2.4"/> <circle cx="12.6" cy="11" r="1.5" fill="currentColor" stroke="none"/>
+</svg>
+<rect x="382" y="281" width="60" height="60" rx="15" fill="#6d5bd0" fill-opacity=".2" stroke="#6d5bd0" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="394" y="293" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="12" cy="12" rx="9.2" ry="3.5"/> <path d="M7.4 4.03A9.2 3.5 60 1 1 16.6 19.97A9.2 3.5 60 1 1 7.4 4.03"/> <path d="M16.6 4.03A9.2 3.5 -60 1 1 7.4 19.97A9.2 3.5 -60 1 1 16.6 4.03"/> <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/> <circle cx="18.5" cy="14.47" r="1.35" fill="currentColor" stroke="none"/>
+</svg>
+<rect x="454" y="281" width="60" height="60" rx="15" fill="#6d5bd0" fill-opacity=".2" stroke="#6d5bd0" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="466" y="293" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="5.2"/> <path d="M3.17 15.22A9.4 2.95 -20 0 0 20.83 8.79"/> <path d="M3.17 15.22A9.4 2.95 -20 0 1 6.88 11.11"/> <path d="M15.35 8.03A9.4 2.95 -20 0 1 20.83 8.79"/> <path d="M9.6 10.2c1.2.5 2.6.5 3.8 0"/>
+</svg>
+<rect x="20" y="361" width="520" height="86" rx="18" fill="#14966b" fill-opacity=".13" stroke="#14966b" stroke-opacity=".44"/>
+<rect x="32" y="378" width="3.5" height="52" rx="1.75" fill="#14966b"/>
+<text x="47" y="388" class="h-num" fill="#14966b">04 / BIOLOGY</text>
+<text x="47" y="410" class="h-name">生物图符</text>
+<text x="47" y="426" class="h-en">Biology Icons</text>
+<rect x="238" y="374" width="60" height="60" rx="15" fill="#14966b" fill-opacity=".2" stroke="#14966b" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="250" y="386" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8.5 3C8.5 7 15.5 7 15.5 12 15.5 17 8.5 17 8.5 21M15.5 3C15.5 7 8.5 7 8.5 12 8.5 17 15.5 17 15.5 21"/> <path d="M9.8 5.4H14.2M8.7 12H15.3M9.8 18.6H14.2"/>
+</svg>
+<rect x="310" y="374" width="60" height="60" rx="15" fill="#14966b" fill-opacity=".2" stroke="#14966b" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="322" y="386" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12.1 3.2C16.7 3 20.6 6.4 20.8 11.2 21 16.3 17.3 20.7 12.2 20.8 8.6 20.9 5.8 19 4.5 16.3 3.1 13.5 3.9 9.6 6.2 6.9 7.7 5 9.8 3.3 12.1 3.2Z"/> <circle cx="10.3" cy="10.5" r="2.8"/> <circle cx="16.1" cy="8.3" r="1.3" fill="currentColor" stroke="none"/> <circle cx="15.9" cy="15.5" r="1.3" fill="currentColor" stroke="none"/>
+</svg>
+<rect x="382" y="374" width="60" height="60" rx="15" fill="#14966b" fill-opacity=".2" stroke="#14966b" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="394" y="386" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="6.4" cy="9.4" r="2.4"/> <path d="M5.4 7.4C4.6 6.2 4 4.9 3.5 3.4M7 7.1c.2-1.1.3-2.5.4-3.9M4.2 9.9c-.6.7-1.2 1.5-1.5 2.5"/> <rect x="9.7" y="7.95" width="2.6" height="2.9" rx="1.3"/> <rect x="14.7" y="7.95" width="2.6" height="2.9" rx="1.3"/> <path d="M8.8 9.4h.9M12.3 9.4h2.4M17.3 9.4H19M19 9.4l1.9-1.7M19 9.4h2.2M19 9.4l1.9 1.7"/>
+</svg>
+<rect x="454" y="374" width="60" height="60" rx="15" fill="#14966b" fill-opacity=".2" stroke="#14966b" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="466" y="386" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/> <path d="M5 19l-1.8 1.8M5.2 18.8 17.3 6.7M10.3 13.7l-1.5-1.5M12.7 11.3l1.6 1.6"/>
+</svg>
+<rect x="20" y="454" width="520" height="86" rx="18" fill="#c2478f" fill-opacity=".13" stroke="#c2478f" stroke-opacity=".44"/>
+<rect x="32" y="471" width="3.5" height="52" rx="1.75" fill="#c2478f"/>
+<text x="47" y="481" class="h-num" fill="#c2478f">05 / CHEMISTRY</text>
+<text x="47" y="503" class="h-name">化学图符</text>
+<text x="47" y="519" class="h-en">Chemistry Icons</text>
+<rect x="238" y="467" width="60" height="60" rx="15" fill="#c2478f" fill-opacity=".2" stroke="#c2478f" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="250" y="479" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9.6 4.4v2.8l-4.7 11.0a1.9 1.9 0 0 0 1.8 2.6h10.6a1.9 1.9 0 0 0 1.8-2.6l-4.7-11.0V4.4"/> <path d="M8.7 4.4h6.6"/> <path d="M6.45 14.6h11.1"/>
+</svg>
+<rect x="310" y="467" width="60" height="60" rx="15" fill="#c2478f" fill-opacity=".2" stroke="#c2478f" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="322" y="479" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 4 18.93 8v8L12 20l-6.93-4V8z"/> <path d="M12.17 7.1 16.16 9.4M16.16 14.6 12.17 16.9M7.67 9.7v4.6"/>
+</svg>
+<rect x="382" y="467" width="60" height="60" rx="15" fill="#c2478f" fill-opacity=".2" stroke="#c2478f" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="394" y="479" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9.8 2.7h4.4"/> <path d="M10.8 2.7v7.3M13.2 2.7v7.3"/> <path d="M13.2 4.8h1.6M13.2 6.9h1.6"/> <circle cx="12" cy="10.7" r="1.4"/> <path d="M13.4 10.7h2.4M15.8 9.6v2.2"/> <path d="M12 12.1v.9"/> <circle cx="12" cy="14.5" r=".9" fill="currentColor" stroke="none"/> <path d="M8.7 16.8h6.6"/> <path d="M9.6 16.8v1.2L5.6 20.0q-1 1.2.5 1.2h11.8q1.5 0 .5-1.2L14.4 18v-1.2"/>
+</svg>
+<rect x="454" y="467" width="60" height="60" rx="15" fill="#c2478f" fill-opacity=".2" stroke="#c2478f" stroke-opacity=".58"/>
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" x="466" y="479" width="36" height="36" style="color:#f1f5fc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3.8 19.1 7.9v8.2L12 20.2l-7.1-4.1V7.9z"/> <path d="M12 12V3.8M12 12 4.9 16.1M12 12l7.1 4.1"/> <circle cx="12" cy="3.8" r="1.35" fill="currentColor" stroke="none"/> <circle cx="19.1" cy="7.9" r="1.35" fill="currentColor" stroke="none"/> <circle cx="19.1" cy="16.1" r="1.35" fill="currentColor" stroke="none"/> <circle cx="12" cy="20.2" r="1.35" fill="currentColor" stroke="none"/> <circle cx="4.9" cy="16.1" r="1.35" fill="currentColor" stroke="none"/> <circle cx="4.9" cy="7.9" r="1.35" fill="currentColor" stroke="none"/> <circle cx="12" cy="12" r="1.35" fill="currentColor" stroke="none"/>
+</svg>
+</svg>
+        </div>
+        <div class="pl-caption"><i><span class="pl-dot"></span> atlas / field series · plate 01</i><span>stroke 1.75 · grid 24 · MIT</span></div>
+      </div>
+    </section>
+
+    <section id="library" aria-labelledby="lib-title">
+      <div class="libtop">
+        <div class="libtitle">
+          <h2 id="lib-title">图符库</h2>
+          <span class="en">The Library</span>
+          <span class="libcount" id="lib-count" aria-live="polite">150 枚</span>
+        </div>
+        <div class="packinfo" id="packinfo"></div>
+      </div>
+      <div class="packbar" id="packbar" role="group" aria-label="选择图符包"></div>
+      <div class="libbar">
+        <div class="chips" id="chips" role="group" aria-label="按类别筛选"></div>
+        <label class="search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input id="q" type="search" placeholder="搜索电阻、水坝、细胞、苯环…" autocomplete="off" spellcheck="false" aria-label="搜索图标">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <b>没有找到这样的图符</b>
+        <span>换个词试试，中文、英文或常见别名都可以。</span>
+        <button type="button" id="clear-search">清除筛选</button>
+      </div>
+    </section>
+
+    <section id="system" aria-labelledby="system-title">
+      <div class="system-top">
+        <div>
+          <p class="eyebrow"><span class="dots" aria-hidden="true"><i style="--c:var(--accent)"></i></span> THE SYSTEM</p>
+          <h2 id="system-title">一套线，<em>五种</em><br>看世界的方法。</h2>
+        </div>
+        <p>五个领域各有自己的符号习惯，但到了这里，都收进同一套克制的语法：24 × 24 的网格、1.75 的描边、圆角端点，颜色只取 <span style="font-family:var(--mono);font-size:12px">currentColor</span>。没有渐变、没有阴影、没有多余的字——放进论文、样张或白板，都清楚得像印刷品。</p>
+      </div>
+      <div class="system-grid">
+        <div class="specs">
+          <div class="spec"><b>24 × 24</b><span>统一网格，光学居中与留白</span></div>
+          <div class="spec"><b>1.75</b><span>描边粗细，16 px 仍可辨认</span></div>
+          <div class="spec"><b>Round</b><span>圆端与圆角连接，气质一致</span></div>
+          <div class="spec"><b>1 : 1</b><span>一枚图标，只讲一个概念</span></div>
+          <div class="spec"><b>24+</b><span>每套至少 24 枚，这里都是 30 枚</span></div>
+          <div class="spec"><b>MIT</b><span>原创线稿，可自由用于商业项目</span></div>
+        </div>
+        <div class="packlist" id="packlist"></div>
+      </div>
+      <div class="why">
+        <h3>为什么是 <em>SVG</em>，<br>而不是 three.js 或 Blender？</h3>
+        <p>这批图要进的是<b>电路图、工程图、论文插图与教学稿</b>，不是三维场景。纯路径 SVG 任意放大都不糊，天生支持 <b>currentColor</b> 跟随深浅色，单枚不到 2 KB，还能在 Figma、Keynote 或代码里直接改节点。<b>three.js</b> 适合做交互式三维演示，<b>Blender</b> 适合做立体模型或渲染动画——它们会用在另一类内容上；而图符，矢量线稿就是最清晰、最耐看、最经得起编辑的选择。</p>
+      </div>
+    </section>
+
+    <section id="use" aria-labelledby="use-title">
+      <div>
+        <p class="eyebrow"><span class="dots" aria-hidden="true"><i style="--c:var(--accent)"></i></span> HOW TO USE</p>
+        <h2 id="use-title">一组 JSON，<br>五套拿去就用。</h2>
+        <p>每套图符包都是一个可校验的 JSON：每个图标带着自己的 SVG、中文名、英文名、关键词与一句话说明。从 <span style="font-family:var(--mono);font-size:12px">index.json</span> 的 <span style="font-family:var(--mono);font-size:12px">icons</span> 里按 id 找到任意一套，或直接取单个 SVG 文件。</p>
+        <p>SVG 使用 <span style="font-family:var(--mono);font-size:12px">currentColor</span>：放进网页、Figma、Keynote，或者嵌进你的图表，颜色都会跟着宿主走。</p>
+        <div class="uses"><span>SVG</span><span>JSON</span><span>150 ICONS</span><span>CURRENTCOLOR</span><span>ZERO DEPENDENCY</span><span>MIT</span></div>
+      </div>
+      <pre class="code" aria-label="使用示例代码"><span class="cm">// 1. 从商店目录里找到你需要的图符包</span>
+<span class="k">const</span> index = <span class="k">await</span> fetch(<span class="s">'…/opmio-market/main/index.json'</span>).<span class="f">then</span>((r) => r.<span class="f">json</span>());
+<span class="k">const</span> circuit = index.icons.<span class="f">find</span>((pack) => pack.id === <span class="s">'circuit'</span>);
+<span class="k">const</span> pack = <span class="k">await</span> fetch(circuit.download).<span class="f">then</span>((r) => r.<span class="f">json</span>());
+
+<span class="cm">// 2. 按 id 取出一枚图符——例如电阻器</span>
+<span class="k">const</span> resistor = pack.icons.<span class="f">find</span>((icon) => icon.id === <span class="s">'resistor'</span>);
+
+<span class="cm">// 3. 放进页面；颜色跟随 currentColor</span>
+document.body.<span class="f">insertAdjacentHTML</span>(<span class="s">'beforeend'</span>, resistor.svg);</pre>
+    </section>
+
+    <footer class="footer">
+      <div class="fine"><b style="color:var(--ink);font-weight:600">Atlas 学科图符</b> · opmio-market 公共市场 · MIT 许可 · 五套图标均为原创线稿，遵循通用电路、水利、科研、生物与化学制图习惯，不是对任何标准图集或品牌标识的复制。</div>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <a href="atlas.json">atlas.json</a>
+        <a href="gallery.html">Atlas 架构图标</a>
+        <a href="../index.json">商店目录 index.json</a>
+        <a href="https://github.com/clear2x/opmio-market" rel="noreferrer">GitHub ↗</a>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<dialog class="detail" id="detail" aria-labelledby="detail-name">
+  <div class="detail-shell">
+    <button class="detail-x" type="button" id="detail-close" aria-label="关闭">✕</button>
+    <div class="detail-art" id="detail-art">
+      <span class="plate-tag" id="detail-tag"></span>
+      <div class="detail-tile" id="detail-tile"></div>
+    </div>
+    <div class="detail-body">
+      <p class="eyebrow" id="detail-eyebrow"></p>
+      <h3 id="detail-name"></h3>
+      <p class="detail-en" id="detail-en"></p>
+      <p class="detail-summary" id="detail-summary"></p>
+      <div class="detail-tags" id="detail-tags"></div>
+      <div class="detail-sizes" id="detail-sizes" aria-label="不同尺寸预览"></div>
+      <div class="detail-actions">
+        <button class="pri" type="button" id="copy-svg">复制 SVG</button>
+        <button type="button" id="download-svg">下载 SVG</button>
+        <button type="button" id="copy-id">复制图标名</button>
+      </div>
+      <p class="detail-id"><span id="detail-pack"></span> / <span id="detail-id"></span></p>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script id="science-data" type="application/json">[{"id":"circuit","name":"电路图符","en":"Circuit Diagram Icons","tagline":"把电流的路径，画成一套清晰的符号。","summary":"30 枚原创 24 × 24 电路图符：5 个类别，用 Atlas 线描语言重绘常见电气原理图符号，适合电路图、电子笔记与 PCB / 模块草图。","color":"#d97706","icon":"zap","categories":[{"id":"passive","name":"无源元件","en":"Passive Components","color":"#d97706","description":"电阻、电容、电感与变压器：电路里最安静的那一层。"},{"id":"semiconductor","name":"半导体与有源","en":"Semiconductors & Active","color":"#c2410c","description":"二极管、光电管与晶体管：让电流有方向、会开关。"},{"id":"power","name":"电源与参考","en":"Power & Reference","color":"#be123c","description":"电池、交直流源、电流源、接地与电源轨：电路的起点。"},{"id":"switch-protect","name":"开关与保护","en":"Switching & Protection","color":"#7c3aed","description":"开关、继电器、熔断器、断路器与热敏电阻：接通，也守住边界。"},{"id":"instrument","name":"信号与测量","en":"Signal & Measurement","color":"#0f766e","description":"运放、逻辑门、芯片、天线与电表：放大、判断与读数。"}],"icons":[{"id":"resistor","name":"电阻器","en":"Resistor","category":"passive","summary":"限制电流、分配电压的基础无源元件。","keywords":["电阻","电阻器","resistor","res","欧姆","ohm","限流","分压"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h3.4M17.5 12h3.4\"/> <rect x=\"6.5\" y=\"9.9\" width=\"11\" height=\"4.2\" rx=\"0.4\"/>\n<\/svg>"},{"id":"capacitor","name":"电容器","en":"Capacitor","category":"passive","summary":"储存电荷、隔直通交的两片极板。","keywords":["电容","电容器","capacitor","cap","滤波","隔直","储能","容抗"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h6.3M14.6 12h6.3M9.4 5.2v13.6M14.6 5.2v13.6\"/>\n<\/svg>"},{"id":"electrolytic-capacitor","name":"电解电容","en":"Electrolytic Capacitor","category":"passive","summary":"带正负极性的电容器，平直极板为正。","keywords":["电解电容","电解电容器","electrolytic capacitor","极性电容","polarized capacitor","滤波","正负极"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h6.3M15.5 12h5.4M9.4 5.2v13.6\"/> <path d=\"M13.6 5.4Q17.4 12 13.6 18.6\"/> <path d=\"M4.5 7.4h2.6M5.8 6.1v2.6\"/>\n<\/svg>"},{"id":"inductor","name":"电感器","en":"Inductor","category":"passive","summary":"把电流变成磁场的线圈。","keywords":["电感","电感器","inductor","coil","线圈","感抗","扼流","储能"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 13.1h2.3a2.2 2.2 0 0 1 4.4 0a2.2 2.2 0 0 1 4.4 0a2.2 2.2 0 0 1 4.4 0h2.3\"/>\n<\/svg>"},{"id":"transformer","name":"变压器","en":"Transformer","category":"passive","summary":"靠磁耦合升降交流电压的线圈对。","keywords":["变压器","transformer","xfmr","线圈","磁耦合","升压","降压","隔离"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 5.4h5.3a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4h-5.3\"/> <path d=\"M20.9 5.4h-5.3a2.2 2.2 0 0 1 0 4.4a2.2 2.2 0 0 1 0 4.4a2.2 2.2 0 0 1 0 4.4h5.3\"/> <path d=\"M10.8 4.9v14.2M13.2 4.9v14.2\"/>\n<\/svg>"},{"id":"potentiometer","name":"电位器","en":"Potentiometer","category":"passive","summary":"带滑动触点的可调电阻，用来分压或调阻。","keywords":["电位器","potentiometer","pot","可变电阻","wiper","滑动触点","分压","调阻"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 15.6h2.5M18.4 15.6h2.5\"/> <rect x=\"5.6\" y=\"13.6\" width=\"12.8\" height=\"4\" rx=\"0.4\"/> <path d=\"M12 4v7.8M10.1 9.8 12 11.8l1.9-2\"/>\n<\/svg>"},{"id":"diode","name":"二极管","en":"Diode","category":"semiconductor","summary":"只让电流单向通过的二端器件。","keywords":["二极管","diode","整流","rectifier","单向导电","阳极","阴极","anode","cathode"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h4.9M16 12h4.9\"/> <path d=\"M8 7.6v8.8l8-4.4z\"/> <path d=\"M16 7.4v9.2\"/>\n<\/svg>"},{"id":"zener-diode","name":"稳压二极管","en":"Zener Diode","category":"semiconductor","summary":"反向击穿时仍能稳住电压的二极管。","keywords":["稳压二极管","齐纳二极管","zener","zener diode","稳压","基准电压","反向击穿","clamp"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h4.9M15.6 12h5.3\"/> <path d=\"M8 7.6v8.8l7.6-4.4z\"/> <path d=\"M15.6 7.4v9.2M15.6 7.4h-2M15.6 16.6h2\"/>\n<\/svg>"},{"id":"led","name":"发光二极管","en":"LED","category":"semiconductor","summary":"通电时向外发光的二极管。","keywords":["发光二极管","led","light emitting diode","指示灯","发光","indicator","照明"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 14.3h4.5M14.4 14.3h6.5\"/> <path d=\"M7.6 10.8v7l6.8-3.5z\"/> <path d=\"M14.4 10.6v7.4\"/> <path d=\"M11.4 8.6 14 6M11.9 6.6 14 6l-.6 2.1\"/> <path d=\"M16.2 8.6 18.8 6M16.7 6.6 18.8 6l-.6 2.1\"/>\n<\/svg>"},{"id":"photodiode","name":"光电二极管","en":"Photodiode","category":"semiconductor","summary":"把接收到的光变成电流的二极管。","keywords":["光电二极管","photodiode","光敏二极管","光电检测","光传感器","photo sensor","光电流"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 14.3h4.5M14.4 14.3h6.5\"/> <path d=\"M7.6 10.8v7l6.8-3.5z\"/> <path d=\"M14.4 10.6v7.4\"/> <path d=\"M5.3 5.3 8 8M8 6 8 8H6\"/> <path d=\"M10.1 5.3 12.8 8M12.8 6v2h-2\"/>\n<\/svg>"},{"id":"npn-transistor","name":"NPN 三极管","en":"NPN Transistor","category":"semiconductor","summary":"用微小基极电流控制大电流的 NPN 双极晶体管。","keywords":["NPN 三极管","三极管","晶体管","npn","bjt","transistor","放大","开关管","发射极"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"7.8\"/> <path d=\"M3.1 12h5.3M8.4 7.4v9.2\"/> <path d=\"M8.4 10.2 14.4 6.6V3.1M8.4 13.8 14.4 17.4V20.9\"/> <path d=\"M13.2 14.6 13.4 17l-2.2 1\"/>\n<\/svg>"},{"id":"mosfet","name":"MOSFET","en":"MOSFET","category":"semiconductor","summary":"用栅极电压控制通断的场效应晶体管。","keywords":["mosfet","场效应管","mos 管","n 沟道","fet","nmos","栅极","开关管"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h6.7M9.8 6.2v11.6\"/> <path d=\"M12.6 5.4v3.2M12.6 11v2M12.6 15.4v3.2\"/> <path d=\"M12.6 7h7.9V3.1M12.6 17h7.9M12.6 12h7.9v8.9\"/> <path d=\"M16.4 10.9 14.6 12l1.8 1.1\"/>\n<\/svg>"},{"id":"battery","name":"电池组","en":"Battery","category":"power","summary":"多节电芯串联而成的直流电源。","keywords":["电池","电池组","battery","电芯","cell","直流电源","供电","蓄电池"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h4.9M16 12h4.9\"/> <path d=\"M8 4.8v14.4M10.6 7.6v8.8M13.4 4.8v14.4M16 7.6v8.8\"/>\n<\/svg>"},{"id":"dc-source","name":"直流电源","en":"DC Source","category":"power","summary":"提供恒定电压的直流电压源。","keywords":["直流电源","dc source","电压源","vdc","dc voltage","恒压","直流电"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M10.7 8.8h2.6M12 7.5v2.6M10.7 15.2h2.6\"/>\n<\/svg>"},{"id":"ac-source","name":"交流电源","en":"AC Source","category":"power","summary":"输出正弦交流电压的电源。","keywords":["交流电源","ac source","电压源","vac","ac voltage","正弦波","交流电"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M8.4 12c1-2.9 2.4-2.9 3.6 0s2.6 2.9 3.6 0\"/>\n<\/svg>"},{"id":"current-source","name":"电流源","en":"Current Source","category":"power","summary":"输出恒定电流的理想电流源。","keywords":["电流源","current source","恒流源","恒流","current","激励","偏置"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M8.2 12h6.5M12.8 10.9 14.7 12l-1.9 1.1\"/>\n<\/svg>"},{"id":"ground","name":"接地","en":"Ground","category":"power","summary":"电路中的零电位参考点。","keywords":["接地","地","ground","gnd","earth","参考电位","零电位","公共端"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.4v8.6M4.8 12h14.4M7.2 15.7h9.6M9.6 19.4h4.8\"/>\n<\/svg>"},{"id":"vcc-rail","name":"电源轨","en":"Supply Rail","category":"power","summary":"用箭头指向电源轨的正供电标记。","keywords":["电源轨","vcc","电源","supply rail","power rail","供电","正电源","vdd"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 4.8h15.2\"/> <path d=\"M12 20.4V8.4M10.2 9.8 12 7.2l1.8 2.6\"/>\n<\/svg>"},{"id":"switch","name":"单刀开关","en":"SPST Switch","category":"switch-protect","summary":"手动接通或断开一条支路的单刀单掷开关。","keywords":["开关","单刀开关","spst","switch","通断","刀开关","toggle"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"7.4\" cy=\"14.2\" r=\"1.6\"/> <circle cx=\"16.6\" cy=\"14.2\" r=\"1.6\"/> <path d=\"M3.1 14.2h2.7M18.2 14.2h2.7\"/> <path d=\"M8.7 13.3 15.9 8.5\"/>\n<\/svg>"},{"id":"push-button","name":"按钮开关","en":"Push Button","category":"switch-protect","summary":"按下接通、松开即断开的瞬时按钮开关。","keywords":["按钮开关","按钮","push button","pushbutton","按键","momentary","轻触","常开"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"7\" cy=\"15.4\" r=\"1.5\"/> <circle cx=\"17\" cy=\"15.4\" r=\"1.5\"/> <path d=\"M3.1 15.4h2.4M18.5 15.4h2.4\"/> <path d=\"M5.8 11.4h12.4M12 11.4V7.6M8.8 7.6h6.4\"/>\n<\/svg>"},{"id":"relay","name":"继电器","en":"Relay","category":"switch-protect","summary":"用线圈电流驱动触点动作的电磁开关。","keywords":["继电器","relay","线圈","coil","触点","电磁开关","电磁继电器","自动控制"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 5.4h4.3a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4a2.2 2.2 0 0 0 0 4.4h-4.3\"/> <circle cx=\"14.2\" cy=\"6.8\" r=\"1.5\"/> <circle cx=\"14.2\" cy=\"16.6\" r=\"1.5\"/> <path d=\"M15.7 6.8h5.2M15.7 16.6h5.2\"/> <path d=\"M14.7 15.2 16.8 9.2\"/> <path d=\"M8.4 12h1.6M12.8 12h1.4\"/>\n<\/svg>"},{"id":"fuse","name":"熔断器","en":"Fuse","category":"switch-protect","summary":"过流时熔断以保护电路的熔断器。","keywords":["熔断器","保险丝","fuse","过流保护","熔丝","overcurrent","保护"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h17.8\"/> <rect x=\"6.4\" y=\"9.7\" width=\"11.2\" height=\"4.6\" rx=\"0.5\"/>\n<\/svg>"},{"id":"circuit-breaker","name":"断路器","en":"Circuit Breaker","category":"switch-protect","summary":"可手动复位、自动分断的过流保护开关。","keywords":["断路器","空气开关","circuit breaker","breaker","mcb","过载保护","跳闸","保护开关"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"6.6\" cy=\"14.5\" r=\"1.5\"/> <circle cx=\"17\" cy=\"14.5\" r=\"1.5\"/> <path d=\"M3.1 14.5h2M18.5 14.5h2.4\"/> <path d=\"M7.8 13.5 13.6 8.7\"/> <path d=\"M15.9 8.2 18.9 11.2M18.9 8.2 15.9 11.2\"/>\n<\/svg>"},{"id":"thermistor","name":"热敏电阻","en":"Thermistor","category":"switch-protect","summary":"阻值随温度变化的感温电阻。","keywords":["热敏电阻","thermistor","ntc","ptc","温度传感","测温","感温","热敏"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h3.5M17.4 12h3.5\"/> <rect x=\"6.6\" y=\"9.9\" width=\"10.8\" height=\"4.2\" rx=\"0.4\"/> <path d=\"M3.1 19.2h1.7l14.4-14.4\"/>\n<\/svg>"},{"id":"op-amp","name":"运算放大器","en":"Operational Amplifier","category":"instrument","summary":"带差分输入和高增益的模拟放大器。","keywords":["运放","运算放大器","op amp","opamp","operational amplifier","比较器","差分放大器","放大"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.2 4.4v15.2L19.4 12z\"/> <path d=\"M3.1 9.2h3.1M3.1 14.8h3.1M19.4 12h1.5\"/> <path d=\"M8.7 9.4h2M9.7 8.4v2M8.7 14.8h2\"/>\n<\/svg>"},{"id":"logic-gate","name":"逻辑门","en":"Logic Gate","category":"instrument","summary":"对二值信号做与运算的数字门电路。","keywords":["逻辑门","logic gate","与门","and gate","数字逻辑","布尔","门电路"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.8 5.6h5.4a6.4 6.4 0 0 1 0 12.8H6.8z\"/> <path d=\"M3.1 9.2h3.7M3.1 14.8h3.7M18.6 12h2.3\"/>\n<\/svg>"},{"id":"integrated-circuit","name":"集成电路","en":"Integrated Circuit","category":"instrument","summary":"把大量晶体管集成在一颗芯片里的器件。","keywords":["集成电路","芯片","ic","chip","integrated circuit","微芯片","封装","引脚"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"6.6\" y=\"6.6\" width=\"10.8\" height=\"10.8\" rx=\"2\"/> <path d=\"M3.1 7.8h3.5M3.1 10.6h3.5M3.1 13.4h3.5M3.1 16.2h3.5M17.4 7.8h3.5M17.4 10.6h3.5M17.4 13.4h3.5M17.4 16.2h3.5\"/> <circle cx=\"9.7\" cy=\"9.7\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"antenna","name":"天线","en":"Antenna","category":"instrument","summary":"把电信号与电磁波相互转换的装置。","keywords":["天线","antenna","aerial","射频","rf","无线","发射","接收"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.9 7.2 11.4h9.6zM12 11.4v9.2M9.4 20.6h5.2\"/>\n<\/svg>"},{"id":"ammeter","name":"电流表","en":"Ammeter","category":"instrument","summary":"串联在电路中测量电流的仪表。","keywords":["电流表","安培表","ammeter","amp meter","电流测量","串联","仪表","电流"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M9.5 15.5 12 8.5l2.5 7M10.3 13.3h3.4\"/>\n<\/svg>"},{"id":"voltmeter","name":"电压表","en":"Voltmeter","category":"instrument","summary":"并联在电路中测量电压的仪表。","keywords":["电压表","伏特表","voltmeter","volt meter","电压测量","并联","仪表","电压"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6.6\"/> <path d=\"M3.1 12h2.3M18.6 12h2.3\"/> <path d=\"M9.5 8.5 12 15.5l2.5-7\"/>\n<\/svg>"}]},{"id":"water","name":"水利图符","en":"Hydraulic & Water Icons","tagline":"从一滴雨到一座坝，把水的工程画清楚。","summary":"30 枚原创水利图符：水文观测、水工建筑、输配水、水处理与利用、风险与生态五大类别，覆盖从雨量站、水坝到湿地与洪水预警的完整水系统词汇。","color":"#0e8fa8","icon":"waves","categories":[{"id":"hydrology","name":"水文观测","en":"Hydrology & Monitoring","color":"#0e8fa8","description":"雨量、水位、流量、蒸发与地下水：读懂水的第一手观测数据。"},{"id":"structures","name":"水工建筑","en":"Hydraulic Structures","color":"#0f766e","description":"坝、溢洪道、闸、堰、堤与电站：把水拦住、抬高或放走。"},{"id":"conveyance","name":"输配水","en":"Conveyance & Distribution","color":"#2563eb","description":"水库、渠道、渡槽、管道、泵站与阀门：把水送到该去的地方。"},{"id":"treatment","name":"水处理与利用","en":"Treatment & Use","color":"#0891b2","description":"水厂、沉淀、过滤、曝气、灌溉与排水口：把水变清、用好、排对。"},{"id":"risk-ecology","name":"风险与生态","en":"Risk & Ecology","color":"#b45309","description":"洪水、干旱、预警、流域、湿地与水质：看见风险，也看见生态。"}],"icons":[{"id":"rain-gauge","name":"雨量站","en":"Rain Gauge","category":"hydrology","summary":"漏斗式雨量器接住降水，用来记录一段时间内的降雨量。","keywords":["雨量站","雨量计","rain gauge","rainfall","precipitation","降水观测","漏斗雨量器","hydrology"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8 2.9 7.4 4.7M12 2.6 11.4 4.4M16 2.9 15.4 4.7\"/>\n  <path d=\"M5.6 7h12.8l-3.9 5.2H9.5z\"/>\n  <path d=\"M9.5 12.2v5.2a2.5 2.5 0 0 0 5 0v-5.2\"/>\n  <path d=\"M10 14.8h1.6M10 17.2h1.6\"/>\n<\/svg>"},{"id":"water-level-gauge","name":"水位标尺","en":"Water Level Gauge","category":"hydrology","summary":"竖立在水中的刻度水尺，用读数记录水位随时间的涨落。","keywords":["水位标尺","水尺","water level gauge","staff gauge","水位观测","stage","水尺读数","hydrometry"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.4 3.2h5.2v17H9.4z\"/>\n  <path d=\"M9.4 6.4h3M9.4 9.8h3.8M9.4 13.2h3\"/>\n  <path d=\"M3 16.8q1.6-1.3 3.2 0t3.2 0M14.6 16.8q1.6-1.3 3.2 0t3.2 0\"/>\n<\/svg>"},{"id":"hydro-station","name":"水文站","en":"Hydrological Station","category":"hydrology","summary":"架在水边的观测小屋与测杆，持续监测水位、流量和降水。","keywords":["水文站","水文测站","hydrological station","gauging station","水位监测","水文观测","monitoring station","hydrology"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.4 10.4h7.2v5.6H8.4z\"/>\n  <path d=\"M7.6 10.4h8.8\"/>\n  <circle cx=\"12\" cy=\"13.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M9.2 16v3.4M14.8 16v3.4\"/>\n  <path d=\"M12 10.4V5.6M10 7.8h4\"/>\n  <circle cx=\"12\" cy=\"5.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3 19.6q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n<\/svg>"},{"id":"flow-meter","name":"流量计","en":"Flow Meter","category":"hydrology","summary":"串接在管道上的流量计，用表头读取通过断面的水流流量。","keywords":["流量计","流量表","flow meter","flowmeter","流量监测","管道流量","flow measurement","meter"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"7\" r=\"3.8\"/>\n  <path d=\"M12 7l1.9-1.6\"/>\n  <circle cx=\"12\" cy=\"7\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M12 10.8V14\"/>\n  <path d=\"M3.2 14h17.6\"/>\n  <path d=\"M8.8 12.2v3.6M15.2 12.2v3.6\"/>\n  <path d=\"M4.8 18.4h7M10.2 16.9 11.8 18.4 10.2 19.9\"/>\n<\/svg>"},{"id":"evaporation-pan","name":"蒸发皿","en":"Evaporation Pan","category":"hydrology","summary":"盛水的浅盘让水面自然蒸发，用来测算水面蒸发量。","keywords":["蒸发皿","蒸发器","evaporation pan","evaporation","水面蒸发","蒸发观测","pan evaporimeter"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.8 11.8h16.4l-1.9 6.2H5.7z\"/>\n  <path d=\"M4.8 14.2h14.4\"/>\n  <path d=\"M7.8 9.5c0.9-0.9-0.9-1.8 0-2.7s-0.9-1.8 0-2.7M12 9.5c0.9-0.9-0.9-1.8 0-2.7s-0.9-1.8 0-2.7M16.2 9.5c0.9-0.9-0.9-1.8 0-2.7s-0.9-1.8 0-2.7\"/>\n<\/svg>"},{"id":"groundwater-well","name":"地下水井","en":"Groundwater Well","category":"hydrology","summary":"穿过地层打到含水层的井筒，抽取或监测地下水资源。","keywords":["地下水井","水井","groundwater well","well","地下水","含水层","aquifer","取水井"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.2 5h7.6M10.8 5a1.2 1.2 0 0 1 2.4 0\"/>\n  <path d=\"M9.8 5v13a2.2 2.2 0 0 0 4.4 0V5\"/>\n  <path d=\"M3 9.4h6.8M14.2 9.4H21\"/>\n  <path d=\"M10.9 13.2h2.2\"/>\n  <path d=\"M3 15.3q1.7-1.35 3.4 0t3.4 0M14.2 15.3q1.7-1.35 3.4 0t3.4 0\"/>\n<\/svg>"},{"id":"dam","name":"水坝","en":"Dam","category":"structures","summary":"横跨河谷的挡水坝体，抬高上游水位并形成库区。","keywords":["水坝","大坝","dam","water dam","挡水建筑物","坝体","蓄水","gravity dam"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 18.4h5.9V5h4.8l5.4 13.4H3z\"/>\n  <path d=\"M3 10.2q1.475-1.6 2.95 0t2.95 0M3 14.4q1.475-1.6 2.95 0t2.95 0\"/>\n<\/svg>"},{"id":"spillway","name":"溢洪道","en":"Spillway","category":"structures","summary":"带阶梯的泄水通道，把多余洪水安全送往下游。","keywords":["溢洪道","泄洪道","spillway","stepped spillway","泄洪","溢流","洪水调度"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 16.4V6.6h7.6v2.6h2.8v2.6h2.8v2.6h2.8v2z\"/>\n  <path d=\"M3.2 3.9q1.35-1 2.7 0t2.7 0\"/>\n  <path d=\"M11.2 3 16.4 7M14.1 6.4 16.4 7 15.2 4.9\"/>\n  <path d=\"M13.4 19.6q1.9-1.4 3.8 0t3.8 0\"/>\n<\/svg>"},{"id":"sluice-gate","name":"水闸","en":"Sluice Gate","category":"structures","summary":"可升降的闸门与启闭杆，用来控制过闸流量和水位。","keywords":["水闸","闸门","sluice gate","sluice","gate","启闭机","节制闸","water gate"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.6 19.4V5.2M17.4 19.4V5.2M6.6 5.2h10.8\"/>\n  <path d=\"M12 9.4V3.6M9.9 3.6h4.2\"/>\n  <path d=\"M8.8 9.4h6.4v5H8.8z\"/>\n  <path d=\"M8.8 17.2q1.6-1.2 3.2 0t3.2 0\"/>\n<\/svg>"},{"id":"weir","name":"溢流堰","en":"Weir","category":"structures","summary":"低矮的挡水堰让水流从堰顶溢过，用于抬高水位或量水。","keywords":["溢流堰","堰","weir","overflow weir","量水堰","溢流","crest"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7.4 19.2V12.2h4l3.4 7z\"/>\n  <path d=\"M2.8 8.4q1.15-1.3 2.3 0t2.3 0\"/>\n  <path d=\"M7.8 5.6c2.3-0.4 4.8 0.5 6.2 3M12 7.2 14 8.6 13.8 6.2\"/>\n  <path d=\"M15.6 16.4q1.35-1.2 2.7 0t2.7 0\"/>\n<\/svg>"},{"id":"levee","name":"堤防","en":"Levee","category":"structures","summary":"沿河修建的土石堤岸，把洪水挡在河道与保护区之外。","keywords":["堤防","大堤","levee","dike","embankment","防洪堤","flood bank"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.6 18.8 10 8h4l4.4 10.8z\"/>\n  <path d=\"M3 18.8h2.6M18.4 18.8H21\"/>\n  <path d=\"M3 12.2q1.32-1.2 2.64 0t2.64 0\"/>\n  <path d=\"M3 16q1.87-1.35 3.74 0\"/>\n<\/svg>"},{"id":"hydropower-station","name":"水电站","en":"Hydropower Station","category":"structures","summary":"大坝引水经压力管道推动水轮机，把水能转换成电能。","keywords":["水电站","水电","hydropower station","hydroelectric","turbine","水轮机","penstock","renewable energy"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7 18.2V5.4h3l3 12.8z\"/>\n  <path d=\"M2.8 7.8q1.05-1.1 2.1 0t2.1 0\"/>\n  <path d=\"M10 8h5.9a1.4 1.4 0 0 1 1.4 1.4v0.2\"/>\n  <circle cx=\"17.3\" cy=\"12.4\" r=\"2.8\"/>\n  <path d=\"M17.3 12.4v2.8M17.3 12.4l-2.42-1.4M17.3 12.4l2.42-1.4\"/>\n  <circle cx=\"17.3\" cy=\"12.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M15.2 19.2q1.45-1.25 2.9 0t2.9 0\"/>\n<\/svg>"},{"id":"reservoir","name":"水库","en":"Reservoir","category":"conveyance","summary":"群山环抱的蓄水盆地，把丰水期的水存起来供枯水期使用。","keywords":["水库","蓄水区","reservoir","lake","蓄水","water storage","库区","basin"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 17.2C4.2 11.2 4.4 6.6 6.5 6.6 8.6 6.6 9.2 9.8 10.2 12.4 10.8 13.8 11.2 14.4 12 14.4 12.8 14.4 13.2 13.8 13.8 12.4 14.8 9.8 15.4 6.6 17.5 6.6 19.6 6.6 19.8 11.2 20.9 17.2\"/>\n  <path d=\"M3.1 17.2h17.8\"/>\n  <path d=\"M8.9 10.4q1.55-1.5 3.1 0t3.1 0\"/>\n<\/svg>"},{"id":"canal","name":"渠道","en":"Canal","category":"conveyance","summary":"人工开挖的输水渠道，把水沿梯形断面送到田间或城镇。","keywords":["渠道","水渠","canal","channel","引水渠","输水渠","open channel","irrigation canal"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 6.2h1.8l4.2 12.4h6l4.2-12.4h1.8\"/>\n  <path d=\"M6.3 10.6q1.425-1.45 2.85 0t2.85 0 2.85 0 2.85 0\"/>\n  <path d=\"M9.9 15h4M12.6 13.7 14 15 12.6 16.3\"/>\n<\/svg>"},{"id":"aqueduct","name":"渡槽","en":"Aqueduct","category":"conveyance","summary":"架在拱架与桥墩上的高架水槽，让渠道跨过河流或低谷。","keywords":["渡槽","高架水槽","aqueduct","water bridge","输水桥","flume","arcade","canal bridge"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.6 19.4V9.6h16.8v9.8h-1.8v-3.4a1.6 1.6 0 0 0-3.2 0v3.4h-1.8v-3.4a1.6 1.6 0 0 0-3.2 0v3.4h-1.8v-3.4a1.6 1.6 0 0 0-3.2 0v3.4z\"/>\n  <path d=\"M3.2 9.6V6.8h17.6v2.8\"/>\n  <path d=\"M4.2 3.7q1.95-1.1 3.9 0t3.9 0 3.9 0 3.9 0\"/>\n<\/svg>"},{"id":"pipeline","name":"输水管道","en":"Water Pipeline","category":"conveyance","summary":"带弯头与法兰的承压管道，把水从水源输送到用水点。","keywords":["输水管道","管道","water pipeline","pipeline","pipe","输水管","供水管网","elbow"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 8.4h8.4a6.2 6.2 0 0 1 6.2 6.2v5\"/>\n  <path d=\"M4.2 12.8h8.4a1.8 1.8 0 0 1 1.8 1.8v5\"/>\n  <path d=\"M4.2 6.6v8M12.4 19.6h8.4\"/>\n  <path d=\"M6.6 5h7.6M12.4 4.2 14.2 5 12.4 5.8\"/>\n<\/svg>"},{"id":"pump-station","name":"泵站","en":"Pump Station","category":"conveyance","summary":"装在水池或厂房里的水泵，为水流增压并提升输送高度。","keywords":["泵站","水泵","pump station","pump","impeller","抽水站","加压泵站","centrifugal pump"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"10.4\" cy=\"12.6\" r=\"5.2\"/>\n  <path d=\"M3.2 11h2.2M3.2 14.2h2.2M3.2 9.4v6.4\"/>\n  <path d=\"M8.8 4.6v3.2M12 4.6v3.2M6.8 4.4h7.2\"/>\n  <path d=\"M10.4 12.6v-2.8M10.4 12.6l-2.4 1.4M10.4 12.6l2.4 1.4\"/>\n  <circle cx=\"10.4\" cy=\"12.6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M10.4 17.8v1.8M6.8 20.4h7.2\"/>\n<\/svg>"},{"id":"valve","name":"阀门","en":"Valve","category":"conveyance","summary":"装在管道上的闸阀或蝶阀，用阀杆与手轮调节水流启闭。","keywords":["阀门","闸阀","valve","gate valve","butterfly valve","手轮","管道附件","flow control"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7.8 10.8 12 14.6 7.8 18.4zM16.2 10.8 12 14.6 16.2 18.4z\"/>\n  <path d=\"M3 14.6h4.8M16.2 14.6H21\"/>\n  <path d=\"M12 14.6V7.3\"/>\n  <circle cx=\"12\" cy=\"5.2\" r=\"2.1\"/>\n  <path d=\"M10.2 5.2h3.6\"/>\n<\/svg>"},{"id":"treatment-plant","name":"水处理厂","en":"Water Treatment Plant","category":"treatment","summary":"由沉淀池、过滤池与厂房组成的水厂，把原水净化成可用水。","keywords":["水处理厂","自来水厂","water treatment plant","waterworks","净水厂","水处理","treatment facility"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"6.8\" cy=\"8\" rx=\"3.8\" ry=\"1.6\"/>\n  <path d=\"M3 8v9.4M10.6 8v9.4\"/>\n  <path d=\"M3 17.4a3.8 1.6 0 0 0 7.6 0\"/>\n  <path d=\"M3 12.4q1.9-1.4 3.8 0t3.8 0\"/>\n  <path d=\"M13.4 19.4V9.4h7v10zM12.9 9.4h8\"/>\n  <path d=\"M15.4 14.6q1.45-1.3 2.9 0\"/>\n  <path d=\"M10.6 14.6h2.8\"/>\n<\/svg>"},{"id":"sedimentation-tank","name":"沉淀池","en":"Sedimentation Tank","category":"treatment","summary":"让水流缓慢停留，使悬浮颗粒沉到底部再排出。","keywords":["沉淀池","沉降池","sedimentation tank","clarifier","settling tank","沉淀","固液分离","sludge"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.4 6.8v6.8l3.4 5.6h10.4l3.4-5.6V6.8\"/>\n  <path d=\"M3.4 9.2q2.15-1.5 4.3 0t4.3 0 4.3 0 4.3 0\"/>\n  <path d=\"M5.5 16.8h13\"/>\n  <circle cx=\"7.4\" cy=\"13.2\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"10.2\" cy=\"14.2\" r=\"0.95\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"13.4\" cy=\"14.6\" r=\"0.95\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"16.4\" cy=\"13.6\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"filtration-bed","name":"滤池","en":"Filter Bed","category":"treatment","summary":"水流穿过滤料层，细小悬浮物被砂砾截留，出水变清。","keywords":["滤池","过滤池","filter bed","filtration","filter","砂滤","granular media","water filter"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 6.6v13.2h15.2V6.6\"/>\n  <path d=\"M12 3.1v3.5M10.2 3.1h3.6\"/>\n  <path d=\"M4.4 9.7q1.9-1.35 3.8 0t3.8 0 3.8 0 3.8 0\"/>\n  <path d=\"M4.4 12.6h15.2\"/>\n  <circle cx=\"7.4\" cy=\"15.9\" r=\"1.1\"/>\n  <circle cx=\"11.9\" cy=\"15.9\" r=\"1.2\"/>\n  <circle cx=\"16.5\" cy=\"15.9\" r=\"1.05\"/>\n<\/svg>"},{"id":"aeration-tank","name":"曝气池","en":"Aeration Tank","category":"treatment","summary":"池底曝气器冒出气泡，为水中充氧并促进好氧微生物分解污染物。","keywords":["曝气池","曝气","aeration tank","aeration","bubbles","充氧","diffuser","wastewater"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.6 5.4v15h16.8v-15\"/>\n  <path d=\"M3.6 8.2q2.1-1.45 4.2 0t4.2 0 4.2 0 4.2 0\"/>\n  <circle cx=\"7\" cy=\"12.6\" r=\"1.05\"/>\n  <circle cx=\"12\" cy=\"12.6\" r=\"1.05\"/>\n  <circle cx=\"17\" cy=\"12.6\" r=\"1.05\"/>\n  <circle cx=\"9.6\" cy=\"16\" r=\"1.1\"/>\n  <circle cx=\"14.4\" cy=\"16\" r=\"1.1\"/>\n  <path d=\"M5.8 19.2h12.4M8.2 19.2v1.2M15.8 19.2v1.2\"/>\n<\/svg>"},{"id":"irrigation","name":"灌溉","en":"Irrigation","category":"treatment","summary":"喷头把水洒向成行作物，为农田补充生长所需的水分。","keywords":["灌溉","喷灌","irrigation","sprinkler","watering","农田供水","crop watering","agriculture"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 19.8h17.6\"/>\n  <path d=\"M12 19.8V8\"/>\n  <circle cx=\"12\" cy=\"6.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M10.6 6.4C8.2 5.8 6.4 7.2 5.8 9.6M13.4 6.4C15.8 5.8 17.6 7.2 18.2 9.6\"/>\n  <circle cx=\"5.7\" cy=\"11.9\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"6.7\" cy=\"13.8\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"18.3\" cy=\"11.9\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"17.3\" cy=\"13.8\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3.6 19.8 4.7 17.2 5.8 19.8M7.5 19.8 8.6 17.2 9.7 19.8M14.3 19.8 15.4 17.2 16.5 19.8M18.2 19.8 19.3 17.2 20.4 19.8\"/>\n<\/svg>"},{"id":"outfall","name":"排水口","en":"Outfall","category":"treatment","summary":"把处理后的水或雨水从管道口排入受纳水体的出口。","keywords":["排水口","排出口","outfall","discharge","effluent","排水管","排放口","stormwater outlet"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 4.2v9.6\"/>\n  <path d=\"M4.2 6.5h8.8M4.2 10.7h8.8\"/>\n  <path d=\"M13 6.5a1.5 2.1 0 0 1 0 4.2\"/>\n  <path d=\"M14.3 7.6C15.4 9.6 15.6 12.8 15.4 16.3M13 10.7C13.4 12.6 13.6 14.8 13.6 16.3\"/>\n  <circle cx=\"11.5\" cy=\"14.6\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"17.6\" cy=\"14.8\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M8.6 18.6q2.05-1.45 4.1 0t4.1 0 4.1 0\"/>\n<\/svg>"},{"id":"flood","name":"洪水","en":"Flood","category":"risk-ecology","summary":"水位上涨淹没房屋与低洼地带，是需要预警和转移的洪涝灾害。","keywords":["洪水","洪涝","flood","flooding","inundation","水淹","洪灾","high water"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.8 11.6 12 5l7.2 6.6\"/>\n  <path d=\"M6.6 9.9V14.2M17.4 9.9V14.2\"/>\n  <circle cx=\"12\" cy=\"8.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3 14.2q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n  <path d=\"M3 18.4q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n<\/svg>"},{"id":"drought","name":"干旱","en":"Drought","category":"risk-ecology","summary":"烈日下土地龟裂、水源短缺，是持续少雨造成的干旱情景。","keywords":["干旱","旱灾","drought","dry","cracked soil","缺水","cracked earth","aridity"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"15.4\" cy=\"8.6\" r=\"2.2\"/>\n  <path d=\"M15.4 4.2V3.3M12.2 5.4 11.5 4.7M18.6 5.4 19.3 4.7M11 8.6h-0.9M19.8 8.6h0.9\"/>\n  <path d=\"M3.2 13.6h17.6\"/>\n  <path d=\"M6.8 13.6 8.2 16.2 7 18.4 7.8 20.6M12.2 13.6 11.2 16.2 12.6 18.2 11.8 20.4M17.4 13.6 18.6 16.2 17.4 18.4 18.2 20.8\"/>\n  <path d=\"M8.2 16.2h3M12.6 18.2h4.8\"/>\n<\/svg>"},{"id":"flood-warning","name":"洪水预警","en":"Flood Warning","category":"risk-ecology","summary":"水边的警报器发出警示信号，提醒居民洪水即将到来。","keywords":["洪水预警","预警","flood warning","alarm","siren","beacon","防汛警报","early warning"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.8 11.2V8.8a3.2 3.2 0 0 1 6.4 0v2.4z\"/>\n  <path d=\"M7.8 11.2h8.4\"/>\n  <circle cx=\"12\" cy=\"8.9\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M12 11.2v6.4\"/>\n  <path d=\"M6.7 8.8h-0.9M17.3 8.8h0.9M8.25 5.05 7.62 4.42M15.75 5.05 16.38 4.42\"/>\n  <path d=\"M3 19q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n<\/svg>"},{"id":"watershed","name":"流域","en":"Watershed","category":"risk-ecology","summary":"由分水岭围成的汇水盆地，支流汇成干流后从出口流出。","keywords":["流域","集水区","watershed","catchment","drainage basin","river network","分水岭","汇水区"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.4c4.2 0 7.6 3.2 8.2 7.2 0.5 3.4-1.2 6.8-4 8.8-1.3 0.9-2.7 1.4-4.2 1.4s-2.9-0.5-4.2-1.4c-2.8-2-4.5-5.4-4-8.8 0.6-4 4-7.2 8.2-7.2z\"/>\n  <path d=\"M12 20.8C12 19.4 11.6 18.2 11.8 16.8 12 15.4 12.4 14.6 12.4 13.6\"/>\n  <path d=\"M12.4 13.6C12.2 11.6 10.8 10.2 9.8 9 9 8 8.4 7.2 7.8 6.6M12.4 13.6C13 11.8 13.9 10.8 15 9.9 16 9.1 16.2 7.8 16 6.8\"/>\n  <path d=\"M6.8 11.6C7.9 11.2 8.8 10.4 9.7 9.1M17.6 12.2C16.8 11.5 16 10.7 15.1 9.9M15.4 15.4C14.2 15.7 12.9 16.2 11.85 16.75\"/>\n<\/svg>"},{"id":"wetland","name":"湿地","en":"Wetland","category":"risk-ecology","summary":"长满芦苇与香蒲的浅水湿地，具有蓄水、净水和栖息功能。","keywords":["湿地","沼泽","wetland","marsh","reeds","cattail","芦苇","swamp"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"10.5\" y=\"5.6\" width=\"3\" height=\"4.2\" rx=\"1.5\"/>\n  <rect x=\"5.8\" y=\"9.8\" width=\"2.4\" height=\"3.2\" rx=\"1.2\"/>\n  <rect x=\"16\" y=\"11\" width=\"2.4\" height=\"2.8\" rx=\"1.2\"/>\n  <path d=\"M12 19.6V9.8M12 5.6V3.4M7 19.6V13M7 9.8V8.4M17.2 19.6V13.8M17.2 11V9.4\"/>\n  <path d=\"M12 15.2C13 14.6 13.6 13.6 13.9 12.2M7 16.8C5.8 16.2 4.9 15.2 4.4 13.8M17.2 17.4C18.6 16.8 19.6 15.8 20.2 14.4\"/>\n  <path d=\"M3 19.6q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n<\/svg>"},{"id":"water-quality","name":"水质监测","en":"Water Quality","category":"risk-ecology","summary":"以水滴和监测脉冲表示对水体理化指标与污染状况的检测。","keywords":["水质监测","水质","water quality","monitoring","pulse","水质检测","water testing","sensor"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3C9.2 6.2 5.8 9.8 5.8 14a6.2 6.2 0 0 0 12.4 0C18.2 9.8 14.8 6.2 12 3z\"/>\n  <path d=\"M8 14.4h1.8l1.2-3.2 2.2 6.2 1.2-3h1.6\"/>\n<\/svg>"}]},{"id":"research","name":"科研图符","en":"Research & Science Icons","tagline":"把问题、实验与证据，画成一张图。","summary":"30 枚原创科研线稿图标：实验仪器、图表语言、物理符号、天文地学与科研方法，适用于论文、科学示意图与实验记录。","color":"#6d5bd0","icon":"telescope","categories":[{"id":"instruments","name":"实验仪器","en":"Instruments","color":"#6d5bd0","description":"显微镜、望远镜与测量装置：把观察和实验的现场画下来。"},{"id":"figures","name":"图表语言","en":"Figures & Plots","color":"#0e7490","description":"折线、散点、箱线与等高线：让数据在纸面上说话。"},{"id":"physics","name":"物理符号","en":"Physics & Measurement","color":"#2563eb","description":"原子、磁铁、波与杠杆：刻度背后的物理直觉。"},{"id":"exploration","name":"天文与地学","en":"Astronomy & Earth","color":"#0f766e","description":"行星、轨道与地层：把目光投向天空与大地。"},{"id":"method","name":"科研方法","en":"Research Methods","color":"#64748b","description":"抽样、校准与记录：科研过程中反复出现的方法动作。"}],"icons":[{"id":"microscope","name":"显微镜","en":"Microscope","category":"instruments","summary":"用于观察微小样本的光学仪器。","keywords":["显微镜","microscope","显微","镜检","光学仪器","lab","微观"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"9.3\" y=\"2.8\" width=\"4.2\" height=\"6.2\" rx=\"1.2\"/> <path d=\"M10.2 9v1.4l.5 1h2.6l.5-1V9\"/> <path d=\"M4.8 14.4h12M16.8 20.2v-9.9a3.8 3.8 0 0 0-3.8-3.8h.5\"/> <path d=\"M4 20.2h16\"/>\n<\/svg>"},{"id":"telescope","name":"望远镜","en":"Telescope","category":"instruments","summary":"架在三脚架上、指向远方的观测仪器。","keywords":["望远镜","telescope","天文观测","三脚架","观测","光学仪器","exploration"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.04 12.72 16.04 5.22 17.96 7.78 7.96 15.28z\"/> <path d=\"M7 14 5.6 15.1M11.4 12.7v2.1\"/> <path d=\"M11.4 14.8 5.8 20.2M11.4 14.8 17 20.2M11.4 14.8v5.4\"/>\n<\/svg>"},{"id":"centrifuge","name":"离心机","en":"Centrifuge","category":"instruments","summary":"靠高速旋转分离样本组分的实验设备。","keywords":["离心机","centrifuge","离心","分离","转子","实验设备","sample prep"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"11.6\" width=\"16\" height=\"8.6\" rx=\"2.4\"/> <path d=\"M5.8 11.6a6.2 6.2 0 0 1 12.4 0\"/> <path d=\"M10.6 5.6V4.5h2.8v1.1\"/> <circle cx=\"12\" cy=\"9.4\" r=\"1.7\"/> <path d=\"M10.9 8.3 9.3 6.7M13.1 8.3l1.6-1.6\"/> <path d=\"M6.6 16.2h5.6\"/>\n  <circle cx=\"16.4\" cy=\"16.2\" r=\"1.3\"/>\n<\/svg>"},{"id":"spectrometer","name":"光谱仪","en":"Spectrometer","category":"instruments","summary":"把光按波长展开、读取谱线的仪器。","keywords":["光谱仪","spectrometer","光谱","棱镜","分光","spectrum","prism"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M11.2 4 18.6 16.8H3.8z\"/> <path d=\"M2.4 10.6h5M7.4 10.6 15.5 11.4\"/> <path d=\"M15.5 11.4 21 6.5M15.5 11.4h5.5M15.5 11.4l5.5 4.9\"/>\n<\/svg>"},{"id":"analytical-balance","name":"分析天平","en":"Analytical Balance","category":"instruments","summary":"用于精确称量样品质量的分析天平。","keywords":["分析天平","天平","称量","balance","scale","analysis","mass","实验室"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.2 20.2h13.6l1.8-2.6H3.4z\"/> <path d=\"M12 17.6V7.2\"/> <circle cx=\"12\" cy=\"7.2\" r=\"1.3\"/> <path d=\"M5 7.2h14\"/> <path d=\"M5 7.2 3.2 12.2M5 7.2l1.8 5M3 12.2h4a2 2 0 0 1-4 0z\"/> <path d=\"M19 7.2l-1.8 5M19 7.2l1.8 5M17 12.2h4a2 2 0 0 1-4 0z\"/>\n<\/svg>"},{"id":"oscilloscope","name":"示波器","en":"Oscilloscope","category":"instruments","summary":"把电信号显示成波形的测量仪器。","keywords":["示波器","oscilloscope","波形","示波","scope","signal","电压"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.6\" y=\"4.6\" width=\"18.8\" height=\"15\" rx=\"2.4\"/> <rect x=\"5.4\" y=\"7.4\" width=\"9.6\" height=\"9.4\" rx=\"1.4\"/> <path d=\"M6.8 12.1c.8-2.6 1.6-2.6 2.4 0s1.6 2.6 2.4 0 1.6-2.6 2.4 0\"/> <circle cx=\"18.2\" cy=\"8.2\" r=\"1.25\"/> <circle cx=\"18.2\" cy=\"12.9\" r=\"1.25\"/> <path d=\"M17.1 16.5h2.2\"/>\n<\/svg>"},{"id":"line-plot","name":"折线图","en":"Line Plot","category":"figures","summary":"用折线与节点呈现趋势的图表。","keywords":["折线图","line plot","line chart","折线","趋势","数据图表","trend"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 3.4v16h16.8\"/> <path d=\"M8.6 19.4v1.1M13 19.4v1.1M17.4 19.4v1.1M4.2 8.8H3.1M4.2 13.2H3.1\"/> <path d=\"M7.4 15.6 10.6 11.8 14 13.4 18.4 7.2\"/> <circle cx=\"7.4\" cy=\"15.6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"10.6\" cy=\"11.8\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"14\" cy=\"13.4\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"18.4\" cy=\"7.2\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"scatter-plot","name":"散点图","en":"Scatter Plot","category":"figures","summary":"用离散点展示两个变量关系的图表。","keywords":["散点图","scatter plot","scatter","散点","相关","correlation","数据图表"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 3.4v16h16.8\"/> <path d=\"M8.6 19.4v1.1M13 19.4v1.1M17.4 19.4v1.1M4.2 8.8H3.1M4.2 13.2H3.1\"/> <circle cx=\"7.4\" cy=\"16.2\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"9\" cy=\"12.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"11.6\" cy=\"14.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12.6\" cy=\"9.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"15.2\" cy=\"13.2\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"16.2\" cy=\"8\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.4\" cy=\"11\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19\" cy=\"16.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"error-bar","name":"误差棒","en":"Error Bar","category":"figures","summary":"用须线标出数据波动范围与不确定度。","keywords":["误差棒","误差线","error bar","置信区间","std","deviation","不确定度"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 3.4v16h16.8\"/> <path d=\"M10.4 19.4v1.1M15 19.4v1.1M4.2 8.4H3.1M4.2 14H3.1\"/> <path d=\"M12.6 5.2v11.6M11.2 5.2h2.8M11.2 16.8h2.8M6.2 11h12.8M6.2 9.8v2.4M19 9.8v2.4\"/> <circle cx=\"12.6\" cy=\"11\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"box-plot","name":"箱线图","en":"Box Plot","category":"figures","summary":"用箱体、中位线与须线概括数据分布。","keywords":["箱线图","箱形图","box plot","boxplot","中位数","四分位","分布","quartile"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 3.4v16h16.8\"/> <path d=\"M8.6 19.4v1.1M17.4 19.4v1.1M4.2 8.6H3.1M4.2 14H3.1\"/> <rect x=\"9.6\" y=\"7.2\" width=\"6.4\" height=\"5.8\" rx=\".9\"/> <path d=\"M9.6 9.9h6.4M12.8 4v3.2M10.8 4h4M12.8 13v3.2M10.8 16.2h4\"/>\n<\/svg>"},{"id":"heatmap","name":"热图","en":"Heatmap","category":"figures","summary":"用网格色阶表现矩阵数值密度的图表。","keywords":["热图","热力图","heatmap","heat map","矩阵","色阶","密度","matrix"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.5\" y=\"4.5\" width=\"4.2\" height=\"4.2\" rx=\"1\" fill=\"currentColor\" stroke=\"none\"/> <rect x=\"9.9\" y=\"4.5\" width=\"4.2\" height=\"4.2\" rx=\"1\" fill=\"currentColor\" stroke=\"none\"/> <rect x=\"4.5\" y=\"9.9\" width=\"4.2\" height=\"4.2\" rx=\"1\" fill=\"currentColor\" stroke=\"none\"/> <rect x=\"15.3\" y=\"4.5\" width=\"4.2\" height=\"4.2\" rx=\"1\"/> <rect x=\"9.9\" y=\"9.9\" width=\"4.2\" height=\"4.2\" rx=\"1\"/> <rect x=\"4.5\" y=\"15.3\" width=\"4.2\" height=\"4.2\" rx=\"1\"/>\n  <rect x=\"15.3\" y=\"9.9\" width=\"4.2\" height=\"4.2\" rx=\"1\"/> <rect x=\"9.9\" y=\"15.3\" width=\"4.2\" height=\"4.2\" rx=\"1\"/> <rect x=\"15.3\" y=\"15.3\" width=\"4.2\" height=\"4.2\" rx=\"1\"/> <circle cx=\"17.4\" cy=\"6.6\" r=\".72\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"12\" r=\".72\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"6.6\" cy=\"17.4\" r=\".72\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"contour-map","name":"等高线图","en":"Contour Map","category":"figures","summary":"用嵌套闭合曲线表示高度或强度的图。","keywords":["等高线图","等高线","contour map","contour","等值线","地形","topography","elevation"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 13.2c0-4.8 3.8-8.6 8.6-8.6 4.8 0 8.8 3.2 8.8 8 0 4.8-3.4 8-8.6 8-5.2 0-8.8-2.8-8.8-7.4z\"/> <path d=\"M6.2 13c0-3.4 2.6-6 6-6s6.2 2.2 6.2 5.6-2.4 5.6-6 5.6-6.2-2-6.2-5.2z\"/> <path d=\"M9.3 12.8c0-2 1.4-3.5 3.3-3.5s3.4 1.3 3.4 3.2-1.3 3.3-3.3 3.3-3.4-1.1-3.4-3z\"/> <circle cx=\"12.6\" cy=\"12.4\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"atom","name":"原子","en":"Atom","category":"physics","summary":"原子核与电子轨道构成的基本物理模型。","keywords":["原子","atom","电子轨道","原子核","nucleus","orbit","physics"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"12\" rx=\"9.2\" ry=\"3.5\"/> <path d=\"M7.4 4.03A9.2 3.5 60 1 1 16.6 19.97A9.2 3.5 60 1 1 7.4 4.03\"/> <path d=\"M16.6 4.03A9.2 3.5 -60 1 1 7.4 19.97A9.2 3.5 -60 1 1 16.6 4.03\"/> <circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.5\" cy=\"14.47\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"magnet","name":"磁铁","en":"Magnet","category":"physics","summary":"两极分明的马蹄形磁铁。","keywords":["磁铁","磁体","magnet","horseshoe","马蹄形磁铁","磁场","magnetic"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 4.2v8.2a8 8 0 0 0 16 0V4.2M7.6 4.2v8.2a4.4 4.4 0 0 0 8.8 0V4.2\"/> <path d=\"M4 4.2h3.6M16.4 4.2H20M4 7h3.6M16.4 7H20\"/>\n<\/svg>"},{"id":"waveform","name":"波","en":"Waveform","category":"physics","summary":"光滑连续的正弦波形。","keywords":["波","波形","wave","waveform","正弦波","sine","波动","physics"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 12c1.25-6 2.35-6 3.6 0s2.35 6 3.6 0 2.35-6 3.6 0 2.35 6 3.6 0 2.35-6 3.6 0\"/>\n<\/svg>"},{"id":"pendulum","name":"单摆","en":"Pendulum","category":"physics","summary":"由悬点、摆杆与摆锤组成的摆动装置。","keywords":["单摆","摆","pendulum","摆锤","摆动","重力","oscillation"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.8 3.6h14.4\"/> <circle cx=\"12\" cy=\"3.6\" r=\"1.25\"/> <path d=\"M12 4.85 9.75 15.2\"/> <circle cx=\"9.25\" cy=\"17.75\" r=\"2.6\"/> <path d=\"M14.75 17.74A14.4 14.4 0 0 0 20.46 15.25\"/>\n<\/svg>"},{"id":"pulley","name":"滑轮","en":"Pulley","category":"physics","summary":"绕过轮缘的绳索与悬挂的重物。","keywords":["滑轮","pulley","滑轮组","绳索","重物","力学","mechanics"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 3.2h15.2M12 3.2v6.4\"/> <circle cx=\"12\" cy=\"9.6\" r=\"3.6\"/> <path d=\"M8.4 17.8V9.6a3.6 3.6 0 0 1 7.2 0v2.2\"/> <circle cx=\"12\" cy=\"9.6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"15.6\" cy=\"13\" r=\"1.2\"/> <rect x=\"6.4\" y=\"17.8\" width=\"4\" height=\"2.6\" rx=\".8\"/>\n<\/svg>"},{"id":"lens","name":"透镜","en":"Lens","category":"physics","summary":"让平行光线汇聚到焦点的凸透镜。","keywords":["透镜","凸透镜","lens","convex","聚焦","焦点","光线","optics"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.4c-3.2 0-4.4 3.8-4.4 8.6s1.2 8.6 4.4 8.6 4.4-3.8 4.4-8.6-1.2-8.6-4.4-8.6z\"/> <path d=\"M2.4 12h18.4M2.4 8.7h9.6L20.8 12M2.4 15.3h9.6L20.8 12\"/>\n<\/svg>"},{"id":"planet","name":"行星","en":"Planet","category":"exploration","summary":"带有环带的行星。","keywords":["行星","planet","土星","saturn","ring","天文","astronomy"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"5.2\"/> <path d=\"M3.17 15.22A9.4 2.95 -20 0 0 20.83 8.79\"/> <path d=\"M3.17 15.22A9.4 2.95 -20 0 1 6.88 11.11\"/> <path d=\"M15.35 8.03A9.4 2.95 -20 0 1 20.83 8.79\"/> <path d=\"M9.6 10.2c1.2.5 2.6.5 3.8 0\"/>\n<\/svg>"},{"id":"orbit","name":"轨道","en":"Orbit","category":"exploration","summary":"中心恒星与沿椭圆轨道运行的天体。","keywords":["轨道","orbit","椭圆轨道","恒星","公转","天文","planet","revolution"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.79 16.37A9.3 4.6 -28 1 1 20.21 7.63A9.3 4.6 -28 1 1 3.79 16.37\"/> <circle cx=\"12\" cy=\"12\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.48\" cy=\"12.82\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"5.52\" cy=\"11.17\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"satellite","name":"人造卫星","en":"Satellite","category":"exploration","summary":"展开太阳能板并发出信号的人造卫星。","keywords":["人造卫星","卫星","satellite","solar panel","太阳能板","航天","signal"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"9.4\" y=\"8.8\" width=\"5.2\" height=\"6.4\" rx=\"1.5\"/> <rect x=\"2.4\" y=\"9.4\" width=\"5.2\" height=\"5.2\" rx=\"1\"/> <rect x=\"16.4\" y=\"9.4\" width=\"5.2\" height=\"5.2\" rx=\"1\"/> <path d=\"M5 9.4v5.2M19 9.4v5.2M7.6 12h1.8M14.6 12h1.8\"/> <path d=\"M9.59 6.53A3.6 3.6 0 0 1 14.41 6.53M7.99 4.74A6 6 0 0 1 16.01 4.74\"/>\n<\/svg>"},{"id":"rover","name":"巡视器","en":"Rover","category":"exploration","summary":"带车轮与桅杆相机的行星巡视器。","keywords":["巡视器","火星车","月球车","rover","火星探测","行星探测","mast","wheels"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.2\" y=\"9.4\" width=\"15.6\" height=\"4.9\" rx=\"1.6\"/> <path d=\"M4.2 11.8h15.6M16.1 9.4V6.6\"/> <rect x=\"13.7\" y=\"3.8\" width=\"4.6\" height=\"2.8\" rx=\"1.2\"/> <path d=\"M18.3 5.2h1.5M7.4 9.4 6.3 6.9\"/> <circle cx=\"6.1\" cy=\"6.3\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"5.6\" cy=\"18.6\" r=\"1.85\"/>\n  <circle cx=\"12\" cy=\"18.6\" r=\"1.85\"/> <circle cx=\"18.4\" cy=\"18.6\" r=\"1.85\"/> <path d=\"M5.6 14.3v2.45M12 14.3v2.45M18.4 14.3v2.45\"/>\n<\/svg>"},{"id":"rocket","name":"火箭","en":"Rocket","category":"exploration","summary":"带尾翼与尾焰、向上飞行的火箭。","keywords":["火箭","rocket","发射","尾焰","航天","launch","space"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M13.38 7.42Q15.61 6.68 17.98 6.22Q17.52 8.59 16.78 10.82L10.7 16.9 7.3 13.5z\"/> <path d=\"M11.12 9.69 14.52 13.08\"/> <path d=\"M9.42 11.38 3.77 11.95 7.3 13.5zM12.82 14.78 12.25 20.43 10.7 16.9z\"/> <path d=\"M6.31 15.63Q6.05 17.8 5.04 19.16Q7.9 19 8.58 17.89z\"/>\n<\/svg>"},{"id":"strata","name":"地层","en":"Strata","category":"exploration","summary":"波浪状叠置的地质分层剖面。","keywords":["地层","岩层","strata","geology","地质","剖面","sediment","layers"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2.4\"/> <path d=\"M3 8c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0\"/> <path d=\"M3 12.8c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0\"/> <path d=\"M3 17.4c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0c1-1.5 2-1.5 3 0c1 1.5 2 1.5 3 0\"/> <circle cx=\"6.6\" cy=\"10.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"16.4\" cy=\"10.5\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"data-table","name":"数据表","en":"Data Table","category":"method","summary":"带表头与行列分隔的数据表。","keywords":["数据表","表格","data table","table","dataset","表格数据","rows","columns"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4.2\" width=\"18\" height=\"15.6\" rx=\"2.2\"/> <path d=\"M3 9.4h18M3 14.6h18M9.2 4.2v15.6M15 4.2v15.6\"/> <circle cx=\"6.1\" cy=\"6.8\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12.1\" cy=\"6.8\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18\" cy=\"6.8\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M5.2 12h1.8M11.1 12h2.2M17 12h1.8M5.2 17.2h2.4M11.15 17.2h1.6M17.05 17.2h2.2\"/>\n<\/svg>"},{"id":"curve-fit","name":"曲线拟合","en":"Curve Fit","category":"method","summary":"用平滑拟合曲线穿过散点的分析图。","keywords":["曲线拟合","拟合","curve fit","regression","回归","平滑曲线","regression line"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 3.4v16h16.8\"/> <path d=\"M6.2 16.6C9.2 16.4 10.4 12.4 12.8 10.6 14.8 9.1 17.4 8.6 20 6.6\"/> <circle cx=\"7.2\" cy=\"13.2\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"8.8\" cy=\"17.4\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"10.6\" cy=\"11\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12.4\" cy=\"14\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"13.4\" cy=\"6.8\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"15.6\" cy=\"11.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"17\" cy=\"5.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19\" cy=\"10.2\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"sampling","name":"抽样","en":"Sampling","category":"method","summary":"从总体点阵中圈出被选中的样本。","keywords":["抽样","采样","sampling","sample","样本","随机抽样","sampling method"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"4.6\" cy=\"5.9\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"9.2\" cy=\"5.9\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"13.8\" cy=\"5.9\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.4\" cy=\"5.9\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.6\" cy=\"12\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"9.2\" cy=\"12\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"13.8\" cy=\"12\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.4\" cy=\"12\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.6\" cy=\"18.1\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"9.2\" cy=\"18.1\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"13.8\" cy=\"18.1\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.4\" cy=\"18.1\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"9.2\" cy=\"12\" r=\"2.15\"/> <circle cx=\"18.4\" cy=\"18.1\" r=\"2.15\"/>\n<\/svg>"},{"id":"calibration","name":"校准","en":"Calibration","category":"method","summary":"带刻度、指针与合格标记的表盘。","keywords":["校准","标定","calibration","calibrate","表盘","gauge","dial","刻度"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.9 17.5A8.2 8.2 0 1 1 19.1 17.5\"/> <path d=\"M7.67 15.9 6.8 16.4M7.67 10.9 6.8 10.4M12 8.4V7.4M16.33 10.9l.87-.5M16.33 15.9l.87.5\"/> <path d=\"M12 13.4 14.35 9.33\"/> <circle cx=\"12\" cy=\"13.4\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M9.7 18.9l1.8 1.8 3.5-3.7\"/>\n<\/svg>"},{"id":"sensor","name":"传感器","en":"Sensor","category":"method","summary":"带引脚并向四周发出感应弧线的芯片。","keywords":["传感器","传感","sensor","芯片","chip","感应","transducer","detect"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"6\" y=\"12\" width=\"12\" height=\"8\" rx=\"2.2\"/> <path d=\"M3.1 13.9h2.9M3.1 16.3h2.9M3.1 18.7h2.9M18 13.9h2.9M18 16.3h2.9M18 18.7h2.9\"/> <circle cx=\"12\" cy=\"16.1\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"10.2\" r=\"1.9\"/> <path d=\"M9.3 6.98A4.2 4.2 0 0 1 14.7 6.98M7.82 5.22A6.5 6.5 0 0 1 16.18 5.22\"/>\n<\/svg>"},{"id":"lab-notebook","name":"实验记录","en":"Lab Notebook","category":"method","summary":"带装订环、横线与书签的实验记录本。","keywords":["实验记录","实验记录本","notebook","lab notebook","记录本","书签","笔记本","protocol"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"5.4\" y=\"3\" width=\"14\" height=\"18\" rx=\"2.2\"/> <circle cx=\"5.4\" cy=\"7.4\" r=\"1.3\"/> <circle cx=\"5.4\" cy=\"12\" r=\"1.3\"/> <circle cx=\"5.4\" cy=\"16.6\" r=\"1.3\"/> <path d=\"M9.2 10.4h6.2M9.2 13.6h6.2M9.2 16.8h3.6\"/> <path d=\"M13.2 3v4.6l1.9-1.5 1.9 1.5V3\"/>\n<\/svg>"}]},{"id":"biology","name":"生物图符","en":"Biology Icons","tagline":"从细胞到生态系统，把生命画成可读的线条。","summary":"30 枚原创生物线稿图标：细胞与分子、遗传与表达、微生物与免疫、植物与生态、人体与生理，适合论文、教材与科普图。","color":"#14966b","icon":"dna","categories":[{"id":"cell","name":"细胞与分子","en":"Cell & Molecular","color":"#14966b","description":"细胞、细胞器与膜：生命最小的结构单位。"},{"id":"genetics","name":"遗传与表达","en":"Genetics & Expression","color":"#7c3aed","description":"从双螺旋到基因编辑：遗传信息的储存、复制与表达。"},{"id":"microbes","name":"微生物与免疫","en":"Microbes & Immunity","color":"#b45309","description":"细菌、病毒与抗体：看不见的世界和身体的防线。"},{"id":"plants","name":"植物与生态","en":"Plants & Ecology","color":"#65a30d","description":"从叶片到食物网：植物、光合作用与生态关系。"},{"id":"physiology","name":"人体与生理","en":"Human Physiology","color":"#be123c","description":"心脏、神经元、肺与血管：人体如何运转。"}],"icons":[{"id":"animal-cell","name":"动物细胞","en":"Animal Cell","category":"cell","summary":"有细胞核与细胞器、没有细胞壁的动物细胞示意图。","keywords":["动物细胞","animal cell","cell","细胞","真核细胞","细胞核","eukaryote"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12.1 3.2C16.7 3 20.6 6.4 20.8 11.2 21 16.3 17.3 20.7 12.2 20.8 8.6 20.9 5.8 19 4.5 16.3 3.1 13.5 3.9 9.6 6.2 6.9 7.7 5 9.8 3.3 12.1 3.2Z\"/> <circle cx=\"10.3\" cy=\"10.5\" r=\"2.8\"/> <circle cx=\"16.1\" cy=\"8.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"15.9\" cy=\"15.5\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"plant-cell","name":"植物细胞","en":"Plant Cell","category":"cell","summary":"有细胞壁、液泡与叶绿体的植物细胞示意图。","keywords":["植物细胞","plant cell","cell wall","细胞壁","液泡","叶绿体","vacuole"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3.2\"/> <ellipse cx=\"10.2\" cy=\"11.4\" rx=\"4.1\" ry=\"4.3\"/> <circle cx=\"17.1\" cy=\"16.7\" r=\"1.8\"/> <ellipse cx=\"16.9\" cy=\"6.9\" rx=\"1.9\" ry=\"1.35\"/>\n<\/svg>"},{"id":"nucleus","name":"细胞核","en":"Nucleus","category":"cell","summary":"双层核膜包着核仁与染色质的细胞核。","keywords":["细胞核","nucleus","核膜","nuclear envelope","核仁","nucleolus","细胞器"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.4\"/> <path d=\"M17.77 13.65A6 6 0 0 1 13.65 17.77M10.35 17.77A6 6 0 0 1 6.23 13.65M6.23 10.35A6 6 0 0 1 10.35 6.23M13.65 6.23A6 6 0 0 1 17.77 10.35\"/> <circle cx=\"12\" cy=\"12\" r=\"2.15\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"mitochondrion","name":"线粒体","en":"Mitochondrion","category":"cell","summary":"有内膜褶皱（嵴）的线粒体，细胞的能量工厂。","keywords":["线粒体","mitochondrion","mitochondria","嵴","cristae","能量工厂","细胞器","atp"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.9 6.2H15.1A5.8 5.8 0 0 1 15.1 17.8H8.9A5.8 5.8 0 0 1 8.9 6.2Z\"/> <path d=\"M8.1 8.3C7.3 9.7 8.9 10.4 8.1 11.7 7.3 13 8.9 13.8 8.1 15.6M12 8.1C11.2 9.6 12.8 10.3 12 11.8 11.2 13.3 12.8 14 12 15.8M15.9 8.3C15.1 9.7 16.7 10.4 15.9 11.7 15.1 13 16.7 13.8 15.9 15.6\"/>\n<\/svg>"},{"id":"membrane","name":"细胞膜","en":"Cell Membrane","category":"cell","summary":"磷脂双分子层排成的细胞膜截面。","keywords":["细胞膜","cell membrane","磷脂双分子层","lipid bilayer","phospholipid","膜","membrane"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"5.4\" cy=\"6.5\" r=\"1.5\"/> <circle cx=\"12\" cy=\"6.5\" r=\"1.5\"/> <circle cx=\"18.6\" cy=\"6.5\" r=\"1.5\"/> <circle cx=\"5.4\" cy=\"17.5\" r=\"1.5\"/> <circle cx=\"12\" cy=\"17.5\" r=\"1.5\"/> <circle cx=\"18.6\" cy=\"17.5\" r=\"1.5\"/>\n  <path d=\"M4.85 7.85 4.25 10.9M5.95 7.85 6.55 10.9M11.45 7.85 10.85 10.9M12.55 7.85 13.15 10.9M18.05 7.85 17.45 10.9M19.15 7.85 19.75 10.9M4.85 16.15 4.25 13.1M5.95 16.15 6.55 13.1M11.45 16.15 10.85 13.1M12.55 16.15 13.15 13.1M18.05 16.15 17.45 13.1M19.15 16.15 19.75 13.1\"/>\n<\/svg>"},{"id":"ribosome","name":"核糖体","en":"Ribosome","category":"cell","summary":"大小两个亚基夹着 mRNA 的核糖体。","keywords":["核糖体","ribosome","mrna","翻译","translation","亚基","蛋白质合成"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.4 3.1C10.7 2.3 14.3 2.7 16.2 4.4 18 5.9 18.2 8.4 16.9 9.8 15.8 11 14 11.2 12.5 10.9 11 11.3 9.2 10.9 8.1 9.8 6.5 8.9 5.7 7.2 6.3 5.5 6.7 4.4 7.4 3.6 8.4 3.1Z\"/> <path d=\"M3 13.2C5 12.9 6.4 13.5 8.4 13.2 10.6 12.9 12 13.6 14 13.2 16.2 12.8 18.9 13.5 21 13.2\"/> <path d=\"M8.5 16.1C10.5 15.3 13.7 15.3 15.7 16.2 17.5 16.9 18.3 18.6 17.5 20 16.6 21.1 14.1 21.1 12 20.8 9.9 21.1 7.4 21.1 6.5 19.9 5.7 18.6 6.7 16.8 8.5 16.1Z\"/>\n<\/svg>"},{"id":"dna","name":"双螺旋","en":"DNA","category":"genetics","summary":"两条链缠绕成双螺旋的 DNA 分子。","keywords":["dna","双螺旋","double helix","脱氧核糖核酸","核酸","遗传","基因"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.5 3C8.5 7 15.5 7 15.5 12 15.5 17 8.5 17 8.5 21M15.5 3C15.5 7 8.5 7 8.5 12 8.5 17 15.5 17 15.5 21\"/> <path d=\"M9.8 5.4H14.2M8.7 12H15.3M9.8 18.6H14.2\"/>\n<\/svg>"},{"id":"rna","name":"单链 RNA","en":"RNA","category":"genetics","summary":"带碱基短齿的单链 RNA 分子。","keywords":["rna","单链","single strand","核糖核酸","核酸","转录","messenger"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 12C5 8 7 8 9 12 11 16 13 16 15 12 17 8 19 8 21 12\"/> <path d=\"M6 9V6M12 15V18M18 9V6\"/>\n<\/svg>"},{"id":"chromosome","name":"染色体","en":"Chromosome","category":"genetics","summary":"在着丝粒处收窄的 X 形复制后染色体。","keywords":["染色体","chromosome","着丝粒","centromere","姐妹染色单体","chromatid","基因组"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7 3.4C5.4 2.9 4.1 4.4 4.9 5.8L10.6 12 4.9 18.2C4.1 19.6 5.4 21.1 7 20.6L12 14.2 17 20.6C18.6 21.1 19.9 19.6 19.1 18.2L13.4 12 19.1 5.8C19.9 4.4 18.6 2.9 17 3.4L12 9.8Z\"/>\n<\/svg>"},{"id":"gene","name":"基因","en":"Gene","category":"genetics","summary":"在 DNA 片段上高亮标出的一个基因位点。","keywords":["基因","gene","locus","位点","dna","遗传","等位基因","allele"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 8C7 8 7 16 12 16 17 16 17 8 21 8M3 16C7 16 7 8 12 8 17 8 17 16 21 16\"/> <path d=\"M5.3 9.2V14.8M12 8V16M18.7 9.2V14.8\"/> <circle cx=\"12\" cy=\"8\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"16\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"replication","name":"复制叉","en":"Replication Fork","category":"genetics","summary":"双链解开、两条子链同时合成的复制叉。","keywords":["复制叉","replication fork","dna 复制","replication","半保留复制","解旋","dna"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.9 21V14C9.9 13 9.8 12.4 9.4 11.8L4.4 4.5M14.1 21V14C14.1 13 14.2 12.4 14.6 11.8L19.6 4.5\"/> <path d=\"M12 12.8 7.6 4.5M12 12.8 16.4 4.5\"/> <path d=\"M4.4 4.5H7.6M16.4 4.5H19.6M9.9 17.4H14.1M7.4 8.6H9.5M14.5 8.6H16.6\"/>\n<\/svg>"},{"id":"gene-editing","name":"基因编辑","en":"Gene Editing","category":"genetics","summary":"一把剪刀剪向 DNA 双链，表示基因编辑。","keywords":["基因编辑","gene editing","crispr","基因剪刀","genome editing","敲除","knockout","cas9"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"8.7\" cy=\"5\" r=\"1.5\"/> <circle cx=\"15.3\" cy=\"5\" r=\"1.5\"/> <path d=\"M9.7 6 14.5 13.2M14.3 6 9.5 13.2\"/> <circle cx=\"12\" cy=\"9.45\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3 16H9.1M3 19H9.1M4.9 16V19M7.3 16V19M14.9 16H21M14.9 19H21M16.7 16V19M19.1 16V19\"/>\n<\/svg>"},{"id":"bacterium","name":"细菌","en":"Bacterium","category":"microbes","summary":"带鞭毛与拟核的杆状细菌。","keywords":["细菌","bacterium","bacteria","杆菌","鞭毛","flagella","原核生物","prokaryote"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.3 9.2H14.7A2.8 2.8 0 0 1 14.7 14.8H9.3A2.8 2.8 0 0 1 9.3 9.2Z\"/> <path d=\"M6.8 11.2C5.4 10.3 5.2 8.4 3.9 7.6 3.4 7.2 3 7.4 3 8M17.2 12.8C18.6 13.7 18.8 15.6 20.1 16.4 20.6 16.8 21 16.6 21 16\"/> <circle cx=\"12\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"virus","name":"病毒","en":"Virus","category":"microbes","summary":"表面长满刺突、内部藏着 RNA 的病毒颗粒。","keywords":["病毒","virus","包膜","spike","刺突","rna","病原体","pathogen"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"6\"/> <path d=\"M18 12H21M16.24 16.24 18.36 18.36M12 18V21M7.76 16.24 5.64 18.36M6 12H3M7.76 7.76 5.64 5.64M12 6V3M16.24 7.76 18.36 5.64\"/> <path d=\"M9.3 9.5C10.5 7.8 13.1 8.1 12.8 10.2 12.5 12.1 9.7 11.9 10.1 13.7 10.6 15.6 13.1 15.8 14.6 14.3\"/>\n<\/svg>"},{"id":"phage","name":"噬菌体","en":"Bacteriophage","category":"microbes","summary":"有二十面体头部、尾鞘与尾丝的噬菌体。","keywords":["噬菌体","bacteriophage","phage","头部","尾丝","tail fiber","病毒"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3 15.8 4.9V8.2L12 10.3 8.2 8.2V4.9Z\"/> <path d=\"M9.7 11.3H14.3M10.8 11.3V18M13.2 11.3V18M9.1 18.2H14.9\"/> <path d=\"M9.2 18.2C8 19.2 7.2 20 5.7 20.6M10.7 18.2C10.2 19.4 9.5 20.4 8.8 20.9M13.3 18.2C13.8 19.4 14.5 20.4 15.2 20.9M14.8 18.2C16 19.2 16.8 20 18.3 20.6\"/>\n<\/svg>"},{"id":"antibody","name":"抗体","en":"Antibody","category":"microbes","summary":"由两条重链与两条轻链组成的 Y 形抗体。","keywords":["抗体","antibody","免疫球蛋白","immunoglobulin","igg","y 形","免疫"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.6 21V14.6C10.6 12.7 9.9 11 8.4 9.4L5.2 4.9M13.4 21V14.6C13.4 12.7 14.1 11 15.6 9.4L18.8 4.9\"/> <path d=\"M5.4 9.5 3.2 6.4M18.6 9.5 20.8 6.4\"/> <path d=\"M10.6 15.3H13.4\"/>\n<\/svg>"},{"id":"immune-cell","name":"免疫细胞","en":"Immune Cell","category":"microbes","summary":"带分叶核与表面受体的免疫细胞。","keywords":["免疫细胞","immune cell","白细胞","leukocyte","淋巴细胞","lymphocyte","免疫","受体"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.2\"/> <path d=\"M12 7.2C13.7 7.2 15 8.5 15 9.9 15 10.3 14.9 10.6 14.8 10.9 16.4 11.4 17.4 12.8 17.3 14.3 17.2 16 15.8 17.2 14.3 16.9 13.4 16.7 12.7 16.2 12.2 15.4 11.7 16.3 10.9 16.9 9.9 17 8.3 17.2 6.9 16 6.8 14.4 6.7 12.9 7.8 11.6 9.2 11.1 9 10.7 8.9 10.3 8.9 9.9 8.9 8.5 10.3 7.2 12 7.2Z\"/> <circle cx=\"12\" cy=\"3.8\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.9\" cy=\"16.1\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.1\" cy=\"16.1\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"vaccine","name":"疫苗","en":"Vaccine","category":"microbes","summary":"药瓶与注射器并置，表示疫苗与接种。","keywords":["疫苗","vaccine","接种","vaccination","注射器","syringe","药瓶","免疫"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.2 3.5H9.2V5.2H6.2ZM4.9 5.2H10.5V18.2C10.5 19.4 9.6 20.2 8.3 20.2H7.1C5.8 20.2 4.9 19.4 4.9 18.2ZM4.9 11.3C5.9 10.7 6.9 11.9 7.9 11.3 8.9 10.7 9.7 11.9 10.5 11.3\"/> <path d=\"M15.7 3.2H18.7M17.2 3.2V8M13.5 8H20.9M17.2 17.2V21M15.2 11.4H16.8M15.2 14H16.3\"/> <rect x=\"14.4\" y=\"8\" width=\"5.6\" height=\"9.2\" rx=\"0.9\"/>\n<\/svg>"},{"id":"leaf","name":"叶片","en":"Leaf","category":"plants","summary":"带主脉与侧脉的叶片。","keywords":["叶片","leaf","叶脉","vein","光合作用","photosynthesis","植物","叶子"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 19c0-8 6-14 14-14 0 8-6 14-14 14z\"/> <path d=\"M5 19l-1.8 1.8M5.2 18.8 17.3 6.7M10.3 13.7l-1.5-1.5M12.7 11.3l1.6 1.6\"/>\n<\/svg>"},{"id":"flower","name":"花","en":"Flower","category":"plants","summary":"五片花瓣围着花心的花朵。","keywords":["花","flower","花瓣","petal","花心","blossom","植物","被子植物"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"5.8\" r=\"2.7\"/> <circle cx=\"7.6\" cy=\"9\" r=\"2.7\"/> <circle cx=\"16.4\" cy=\"9\" r=\"2.7\"/> <circle cx=\"9.3\" cy=\"14.1\" r=\"2.7\"/> <circle cx=\"14.7\" cy=\"14.1\" r=\"2.7\"/> <circle cx=\"12\" cy=\"10.4\" r=\"1.9\"/> <path d=\"M12 14.8V20.6\"/>\n<\/svg>"},{"id":"root","name":"根系","en":"Root System","category":"plants","summary":"从根颈分叉向四周与深处伸展的根系。","keywords":["根系","root","root system","根","侧根","主根","植物","地下"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.5 5h17M12 5V3.2\"/> <path d=\"M12 5c0 3.2-.9 5.8-1.2 8.4-.3 2.2.4 4.2 1.2 5.8\"/> <path d=\"M11.3 8.2c-1.9 1.1-3.6 2.6-4.7 4.6M11.1 12.8c-1 1.4-1.8 3-2.3 4.9M11.6 10.4c2.1 1.4 4.1 3.1 5.2 5.2\"/>\n<\/svg>"},{"id":"tree","name":"树木","en":"Tree","category":"plants","summary":"有树冠与树干的阔叶树。","keywords":["树木","tree","树冠","canopy","树干","trunk","森林","植物"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.2a4.2 4.2 0 0 1 4.2 4.2v.2a3.8 3.8 0 0 1-.7 7.5H8.5a3.8 3.8 0 0 1-.7-7.5v-.2A4.2 4.2 0 0 1 12 3.2z\"/> <path d=\"M12 15.1v5.3M4.6 20.4h14.8\"/>\n<\/svg>"},{"id":"chloroplast","name":"叶绿体","en":"Chloroplast","category":"plants","summary":"内含类囊体堆叠（基粒）的叶绿体。","keywords":["叶绿体","chloroplast","类囊体","thylakoid","基粒","grana","光合作用","叶绿素"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"12\" rx=\"9.3\" ry=\"6.5\"/> <ellipse cx=\"12\" cy=\"12\" rx=\"7\" ry=\"4.2\"/> <path d=\"M6.9 9.9h2.8M6.9 12.1h2.8M6.9 14.3h2.8M14.3 9.9h2.8M14.3 12.1h2.8M14.3 14.3h2.8\"/> <circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"food-web","name":"食物网","en":"Food Web","category":"plants","summary":"物种节点与捕食箭头连成的食物网。","keywords":["食物网","food web","食物链","food chain","生态","ecosystem","营养级","trophic"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"6.2\" cy=\"6.6\" r=\"2.15\"/> <circle cx=\"17.8\" cy=\"7\" r=\"2.15\"/> <circle cx=\"12\" cy=\"17.2\" r=\"2.15\"/> <path d=\"M9.2 6.7 14.2 6.9M12.2 7.9 14.2 6.9 12.3 5.8\"/> <path d=\"M7.7 9.3 10.3 14M8.4 12.9 10.3 14 10.3 11.9\"/> <path d=\"M16.3 9.6 13.8 14M13.8 11.9 13.8 14 15.6 12.9\"/>\n<\/svg>"},{"id":"heart","name":"心脏","en":"Heart","category":"physiology","summary":"带主动脉与肺血管的解剖心脏。","keywords":["心脏","heart","解剖","anatomy","心室","心房","循环系统","cardiac"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.2 8.6C8.6 9.6 7.2 11.8 7 14.2 6.8 16.6 7.8 19 9.6 20.8 11.6 21.6 14.8 19.8 16.6 16.4 17.8 14.2 18 11.4 16.4 9.4 15.2 7.8 12 7.9 10.2 8.6Z\"/> <path d=\"M11 8.6V5.9c0-1.5 1.2-2.7 2.6-2.7s2.6 1.2 2.6 2.7v3.8\"/> <path d=\"M9 9.9 8 6.4M17.6 11.8 19.6 11.2\"/>\n<\/svg>"},{"id":"neuron","name":"神经元","en":"Neuron","category":"physiology","summary":"有树突、胞体、髓鞘轴突与末梢的神经元。","keywords":["神经元","neuron","神经细胞","nerve cell","轴突","axon","树突","dendrite","髓鞘"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"6.4\" cy=\"9.4\" r=\"2.4\"/> <path d=\"M5.4 7.4C4.6 6.2 4 4.9 3.5 3.4M7 7.1c.2-1.1.3-2.5.4-3.9M4.2 9.9c-.6.7-1.2 1.5-1.5 2.5\"/> <rect x=\"9.7\" y=\"7.95\" width=\"2.6\" height=\"2.9\" rx=\"1.3\"/> <rect x=\"14.7\" y=\"7.95\" width=\"2.6\" height=\"2.9\" rx=\"1.3\"/> <path d=\"M8.8 9.4h.9M12.3 9.4h2.4M17.3 9.4H19M19 9.4l1.9-1.7M19 9.4h2.2M19 9.4l1.9 1.7\"/>\n<\/svg>"},{"id":"synapse","name":"突触","en":"Synapse","category":"physiology","summary":"突触前末梢、突触间隙与突触后膜上的受体。","keywords":["突触","synapse","突触间隙","synaptic cleft","神经递质","neurotransmitter","受体","神经"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.2 2.9V5c-1.9.6-3.2 2-3.2 4 0 2 1.5 3 5 3s5-1 5-3c0-2-1.3-3.4-3.2-4V2.9\"/> <path d=\"M7.7 17v1.7c0 .75.5 1.3 1.2 1.3s1.2-.55 1.2-1.3V17M13.9 17v1.7c0 .75.5 1.3 1.2 1.3s1.2-.55 1.2-1.3V17\"/> <path d=\"M4.2 20.2h15.6\"/> <circle cx=\"8.9\" cy=\"14.7\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"15.1\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"15.1\" cy=\"14.7\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"lung","name":"肺","en":"Lungs","category":"physiology","summary":"气管分成两支、进入左右两肺的呼吸器官。","keywords":["肺","lungs","气管","trachea","支气管","bronchus","呼吸","respiratory"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.8 10.4C8 9.6 5.8 9.8 4.6 11.4 3.4 13 3.4 15.8 4.4 18 5.2 19.8 6.8 20.8 8.2 20.6 9.6 20.4 10.4 19.4 10.4 17.8V11C10.3 10.7 10.1 10.5 9.8 10.4Z\"/> <path d=\"M14.2 10.4C16 9.6 18.2 9.8 19.4 11.4 20.6 13 20.6 15.8 19.6 18 18.8 19.8 17.2 20.8 15.8 20.6 14.4 20.4 13.6 19.4 13.6 17.8V11C13.7 10.7 13.9 10.5 14.2 10.4Z\"/> <path d=\"M10.8 2.9v4.5M13.2 2.9v4.5M10.8 7.4 12 9 13.2 7.4M10.8 7.4c0 1.9-1.1 2.9-2.4 3.2M13.2 7.4c0 1.9 1.1 2.9 2.4 3.2\"/>\n<\/svg>"},{"id":"brain","name":"脑","en":"Brain","category":"physiology","summary":"带大脑回沟、小脑与脑干的脑示意图。","keywords":["脑","brain","大脑","cerebrum","小脑","cerebellum","脑干","brainstem","神经"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.6 15C4.8 13.6 4 11.4 4.6 9.4 5.4 6.4 8.4 4.2 12.2 4.2 15.8 4.2 18.6 6.4 19.2 9.6 19.6 11.8 18.8 14 17 15 15.6 15.8 13.6 15.8 12 15.4 10.6 15.8 8.8 15.8 6.6 15Z\"/> <path d=\"M8 8.8c1.4-1.4 3-1.8 4.4-1.2M14.4 7.6c1.4.2 2.4 1 2.8 2.2M9.6 12.6c2.2-1.5 4.6-1.5 6.4.1\"/> <circle cx=\"17.6\" cy=\"17.1\" r=\"1.9\"/> <path d=\"M11.5 15.6c.1 1.8.5 3.5 1.3 5M13.7 15.6c0 1.8-.3 3.5-.9 5\"/>\n<\/svg>"},{"id":"blood-vessel","name":"血管","en":"Blood Vessel","category":"physiology","summary":"有管腔、管壁与分支的血管截面示意。","keywords":["血管","blood vessel","动脉","artery","静脉","vein","毛细血管","capillary","循环"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 6.6h15.2M4.4 17.4h15.2M4.4 9.1h15.2M4.4 14.9h15.2M4.4 6.6V9.1M4.4 14.9V17.4M19.6 6.6V9.1M19.6 14.9V17.4\"/> <circle cx=\"9.4\" cy=\"11.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"14.6\" cy=\"12.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"}]},{"id":"chemistry","name":"化学图符","en":"Chemistry Icons","tagline":"把烧杯里的变化，画成一眼认得的符号。","summary":"30 枚原创化学线稿图标，覆盖玻璃仪器、实验装置、分子结构、反应机理与分析实验。","color":"#c2478f","icon":"flask-conical","categories":[{"id":"glassware","name":"玻璃仪器","en":"Glassware","color":"#c2478f","description":"烧杯、锥形瓶到容量瓶：盛放与计量液体的基础器皿。"},{"id":"apparatus","name":"实验装置","en":"Apparatus & Setup","color":"#d97706","description":"本生灯、冷凝管与滴定台：把反应搭成一套装置。"},{"id":"structure","name":"分子与结构","en":"Molecules & Structure","color":"#7c3aed","description":"球棍、苯环与晶格：看见原子如何相连与排列。"},{"id":"reaction","name":"反应与机理","en":"Reactions & Mechanisms","color":"#dc2626","description":"箭头、能垒与沉淀：描述化学反应如何发生。"},{"id":"analysis","name":"分析与实验","en":"Analysis & Lab Practice","color":"#0e7490","description":"色谱、pH 计与护目镜：分离、测量与安全操作。"}],"icons":[{"id":"beaker","name":"烧杯","en":"Beaker","category":"glassware","summary":"敞口平底烧杯，带刻度与液面，用于盛放和粗略量取液体。","keywords":["beaker","烧杯","实验室烧杯","量杯","lab glassware","graduated beaker","玻璃仪器"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.2 4.6v13.6a2 2 0 0 0 2 2h9.6a2 2 0 0 0 2-2V4.6\"/> <path d=\"M3.8 5.4 5.2 4.6h14\"/> <path d=\"M5.2 8.8h13.6\"/> <path d=\"M14.2 12.4h2.4M14.2 16h2.4\"/>\n<\/svg>"},{"id":"erlenmeyer-flask","name":"锥形瓶","en":"Erlenmeyer Flask","category":"glassware","summary":"上窄下宽的锥形瓶，适合振荡混合与滴定操作。","keywords":["erlenmeyer flask","锥形瓶","三角烧瓶","conical flask","flask","lab glassware","滴定容器"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.6 4.4v2.8l-4.7 11.0a1.9 1.9 0 0 0 1.8 2.6h10.6a1.9 1.9 0 0 0 1.8-2.6l-4.7-11.0V4.4\"/> <path d=\"M8.7 4.4h6.6\"/> <path d=\"M6.45 14.6h11.1\"/>\n<\/svg>"},{"id":"round-bottom-flask","name":"圆底烧瓶","en":"Round-Bottom Flask","category":"glassware","summary":"球形瓶身配直颈，受热均匀，常用于加热与蒸馏。","keywords":["round-bottom flask","圆底烧瓶","烧瓶","flask","boiling flask","蒸馏","加热容器"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.6 4.2v3.46A6.5 6.5 0 1 0 14.4 7.66V4.2\"/> <path d=\"M8.7 4.2h6.6\"/> <path d=\"M5.7 14.9h12.6\"/>\n<\/svg>"},{"id":"test-tube","name":"试管","en":"Test Tube","category":"glassware","summary":"细长圆底试管，带液面与气泡，用于少量反应或取样。","keywords":["test tube","试管","玻璃试管","reaction tube","lab glassware","样品管"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.4 3.8v13.4a3.6 3.6 0 0 0 7.2 0V3.8\"/> <path d=\"M7.4 3.8h9.2\"/> <path d=\"M8.4 10.8h7.2\"/> <circle cx=\"12\" cy=\"15.2\" r=\"1.45\"/>\n<\/svg>"},{"id":"graduated-cylinder","name":"量筒","en":"Graduated Cylinder","category":"glassware","summary":"细高量筒配稳固底座与刻度，用于准确量取液体体积。","keywords":["graduated cylinder","量筒","量液器","measuring cylinder","volume","lab glassware","量取"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.8 4.0v13.4h6.4V4.0\"/> <path d=\"M7.8 4.0h8.4\"/> <rect x=\"5.6\" y=\"17.4\" width=\"12.8\" height=\"3\" rx=\"1.2\"/> <path d=\"M12.6 7.2h2.6M12.6 10.0h2.6\"/> <path d=\"M8.8 13.6h6.4\"/>\n<\/svg>"},{"id":"volumetric-flask","name":"容量瓶","en":"Volumetric Flask","category":"glassware","summary":"梨形瓶身与长颈刻度环，用于配制准确浓度的溶液。","keywords":["volumetric flask","容量瓶","定容瓶","measuring flask","标准溶液","配制溶液","lab glassware"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.3 4.2v5.865A5.6 5.6 0 1 0 13.7 10.065V4.2\"/> <path d=\"M9.3 4.2h5.4\"/> <path d=\"M9.2 7.0h5.6\"/>\n<\/svg>"},{"id":"bunsen-burner","name":"本生灯","en":"Bunsen Burner","category":"apparatus","summary":"带火焰的本生灯，用于实验室加热与灼烧。","keywords":["bunsen burner","本生灯","burner","火焰","gas burner","实验室加热","heating"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 2.8c.3 2.1 2.5 3.2 2.5 5.2a2.5 2.5 0 0 1-5 0c0-2 2.2-3.1 2.5-5.2z\"/> <path d=\"M7.9 10.5h8.2\"/> <path d=\"M9.6 10.5v7.3M14.4 10.5v7.3\"/> <path d=\"M8.0 17.8h8l2 2.7H6z\"/>\n<\/svg>"},{"id":"condenser","name":"冷凝管","en":"Condenser","category":"apparatus","summary":"带夹套与进出水口的冷凝管，用于蒸气冷却回流。","keywords":["condenser","冷凝管","liebig condenser","回流","冷却","distillation","lab apparatus"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"7.2\" y=\"6.2\" width=\"9.6\" height=\"11.6\" rx=\"2.8\"/> <path d=\"M10.8 2.8v18.4M13.2 2.8v18.4\"/> <path d=\"M9.8 2.8h4.4M9.8 21.2h4.4\"/> <path d=\"M7.2 9.6H3.9M5.9 8.1 3.1 9.6 5.9 11.1\"/> <path d=\"M16.8 14.4h3.2M20 13.4v2\"/>\n<\/svg>"},{"id":"separatory-funnel","name":"分液漏斗","en":"Separatory Funnel","category":"apparatus","summary":"带旋塞的梨形分液漏斗，用于萃取分层与分液。","keywords":["separatory funnel","分液漏斗","萃取","extraction","分液","stopcock","lab apparatus"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7.2 4.6C4.3 6.5 4.4 11.7 10.8 14.9\"/> <path d=\"M16.8 4.6C19.7 6.5 19.6 11.7 13.2 14.9\"/> <path d=\"M5.8 4.6h12.4\"/> <path d=\"M5.4 8.0h13.2M6.3 11.1h11.4\"/> <circle cx=\"12\" cy=\"16.3\" r=\"1.8\"/> <path d=\"M13.8 16.3h2.3M16.1 15.0v2.6\"/> <path d=\"M12 18.1v3.1\"/>\n<\/svg>"},{"id":"filtration","name":"过滤装置","en":"Filtration","category":"apparatus","summary":"漏斗配滤纸锥与接液烧杯，固液分离的经典装置。","keywords":["filtration","过滤","过滤装置","funnel","filter paper","固液分离","gravity filtration"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.0 3.6 11.2 9.8v1.7h1.6v-1.7L20.0 3.6\"/> <path d=\"M2.8 3.6h18.4\"/> <path d=\"M8.0 3.6 12 6.9 16.0 3.6\"/> <circle cx=\"12\" cy=\"13.5\" r=\".95\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M6.8 16.0v3.6a1.4 1.4 0 0 0 1.4 1.4h7.6a1.4 1.4 0 0 0 1.4-1.4V16.0\"/> <path d=\"M5.8 16.0h12.4\"/> <path d=\"M6.8 18.7h10.4\"/>\n<\/svg>"},{"id":"titration","name":"滴定装置","en":"Titration","category":"apparatus","summary":"滴定管与锥形瓶上下配合，逐滴加入标准溶液。","keywords":["titration","滴定","滴定装置","burette","滴定管","酸碱滴定","acid-base titration","lab apparatus"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.8 2.7h4.4\"/> <path d=\"M10.8 2.7v7.3M13.2 2.7v7.3\"/> <path d=\"M13.2 4.8h1.6M13.2 6.9h1.6\"/> <circle cx=\"12\" cy=\"10.7\" r=\"1.4\"/> <path d=\"M13.4 10.7h2.4M15.8 9.6v2.2\"/> <path d=\"M12 12.1v.9\"/> <circle cx=\"12\" cy=\"14.5\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/> <path d=\"M8.7 16.8h6.6\"/> <path d=\"M9.6 16.8v1.2L5.6 20.0q-1 1.2.5 1.2h11.8q1.5 0 .5-1.2L14.4 18v-1.2\"/>\n<\/svg>"},{"id":"evaporating-dish","name":"蒸发皿","en":"Evaporating Dish","category":"apparatus","summary":"浅口蒸发皿盛放溶液，加热时升起蒸气。","keywords":["evaporating dish","蒸发皿","evaporation","蒸发","瓷皿","heating","lab apparatus"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.0 13.4c.5 3.4 3.1 5.8 7.0 5.8s6.5-2.4 7.0-5.8\"/> <path d=\"M4.2 13.4h15.6\"/> <path d=\"M12 10.2c-1.1-1.3 1.1-2.2 0-3.5s1.1-2.2 0-3.5\"/> <path d=\"M7.2 10.2c-1.1-1.1 1.1-1.9 0-3s1.1-1.9 0-3\"/> <path d=\"M16.8 10.2c-1.1-1.1 1.1-1.9 0-3s1.1-1.9 0-3\"/>\n<\/svg>"},{"id":"molecule","name":"球棍分子","en":"Ball-and-Stick Molecule","category":"structure","summary":"中心原子与三个配体以球棍相连的分子模型。","keywords":["molecule","分子","球棍模型","ball-and-stick","molecular model","化学键","结构"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10.2 10.4 6.6 7.3M13.8 10.4l3.6-3.1M12 14.4v3.5\"/> <circle cx=\"12\" cy=\"12\" r=\"2.4\"/> <circle cx=\"5.2\" cy=\"6.0\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.8\" cy=\"6.0\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"19.8\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"benzene","name":"苯环","en":"Benzene Ring","category":"structure","summary":"六元碳环配交替双键，苯环的经典结构式。","keywords":["benzene","苯","苯环","苯环结构","aromatic","芳香环","c6h6","ring"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 4 18.93 8v8L12 20l-6.93-4V8z\"/> <path d=\"M12.17 7.1 16.16 9.4M16.16 14.6 12.17 16.9M7.67 9.7v4.6\"/>\n<\/svg>"},{"id":"polymer","name":"高分子链","en":"Polymer Chain","category":"structure","summary":"方括号内的重复链节与珠链主链，表示高分子聚合物。","keywords":["polymer","高分子","聚合物","polymer chain","repeat unit","高分子链","macromolecule","链节"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.4 4.8H4.2v14.4h2.2M17.6 4.8h2.2v14.4h-2.2\"/> <path d=\"M7.4 14.8 10.55 9.2l2.9 5.6 3.15-5.6\"/> <circle cx=\"7.4\" cy=\"14.8\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"10.55\" cy=\"9.2\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"13.45\" cy=\"14.8\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"16.6\" cy=\"9.2\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"crystal-lattice","name":"晶体点阵","en":"Crystal Lattice","category":"structure","summary":"立方晶胞的顶点与连线，表示晶体中的周期性点阵。","keywords":["crystal lattice","晶体点阵","晶格","晶胞","unit cell","crystal structure","晶体结构","lattice"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.8 19.1 7.9v8.2L12 20.2l-7.1-4.1V7.9z\"/> <path d=\"M12 12V3.8M12 12 4.9 16.1M12 12l7.1 4.1\"/> <circle cx=\"12\" cy=\"3.8\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.1\" cy=\"7.9\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"19.1\" cy=\"16.1\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"20.2\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.9\" cy=\"16.1\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"4.9\" cy=\"7.9\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"12\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"orbital","name":"原子轨道","en":"Atomic Orbital","category":"structure","summary":"上下两瓣的 p 轨道与中心节点，描绘电子云形状。","keywords":["atomic orbital","原子轨道","p orbital","p 轨道","orbital","电子云","节点","quantum"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.8 12h4.4M15.8 12h4.4\"/> <path d=\"M12 12C9.2 10.6 7.4 8.9 7.6 6.7C7.8 4.5 9.7 3 12 2.8c2.3.2 4.2 1.7 4.4 3.9.2 2.2-1.6 3.9-4.4 5.3z\"/> <path d=\"M12 12C9.2 13.4 7.4 15.1 7.6 17.3C7.8 19.5 9.7 21 12 21.2c2.3-.2 4.2-1.7 4.4-3.9.2-2.2-1.6-3.9-4.4-5.3z\"/> <circle cx=\"12\" cy=\"12\" r=\"1.45\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"covalent-bond","name":"共价键","en":"Covalent Bond","category":"structure","summary":"两个交叠轨道共享一对电子，表示共价键。","keywords":["covalent bond","共价键","shared electrons","共享电子对","chemical bond","electron pair","轨道交叠"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"8.7\" cy=\"12\" r=\"5.8\"/> <circle cx=\"15.3\" cy=\"12\" r=\"5.8\"/> <circle cx=\"12\" cy=\"10.1\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"13.9\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"reaction-arrow","name":"反应箭头","en":"Reaction Arrow","category":"reaction","summary":"从反应物指向产物的水平箭头，表示化学反应的进行方向。","keywords":["reaction arrow","反应箭头","化学反应","reaction","arrow","化学方程式","反应方向"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 13.2h15\"/> <path d=\"M15.4 9.4 19.4 13.2 15.4 17\"/> <circle cx=\"5.4\" cy=\"6.4\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"18.4\" cy=\"6.4\" r=\"1.55\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"equilibrium","name":"可逆反应","en":"Equilibrium","category":"reaction","summary":"上下反向的半箭头，表示可逆反应与动态平衡。","keywords":["equilibrium","可逆反应","化学平衡","reversible reaction","equilibrium arrow","平衡箭头","dynamic equilibrium"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 8.4h16M16.2 5 20 8.4\"/> <path d=\"M20 15.6H4M7.8 19 4 15.6\"/>\n<\/svg>"},{"id":"catalyst","name":"催化剂","en":"Catalyst","category":"reaction","summary":"环绕催化剂颗粒的循环箭头，表示催化循环降低活化能。","keywords":["catalyst","催化剂","catalysis","催化","catalytic cycle","催化循环","活化能"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.23 18.86A7.4 7.4 0 1 1 14.77 18.86\"/> <path d=\"M16.7 16.2 14.8 18.9 18 19.4\"/> <circle cx=\"12\" cy=\"12\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"activation-energy","name":"活化能","en":"Activation Energy","category":"reaction","summary":"能量曲线上的能垒峰与虚线标尺，表示反应所需的活化能。","keywords":["activation energy","活化能","energy profile","能量曲线","能垒","transition state","反应机理"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.5 4.6v15.9h17.7\"/> <path d=\"M8 14.4C10.1 14.4 10.6 7 12.8 7 15 7 15.6 17.6 18 17.6h2.7\"/> <path d=\"M6.2 14.4h1.8\"/> <path d=\"M6.2 14.4V7.4M5.2 8.7 6.2 7 7.2 8.7\"/> <path d=\"M8.4 7h1.2M12 7h.8\"/>\n<\/svg>"},{"id":"precipitate","name":"沉淀","en":"Precipitate","category":"reaction","summary":"烧杯底部聚集的固体与向下箭头，表示沉淀生成与沉降。","keywords":["precipitate","沉淀","沉淀反应","沉淀物","sediment","不溶物","solid"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3v2.4M10.1 4.2 12 5.8 13.9 4.2\"/> <path d=\"M5.6 8.2v10.6a1.8 1.8 0 0 0 1.8 1.8h9.2a1.8 1.8 0 0 0 1.8-1.8V8.2\"/> <path d=\"M4.4 8.2h15.2\"/> <path d=\"M5.6 12.8h12.8\"/> <path d=\"M8.2 18.4C9.2 16.5 10.5 15.5 12 15.5s2.8 1 3.8 2.9\"/>\n<\/svg>"},{"id":"gas-evolution","name":"气体生成","en":"Gas Evolution","category":"reaction","summary":"锥形瓶内上升的气泡与向上箭头，表示反应放出气体。","keywords":["gas evolution","气体生成","气泡","bubbles","gas release","effervescence","产气"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M10 10.6v1.8L5.3 18.9q-1 1.6.7 1.6h12q1.7 0 .7-1.6L14 12.4v-1.8\"/> <path d=\"M9 10.6h6\"/> <path d=\"M12 8V3.3M10.1 4.9 12 3.1 13.9 4.9\"/> <path d=\"M8.6 14.5h6.8\"/> <circle cx=\"9.4\" cy=\"18\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"14.6\" cy=\"18\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"16.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"chromatography","name":"色谱分析","en":"Chromatography","category":"analysis","summary":"色谱柱内分离的色带、旋塞与洗脱液滴，表示柱色谱分离。","keywords":["chromatography","色谱分析","色谱","column chromatography","柱色谱","色谱柱","洗脱","分离"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8 3v8.3c0 1.4.9 2.2 2.2 2.5l.7.1v.8\"/> <path d=\"M16 3v8.3c0 1.4-.9 2.2-2.2 2.5l-.7.1v.8\"/> <path d=\"M7 3h10\"/> <path d=\"M8 5.4h8\"/> <path d=\"M10.2 7.9h3.6M10.2 10.4h3.6\"/> <circle cx=\"12\" cy=\"14.2\" r=\"1.5\"/> <path d=\"M13.5 14.2h2.2M15.7 13.2v2\"/> <path d=\"M12 15.7v1\"/> <circle cx=\"12\" cy=\"19.3\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"ph-meter","name":"pH 计","en":"pH Meter","category":"analysis","summary":"仪表与插入烧杯液面的电极探头，用于测量溶液 pH。","keywords":["ph meter","ph计","ph 计","ph","酸度计","probe","electrode","酸碱度"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"6.6\" y=\"2.8\" width=\"10.8\" height=\"9\" rx=\"2.2\"/> <rect x=\"9.2\" y=\"5\" width=\"5.6\" height=\"3.2\" rx=\".8\"/> <path d=\"M10.9 11.8v5.6a1.1 1.1 0 0 0 2.2 0v-5.6\"/> <path d=\"M5.6 14.4v4.8a1.8 1.8 0 0 0 1.8 1.8h9.2a1.8 1.8 0 0 0 1.8-1.8v-4.8\"/> <path d=\"M4.6 14.4h6.3M13.1 14.4h6.3\"/> <path d=\"M5.6 17.1h5.3M13.1 17.1h5.3\"/>\n<\/svg>"},{"id":"reagent-bottle","name":"试剂瓶","en":"Reagent Bottle","category":"analysis","summary":"宽口瓶配瓶盖与空白标签，用于盛装和标识试剂。","keywords":["reagent bottle","试剂瓶","试剂","reagent","lab bottle","标签","储存瓶"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"8.6\" y=\"2.8\" width=\"6.8\" height=\"2.6\" rx=\".9\"/> <path d=\"M10.2 5.4v1.2C10.2 8 8.8 8.6 7.4 9.2 6 9.8 5.4 10.9 5.4 12.4v6.2a2.2 2.2 0 0 0 2.2 2.2h8.8a2.2 2.2 0 0 0 2.2-2.2v-6.2c0-1.5-.6-2.6-2-3.2-1.4-.6-2.8-1.2-2.8-2.6V5.4\"/> <rect x=\"8\" y=\"12.6\" width=\"8\" height=\"4.8\" rx=\".8\"/>\n<\/svg>"},{"id":"dropper","name":"胶头滴管","en":"Dropper","category":"analysis","summary":"橡胶球、玻璃管与下落液滴，用于逐滴取用少量液体。","keywords":["dropper","胶头滴管","滴管","pasteur pipette","pipette","滴液","liquid drop"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.8 7.8V6a3.2 3.2 0 0 1 6.4 0v1.8z\"/> <path d=\"M10.7 7.8v6.2l1.3 1.7 1.3-1.7V7.8\"/> <path d=\"M12 18c-.2.8-1.4.9-1.4 1.6a1.4 1.4 0 0 0 2.8 0c0-.7-1.2-.8-1.4-1.6z\"/>\n<\/svg>"},{"id":"periodic-table","name":"元素周期表","en":"Periodic Table","category":"analysis","summary":"方形元素格组成的周期表局部，其中一格被高亮标出。","keywords":["periodic table","元素周期表","周期表","periodic table of elements","element","元素","化学元素"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"2.8\" y=\"2.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"16.8\" y=\"2.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"2.8\" y=\"9.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"9.8\" y=\"9.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"16.8\" y=\"9.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"2.8\" y=\"16.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"9.8\" y=\"16.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <rect x=\"16.8\" y=\"16.8\" width=\"4.4\" height=\"4.4\" rx=\".9\"/> <circle cx=\"12\" cy=\"12\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n<\/svg>"},{"id":"safety-glasses","name":"护目镜","en":"Safety Glasses","category":"analysis","summary":"连体眉框与双镜片的防护眼镜，用于实验安全防护。","keywords":["safety glasses","护目镜","实验安全","goggles","safety goggles","eye protection","实验室防护"],"svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M2.6 11.4V9.6a1 1 0 0 1 1-1h16.8a1 1 0 0 1 1 1v1.8\"/> <path d=\"M5.0 8.6v4.6a2.2 2.2 0 0 0 2.2 2.2h1.2a2.2 2.2 0 0 0 2.2-2.2V8.6\"/> <path d=\"M13.4 8.6v4.6a2.2 2.2 0 0 0 2.2 2.2h1.2a2.2 2.2 0 0 0 2.2-2.2V8.6\"/>\n<\/svg>"}]}]</script>
+<script>
+(function () {
+  'use strict';
+  var dataEl = document.getElementById('science-data');
+  if (!dataEl) return;
+  var packs = JSON.parse(dataEl.textContent);
+  var root = document.documentElement;
+  var grid = document.getElementById('grid');
+  var chipsEl = document.getElementById('chips');
+  var packbar = document.getElementById('packbar');
+  var packinfo = document.getElementById('packinfo');
+  var packlist = document.getElementById('packlist');
+  var search = document.getElementById('q');
+  var emptyEl = document.getElementById('empty');
+  var countEl = document.getElementById('lib-count');
+  var detail = document.getElementById('detail');
+  var toastEl = document.getElementById('toast');
+  var state = { q: '', pack: 'all', cat: 'all' };
+  var packById = {};
+  var catById = {};
+  var allIcons = [];
+  var toastTimer = null;
+  var current = null;
+
+  packs.forEach(function (pack) {
+    packById[pack.id] = pack;
+    pack.cats = {};
+    pack.categories.forEach(function (c) {
+      pack.cats[c.id] = c;
+      catById[pack.id + ':' + c.id] = c;
+    });
+    pack.icons.forEach(function (icon) {
+      icon._pack = pack.id;
+      icon._cat = pack.cats[icon.category];
+      icon._hay = [icon.id, icon.name, icon.en, icon.summary, icon.keywords.join(' '), pack.name, pack.en, icon._cat.name, icon._cat.en].join(' ').toLowerCase();
+      icon._index = allIcons.length;
+      allIcons.push(icon);
+    });
+  });
+
+  function packIconCount(pack) { return pack.icons.length; }
+
+  function applyAccent(pack) {
+    root.style.setProperty('--accent', pack ? pack.color : '#6d5bd0');
+  }
+
+  function buildPackbar() {
+    packbar.innerHTML = '';
+    var defs = [{ id: 'all', name: '全部图符', color: '#6d5bd0', count: allIcons.length }];
+    packs.forEach(function (pack) { defs.push({ id: pack.id, name: pack.name, color: pack.color, count: pack.icons.length }); });
+    defs.forEach(function (def) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'packtab';
+      b.style.setProperty('--c', def.color);
+      b.setAttribute('aria-pressed', state.pack === def.id ? 'true' : 'false');
+      b.innerHTML = '<span class="dot" aria-hidden="true"></span><span class="label"></span><span class="n"></span>';
+      b.querySelector('.label').textContent = def.name;
+      b.querySelector('.n').textContent = String(def.count);
+      b.addEventListener('click', function () {
+        state.pack = def.id;
+        state.cat = 'all';
+        state.q = '';
+        search.value = '';
+        applyAccent(def.id === 'all' ? null : packById[def.id]);
+        buildPackbar();
+        buildChips();
+        buildPackInfo();
+        updatePlaceholder();
+        render();
+      });
+      packbar.appendChild(b);
+    });
+  }
+
+  function buildChips() {
+    chipsEl.innerHTML = '';
+    if (state.pack === 'all') {
+      chipsEl.hidden = false;
+      var hint = document.createElement('span');
+      hint.className = 'libhint';
+      hint.textContent = '全部图符 · 选择上方学科页签按类别浏览，或直接搜索';
+      chipsEl.appendChild(hint);
+      return;
+    }
+    chipsEl.hidden = false;
+    var pack = packById[state.pack];
+    var defs = [{ id: 'all', name: '全部', count: pack.icons.length, color: pack.color }].concat(pack.categories.map(function (c) {
+      return { id: c.id, name: c.name, count: pack.icons.filter(function (i) { return i.category === c.id; }).length, color: c.color };
+    }));
+    defs.forEach(function (def) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip';
+      b.style.setProperty('--c', def.color);
+      b.setAttribute('aria-pressed', state.cat === def.id ? 'true' : 'false');
+      b.innerHTML = '<span class="dot" aria-hidden="true"></span><span class="label"></span><span class="n"></span>';
+      b.querySelector('.label').textContent = def.name;
+      b.querySelector('.n').textContent = String(def.count);
+      b.addEventListener('click', function () {
+        state.cat = def.id;
+        buildChips();
+        render();
+      });
+      chipsEl.appendChild(b);
+    });
+  }
+
+  function buildPackInfo() {
+    packinfo.innerHTML = '';
+    if (state.pack === 'all') {
+      var note = document.createElement('span');
+      note.textContent = packs.length + ' 套图符 · ' + packs.reduce(function (n, p) { return n + p.categories.length; }, 0) + ' 个类别 · ' + allIcons.length + ' 枚';
+      packinfo.appendChild(note);
+      return;
+    }
+    var pack = packById[state.pack];
+    var meta = document.createElement('span');
+    meta.textContent = pack.en + ' · ' + pack.categories.length + ' 类 ' + pack.icons.length + ' 枚';
+    packinfo.appendChild(meta);
+    var dl = document.createElement('a');
+    dl.className = 'dl';
+    dl.href = pack.id + '.json';
+    dl.setAttribute('download', '');
+    dl.textContent = '下载本包 ' + pack.id + '.json ↓';
+    packinfo.appendChild(dl);
+  }
+
+  function updatePlaceholder() {
+    search.placeholder = state.pack === 'all' ? '搜索电阻、水坝、细胞、苯环…' : '搜索' + packById[state.pack].name + '…';
+  }
+
+  function buildPackList() {
+    packlist.innerHTML = '';
+    packs.forEach(function (pack, index) {
+      var row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'packrow';
+      row.style.setProperty('--c', pack.color);
+      var sampleIds = pack._samples || [];
+      var sampleHtml = sampleIds.map(function (id) {
+        var icon = pack.icons.find(function (i) { return i.id === id; });
+        return icon ? '<span>' + icon.svg + '</span>' : '';
+      }).join('');
+      row.innerHTML = '<span class="bar" aria-hidden="true"></span>' +
+        '<span><b></b><span class="en"></span></span>' +
+        '<p></p>' +
+        '<span class="sample" aria-hidden="true">' + sampleHtml + '</span>';
+      row.querySelector('b').textContent = pack.name;
+      row.querySelector('.en').textContent = '0' + (index + 1) + ' · ' + pack.en;
+      row.querySelector('p').textContent = pack.categories.map(function (c) { return c.name; }).join(' · ');
+      row.addEventListener('click', function () {
+        state.pack = pack.id; state.cat = 'all'; state.q = ''; search.value = '';
+        applyAccent(pack); buildPackbar(); buildChips(); buildPackInfo(); updatePlaceholder(); render();
+        document.getElementById('library').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      packlist.appendChild(row);
+    });
+  }
+
+  function score(icon, tokens) {
+    if (!tokens.length) return 0;
+    var q = tokens.join(' ');
+    if (icon.id === q || icon.name.toLowerCase() === q || icon.en.toLowerCase() === q) return 0;
+    if (icon.name.toLowerCase().indexOf(q) === 0 || icon.en.toLowerCase().indexOf(q) === 0) return 1;
+    if (icon.name.toLowerCase().indexOf(q) >= 0 || icon.id.indexOf(q) >= 0) return 2;
+    var kw = icon.keywords.join(' ').toLowerCase();
+    if (kw.indexOf(q) >= 0) return 3;
+    return 4;
+  }
+
+  function filterIcons() {
+    var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var out = [];
+    for (var i = 0; i < allIcons.length; i++) {
+      var icon = allIcons[i];
+      if (state.pack !== 'all' && icon._pack !== state.pack) continue;
+      if (state.cat !== 'all' && icon.category !== state.cat) continue;
+      var ok = true;
+      for (var t = 0; t < tokens.length; t++) {
+        if (icon._hay.indexOf(tokens[t]) === -1) { ok = false; break; }
+      }
+      if (ok) out.push(icon);
+    }
+    if (tokens.length) out.sort(function (a, b) { return score(a, tokens) - score(b, tokens) || a._index - b._index; });
+    return out;
+  }
+
+  function render() {
+    var list = filterIcons();
+    var scopeLabel = state.pack === 'all' ? '全部五套' : packById[state.pack].name;
+    countEl.textContent = list.length === allIcons.length
+      ? allIcons.length + ' 枚'
+      : list.length + ' / ' + allIcons.length + ' 枚 · ' + scopeLabel;
+    grid.innerHTML = '';
+    var frag = document.createDocumentFragment();
+    list.forEach(function (icon) {
+      var pack = packById[icon._pack];
+      var card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'card';
+      card.style.setProperty('--c', pack.color);
+      card.setAttribute('aria-label', icon.name + ' · ' + icon.en + ' · ' + pack.name);
+      card.innerHTML = '<span class="tile"><span class="glyph">' + icon.svg + '</span></span>' +
+        '<span class="cardrow"><span><span class="name"></span><span class="id"></span></span><span class="plus" aria-hidden="true">↗</span></span>' +
+        '<span class="origin"><i aria-hidden="true"></i><span></span></span>';
+      card.querySelector('.name').textContent = icon.name;
+      card.querySelector('.id').textContent = icon.id;
+      card.querySelector('.origin span').textContent = pack.name + ' · ' + icon._cat.name;
+      card.addEventListener('click', function () { openDetail(icon); });
+      frag.appendChild(card);
+    });
+    grid.appendChild(frag);
+    emptyEl.hidden = list.length !== 0;
+    grid.hidden = list.length === 0;
+  }
+
+  function showToast(text) {
+    toastEl.textContent = text;
+    toastEl.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toastEl.classList.remove('show'); }, 1900);
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return fallbackCopy(text); });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+
+  function fallbackCopy(text) {
+    var area = document.createElement('textarea');
+    area.value = text;
+    area.style.position = 'fixed';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    area.remove();
+    return ok;
+  }
+
+  function openDetail(icon) {
+    if (!icon) return;
+    current = icon;
+    var pack = packById[icon._pack];
+    var cat = icon._cat;
+    var art = document.getElementById('detail-art');
+    art.style.setProperty('--c', pack.color);
+    document.getElementById('detail-tag').textContent = 'ATLAS / ' + pack.id + ' / ' + icon.id;
+    document.getElementById('detail-eyebrow').textContent = pack.name + ' · ' + cat.name + ' — ' + String(icon._index + 1).padStart(3, '0');
+    document.getElementById('detail-name').textContent = icon.name;
+    document.getElementById('detail-en').textContent = icon.en;
+    document.getElementById('detail-summary').textContent = icon.summary;
+    document.getElementById('detail-pack').textContent = pack.id;
+    document.getElementById('detail-id').textContent = icon.id;
+    document.getElementById('detail-tile').innerHTML = icon.svg;
+    var tags = document.getElementById('detail-tags');
+    tags.innerHTML = '';
+    icon.keywords.forEach(function (k) {
+      var s = document.createElement('span');
+      s.textContent = k;
+      tags.appendChild(s);
+    });
+    var sizes = document.getElementById('detail-sizes');
+    sizes.innerHTML = '';
+    [16, 24, 32, 48, 64].forEach(function (size) {
+      var wrap = document.createElement('span');
+      wrap.className = 's';
+      var box = document.createElement('span');
+      box.className = 'box';
+      box.style.width = size + 'px';
+      box.style.height = size + 'px';
+      box.innerHTML = icon.svg;
+      var label = document.createElement('small');
+      label.textContent = size + ' px';
+      wrap.appendChild(box);
+      wrap.appendChild(label);
+      sizes.appendChild(wrap);
+    });
+    if (typeof detail.showModal === 'function') detail.showModal();
+    else detail.setAttribute('open', '');
+  }
+
+  function downloadSvg(icon) {
+    var blob = new Blob([icon.svg + '\n'], { type: 'image/svg+xml;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = icon.id + '.svg';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  document.getElementById('q').addEventListener('input', function (event) {
+    state.q = event.target.value || '';
+    render();
+  });
+
+  document.getElementById('clear-search').addEventListener('click', function () {
+    state.q = ''; state.cat = 'all'; search.value = '';
+    buildChips();
+    render();
+  });
+
+  document.getElementById('detail-close').addEventListener('click', function () { detail.close(); });
+  detail.addEventListener('click', function (event) { if (event.target === detail) detail.close(); });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === '/' && document.activeElement !== search && !detail.open) {
+      event.preventDefault();
+      search.focus();
+    }
+  });
+  document.getElementById('copy-svg').addEventListener('click', function () {
+    if (!current) return;
+    copyText(current.svg).then(function (ok) { showToast(ok ? '已复制 SVG' : '复制失败，请手动选择'); });
+  });
+  document.getElementById('download-svg').addEventListener('click', function () {
+    if (!current) return;
+    downloadSvg(current);
+    showToast('已下载 ' + current.id + '.svg');
+  });
+  document.getElementById('copy-id').addEventListener('click', function () {
+    if (!current) return;
+    copyText(current.id).then(function (ok) { showToast(ok ? '已复制 ' + current.id : '复制失败，请手动选择'); });
+  });
+
+  var themeToggle = document.querySelector('[data-theme-toggle]');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('atlas-science-theme', next); } catch (error) {}
+    });
+  }
+
+  // Curated samples for the system rows.
+  var SAMPLES = {
+    circuit: ['resistor', 'npn-transistor', 'op-amp', 'logic-gate', 'relay'],
+    water: ['dam', 'sluice-gate', 'hydropower-station', 'watershed', 'irrigation'],
+    research: ['microscope', 'error-bar', 'atom', 'planet', 'spectrometer'],
+    biology: ['dna', 'animal-cell', 'neuron', 'leaf', 'antibody'],
+    chemistry: ['erlenmeyer-flask', 'benzene', 'titration', 'crystal-lattice', 'periodic-table']
+  };
+  packs.forEach(function (pack) { pack._samples = SAMPLES[pack.id] || pack.icons.slice(0, 5).map(function (i) { return i.id; }); });
+
+  applyAccent(null);
+  buildPackbar();
+  buildChips();
+  buildPackInfo();
+  buildPackList();
+  updatePlaceholder();
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "id": "water",
+  "name": "水利图符",
+  "en": "Hydraulic & Water Icons",
+  "tagline": "从一滴雨到一座坝，把水的工程画清楚。",
+  "summary": "30 枚原创水利图符：水文观测、水工建筑、输配水、水处理与利用、风险与生态五大类别，覆盖从雨量站、水坝到湿地与洪水预警的完整水系统词汇。",
+  "description": "一套为水利工程、水文监测、供水排水、防洪减灾与生态水利示意图绘制的原创线描图标。统一的 24 × 24 网格、1.75 描边与圆角端点，以波浪线、工程断面、水滴与流向箭头构成一致的水利图形语言；5 个类别各 6 枚，共 30 枚图标，在 16–24 px 下仍能一眼辨认。可用于汇报材料、工程示意、GIS 图例与教学图解。",
+  "note": "全部图形为原创工程线描，遵循水工与水文制图的常见表达习惯（如坝体断面、水尺、水闸启闭杆、泵与阀门符号），并非任何国家、行业或机构的官方标准符号；用于正式制图时请以相应规范为准。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "waves",
+  "color": "#0e8fa8",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "hydrology",
+      "name": "水文观测",
+      "en": "Hydrology & Monitoring",
+      "color": "#0e8fa8",
+      "description": "雨量、水位、流量、蒸发与地下水：读懂水的第一手观测数据。"
+    },
+    {
+      "id": "structures",
+      "name": "水工建筑",
+      "en": "Hydraulic Structures",
+      "color": "#0f766e",
+      "description": "坝、溢洪道、闸、堰、堤与电站：把水拦住、抬高或放走。"
+    },
+    {
+      "id": "conveyance",
+      "name": "输配水",
+      "en": "Conveyance & Distribution",
+      "color": "#2563eb",
+      "description": "水库、渠道、渡槽、管道、泵站与阀门：把水送到该去的地方。"
+    },
+    {
+      "id": "treatment",
+      "name": "水处理与利用",
+      "en": "Treatment & Use",
+      "color": "#0891b2",
+      "description": "水厂、沉淀、过滤、曝气、灌溉与排水口：把水变清、用好、排对。"
+    },
+    {
+      "id": "risk-ecology",
+      "name": "风险与生态",
+      "en": "Risk & Ecology",
+      "color": "#b45309",
+      "description": "洪水、干旱、预警、流域、湿地与水质：看见风险，也看见生态。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "rain-gauge",
+      "name": "雨量站",
+      "en": "Rain Gauge",
+      "category": "hydrology",
+      "summary": "漏斗式雨量器接住降水，用来记录一段时间内的降雨量。",
+      "keywords": ["雨量站", "雨量计", "rain gauge", "rainfall", "precipitation", "降水观测", "漏斗雨量器", "hydrology"]
+    },
+    {
+      "id": "water-level-gauge",
+      "name": "水位标尺",
+      "en": "Water Level Gauge",
+      "category": "hydrology",
+      "summary": "竖立在水中的刻度水尺，用读数记录水位随时间的涨落。",
+      "keywords": ["水位标尺", "水尺", "water level gauge", "staff gauge", "水位观测", "stage", "水尺读数", "hydrometry"]
+    },
+    {
+      "id": "hydro-station",
+      "name": "水文站",
+      "en": "Hydrological Station",
+      "category": "hydrology",
+      "summary": "架在水边的观测小屋与测杆，持续监测水位、流量和降水。",
+      "keywords": ["水文站", "水文测站", "hydrological station", "gauging station", "水位监测", "水文观测", "monitoring station", "hydrology"]
+    },
+    {
+      "id": "flow-meter",
+      "name": "流量计",
+      "en": "Flow Meter",
+      "category": "hydrology",
+      "summary": "串接在管道上的流量计，用表头读取通过断面的水流流量。",
+      "keywords": ["流量计", "流量表", "flow meter", "flowmeter", "流量监测", "管道流量", "flow measurement", "meter"]
+    },
+    {
+      "id": "evaporation-pan",
+      "name": "蒸发皿",
+      "en": "Evaporation Pan",
+      "category": "hydrology",
+      "summary": "盛水的浅盘让水面自然蒸发，用来测算水面蒸发量。",
+      "keywords": ["蒸发皿", "蒸发器", "evaporation pan", "evaporation", "水面蒸发", "蒸发观测", "pan evaporimeter"]
+    },
+    {
+      "id": "groundwater-well",
+      "name": "地下水井",
+      "en": "Groundwater Well",
+      "category": "hydrology",
+      "summary": "穿过地层打到含水层的井筒，抽取或监测地下水资源。",
+      "keywords": ["地下水井", "水井", "groundwater well", "well", "地下水", "含水层", "aquifer", "取水井"]
+    },
+    {
+      "id": "dam",
+      "name": "水坝",
+      "en": "Dam",
+      "category": "structures",
+      "summary": "横跨河谷的挡水坝体，抬高上游水位并形成库区。",
+      "keywords": ["水坝", "大坝", "dam", "water dam", "挡水建筑物", "坝体", "蓄水", "gravity dam"]
+    },
+    {
+      "id": "spillway",
+      "name": "溢洪道",
+      "en": "Spillway",
+      "category": "structures",
+      "summary": "带阶梯的泄水通道，把多余洪水安全送往下游。",
+      "keywords": ["溢洪道", "泄洪道", "spillway", "stepped spillway", "泄洪", "溢流", "洪水调度"]
+    },
+    {
+      "id": "sluice-gate",
+      "name": "水闸",
+      "en": "Sluice Gate",
+      "category": "structures",
+      "summary": "可升降的闸门与启闭杆，用来控制过闸流量和水位。",
+      "keywords": ["水闸", "闸门", "sluice gate", "sluice", "gate", "启闭机", "节制闸", "water gate"]
+    },
+    {
+      "id": "weir",
+      "name": "溢流堰",
+      "en": "Weir",
+      "category": "structures",
+      "summary": "低矮的挡水堰让水流从堰顶溢过，用于抬高水位或量水。",
+      "keywords": ["溢流堰", "堰", "weir", "overflow weir", "量水堰", "溢流", "crest"]
+    },
+    {
+      "id": "levee",
+      "name": "堤防",
+      "en": "Levee",
+      "category": "structures",
+      "summary": "沿河修建的土石堤岸，把洪水挡在河道与保护区之外。",
+      "keywords": ["堤防", "大堤", "levee", "dike", "embankment", "防洪堤", "flood bank"]
+    },
+    {
+      "id": "hydropower-station",
+      "name": "水电站",
+      "en": "Hydropower Station",
+      "category": "structures",
+      "summary": "大坝引水经压力管道推动水轮机，把水能转换成电能。",
+      "keywords": ["水电站", "水电", "hydropower station", "hydroelectric", "turbine", "水轮机", "penstock", "renewable energy"]
+    },
+    {
+      "id": "reservoir",
+      "name": "水库",
+      "en": "Reservoir",
+      "category": "conveyance",
+      "summary": "群山环抱的蓄水盆地，把丰水期的水存起来供枯水期使用。",
+      "keywords": ["水库", "蓄水区", "reservoir", "lake", "蓄水", "water storage", "库区", "basin"]
+    },
+    {
+      "id": "canal",
+      "name": "渠道",
+      "en": "Canal",
+      "category": "conveyance",
+      "summary": "人工开挖的输水渠道，把水沿梯形断面送到田间或城镇。",
+      "keywords": ["渠道", "水渠", "canal", "channel", "引水渠", "输水渠", "open channel", "irrigation canal"]
+    },
+    {
+      "id": "aqueduct",
+      "name": "渡槽",
+      "en": "Aqueduct",
+      "category": "conveyance",
+      "summary": "架在拱架与桥墩上的高架水槽，让渠道跨过河流或低谷。",
+      "keywords": ["渡槽", "高架水槽", "aqueduct", "water bridge", "输水桥", "flume", "arcade", "canal bridge"]
+    },
+    {
+      "id": "pipeline",
+      "name": "输水管道",
+      "en": "Water Pipeline",
+      "category": "conveyance",
+      "summary": "带弯头与法兰的承压管道，把水从水源输送到用水点。",
+      "keywords": ["输水管道", "管道", "water pipeline", "pipeline", "pipe", "输水管", "供水管网", "elbow"]
+    },
+    {
+      "id": "pump-station",
+      "name": "泵站",
+      "en": "Pump Station",
+      "category": "conveyance",
+      "summary": "装在水池或厂房里的水泵，为水流增压并提升输送高度。",
+      "keywords": ["泵站", "水泵", "pump station", "pump", "impeller", "抽水站", "加压泵站", "centrifugal pump"]
+    },
+    {
+      "id": "valve",
+      "name": "阀门",
+      "en": "Valve",
+      "category": "conveyance",
+      "summary": "装在管道上的闸阀或蝶阀，用阀杆与手轮调节水流启闭。",
+      "keywords": ["阀门", "闸阀", "valve", "gate valve", "butterfly valve", "手轮", "管道附件", "flow control"]
+    },
+    {
+      "id": "treatment-plant",
+      "name": "水处理厂",
+      "en": "Water Treatment Plant",
+      "category": "treatment",
+      "summary": "由沉淀池、过滤池与厂房组成的水厂，把原水净化成可用水。",
+      "keywords": ["水处理厂", "自来水厂", "water treatment plant", "waterworks", "净水厂", "水处理", "treatment facility"]
+    },
+    {
+      "id": "sedimentation-tank",
+      "name": "沉淀池",
+      "en": "Sedimentation Tank",
+      "category": "treatment",
+      "summary": "让水流缓慢停留，使悬浮颗粒沉到底部再排出。",
+      "keywords": ["沉淀池", "沉降池", "sedimentation tank", "clarifier", "settling tank", "沉淀", "固液分离", "sludge"]
+    },
+    {
+      "id": "filtration-bed",
+      "name": "滤池",
+      "en": "Filter Bed",
+      "category": "treatment",
+      "summary": "水流穿过滤料层，细小悬浮物被砂砾截留，出水变清。",
+      "keywords": ["滤池", "过滤池", "filter bed", "filtration", "filter", "砂滤", "granular media", "water filter"]
+    },
+    {
+      "id": "aeration-tank",
+      "name": "曝气池",
+      "en": "Aeration Tank",
+      "category": "treatment",
+      "summary": "池底曝气器冒出气泡，为水中充氧并促进好氧微生物分解污染物。",
+      "keywords": ["曝气池", "曝气", "aeration tank", "aeration", "bubbles", "充氧", "diffuser", "wastewater"]
+    },
+    {
+      "id": "irrigation",
+      "name": "灌溉",
+      "en": "Irrigation",
+      "category": "treatment",
+      "summary": "喷头把水洒向成行作物，为农田补充生长所需的水分。",
+      "keywords": ["灌溉", "喷灌", "irrigation", "sprinkler", "watering", "农田供水", "crop watering", "agriculture"]
+    },
+    {
+      "id": "outfall",
+      "name": "排水口",
+      "en": "Outfall",
+      "category": "treatment",
+      "summary": "把处理后的水或雨水从管道口排入受纳水体的出口。",
+      "keywords": ["排水口", "排出口", "outfall", "discharge", "effluent", "排水管", "排放口", "stormwater outlet"]
+    },
+    {
+      "id": "flood",
+      "name": "洪水",
+      "en": "Flood",
+      "category": "risk-ecology",
+      "summary": "水位上涨淹没房屋与低洼地带，是需要预警和转移的洪涝灾害。",
+      "keywords": ["洪水", "洪涝", "flood", "flooding", "inundation", "水淹", "洪灾", "high water"]
+    },
+    {
+      "id": "drought",
+      "name": "干旱",
+      "en": "Drought",
+      "category": "risk-ecology",
+      "summary": "烈日下土地龟裂、水源短缺，是持续少雨造成的干旱情景。",
+      "keywords": ["干旱", "旱灾", "drought", "dry", "cracked soil", "缺水", "cracked earth", "aridity"]
+    },
+    {
+      "id": "flood-warning",
+      "name": "洪水预警",
+      "en": "Flood Warning",
+      "category": "risk-ecology",
+      "summary": "水边的警报器发出警示信号，提醒居民洪水即将到来。",
+      "keywords": ["洪水预警", "预警", "flood warning", "alarm", "siren", "beacon", "防汛警报", "early warning"]
+    },
+    {
+      "id": "watershed",
+      "name": "流域",
+      "en": "Watershed",
+      "category": "risk-ecology",
+      "summary": "由分水岭围成的汇水盆地，支流汇成干流后从出口流出。",
+      "keywords": ["流域", "集水区", "watershed", "catchment", "drainage basin", "river network", "分水岭", "汇水区"]
+    },
+    {
+      "id": "wetland",
+      "name": "湿地",
+      "en": "Wetland",
+      "category": "risk-ecology",
+      "summary": "长满芦苇与香蒲的浅水湿地，具有蓄水、净水和栖息功能。",
+      "keywords": ["湿地", "沼泽", "wetland", "marsh", "reeds", "cattail", "芦苇", "swamp"]
+    },
+    {
+      "id": "water-quality",
+      "name": "水质监测",
+      "en": "Water Quality",
+      "category": "risk-ecology",
+      "summary": "以水滴和监测脉冲表示对水体理化指标与污染状况的检测。",
+      "keywords": ["水质监测", "水质", "water quality", "monitoring", "pulse", "水质检测", "water testing", "sensor"]
+    }
+  ]
+}

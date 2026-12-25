@@ -1,0 +1,591 @@
+{
+  "format": 1,
+  "id": "water",
+  "name": "水利图符",
+  "en": "Hydraulic & Water Icons",
+  "tagline": "从一滴雨到一座坝，把水的工程画清楚。",
+  "summary": "30 枚原创水利图符：水文观测、水工建筑、输配水、水处理与利用、风险与生态五大类别，覆盖从雨量站、水坝到湿地与洪水预警的完整水系统词汇。",
+  "description": "一套为水利工程、水文监测、供水排水、防洪减灾与生态水利示意图绘制的原创线描图标。统一的 24 × 24 网格、1.75 描边与圆角端点，以波浪线、工程断面、水滴与流向箭头构成一致的水利图形语言；5 个类别各 6 枚，共 30 枚图标，在 16–24 px 下仍能一眼辨认。可用于汇报材料、工程示意、GIS 图例与教学图解。",
+  "note": "全部图形为原创工程线描，遵循水工与水文制图的常见表达习惯（如坝体断面、水尺、水闸启闭杆、泵与阀门符号），并非任何国家、行业或机构的官方标准符号；用于正式制图时请以相应规范为准。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "waves",
+  "color": "#0e8fa8",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "hydrology",
+      "name": "水文观测",
+      "en": "Hydrology & Monitoring",
+      "color": "#0e8fa8",
+      "description": "雨量、水位、流量、蒸发与地下水：读懂水的第一手观测数据。"
+    },
+    {
+      "id": "structures",
+      "name": "水工建筑",
+      "en": "Hydraulic Structures",
+      "color": "#0f766e",
+      "description": "坝、溢洪道、闸、堰、堤与电站：把水拦住、抬高或放走。"
+    },
+    {
+      "id": "conveyance",
+      "name": "输配水",
+      "en": "Conveyance & Distribution",
+      "color": "#2563eb",
+      "description": "水库、渠道、渡槽、管道、泵站与阀门：把水送到该去的地方。"
+    },
+    {
+      "id": "treatment",
+      "name": "水处理与利用",
+      "en": "Treatment & Use",
+      "color": "#0891b2",
+      "description": "水厂、沉淀、过滤、曝气、灌溉与排水口：把水变清、用好、排对。"
+    },
+    {
+      "id": "risk-ecology",
+      "name": "风险与生态",
+      "en": "Risk & Ecology",
+      "color": "#b45309",
+      "description": "洪水、干旱、预警、流域、湿地与水质：看见风险，也看见生态。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "rain-gauge",
+      "name": "雨量站",
+      "en": "Rain Gauge",
+      "category": "hydrology",
+      "summary": "漏斗式雨量器接住降水，用来记录一段时间内的降雨量。",
+      "keywords": [
+        "雨量站",
+        "雨量计",
+        "rain gauge",
+        "rainfall",
+        "precipitation",
+        "降水观测",
+        "漏斗雨量器",
+        "hydrology"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8 2.9 7.4 4.7M12 2.6 11.4 4.4M16 2.9 15.4 4.7\"/>\n  <path d=\"M5.6 7h12.8l-3.9 5.2H9.5z\"/>\n  <path d=\"M9.5 12.2v5.2a2.5 2.5 0 0 0 5 0v-5.2\"/>\n  <path d=\"M10 14.8h1.6M10 17.2h1.6\"/>\n</svg>"
+    },
+    {
+      "id": "water-level-gauge",
+      "name": "水位标尺",
+      "en": "Water Level Gauge",
+      "category": "hydrology",
+      "summary": "竖立在水中的刻度水尺，用读数记录水位随时间的涨落。",
+      "keywords": [
+        "水位标尺",
+        "水尺",
+        "water level gauge",
+        "staff gauge",
+        "水位观测",
+        "stage",
+        "水尺读数",
+        "hydrometry"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9.4 3.2h5.2v17H9.4z\"/>\n  <path d=\"M9.4 6.4h3M9.4 9.8h3.8M9.4 13.2h3\"/>\n  <path d=\"M3 16.8q1.6-1.3 3.2 0t3.2 0M14.6 16.8q1.6-1.3 3.2 0t3.2 0\"/>\n</svg>"
+    },
+    {
+      "id": "hydro-station",
+      "name": "水文站",
+      "en": "Hydrological Station",
+      "category": "hydrology",
+      "summary": "架在水边的观测小屋与测杆，持续监测水位、流量和降水。",
+      "keywords": [
+        "水文站",
+        "水文测站",
+        "hydrological station",
+        "gauging station",
+        "水位监测",
+        "水文观测",
+        "monitoring station",
+        "hydrology"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.4 10.4h7.2v5.6H8.4z\"/>\n  <path d=\"M7.6 10.4h8.8\"/>\n  <circle cx=\"12\" cy=\"13.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M9.2 16v3.4M14.8 16v3.4\"/>\n  <path d=\"M12 10.4V5.6M10 7.8h4\"/>\n  <circle cx=\"12\" cy=\"5.2\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3 19.6q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n</svg>"
+    },
+    {
+      "id": "flow-meter",
+      "name": "流量计",
+      "en": "Flow Meter",
+      "category": "hydrology",
+      "summary": "串接在管道上的流量计，用表头读取通过断面的水流流量。",
+      "keywords": [
+        "流量计",
+        "流量表",
+        "flow meter",
+        "flowmeter",
+        "流量监测",
+        "管道流量",
+        "flow measurement",
+        "meter"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"7\" r=\"3.8\"/>\n  <path d=\"M12 7l1.9-1.6\"/>\n  <circle cx=\"12\" cy=\"7\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M12 10.8V14\"/>\n  <path d=\"M3.2 14h17.6\"/>\n  <path d=\"M8.8 12.2v3.6M15.2 12.2v3.6\"/>\n  <path d=\"M4.8 18.4h7M10.2 16.9 11.8 18.4 10.2 19.9\"/>\n</svg>"
+    },
+    {
+      "id": "evaporation-pan",
+      "name": "蒸发皿",
+      "en": "Evaporation Pan",
+      "category": "hydrology",
+      "summary": "盛水的浅盘让水面自然蒸发，用来测算水面蒸发量。",
+      "keywords": [
+        "蒸发皿",
+        "蒸发器",
+        "evaporation pan",
+        "evaporation",
+        "水面蒸发",
+        "蒸发观测",
+        "pan evaporimeter"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.8 11.8h16.4l-1.9 6.2H5.7z\"/>\n  <path d=\"M4.8 14.2h14.4\"/>\n  <path d=\"M7.8 9.5c0.9-0.9-0.9-1.8 0-2.7s-0.9-1.8 0-2.7M12 9.5c0.9-0.9-0.9-1.8 0-2.7s-0.9-1.8 0-2.7M16.2 9.5c0.9-0.9-0.9-1.8 0-2.7s-0.9-1.8 0-2.7\"/>\n</svg>"
+    },
+    {
+      "id": "groundwater-well",
+      "name": "地下水井",
+      "en": "Groundwater Well",
+      "category": "hydrology",
+      "summary": "穿过地层打到含水层的井筒，抽取或监测地下水资源。",
+      "keywords": [
+        "地下水井",
+        "水井",
+        "groundwater well",
+        "well",
+        "地下水",
+        "含水层",
+        "aquifer",
+        "取水井"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.2 5h7.6M10.8 5a1.2 1.2 0 0 1 2.4 0\"/>\n  <path d=\"M9.8 5v13a2.2 2.2 0 0 0 4.4 0V5\"/>\n  <path d=\"M3 9.4h6.8M14.2 9.4H21\"/>\n  <path d=\"M10.9 13.2h2.2\"/>\n  <path d=\"M3 15.3q1.7-1.35 3.4 0t3.4 0M14.2 15.3q1.7-1.35 3.4 0t3.4 0\"/>\n</svg>"
+    },
+    {
+      "id": "dam",
+      "name": "水坝",
+      "en": "Dam",
+      "category": "structures",
+      "summary": "横跨河谷的挡水坝体，抬高上游水位并形成库区。",
+      "keywords": [
+        "水坝",
+        "大坝",
+        "dam",
+        "water dam",
+        "挡水建筑物",
+        "坝体",
+        "蓄水",
+        "gravity dam"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 18.4h5.9V5h4.8l5.4 13.4H3z\"/>\n  <path d=\"M3 10.2q1.475-1.6 2.95 0t2.95 0M3 14.4q1.475-1.6 2.95 0t2.95 0\"/>\n</svg>"
+    },
+    {
+      "id": "spillway",
+      "name": "溢洪道",
+      "en": "Spillway",
+      "category": "structures",
+      "summary": "带阶梯的泄水通道，把多余洪水安全送往下游。",
+      "keywords": [
+        "溢洪道",
+        "泄洪道",
+        "spillway",
+        "stepped spillway",
+        "泄洪",
+        "溢流",
+        "洪水调度"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 16.4V6.6h7.6v2.6h2.8v2.6h2.8v2.6h2.8v2z\"/>\n  <path d=\"M3.2 3.9q1.35-1 2.7 0t2.7 0\"/>\n  <path d=\"M11.2 3 16.4 7M14.1 6.4 16.4 7 15.2 4.9\"/>\n  <path d=\"M13.4 19.6q1.9-1.4 3.8 0t3.8 0\"/>\n</svg>"
+    },
+    {
+      "id": "sluice-gate",
+      "name": "水闸",
+      "en": "Sluice Gate",
+      "category": "structures",
+      "summary": "可升降的闸门与启闭杆，用来控制过闸流量和水位。",
+      "keywords": [
+        "水闸",
+        "闸门",
+        "sluice gate",
+        "sluice",
+        "gate",
+        "启闭机",
+        "节制闸",
+        "water gate"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.6 19.4V5.2M17.4 19.4V5.2M6.6 5.2h10.8\"/>\n  <path d=\"M12 9.4V3.6M9.9 3.6h4.2\"/>\n  <path d=\"M8.8 9.4h6.4v5H8.8z\"/>\n  <path d=\"M8.8 17.2q1.6-1.2 3.2 0t3.2 0\"/>\n</svg>"
+    },
+    {
+      "id": "weir",
+      "name": "溢流堰",
+      "en": "Weir",
+      "category": "structures",
+      "summary": "低矮的挡水堰让水流从堰顶溢过，用于抬高水位或量水。",
+      "keywords": [
+        "溢流堰",
+        "堰",
+        "weir",
+        "overflow weir",
+        "量水堰",
+        "溢流",
+        "crest"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7.4 19.2V12.2h4l3.4 7z\"/>\n  <path d=\"M2.8 8.4q1.15-1.3 2.3 0t2.3 0\"/>\n  <path d=\"M7.8 5.6c2.3-0.4 4.8 0.5 6.2 3M12 7.2 14 8.6 13.8 6.2\"/>\n  <path d=\"M15.6 16.4q1.35-1.2 2.7 0t2.7 0\"/>\n</svg>"
+    },
+    {
+      "id": "levee",
+      "name": "堤防",
+      "en": "Levee",
+      "category": "structures",
+      "summary": "沿河修建的土石堤岸，把洪水挡在河道与保护区之外。",
+      "keywords": [
+        "堤防",
+        "大堤",
+        "levee",
+        "dike",
+        "embankment",
+        "防洪堤",
+        "flood bank"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.6 18.8 10 8h4l4.4 10.8z\"/>\n  <path d=\"M3 18.8h2.6M18.4 18.8H21\"/>\n  <path d=\"M3 12.2q1.32-1.2 2.64 0t2.64 0\"/>\n  <path d=\"M3 16q1.87-1.35 3.74 0\"/>\n</svg>"
+    },
+    {
+      "id": "hydropower-station",
+      "name": "水电站",
+      "en": "Hydropower Station",
+      "category": "structures",
+      "summary": "大坝引水经压力管道推动水轮机，把水能转换成电能。",
+      "keywords": [
+        "水电站",
+        "水电",
+        "hydropower station",
+        "hydroelectric",
+        "turbine",
+        "水轮机",
+        "penstock",
+        "renewable energy"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7 18.2V5.4h3l3 12.8z\"/>\n  <path d=\"M2.8 7.8q1.05-1.1 2.1 0t2.1 0\"/>\n  <path d=\"M10 8h5.9a1.4 1.4 0 0 1 1.4 1.4v0.2\"/>\n  <circle cx=\"17.3\" cy=\"12.4\" r=\"2.8\"/>\n  <path d=\"M17.3 12.4v2.8M17.3 12.4l-2.42-1.4M17.3 12.4l2.42-1.4\"/>\n  <circle cx=\"17.3\" cy=\"12.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M15.2 19.2q1.45-1.25 2.9 0t2.9 0\"/>\n</svg>"
+    },
+    {
+      "id": "reservoir",
+      "name": "水库",
+      "en": "Reservoir",
+      "category": "conveyance",
+      "summary": "群山环抱的蓄水盆地，把丰水期的水存起来供枯水期使用。",
+      "keywords": [
+        "水库",
+        "蓄水区",
+        "reservoir",
+        "lake",
+        "蓄水",
+        "water storage",
+        "库区",
+        "basin"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 17.2C4.2 11.2 4.4 6.6 6.5 6.6 8.6 6.6 9.2 9.8 10.2 12.4 10.8 13.8 11.2 14.4 12 14.4 12.8 14.4 13.2 13.8 13.8 12.4 14.8 9.8 15.4 6.6 17.5 6.6 19.6 6.6 19.8 11.2 20.9 17.2\"/>\n  <path d=\"M3.1 17.2h17.8\"/>\n  <path d=\"M8.9 10.4q1.55-1.5 3.1 0t3.1 0\"/>\n</svg>"
+    },
+    {
+      "id": "canal",
+      "name": "渠道",
+      "en": "Canal",
+      "category": "conveyance",
+      "summary": "人工开挖的输水渠道，把水沿梯形断面送到田间或城镇。",
+      "keywords": [
+        "渠道",
+        "水渠",
+        "canal",
+        "channel",
+        "引水渠",
+        "输水渠",
+        "open channel",
+        "irrigation canal"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 6.2h1.8l4.2 12.4h6l4.2-12.4h1.8\"/>\n  <path d=\"M6.3 10.6q1.425-1.45 2.85 0t2.85 0 2.85 0 2.85 0\"/>\n  <path d=\"M9.9 15h4M12.6 13.7 14 15 12.6 16.3\"/>\n</svg>"
+    },
+    {
+      "id": "aqueduct",
+      "name": "渡槽",
+      "en": "Aqueduct",
+      "category": "conveyance",
+      "summary": "架在拱架与桥墩上的高架水槽，让渠道跨过河流或低谷。",
+      "keywords": [
+        "渡槽",
+        "高架水槽",
+        "aqueduct",
+        "water bridge",
+        "输水桥",
+        "flume",
+        "arcade",
+        "canal bridge"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.6 19.4V9.6h16.8v9.8h-1.8v-3.4a1.6 1.6 0 0 0-3.2 0v3.4h-1.8v-3.4a1.6 1.6 0 0 0-3.2 0v3.4h-1.8v-3.4a1.6 1.6 0 0 0-3.2 0v3.4z\"/>\n  <path d=\"M3.2 9.6V6.8h17.6v2.8\"/>\n  <path d=\"M4.2 3.7q1.95-1.1 3.9 0t3.9 0 3.9 0 3.9 0\"/>\n</svg>"
+    },
+    {
+      "id": "pipeline",
+      "name": "输水管道",
+      "en": "Water Pipeline",
+      "category": "conveyance",
+      "summary": "带弯头与法兰的承压管道，把水从水源输送到用水点。",
+      "keywords": [
+        "输水管道",
+        "管道",
+        "water pipeline",
+        "pipeline",
+        "pipe",
+        "输水管",
+        "供水管网",
+        "elbow"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 8.4h8.4a6.2 6.2 0 0 1 6.2 6.2v5\"/>\n  <path d=\"M4.2 12.8h8.4a1.8 1.8 0 0 1 1.8 1.8v5\"/>\n  <path d=\"M4.2 6.6v8M12.4 19.6h8.4\"/>\n  <path d=\"M6.6 5h7.6M12.4 4.2 14.2 5 12.4 5.8\"/>\n</svg>"
+    },
+    {
+      "id": "pump-station",
+      "name": "泵站",
+      "en": "Pump Station",
+      "category": "conveyance",
+      "summary": "装在水池或厂房里的水泵，为水流增压并提升输送高度。",
+      "keywords": [
+        "泵站",
+        "水泵",
+        "pump station",
+        "pump",
+        "impeller",
+        "抽水站",
+        "加压泵站",
+        "centrifugal pump"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"10.4\" cy=\"12.6\" r=\"5.2\"/>\n  <path d=\"M3.2 11h2.2M3.2 14.2h2.2M3.2 9.4v6.4\"/>\n  <path d=\"M8.8 4.6v3.2M12 4.6v3.2M6.8 4.4h7.2\"/>\n  <path d=\"M10.4 12.6v-2.8M10.4 12.6l-2.4 1.4M10.4 12.6l2.4 1.4\"/>\n  <circle cx=\"10.4\" cy=\"12.6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M10.4 17.8v1.8M6.8 20.4h7.2\"/>\n</svg>"
+    },
+    {
+      "id": "valve",
+      "name": "阀门",
+      "en": "Valve",
+      "category": "conveyance",
+      "summary": "装在管道上的闸阀或蝶阀，用阀杆与手轮调节水流启闭。",
+      "keywords": [
+        "阀门",
+        "闸阀",
+        "valve",
+        "gate valve",
+        "butterfly valve",
+        "手轮",
+        "管道附件",
+        "flow control"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7.8 10.8 12 14.6 7.8 18.4zM16.2 10.8 12 14.6 16.2 18.4z\"/>\n  <path d=\"M3 14.6h4.8M16.2 14.6H21\"/>\n  <path d=\"M12 14.6V7.3\"/>\n  <circle cx=\"12\" cy=\"5.2\" r=\"2.1\"/>\n  <path d=\"M10.2 5.2h3.6\"/>\n</svg>"
+    },
+    {
+      "id": "treatment-plant",
+      "name": "水处理厂",
+      "en": "Water Treatment Plant",
+      "category": "treatment",
+      "summary": "由沉淀池、过滤池与厂房组成的水厂，把原水净化成可用水。",
+      "keywords": [
+        "水处理厂",
+        "自来水厂",
+        "water treatment plant",
+        "waterworks",
+        "净水厂",
+        "水处理",
+        "treatment facility"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"6.8\" cy=\"8\" rx=\"3.8\" ry=\"1.6\"/>\n  <path d=\"M3 8v9.4M10.6 8v9.4\"/>\n  <path d=\"M3 17.4a3.8 1.6 0 0 0 7.6 0\"/>\n  <path d=\"M3 12.4q1.9-1.4 3.8 0t3.8 0\"/>\n  <path d=\"M13.4 19.4V9.4h7v10zM12.9 9.4h8\"/>\n  <path d=\"M15.4 14.6q1.45-1.3 2.9 0\"/>\n  <path d=\"M10.6 14.6h2.8\"/>\n</svg>"
+    },
+    {
+      "id": "sedimentation-tank",
+      "name": "沉淀池",
+      "en": "Sedimentation Tank",
+      "category": "treatment",
+      "summary": "让水流缓慢停留，使悬浮颗粒沉到底部再排出。",
+      "keywords": [
+        "沉淀池",
+        "沉降池",
+        "sedimentation tank",
+        "clarifier",
+        "settling tank",
+        "沉淀",
+        "固液分离",
+        "sludge"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.4 6.8v6.8l3.4 5.6h10.4l3.4-5.6V6.8\"/>\n  <path d=\"M3.4 9.2q2.15-1.5 4.3 0t4.3 0 4.3 0 4.3 0\"/>\n  <path d=\"M5.5 16.8h13\"/>\n  <circle cx=\"7.4\" cy=\"13.2\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"10.2\" cy=\"14.2\" r=\"0.95\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"13.4\" cy=\"14.6\" r=\"0.95\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"16.4\" cy=\"13.6\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "filtration-bed",
+      "name": "滤池",
+      "en": "Filter Bed",
+      "category": "treatment",
+      "summary": "水流穿过滤料层，细小悬浮物被砂砾截留，出水变清。",
+      "keywords": [
+        "滤池",
+        "过滤池",
+        "filter bed",
+        "filtration",
+        "filter",
+        "砂滤",
+        "granular media",
+        "water filter"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 6.6v13.2h15.2V6.6\"/>\n  <path d=\"M12 3.1v3.5M10.2 3.1h3.6\"/>\n  <path d=\"M4.4 9.7q1.9-1.35 3.8 0t3.8 0 3.8 0 3.8 0\"/>\n  <path d=\"M4.4 12.6h15.2\"/>\n  <circle cx=\"7.4\" cy=\"15.9\" r=\"1.1\"/>\n  <circle cx=\"11.9\" cy=\"15.9\" r=\"1.2\"/>\n  <circle cx=\"16.5\" cy=\"15.9\" r=\"1.05\"/>\n</svg>"
+    },
+    {
+      "id": "aeration-tank",
+      "name": "曝气池",
+      "en": "Aeration Tank",
+      "category": "treatment",
+      "summary": "池底曝气器冒出气泡，为水中充氧并促进好氧微生物分解污染物。",
+      "keywords": [
+        "曝气池",
+        "曝气",
+        "aeration tank",
+        "aeration",
+        "bubbles",
+        "充氧",
+        "diffuser",
+        "wastewater"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.6 5.4v15h16.8v-15\"/>\n  <path d=\"M3.6 8.2q2.1-1.45 4.2 0t4.2 0 4.2 0 4.2 0\"/>\n  <circle cx=\"7\" cy=\"12.6\" r=\"1.05\"/>\n  <circle cx=\"12\" cy=\"12.6\" r=\"1.05\"/>\n  <circle cx=\"17\" cy=\"12.6\" r=\"1.05\"/>\n  <circle cx=\"9.6\" cy=\"16\" r=\"1.1\"/>\n  <circle cx=\"14.4\" cy=\"16\" r=\"1.1\"/>\n  <path d=\"M5.8 19.2h12.4M8.2 19.2v1.2M15.8 19.2v1.2\"/>\n</svg>"
+    },
+    {
+      "id": "irrigation",
+      "name": "灌溉",
+      "en": "Irrigation",
+      "category": "treatment",
+      "summary": "喷头把水洒向成行作物，为农田补充生长所需的水分。",
+      "keywords": [
+        "灌溉",
+        "喷灌",
+        "irrigation",
+        "sprinkler",
+        "watering",
+        "农田供水",
+        "crop watering",
+        "agriculture"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.2 19.8h17.6\"/>\n  <path d=\"M12 19.8V8\"/>\n  <circle cx=\"12\" cy=\"6.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M10.6 6.4C8.2 5.8 6.4 7.2 5.8 9.6M13.4 6.4C15.8 5.8 17.6 7.2 18.2 9.6\"/>\n  <circle cx=\"5.7\" cy=\"11.9\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"6.7\" cy=\"13.8\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"18.3\" cy=\"11.9\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"17.3\" cy=\"13.8\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3.6 19.8 4.7 17.2 5.8 19.8M7.5 19.8 8.6 17.2 9.7 19.8M14.3 19.8 15.4 17.2 16.5 19.8M18.2 19.8 19.3 17.2 20.4 19.8\"/>\n</svg>"
+    },
+    {
+      "id": "outfall",
+      "name": "排水口",
+      "en": "Outfall",
+      "category": "treatment",
+      "summary": "把处理后的水或雨水从管道口排入受纳水体的出口。",
+      "keywords": [
+        "排水口",
+        "排出口",
+        "outfall",
+        "discharge",
+        "effluent",
+        "排水管",
+        "排放口",
+        "stormwater outlet"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 4.2v9.6\"/>\n  <path d=\"M4.2 6.5h8.8M4.2 10.7h8.8\"/>\n  <path d=\"M13 6.5a1.5 2.1 0 0 1 0 4.2\"/>\n  <path d=\"M14.3 7.6C15.4 9.6 15.6 12.8 15.4 16.3M13 10.7C13.4 12.6 13.6 14.8 13.6 16.3\"/>\n  <circle cx=\"11.5\" cy=\"14.6\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"17.6\" cy=\"14.8\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M8.6 18.6q2.05-1.45 4.1 0t4.1 0 4.1 0\"/>\n</svg>"
+    },
+    {
+      "id": "flood",
+      "name": "洪水",
+      "en": "Flood",
+      "category": "risk-ecology",
+      "summary": "水位上涨淹没房屋与低洼地带，是需要预警和转移的洪涝灾害。",
+      "keywords": [
+        "洪水",
+        "洪涝",
+        "flood",
+        "flooding",
+        "inundation",
+        "水淹",
+        "洪灾",
+        "high water"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.8 11.6 12 5l7.2 6.6\"/>\n  <path d=\"M6.6 9.9V14.2M17.4 9.9V14.2\"/>\n  <circle cx=\"12\" cy=\"8.8\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M3 14.2q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n  <path d=\"M3 18.4q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n</svg>"
+    },
+    {
+      "id": "drought",
+      "name": "干旱",
+      "en": "Drought",
+      "category": "risk-ecology",
+      "summary": "烈日下土地龟裂、水源短缺，是持续少雨造成的干旱情景。",
+      "keywords": [
+        "干旱",
+        "旱灾",
+        "drought",
+        "dry",
+        "cracked soil",
+        "缺水",
+        "cracked earth",
+        "aridity"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"15.4\" cy=\"8.6\" r=\"2.2\"/>\n  <path d=\"M15.4 4.2V3.3M12.2 5.4 11.5 4.7M18.6 5.4 19.3 4.7M11 8.6h-0.9M19.8 8.6h0.9\"/>\n  <path d=\"M3.2 13.6h17.6\"/>\n  <path d=\"M6.8 13.6 8.2 16.2 7 18.4 7.8 20.6M12.2 13.6 11.2 16.2 12.6 18.2 11.8 20.4M17.4 13.6 18.6 16.2 17.4 18.4 18.2 20.8\"/>\n  <path d=\"M8.2 16.2h3M12.6 18.2h4.8\"/>\n</svg>"
+    },
+    {
+      "id": "flood-warning",
+      "name": "洪水预警",
+      "en": "Flood Warning",
+      "category": "risk-ecology",
+      "summary": "水边的警报器发出警示信号，提醒居民洪水即将到来。",
+      "keywords": [
+        "洪水预警",
+        "预警",
+        "flood warning",
+        "alarm",
+        "siren",
+        "beacon",
+        "防汛警报",
+        "early warning"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8.8 11.2V8.8a3.2 3.2 0 0 1 6.4 0v2.4z\"/>\n  <path d=\"M7.8 11.2h8.4\"/>\n  <circle cx=\"12\" cy=\"8.9\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M12 11.2v6.4\"/>\n  <path d=\"M6.7 8.8h-0.9M17.3 8.8h0.9M8.25 5.05 7.62 4.42M15.75 5.05 16.38 4.42\"/>\n  <path d=\"M3 19q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n</svg>"
+    },
+    {
+      "id": "watershed",
+      "name": "流域",
+      "en": "Watershed",
+      "category": "risk-ecology",
+      "summary": "由分水岭围成的汇水盆地，支流汇成干流后从出口流出。",
+      "keywords": [
+        "流域",
+        "集水区",
+        "watershed",
+        "catchment",
+        "drainage basin",
+        "river network",
+        "分水岭",
+        "汇水区"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.4c4.2 0 7.6 3.2 8.2 7.2 0.5 3.4-1.2 6.8-4 8.8-1.3 0.9-2.7 1.4-4.2 1.4s-2.9-0.5-4.2-1.4c-2.8-2-4.5-5.4-4-8.8 0.6-4 4-7.2 8.2-7.2z\"/>\n  <path d=\"M12 20.8C12 19.4 11.6 18.2 11.8 16.8 12 15.4 12.4 14.6 12.4 13.6\"/>\n  <path d=\"M12.4 13.6C12.2 11.6 10.8 10.2 9.8 9 9 8 8.4 7.2 7.8 6.6M12.4 13.6C13 11.8 13.9 10.8 15 9.9 16 9.1 16.2 7.8 16 6.8\"/>\n  <path d=\"M6.8 11.6C7.9 11.2 8.8 10.4 9.7 9.1M17.6 12.2C16.8 11.5 16 10.7 15.1 9.9M15.4 15.4C14.2 15.7 12.9 16.2 11.85 16.75\"/>\n</svg>"
+    },
+    {
+      "id": "wetland",
+      "name": "湿地",
+      "en": "Wetland",
+      "category": "risk-ecology",
+      "summary": "长满芦苇与香蒲的浅水湿地，具有蓄水、净水和栖息功能。",
+      "keywords": [
+        "湿地",
+        "沼泽",
+        "wetland",
+        "marsh",
+        "reeds",
+        "cattail",
+        "芦苇",
+        "swamp"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"10.5\" y=\"5.6\" width=\"3\" height=\"4.2\" rx=\"1.5\"/>\n  <rect x=\"5.8\" y=\"9.8\" width=\"2.4\" height=\"3.2\" rx=\"1.2\"/>\n  <rect x=\"16\" y=\"11\" width=\"2.4\" height=\"2.8\" rx=\"1.2\"/>\n  <path d=\"M12 19.6V9.8M12 5.6V3.4M7 19.6V13M7 9.8V8.4M17.2 19.6V13.8M17.2 11V9.4\"/>\n  <path d=\"M12 15.2C13 14.6 13.6 13.6 13.9 12.2M7 16.8C5.8 16.2 4.9 15.2 4.4 13.8M17.2 17.4C18.6 16.8 19.6 15.8 20.2 14.4\"/>\n  <path d=\"M3 19.6q2.25-1.6 4.5 0t4.5 0 4.5 0 4.5 0\"/>\n</svg>"
+    },
+    {
+      "id": "water-quality",
+      "name": "水质监测",
+      "en": "Water Quality",
+      "category": "risk-ecology",
+      "summary": "以水滴和监测脉冲表示对水体理化指标与污染状况的检测。",
+      "keywords": [
+        "水质监测",
+        "水质",
+        "water quality",
+        "monitoring",
+        "pulse",
+        "水质检测",
+        "water testing",
+        "sensor"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3C9.2 6.2 5.8 9.8 5.8 14a6.2 6.2 0 0 0 12.4 0C18.2 9.8 14.8 6.2 12 3z\"/>\n  <path d=\"M8 14.4h1.8l1.2-3.2 2.2 6.2 1.2-3h1.6\"/>\n</svg>"
+    }
+  ]
+}
