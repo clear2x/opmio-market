@@ -13,6 +13,11 @@
     },
     "name": { "type": "string", "minLength": 1, "maxLength": 24 },
     "summary": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional creator id; defaults to opmio-market when omitted."
+    },
     "dark": { "type": "boolean" },
     "tint": {
       "type": "string",

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clear2x/opmio-market/schema/shape-pack.schema.json",
+  "title": "opmio shape pack",
+  "description": "A pack of original vector shapes for the shop's 图形 page and the app's shapes panel: one JSON file carrying SVG path outlines in each shape's own box, plus the market's names, categories and search words. The editable source is shapes/<id>/pack.json; shapes/<id>.json is the built bundle.",
+  "type": "object",
+  "required": [
+    "format",
+    "id",
+    "name",
+    "en",
+    "tagline",
+    "summary",
+    "description",
+    "note",
+    "author",
+    "version",
+    "license",
+    "icon",
+    "color",
+    "categories",
+    "shapes"
+  ],
+  "properties": {
+    "format": { "type": "integer", "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "en": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "tagline": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "description": { "type": "string", "minLength": 1, "maxLength": 600 },
+    "note": { "type": "string", "minLength": 1, "maxLength": 400 },
+    "author": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "license": { "type": "string", "minLength": 1 },
+    "icon": { "type": "string", "minLength": 1, "description": "The Lucide alias the store card uses." },
+    "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/category" }
+    },
+    "shapes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": { "$ref": "#/$defs/shape" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "category": {
+      "type": "object",
+      "required": ["id", "name", "en", "color", "description"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "en": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+        "description": { "type": "string", "minLength": 1, "maxLength": 100 }
+      },
+      "additionalProperties": false
+    },
+    "shape": {
+      "type": "object",
+      "required": ["id", "name", "en", "category", "w", "h", "paths", "keywords"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*/[a-z0-9][a-z0-9-]*$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "en": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "category": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "w": { "type": "number", "minimum": 16, "maximum": 1200 },
+        "h": { "type": "number", "minimum": 16, "maximum": 1200 },
+        "paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 24,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "text": {
+          "type": "object",
+          "required": ["x", "y", "w", "h"],
+          "properties": {
+            "x": { "type": "number", "minimum": 0, "maximum": 1 },
+            "y": { "type": "number", "minimum": 0, "maximum": 1 },
+            "w": { "type": "number", "minimum": 0, "maximum": 1 },
+            "h": { "type": "number", "minimum": 0, "maximum": 1 }
+          },
+          "additionalProperties": false
+        },
+        "keywords": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 40 }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

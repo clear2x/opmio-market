@@ -1,0 +1,9 @@
+{
+  "id": "shanshui",
+  "name": "青绿山水",
+  "summary": "石青、石绿、赭石与云雾晕染，适合山水、自然与长图",
+  "author": "opmio-market",
+  "fills": ["#d2e7e0", "#cfdfec", "#f2e4c4", "#e9e9e3", "#d9e9d7", "#eddfcd", "#dde4e8", "#dad9e3"],
+  "lines": ["#2e7064", "#2d5c80", "#97743a", "#6a6d67", "#427550", "#8a6244", "#4d6370", "#4b4a63"],
+  "order": 14
+}

@@ -1,0 +1,9 @@
+{
+  "id": "china-tone",
+  "name": "中国色",
+  "summary": "月白、天青、缃色等传统中国色，适合国风、手账与文化主题",
+  "author": "opmio-market",
+  "fills": ["#e8eef2", "#d3e7e8", "#f7e8b8", "#f2d3d9", "#d4dce8", "#d6e8d2", "#efdcc7", "#ecdee8"],
+  "lines": ["#5a7588", "#3f7a8c", "#a8892b", "#a83a55", "#2f4468", "#4a7a4e", "#9a5c33", "#8a5b7e"],
+  "order": 13
+}

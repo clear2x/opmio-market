@@ -1,0 +1,303 @@
+{
+  "format": 1,
+  "id": "flowchart",
+  "name": "流程图基础图形",
+  "en": "Flowchart Shapes",
+  "tagline": "从开始到结束，每个节点都有名字。",
+  "summary": "10 个流程图基础节点，分为基础节点、输入输出与辅助三类：起止、处理、判断、数据、文档、数据库、手动输入、准备、连接点与注释。每个节点只有闭合的轮廓路径和一块居中的标签区，填充与描边跟随节点样式。",
+  "description": "流程图基础图形覆盖一张流程图最常用的十种节点轮廓：跑道形起止、圆角矩形处理、菱形判断、平行四边形数据、波浪底边文档、圆柱数据库、斜顶手动输入、六边形准备、双环连接点与折角注释。轮廓统一使用 5–12 单位的圆角与 6–12 单位的画布内边距，描边不会被裁切；标签区按图形重心居中或略偏下，短标签如 A 或“判断”都能稳稳落在留白里。图形不带固定颜色，放入画布后随节点的填充与描边变化，适合从一个起止点一路画到结束。",
+  "note": "原创矢量轮廓：依据流程图与制图学中的通用符号语汇重新绘制，不复制任何标准图集、软件内置图库或品牌素材。每条路径都是闭合轮廓或完整的细节形状，不依赖开口线条、镂空填充或位图；填充与描边由 opmio 按节点样式统一施加。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "workflow",
+  "color": "#0d9488",
+  "categories": [
+    {
+      "id": "basic",
+      "name": "基础节点",
+      "en": "Basic",
+      "color": "#0d9488",
+      "description": "起止、处理、判断与连接点：流程的主干。"
+    },
+    {
+      "id": "io",
+      "name": "输入输出",
+      "en": "Input & Output",
+      "color": "#d97706",
+      "description": "数据与文档：进入流程和离开流程的东西。"
+    },
+    {
+      "id": "support",
+      "name": "辅助节点",
+      "en": "Support",
+      "color": "#7c3aed",
+      "description": "数据库、准备与注释：补充说明与资料。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "flowchart/terminator",
+      "name": "起止",
+      "en": "Terminator",
+      "category": "basic",
+      "w": 144,
+      "h": 80,
+      "paths": [
+        "M 40 6 H 104 A 34 34 0 0 1 138 40 A 34 34 0 0 1 104 74 H 40 A 34 34 0 0 1 6 40 A 34 34 0 0 1 40 6 Z"
+      ],
+      "text": {
+        "x": 0.19,
+        "y": 0.3,
+        "w": 0.62,
+        "h": 0.36
+      },
+      "keywords": [
+        "起止",
+        "terminator",
+        "开始",
+        "结束",
+        "start",
+        "end",
+        "跑道形"
+      ]
+    },
+    {
+      "id": "flowchart/process",
+      "name": "处理",
+      "en": "Process",
+      "category": "basic",
+      "w": 136,
+      "h": 88,
+      "paths": [
+        "M 18 8 H 118 Q 128 8 128 18 V 70 Q 128 80 118 80 H 18 Q 8 80 8 70 V 18 Q 8 8 18 8 Z"
+      ],
+      "text": {
+        "x": 0.16,
+        "y": 0.32,
+        "w": 0.68,
+        "h": 0.36
+      },
+      "keywords": [
+        "处理",
+        "process",
+        "步骤",
+        "step",
+        "操作",
+        "圆角矩形",
+        "动作"
+      ]
+    },
+    {
+      "id": "flowchart/decision",
+      "name": "判断",
+      "en": "Decision",
+      "category": "basic",
+      "w": 132,
+      "h": 104,
+      "paths": [
+        "M 60 9 Q 66 5 72 9 L 123 49 Q 127 52 123 55 L 72 95 Q 66 99 60 95 L 9 55 Q 5 52 9 49 Z"
+      ],
+      "text": {
+        "x": 0.2,
+        "y": 0.35,
+        "w": 0.6,
+        "h": 0.26
+      },
+      "keywords": [
+        "判断",
+        "decision",
+        "条件",
+        "branch",
+        "菱形",
+        "分支",
+        "是否"
+      ]
+    },
+    {
+      "id": "flowchart/data",
+      "name": "数据",
+      "en": "Data",
+      "category": "io",
+      "w": 132,
+      "h": 88,
+      "paths": [
+        "M 30 8 H 124 L 102 80 H 8 Z"
+      ],
+      "text": {
+        "x": 0.18,
+        "y": 0.34,
+        "w": 0.64,
+        "h": 0.32
+      },
+      "keywords": [
+        "数据",
+        "data",
+        "输入输出",
+        "I/O",
+        "平行四边形",
+        "input",
+        "output"
+      ]
+    },
+    {
+      "id": "flowchart/document",
+      "name": "文档",
+      "en": "Document",
+      "category": "io",
+      "w": 124,
+      "h": 96,
+      "paths": [
+        "M 10 10 H 114 V 72 C 98 90 76 90 62 76 C 48 62 26 62 10 76 Z"
+      ],
+      "text": {
+        "x": 0.18,
+        "y": 0.27,
+        "w": 0.64,
+        "h": 0.26
+      },
+      "keywords": [
+        "文档",
+        "document",
+        "报表",
+        "report",
+        "波浪",
+        "纸质文档",
+        "输出"
+      ]
+    },
+    {
+      "id": "flowchart/database",
+      "name": "数据库",
+      "en": "Database",
+      "category": "support",
+      "w": 112,
+      "h": 104,
+      "paths": [
+        "M 10 22 V 80 C 10 92 32 98 56 98 C 80 98 102 92 102 80 V 22 C 102 29 82 33 56 33 C 30 33 10 29 10 22 Z",
+        "M 10 22 A 46 11 0 1 1 102 22 A 46 11 0 1 1 10 22 Z"
+      ],
+      "text": {
+        "x": 0.16,
+        "y": 0.48,
+        "w": 0.68,
+        "h": 0.26
+      },
+      "keywords": [
+        "数据库",
+        "database",
+        "DB",
+        "存储",
+        "圆柱",
+        "持久化",
+        "数据"
+      ]
+    },
+    {
+      "id": "flowchart/manual-input",
+      "name": "手动输入",
+      "en": "Manual Input",
+      "category": "io",
+      "w": 132,
+      "h": 92,
+      "paths": [
+        "M 10 76 V 15 Q 10 8 18 9.5 L 114 25 Q 122 26.5 122 34 V 76 Q 122 82 116 82 H 16 Q 10 82 10 76 Z"
+      ],
+      "text": {
+        "x": 0.14,
+        "y": 0.46,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "keywords": [
+        "手动输入",
+        "manual input",
+        "人工录入",
+        "斜顶",
+        "keyboard",
+        "卡片",
+        "输入"
+      ]
+    },
+    {
+      "id": "flowchart/preparation",
+      "name": "准备",
+      "en": "Preparation",
+      "category": "support",
+      "w": 124,
+      "h": 96,
+      "paths": [
+        "M 37 10 H 87 Q 94 10 98 16 L 113 43 Q 116 48 113 53 L 98 80 Q 94 86 87 86 H 37 Q 30 86 26 80 L 11 53 Q 8 48 11 43 L 26 16 Q 30 10 37 10 Z"
+      ],
+      "text": {
+        "x": 0.19,
+        "y": 0.34,
+        "w": 0.62,
+        "h": 0.28
+      },
+      "keywords": [
+        "准备",
+        "preparation",
+        "初始化",
+        "setup",
+        "六边形",
+        "预处理",
+        "配置"
+      ]
+    },
+    {
+      "id": "flowchart/connector",
+      "name": "连接点",
+      "en": "Connector",
+      "category": "basic",
+      "w": 96,
+      "h": 96,
+      "paths": [
+        "M 6 48 A 42 42 0 1 1 90 48 A 42 42 0 1 1 6 48 Z",
+        "M 16 48 A 32 32 0 1 1 80 48 A 32 32 0 1 1 16 48 Z"
+      ],
+      "text": {
+        "x": 0.21,
+        "y": 0.37,
+        "w": 0.58,
+        "h": 0.25
+      },
+      "keywords": [
+        "连接点",
+        "connector",
+        "圆点",
+        "节点",
+        "跳转",
+        "同页连接",
+        "圆形"
+      ]
+    },
+    {
+      "id": "flowchart/annotation",
+      "name": "注释",
+      "en": "Annotation",
+      "category": "support",
+      "w": 124,
+      "h": 100,
+      "paths": [
+        "M 24 10 H 84 L 112 38 V 78 Q 112 90 100 90 H 24 Q 12 90 12 78 V 22 Q 12 10 24 10 Z",
+        "M 84 10 L 84 34 L 112 38 Z"
+      ],
+      "text": {
+        "x": 0.16,
+        "y": 0.45,
+        "w": 0.6,
+        "h": 0.26
+      },
+      "keywords": [
+        "注释",
+        "annotation",
+        "备注",
+        "note",
+        "便签",
+        "comment",
+        "说明"
+      ]
+    }
+  ]
+}

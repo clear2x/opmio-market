@@ -1,0 +1,9 @@
+{
+  "id": "print",
+  "name": "印刷灰阶",
+  "summary": "近中性灰阶搭配暖冷变体，适合打印、灰度与正式文档",
+  "author": "opmio-market",
+  "fills": ["#e8e8e6", "#ebe7e0", "#e2e8e9", "#dedede", "#edeae3", "#e4e7e3", "#d8d8d8", "#ece9ee"],
+  "lines": ["#4a4a48", "#5c554a", "#44565a", "#3d3d3d", "#665e50", "#4f5a50", "#363636", "#57505e"],
+  "order": 12
+}

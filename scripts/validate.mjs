@@ -13,6 +13,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import zlib from 'node:zlib';
 import { assetUrl } from './market-url.mjs';
+import { checkPlugin } from './plugin-rules.mjs';
+import { checkShapePack } from './shape-format.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
@@ -167,7 +169,7 @@ function validate(value, schema, at, root) {
 }
 
 const schemas = {};
-for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index', 'icon-pack']) {
+for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index', 'icon-pack', 'shape-pack']) {
   const relative = `schema/${name}.schema.json`;
   const schema = readJson(relative);
   if (!schema) continue;
@@ -474,9 +476,59 @@ for (const id of iconPackFolders) {
   }
 }
 
+// ---- Shape packs -----------------------------------------------------------
+
+const shapePackIds = new Set();
+const shapeFolder = path.join(ROOT, 'shapes');
+const shapePackFolders = fs.existsSync(shapeFolder)
+  ? fs.readdirSync(shapeFolder, { withFileTypes: true }).filter((entry) => entry.isDirectory() && !entry.name.startsWith('.')).map((entry) => entry.name).sort()
+  : [];
+const shapeIdsSeen = new Map();
+for (const id of shapePackFolders) {
+  shapePackIds.add(id);
+  const base = `shapes/${id}`;
+  const pack = readJson(`${base}/pack.json`);
+  if (!pack) continue;
+  checkSchema(`${base}/pack.json`, pack, 'shape-pack');
+  if (pack.id !== id) error(`${base}/pack.json: id ${JSON.stringify(pack.id)} must match its folder name`);
+  for (const problem of checkShapePack(pack)) error(`${base}/pack.json: ${problem}`);
+  for (const shape of pack.shapes ?? []) {
+    if (shapeIdsSeen.has(shape.id)) error(`${base}/pack.json: shape ${shape.id} is already used by shapes/${shapeIdsSeen.get(shape.id)}`);
+    else shapeIdsSeen.set(shape.id, id);
+  }
+  const bundle = readJson(`shapes/${id}.json`);
+  if (bundle) {
+    if (bundle.id !== id) error(`shapes/${id}.json: id must be ${id}`);
+    if (!same(bundle, pack)) error(`shapes/${id}.json: does not match shapes/${id}/pack.json; run npm run build`);
+    for (const problem of checkShapePack(bundle)) error(`shapes/${id}.json: ${problem}`);
+  }
+}
+for (const file of fs.existsSync(shapeFolder) ? fs.readdirSync(shapeFolder).filter((name) => name.endsWith('.json')) : []) {
+  const id = file.slice(0, -5);
+  if (!shapePackIds.has(id)) error(`shapes/${file}: has no shapes/${id}/pack.json`);
+}
+
+// ---- Authors ---------------------------------------------------------------
+
+const authorIds = new Set();
+const authorsFile = readJson('authors.json');
+if (authorsFile) {
+  if (authorsFile.format !== 1) error('authors.json: format must be 1');
+  if (!Array.isArray(authorsFile.authors) || authorsFile.authors.length === 0) error('authors.json: authors must be a non-empty array');
+  for (const author of authorsFile.authors ?? []) {
+    if (!author || typeof author !== 'object') { error('authors.json: every author must be an object'); continue; }
+    if (typeof author.id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(author.id)) error(`authors.json: id ${JSON.stringify(author.id)} must be a lowercase slug`);
+    if (authorIds.has(author.id)) error(`authors.json: duplicate author ${author.id}`);
+    authorIds.add(author.id);
+    if (typeof author.name !== 'string' || !author.name.trim()) error(`authors.json: ${author.id} has no name`);
+    for (const key of ['url', 'avatar']) {
+      if (author[key] !== undefined && (typeof author[key] !== 'string' || !/^https:\/\//.test(author[key]))) error(`authors.json: ${author.id}.${key} must be an https URL`);
+    }
+  }
+}
+
 // ---- Plugins ---------------------------------------------------------------
 
-const REQUIRED_PERMISSIONS = ['read_diagram', 'place_nodes'];
 const SUPPORTED_ICONS = ['palette', 'type', 'code', 'cloud', 'workflow', 'presentation', 'layout-grid', 'plug'];
 
 function utf8Has(bytes, text) {
@@ -552,25 +604,9 @@ for (const id of fs.existsSync(path.join(ROOT, 'plugins'))
   const manifest = readJson(`${folder}/manifest.json`);
   const market = readJson(`${folder}/market.json`);
   if (manifest) {
-    if (manifest.name !== id) error(`${folder}: manifest.name must equal the folder name`);
-    if (manifest.api !== 1) error(`${folder}: manifest.api must be 1`);
-    if (manifest.version !== '0.1.0') error(`${folder}: manifest.version must be 0.1.0`);
-    if (typeof manifest.description !== 'string' || manifest.description.trim() === '') error(`${folder}: manifest.description is empty`);
-    if (!same(manifest.permissions, REQUIRED_PERMISSIONS)) error(`${folder}: manifest.permissions must be exactly ${REQUIRED_PERMISSIONS.join(' + ')}`);
-  }
-  if (market) {
-    for (const key of ['name', 'author', 'category', 'categoryKey', 'icon', 'color', 'license', 'description']) {
-      if (typeof market[key] !== 'string' || market[key].trim() === '') error(`${folder}: market.${key} is missing`);
-    }
-    if (market.category !== '演示') error(`${folder}: market.category must be 演示`);
-    if (market.categoryKey !== 'demo') error(`${folder}: market.categoryKey must be demo`);
-    if (!SUPPORTED_ICONS.includes(market.icon)) warn(`${folder}: market.icon ${market.icon} is not one the store maps; it will show a plug`);
-    if (!/^#[0-9a-f]{6}$/.test(market.color ?? '')) error(`${folder}: market.color must be lowercase #rrggbb`);
-    if (!Array.isArray(market.permissions) || !same(market.permissions.map((permission) => permission.key), REQUIRED_PERMISSIONS)) {
-      error(`${folder}: market.permissions must describe ${REQUIRED_PERMISSIONS.join(' and ')}`);
-    }
-    for (const permission of market.permissions ?? []) {
-      if (!permission.title || typeof permission.detail !== 'string') error(`${folder}: every market permission needs a title and detail`);
+    for (const problem of checkPlugin(id, manifest, market)) error(`${folder}: ${problem}`);
+    if (market && market.icon && !SUPPORTED_ICONS.includes(market.icon)) {
+      warn(`${folder}: market.icon ${market.icon} is not one the store maps; it will show a plug`);
     }
   }
 
@@ -627,6 +663,13 @@ if (pluginIds.length < 6) error(`plugins: need at least 6, found ${pluginIds.len
 const index = readJson('index.json');
 if (index) {
   checkSchema('index.json', index, 'catalog');
+  for (const key of ['plugins', 'themes', 'palettes', 'templates', 'icons', 'shapes']) {
+    for (const entry of Array.isArray(index[key]) ? index[key] : []) {
+      if (typeof entry.author === 'string' && entry.author.trim() && !authorIds.has(entry.author)) {
+        error(`index.json: ${key} ${entry.id} uses author ${JSON.stringify(entry.author)}, which is not in authors.json`);
+      }
+    }
+  }
   if (!Array.isArray(index.plugins)) {
     error('index.json: plugins is not an array');
   } else {
@@ -722,6 +765,19 @@ if (index) {
         if (entry.count !== (source.icons ?? []).length) error(`index.json: ${entry.id}.count is ${entry.count}, the bundle has ${(source.icons ?? []).length}`);
         if (entry.categories !== (source.categories ?? []).length) error(`index.json: ${entry.id}.categories is ${entry.categories}, the bundle has ${(source.categories ?? []).length}`);
       }
+    },
+    {
+      key: 'shapes',
+      ids: shapePackIds,
+      relative: (id) => `shapes/${id}.json`,
+      compare: (entry, source) => {
+        if (entry.name !== source.name || entry.english !== source.en || entry.summary !== source.summary) error(`index.json: ${entry.id} shape pack text does not match its bundle`);
+        for (const key of ['author', 'version', 'license', 'icon', 'color']) {
+          if (entry[key] !== source[key]) error(`index.json: ${entry.id}.${key} does not match its bundle`);
+        }
+        if (entry.count !== (source.shapes ?? []).length) error(`index.json: ${entry.id}.count is ${entry.count}, the bundle has ${(source.shapes ?? []).length}`);
+        if (entry.categories !== (source.categories ?? []).length) error(`index.json: ${entry.id}.categories is ${entry.categories}, the bundle has ${(source.categories ?? []).length}`);
+      }
     }
   ];
 
@@ -811,6 +867,7 @@ console.log(
   `validation passed: ${themeIds.size} themes, ${paletteIds.size} palettes, ` +
     `${filesIn('templates/diagram', '.json').length} diagram templates, ` +
     `${filesIn('templates/mind', '.json').length} mind templates, ` +
-    `${pluginIds.length} plugins, ${(otherBytes / 1024).toFixed(1)} KiB and ${(themeBytes / 1024 / 1024).toFixed(1)} MiB of themes`
+    `${pluginIds.length} plugins, ${iconPackIds.size} icon packs, ${shapePackIds.size} shape packs, ` +
+    `${(otherBytes / 1024).toFixed(1)} KiB and ${(themeBytes / 1024 / 1024).toFixed(1)} MiB of themes`
 );
 for (const message of warnings) console.log(`  note: ${message}`);

@@ -51,6 +51,7 @@ fs.rmSync(SITE, { recursive: true, force: true });
 fs.mkdirSync(SITE, { recursive: true });
 
 stage('index.json');
+stage('authors.json');
 stage('LICENSE');
 
 for (const entry of index.themes ?? []) stage(`themes/${entry.id}.json`);

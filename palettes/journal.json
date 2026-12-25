@@ -1,0 +1,9 @@
+{
+  "id": "journal",
+  "name": "学术期刊",
+  "summary": "克制的蓝、青、梅与暖灰，适合论文插图与期刊图表",
+  "author": "opmio-market",
+  "fills": ["#dce6f2", "#d5e8ea", "#e3dbe9", "#ece5db", "#d9e4e9", "#e9dde4", "#e6e8e2", "#dfe0ea"],
+  "lines": ["#35577d", "#2f6b70", "#6b4d7a", "#7a6a55", "#3f6270", "#7d5468", "#5e6656", "#4e5170"],
+  "order": 11
+}

@@ -54,5 +54,69 @@
     "summary": "本周完成、未完成与原因、下周计划，按状态标出",
     "icon": "layout-grid",
     "color": "#548235"
+  },
+  {
+    "id": "incident-review",
+    "kind": "diagram",
+    "name": "故障复盘",
+    "summary": "从监控告警到验证关闭的故障复盘流程，含判断分支与改进项",
+    "icon": "workflow",
+    "color": "#c55a11"
+  },
+  {
+    "id": "rag-pipeline",
+    "kind": "diagram",
+    "name": "RAG 流程",
+    "summary": "文档入库、检索重排到生成评估的 RAG 全链路与反馈回路",
+    "icon": "code",
+    "color": "#6d5bd0"
+  },
+  {
+    "id": "lesson-plan",
+    "kind": "diagram",
+    "name": "教学设计",
+    "summary": "从学习目标到作业评价的教学设计流程，含差异化支持分支",
+    "icon": "presentation",
+    "color": "#548235"
+  },
+  {
+    "id": "experiment-design",
+    "kind": "diagram",
+    "name": "实验设计",
+    "summary": "从研究问题到结论讨论的实验设计流程，含伦理与安全审查",
+    "icon": "workflow",
+    "color": "#0f6cbd"
+  },
+  {
+    "id": "okr-planning",
+    "kind": "mind",
+    "name": "OKR 规划",
+    "summary": "目标 O1–O3 与关键结果、举措和负责人，适合季度对齐与复盘",
+    "icon": "presentation",
+    "color": "#0f6cbd"
+  },
+  {
+    "id": "meeting-notes",
+    "kind": "mind",
+    "name": "会议纪要",
+    "summary": "议题、结论、待办、风险与下次会议，一次会议纪要的完整结构",
+    "icon": "type",
+    "color": "#8764b8"
+  },
+  {
+    "id": "course-notes",
+    "kind": "mind",
+    "name": "课程笔记",
+    "summary": "核心概念、公式、例题、易错点与复习计划的课程笔记结构",
+    "icon": "type",
+    "color": "#548235"
+  },
+  {
+    "id": "annual-review",
+    "kind": "mind",
+    "name": "年度复盘",
+    "summary": "年度关键词、得失、收获与明年三件事，适合年末系统复盘",
+    "icon": "layout-grid",
+    "color": "#c55a11"
   }
 ]

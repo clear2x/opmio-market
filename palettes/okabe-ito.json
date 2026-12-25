@@ -1,0 +1,9 @@
+{
+  "id": "okabe-ito",
+  "name": "色觉友好",
+  "summary": "色盲与色弱友好的 Okabe–Ito 配色，适合演示与图表",
+  "author": "opmio-market",
+  "fills": ["#ffe6bf", "#d4eefb", "#cdeee3", "#fff7c2", "#cfe3f7", "#ffddcc", "#f3d7e6", "#e2e2e2"],
+  "lines": ["#b36b00", "#2a7fa8", "#0b7a5c", "#9a8a00", "#1f5f9e", "#b3471a", "#9a4f7c", "#6b6b6b"],
+  "order": 10
+}

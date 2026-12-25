@@ -1,0 +1,151 @@
+{
+  "root": {
+    "id": 1,
+    "text": "课程笔记",
+    "note": "听懂了不算会，能复述、能做对才算。",
+    "sticker": {
+      "icon": "Lightbulb",
+      "color": {
+        "r": 0.3294,
+        "g": 0.5098,
+        "b": 0.2078,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "核心概念",
+        "marker": "one",
+        "children": [
+          {
+            "id": 7,
+            "text": "概念一 · 定义与直觉",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "概念二 · 与前序知识的关系",
+            "children": []
+          },
+          {
+            "id": 9,
+            "text": "关键词表",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "公式与定义",
+        "note": "公式要连同适用条件一起记。",
+        "marker": "two",
+        "children": [
+          {
+            "id": 10,
+            "text": "主公式",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "推导步骤",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "适用条件与边界",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "例题思路",
+        "marker": "three",
+        "children": [
+          {
+            "id": 13,
+            "text": "例 1 · 已知求未知",
+            "children": []
+          },
+          {
+            "id": 14,
+            "text": "例 2 · 反向验证",
+            "children": []
+          },
+          {
+            "id": 15,
+            "text": "解题模板 · 四步",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "易错点",
+        "note": "错题回看比新题更重要。",
+        "marker": "star",
+        "children": [
+          {
+            "id": 16,
+            "text": "单位与符号",
+            "children": []
+          },
+          {
+            "id": 17,
+            "text": "忽略前提条件",
+            "children": []
+          },
+          {
+            "id": 18,
+            "text": "计算精度",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "复习计划",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 19,
+            "text": "今天 · 复述概念",
+            "children": []
+          },
+          {
+            "id": 20,
+            "text": "3 天后 · 重做例题",
+            "children": []
+          },
+          {
+            "id": 21,
+            "text": "一周后 · 自测与错题",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 15,
+      "to": 17,
+      "label": "模板防错"
+    },
+    {
+      "from": 11,
+      "to": 16,
+      "label": "推导检查"
+    }
+  ]
+}

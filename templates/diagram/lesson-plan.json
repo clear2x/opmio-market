@@ -1,0 +1,638 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": {
+        "x": -95,
+        "y": -400,
+        "w": 190,
+        "h": 52
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "学习目标",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": -110,
+        "y": -315,
+        "w": 220,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "导入情境",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": -110,
+        "y": -225,
+        "w": 220,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "讲解与示范",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": -110,
+        "y": -130,
+        "w": 220,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 1,
+          "g": 0.9412,
+          "b": 0.7608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "练习与反馈",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": -110,
+        "y": -40,
+        "w": 220,
+        "h": 96
+      },
+      "shape": "diamond",
+      "style": {
+        "fill": {
+          "r": 1,
+          "g": 0.9412,
+          "b": 0.7608,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "是否达标？",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": -110,
+        "y": 100,
+        "w": 220,
+        "h": 56
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "总结迁移",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 7,
+      "rect": {
+        "x": -100,
+        "y": 190,
+        "w": 200,
+        "h": 52
+      },
+      "shape": "ellipse",
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9098,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "作业 / 评价",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 8,
+      "rect": {
+        "x": 165,
+        "y": -130,
+        "w": 195,
+        "h": 70
+      },
+      "shape": "note",
+      "style": {
+        "fill": {
+          "r": 1,
+          "g": 0.9686,
+          "b": 0.8784,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "差异化支持\n分层任务与个别辅导",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 13,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": 100,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 2,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 101,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 3,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 102,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 4,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 103,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 5,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 104,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 4,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.4157,
+            "b": 0.3608,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": "否 · 再练",
+      "label_along": null
+    },
+    {
+      "id": 105,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "是",
+      "label_along": null
+    },
+    {
+      "id": 106,
+      "from": {
+        "node": 6,
+        "port": null
+      },
+      "to": {
+        "node": 7,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.3765,
+            "g": 0.498,
+            "b": 0.4392,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 107,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 8,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.6902,
+            "g": 0.5412,
+            "b": 0.1216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": null,
+        "dash": "dashed",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "支持",
+      "label_along": null
+    }
+  ]
+}

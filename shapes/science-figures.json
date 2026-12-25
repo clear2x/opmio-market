@@ -1,0 +1,270 @@
+{
+  "format": 1,
+  "id": "science-figures",
+  "name": "科研图形",
+  "en": "Research Figure Shapes",
+  "tagline": "坐标、标注与实验器具：科研插图里的基础轮廓。",
+  "summary": "9 个原创科研图形，包含图表面板、图例与标注等排版元素，以及培养皿、锥形瓶、烧杯、载玻片和样品管等实验器具。",
+  "description": "科研图形包含 9 个面向论文插图与实验示意的原创轮廓：图表面板、图例框、标注气泡、放大标注、培养皿、锥形瓶、烧杯、载玻片和样品管。所有图形只使用闭合路径，保留清晰标签区与统一线宽，可在 opmio 中随节点样式填色和描边，适合组织科研插图、实验流程与结果标注。",
+  "note": "所有图形均为本项目原创绘制，仅沿用图表排版、标注气泡和实验室玻璃器皿的常见通用约定；未复制任何标准组织、厂商或品牌标识，图形和名称均不暗示与相关机构的关联或背书。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "presentation",
+  "color": "#6d5bd0",
+  "categories": [
+    {
+      "id": "figure",
+      "name": "图表与标注",
+      "en": "Figures & Callouts",
+      "color": "#6d5bd0",
+      "description": "图表面板、图例和标注气泡等科研排版元素。"
+    },
+    {
+      "id": "lab",
+      "name": "实验器具",
+      "en": "Lab Vessels",
+      "color": "#c2478f",
+      "description": "培养皿、锥形瓶、烧杯、载玻片和样品管等实验器具轮廓。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "science-figures/figure-frame",
+      "name": "图表面板",
+      "en": "Figure Frame",
+      "category": "figure",
+      "w": 144,
+      "h": 120,
+      "paths": [
+        "M 22 8 L 122 8 Q 136 8 136 22 L 136 98 Q 136 112 122 112 L 22 112 Q 8 112 8 98 L 8 22 Q 8 8 22 8 Z",
+        "M 24 16 L 120 16 Q 128 16 128 24 L 128 32 Q 128 40 120 40 L 24 40 Q 16 40 16 32 L 16 24 Q 16 16 24 16 Z",
+        "M 24 48 L 120 48 Q 128 48 128 56 L 128 96 Q 128 104 120 104 L 24 104 Q 16 104 16 96 L 16 56 Q 16 48 24 48 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.14,
+        "w": 0.8,
+        "h": 0.18
+      },
+      "keywords": [
+        "图表面板",
+        "figure frame",
+        "图表",
+        "chart",
+        "面板",
+        "panel"
+      ]
+    },
+    {
+      "id": "science-figures/legend-box",
+      "name": "图例框",
+      "en": "Legend Box",
+      "category": "figure",
+      "w": 144,
+      "h": 100,
+      "paths": [
+        "M 22 12 L 122 12 Q 134 12 134 24 L 134 76 Q 134 88 122 88 L 22 88 Q 10 88 10 76 L 10 24 Q 10 12 22 12 Z",
+        "M 26 17 L 36 17 Q 40 17 40 21 L 40 31 Q 40 35 36 35 L 26 35 Q 22 35 22 31 L 22 21 Q 22 17 26 17 Z M 26 41 L 36 41 Q 40 41 40 45 L 40 55 Q 40 59 36 59 L 26 59 Q 22 59 22 55 L 22 45 Q 22 41 26 41 Z M 26 65 L 36 65 Q 40 65 40 69 L 40 79 Q 40 83 36 83 L 26 83 Q 22 83 22 79 L 22 69 Q 22 65 26 65 Z"
+      ],
+      "text": {
+        "x": 0.36,
+        "y": 0.34,
+        "w": 0.54,
+        "h": 0.3
+      },
+      "keywords": [
+        "图例框",
+        "legend box",
+        "图例",
+        "legend",
+        "色块",
+        "swatch"
+      ]
+    },
+    {
+      "id": "science-figures/callout",
+      "name": "标注气泡",
+      "en": "Callout",
+      "category": "figure",
+      "w": 144,
+      "h": 120,
+      "paths": [
+        "M 30 10 L 114 10 Q 132 10 132 28 L 132 66 Q 132 84 114 84 L 62 84 L 24 106 L 36 84 L 30 84 Q 12 84 12 66 L 12 28 Q 12 10 30 10 Z"
+      ],
+      "text": {
+        "x": 0.14,
+        "y": 0.36,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "keywords": [
+        "标注气泡",
+        "callout",
+        "气泡",
+        "speech bubble",
+        "注释",
+        "annotation"
+      ]
+    },
+    {
+      "id": "science-figures/magnifier",
+      "name": "放大标注",
+      "en": "Magnifier Callout",
+      "category": "figure",
+      "w": 120,
+      "h": 120,
+      "paths": [
+        "M 82.45 69.72 L 108.36 95.64 A 9 9 0 0 1 95.64 108.36 L 69.72 82.45 A 38 38 0 0 0 82.45 69.72 Z",
+        "M 50 12 A 38 38 0 1 1 50 88 A 38 38 0 1 1 50 12 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.34,
+        "w": 0.667,
+        "h": 0.18
+      },
+      "keywords": [
+        "放大标注",
+        "magnifier",
+        "放大镜",
+        "zoom",
+        "细节",
+        "detail"
+      ]
+    },
+    {
+      "id": "science-figures/petri-dish",
+      "name": "培养皿",
+      "en": "Petri Dish",
+      "category": "lab",
+      "w": 116,
+      "h": 116,
+      "paths": [
+        "M 58 10 A 48 48 0 1 1 58 106 A 48 48 0 1 1 58 10 Z",
+        "M 58 20 A 38 38 0 1 1 58 96 A 38 38 0 1 1 58 20 Z"
+      ],
+      "text": {
+        "x": 0.2,
+        "y": 0.4,
+        "w": 0.6,
+        "h": 0.2
+      },
+      "keywords": [
+        "培养皿",
+        "petri dish",
+        "培养",
+        "culture",
+        "实验",
+        "lab"
+      ]
+    },
+    {
+      "id": "science-figures/flask",
+      "name": "锥形瓶",
+      "en": "Erlenmeyer Flask",
+      "category": "lab",
+      "w": 104,
+      "h": 124,
+      "paths": [
+        "M 40 20 L 64 20 L 64 50 L 86 94 Q 93 107 80 110 L 24 110 Q 11 107 18 94 L 40 50 Z",
+        "M 36 8 L 68 8 Q 74 8 74 14 Q 74 20 68 20 L 36 20 Q 30 20 30 14 Q 30 8 36 8 Z"
+      ],
+      "text": {
+        "x": 0.16,
+        "y": 0.66,
+        "w": 0.68,
+        "h": 0.2
+      },
+      "keywords": [
+        "锥形瓶",
+        "Erlenmeyer flask",
+        "flask",
+        "实验",
+        "lab",
+        "玻璃器皿",
+        "glassware"
+      ]
+    },
+    {
+      "id": "science-figures/beaker",
+      "name": "烧杯",
+      "en": "Beaker",
+      "category": "lab",
+      "w": 104,
+      "h": 116,
+      "paths": [
+        "M 86 22 L 86 94 Q 86 108 72 108 L 34 108 Q 20 108 20 94 L 20 28 L 10 12 L 32 22 L 86 22 Z",
+        "M 38 12 L 86 12 Q 90 12 90 16 L 90 18 Q 90 22 86 22 L 38 22 Q 34 22 34 18 L 34 16 Q 34 12 38 12 Z",
+        "M 68 38 L 80 38 L 80 43 L 68 43 Z M 68 88 L 80 88 L 80 93 L 68 93 Z"
+      ],
+      "text": {
+        "x": 0.2,
+        "y": 0.44,
+        "w": 0.6,
+        "h": 0.25
+      },
+      "keywords": [
+        "烧杯",
+        "beaker",
+        "刻度",
+        "graduation",
+        "实验",
+        "lab"
+      ]
+    },
+    {
+      "id": "science-figures/slide",
+      "name": "载玻片",
+      "en": "Microscope Slide",
+      "category": "lab",
+      "w": 140,
+      "h": 64,
+      "paths": [
+        "M 18 12 L 122 12 Q 132 12 132 22 L 132 42 Q 132 52 122 52 L 18 52 Q 8 52 8 42 L 8 22 Q 8 12 18 12 Z",
+        "M 18 16 L 36 16 Q 42 16 42 22 L 42 42 Q 42 48 36 48 L 18 48 Q 12 48 12 42 L 12 22 Q 12 16 18 16 Z"
+      ],
+      "text": {
+        "x": 0.32,
+        "y": 0.26,
+        "w": 0.56,
+        "h": 0.42
+      },
+      "keywords": [
+        "载玻片",
+        "microscope slide",
+        "玻片",
+        "slide",
+        "显微镜",
+        "microscope"
+      ]
+    },
+    {
+      "id": "science-figures/sample-tube",
+      "name": "样品管",
+      "en": "Sample Tube",
+      "category": "lab",
+      "w": 72,
+      "h": 132,
+      "paths": [
+        "M 12 24 L 60 24 L 60 102 C 60 118 49 122 36 122 C 23 122 12 118 12 102 Z",
+        "M 14 8 L 58 8 Q 64 8 64 14 L 64 18 Q 64 24 58 24 L 14 24 Q 8 24 8 18 L 8 14 Q 8 8 14 8 Z",
+        "M 12 64 L 60 64 L 60 102 L 12 102 Z"
+      ],
+      "text": {
+        "x": 0.2,
+        "y": 0.52,
+        "w": 0.6,
+        "h": 0.24
+      },
+      "keywords": [
+        "样品管",
+        "sample tube",
+        "试管",
+        "tube",
+        "样品",
+        "sample"
+      ]
+    }
+  ]
+}

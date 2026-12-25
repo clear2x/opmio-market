@@ -13,12 +13,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { MARKET_BASE_URL, assetUrl } from './market-url.mjs';
+import { checkPlugin } from './plugin-rules.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PLUGINS = path.join(ROOT, 'plugins');
 const INDEX = path.join(ROOT, 'index.json');
 const DEFAULT_SOURCE = 'opmio-market 公共市场';
-const REQUIRED = ['read_diagram', 'place_nodes'];
+const DEFAULT_AUTHOR = 'opmio-market';
+const authorOf = (source) => (typeof source?.author === 'string' && source.author.trim() ? source.author.trim() : DEFAULT_AUTHOR);
 const CHECK = process.argv.includes('--check');
 
 function fail(message) {
@@ -71,25 +73,9 @@ function entryFor(id) {
 
   const manifest = readJson(manifestFile);
   const market = readJson(marketFile);
-  if (manifest.name !== id) fail(`${id}: manifest.name is ${JSON.stringify(manifest.name)}, must be the folder name`);
-  if (manifest.version !== '0.1.0') fail(`${id}: manifest.version must be 0.1.0`);
-  if (manifest.api !== 1) fail(`${id}: manifest.api must be 1`);
-  if (JSON.stringify(manifest.permissions) !== JSON.stringify(REQUIRED)) {
-    fail(`${id}: manifest.permissions must be ["read_diagram", "place_nodes"]`);
-  }
-  for (const key of ['name', 'author', 'category', 'categoryKey', 'icon', 'color', 'license', 'description']) {
-    if (typeof market[key] !== 'string' || market[key].trim() === '') fail(`${id}: market.${key} is missing`);
-  }
-  if (market.category !== '演示' || market.categoryKey !== 'demo') {
-    fail(`${id}: layout plugins belong to 演示 / demo`);
-  }
-  if (!Array.isArray(market.permissions) || market.permissions.length !== 2) {
-    fail(`${id}: market.permissions must describe read_diagram and place_nodes`);
-  }
-  const keys = market.permissions.map((permission) => permission.key);
-  if (JSON.stringify(keys) !== JSON.stringify(REQUIRED)) {
-    fail(`${id}: market.permissions keys must be ["read_diagram", "place_nodes"]`);
-  }
+  const problems = checkPlugin(id, manifest, market);
+  if (problems.length > 0) fail(`${id}: ${problems[0]}`);
+  if (manifest.permissions === undefined) manifest.permissions = [];
 
   const bytes = fs.readFileSync(packageFile);
   const relative = `plugins/${id}/${id}.opmio-plugin`;
@@ -127,7 +113,7 @@ function themeEntries() {
       id,
       name: theme.name,
       summary: theme.summary,
-      author: 'opmio-market',
+      author: authorOf(theme),
       version: '1.0.0',
       dark: Boolean(theme.dark),
       tint: theme.tint,
@@ -153,7 +139,7 @@ function paletteEntries() {
       id,
       name: palette.name,
       summary: palette.summary ?? '',
-      author: 'opmio-market',
+      author: authorOf(palette),
       version: '1.0.0',
       fills: palette.fills,
       lines: palette.lines ?? null,
@@ -194,7 +180,7 @@ function templateEntries() {
       name: template.name,
       kind: template.kind,
       summary: template.summary,
-      author: 'opmio-market',
+      author: authorOf(template),
       version: '1.0.0',
       icon: template.icon,
       color: template.color,
@@ -242,6 +228,42 @@ function iconEntries() {
   });
 }
 
+function shapeEntries() {
+  const folder = path.join(ROOT, 'shapes');
+  if (!fs.existsSync(folder)) return [];
+  const packs = fs.readdirSync(folder, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name.endsWith('.json'))
+    .map((entry) => entry.name.slice(0, -5))
+    .sort();
+  return packs.map((id) => {
+    const relative = `shapes/${id}.json`;
+    const bundle = readJson(path.join(ROOT, relative));
+    if (bundle.id !== id) fail(`${relative}: id must match the file name`);
+    if (!fs.existsSync(path.join(folder, id, 'pack.json'))) fail(`${relative}: missing shapes/${id}/pack.json`);
+    for (const key of ['name', 'en', 'summary', 'author', 'version', 'license', 'icon', 'color']) {
+      if (typeof bundle[key] !== 'string' || bundle[key].trim() === '') fail(`${relative}: ${key} is missing`);
+    }
+    if (!Array.isArray(bundle.shapes) || bundle.shapes.length === 0) fail(`${relative}: no shapes`);
+    if (!Array.isArray(bundle.categories) || bundle.categories.length === 0) fail(`${relative}: no categories`);
+    const digestInfo = digest(relative);
+    return {
+      id,
+      name: bundle.name,
+      english: bundle.en,
+      summary: bundle.summary,
+      author: bundle.author,
+      version: bundle.version,
+      license: bundle.license,
+      icon: bundle.icon,
+      color: bundle.color,
+      count: bundle.shapes.length,
+      categories: bundle.categories.length,
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
+    };
+  });
+}
+
 let source = DEFAULT_SOURCE;
 if (fs.existsSync(INDEX)) {
   try {
@@ -259,17 +281,18 @@ const themes = themeEntries();
 const palettes = paletteEntries();
 const templates = templateEntries();
 const icons = iconEntries();
+const shapes = shapeEntries();
 if (themes.length === 0) fail('no themes found');
 if (palettes.length === 0) fail('no palettes found');
 if (templates.length === 0) fail('no templates found');
 if (icons.length === 0) fail('no icon packs found');
-const catalog = { version: 1, source, plugins, themes, palettes, templates, icons };
+const catalog = { version: 1, source, plugins, themes, palettes, templates, icons, shapes };
 const text = `${JSON.stringify(catalog, null, 2)}\n`;
 
 for (const plugin of plugins) {
   console.log(`${plugin.id.padEnd(22)} ${plugin.sha256}  ${plugin.size} bytes`);
 }
-for (const asset of [...themes, ...palettes, ...templates, ...icons]) {
+for (const asset of [...themes, ...palettes, ...templates, ...icons, ...shapes]) {
   console.log(`${asset.id.padEnd(22)} ${asset.sha256}  ${asset.size} bytes`);
 }
 
@@ -282,5 +305,5 @@ if (CHECK) {
   console.log('index.json is up to date');
 } else {
   fs.writeFileSync(INDEX, text);
-  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s) for ${MARKET_BASE_URL}`);
+  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s), ${shapes.length} shape pack(s) for ${MARKET_BASE_URL}`);
 }

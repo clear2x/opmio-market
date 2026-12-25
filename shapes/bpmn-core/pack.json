@@ -1,0 +1,154 @@
+{
+  "format": 1,
+  "id": "bpmn-core",
+  "name": "BPMN 核心图形",
+  "en": "BPMN Core Shapes",
+  "tagline": "事件、任务与网关：把流程画成标准的样子。",
+  "summary": "8 个 BPMN 核心流程元素，分为事件、任务与网关三类：开始事件、结束事件、中间事件、任务、用户任务、服务任务、排他网关与并行网关。轮廓以细环、圆角矩形与菱形为基础，标签区落在图形下方或内部留白。",
+  "description": "BPMN 核心图形把流程建模里最常出现的八种元素做成统一的矢量轮廓：开始事件用单层细环，结束事件用加粗双环，中间事件用双细环，环都放在盒子上半部，名字落在下方；任务、用户任务与服务任务共用同一尺寸的圆角矩形，后两者在左上角加入人物或齿轮小图标，标签区相应右移；排他网关与并行网关用同尺寸菱形，顶部居中放 X 或十字标记，标签区放在标记下方。所有图形的轮廓距画布边缘至少 6 单位，细节在 70 像素缩略尺寸下仍清晰可辨；填充与描边跟随节点样式。",
+  "note": "原创矢量轮廓：依据业务流程建模的通用图形语汇重新绘制，不复制 BPMN 规范原文图例、任何建模软件内置素材或品牌标识。每条路径都是闭合轮廓或完整的细节形状，不依赖开口线条、镂空填充规则或位图；填充与描边由 opmio 按节点样式统一施加。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "workflow",
+  "color": "#b45309",
+  "categories": [
+    {
+      "id": "events",
+      "name": "事件",
+      "en": "Events",
+      "color": "#b45309",
+      "description": "开始、结束与中间事件：流程里发生的事。"
+    },
+    {
+      "id": "tasks",
+      "name": "任务",
+      "en": "Tasks",
+      "color": "#0d9488",
+      "description": "任务、用户任务与服务任务：要做的工作。"
+    },
+    {
+      "id": "gateways",
+      "name": "网关",
+      "en": "Gateways",
+      "color": "#7c3aed",
+      "description": "排他与并行网关：分支与汇合。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "bpmn-core/start-event",
+      "name": "开始事件",
+      "en": "Start Event",
+      "category": "events",
+      "w": 120,
+      "h": 104,
+      "paths": [
+        "M 28 40 A 32 32 0 1 1 92 40 A 32 32 0 1 1 28 40 Z"
+      ],
+      "text": { "x": 0.18, "y": 0.72, "w": 0.64, "h": 0.23 },
+      "keywords": ["开始事件", "start event", "开始", "start", "触发器", "trigger", "单环"]
+    },
+    {
+      "id": "bpmn-core/end-event",
+      "name": "结束事件",
+      "en": "End Event",
+      "category": "events",
+      "w": 120,
+      "h": 104,
+      "paths": [
+        "M 26 40 A 34 34 0 1 1 94 40 A 34 34 0 1 1 26 40 Z",
+        "M 39 40 A 21 21 0 1 1 81 40 A 21 21 0 1 1 39 40 Z"
+      ],
+      "text": { "x": 0.18, "y": 0.74, "w": 0.64, "h": 0.21 },
+      "keywords": ["结束事件", "end event", "结束", "end", "完成", "result", "双环"]
+    },
+    {
+      "id": "bpmn-core/intermediate-event",
+      "name": "中间事件",
+      "en": "Intermediate Event",
+      "category": "events",
+      "w": 120,
+      "h": 104,
+      "paths": [
+        "M 26 40 A 34 34 0 1 1 94 40 A 34 34 0 1 1 26 40 Z",
+        "M 31 40 A 29 29 0 1 1 89 40 A 29 29 0 1 1 31 40 Z"
+      ],
+      "text": { "x": 0.18, "y": 0.74, "w": 0.64, "h": 0.21 },
+      "keywords": ["中间事件", "intermediate event", "中间", "timer", "捕获", "抛出", "双细环"]
+    },
+    {
+      "id": "bpmn-core/task",
+      "name": "任务",
+      "en": "Task",
+      "category": "tasks",
+      "w": 150,
+      "h": 80,
+      "paths": [
+        "M 20 8 H 130 Q 142 8 142 20 V 60 Q 142 72 130 72 H 20 Q 8 72 8 60 V 20 Q 8 8 20 8 Z"
+      ],
+      "text": { "x": 0.16, "y": 0.3, "w": 0.68, "h": 0.4 },
+      "keywords": ["任务", "task", "活动", "activity", "工作", "步骤", "圆角矩形"]
+    },
+    {
+      "id": "bpmn-core/user-task",
+      "name": "用户任务",
+      "en": "User Task",
+      "category": "tasks",
+      "w": 150,
+      "h": 80,
+      "paths": [
+        "M 20 8 H 130 Q 142 8 142 20 V 60 Q 142 72 130 72 H 20 Q 8 72 8 60 V 20 Q 8 8 20 8 Z",
+        "M 22 25 A 6 6 0 1 1 34 25 A 6 6 0 1 1 22 25 Z",
+        "M 18 45 A 10 10 0 0 1 38 45 Z"
+      ],
+      "text": { "x": 0.28, "y": 0.34, "w": 0.6, "h": 0.36 },
+      "keywords": ["用户任务", "user task", "人工任务", "human", "人物", "审批", "用户"]
+    },
+    {
+      "id": "bpmn-core/service-task",
+      "name": "服务任务",
+      "en": "Service Task",
+      "category": "tasks",
+      "w": 150,
+      "h": 80,
+      "paths": [
+        "M 20 8 H 130 Q 142 8 142 20 V 60 Q 142 72 130 72 H 20 Q 8 72 8 60 V 20 Q 8 8 20 8 Z",
+        "M 35.2 24.2 L 38.4 24.4 L 38.4 27.6 L 35.2 27.8 L 33.1 31.3 L 34.6 34.2 L 31.8 35.8 L 30 33.1 L 26 33.1 L 24.2 35.8 L 21.4 34.2 L 22.9 31.3 L 20.8 27.8 L 17.6 27.6 L 17.6 24.4 L 20.8 24.2 L 22.9 20.7 L 21.4 17.8 L 24.2 16.2 L 26 18.9 L 30 18.9 L 31.8 16.2 L 34.6 17.8 L 33.1 20.7 Z",
+        "M 24.4 26 A 3.6 3.6 0 1 1 31.6 26 A 3.6 3.6 0 1 1 24.4 26 Z"
+      ],
+      "text": { "x": 0.28, "y": 0.34, "w": 0.6, "h": 0.36 },
+      "keywords": ["服务任务", "service task", "自动任务", "系统", "齿轮", "服务", "自动化"]
+    },
+    {
+      "id": "bpmn-core/exclusive-gateway",
+      "name": "排他网关",
+      "en": "Exclusive Gateway",
+      "category": "gateways",
+      "w": 140,
+      "h": 112,
+      "paths": [
+        "M 70 7 L 133 56 L 70 105 L 7 56 Z",
+        "M 76.4 44.6 L 80.6 40.4 L 63.6 23.4 L 59.4 27.6 Z",
+        "M 80.6 27.6 L 76.4 23.4 L 59.4 40.4 L 63.6 44.6 Z"
+      ],
+      "text": { "x": 0.21, "y": 0.43, "w": 0.58, "h": 0.22 },
+      "keywords": ["排他网关", "exclusive gateway", "XOR", "决策", "分支", "X", "互斥"]
+    },
+    {
+      "id": "bpmn-core/parallel-gateway",
+      "name": "并行网关",
+      "en": "Parallel Gateway",
+      "category": "gateways",
+      "w": 140,
+      "h": 112,
+      "paths": [
+        "M 70 7 L 133 56 L 70 105 L 7 56 Z",
+        "M 61 31 H 79 Q 82 31 82 34 Q 82 37 79 37 H 61 Q 58 37 58 34 Q 58 31 61 31 Z",
+        "M 70 22 Q 73 22 73 25 V 43 Q 73 46 70 46 Q 67 46 67 43 V 25 Q 67 22 70 22 Z"
+      ],
+      "text": { "x": 0.21, "y": 0.43, "w": 0.58, "h": 0.22 },
+      "keywords": ["并行网关", "parallel gateway", "AND", "并行", "分叉", "汇合", "加号"]
+    }
+  ]
+}

@@ -37,6 +37,11 @@
       "type": "array",
       "description": "Original icon packs (Atlas …). Each entry points at icons/<id>.json, the built bundle with inline SVG and metadata.",
       "items": { "$ref": "#/$defs/iconPack" }
+    },
+    "shapes": {
+      "type": "array",
+      "description": "Original shape packs for the 图形 page. Each entry points at shapes/<id>.json, the pack file the app installs.",
+      "items": { "$ref": "#/$defs/shapePack" }
     }
   },
   "additionalProperties": false,
@@ -183,6 +188,18 @@
     }
 ,
     "iconPack": {
+      "allOf": [{ "$ref": "#/$defs/asset" }],
+      "required": ["english", "license", "icon", "color", "count", "categories"],
+      "properties": {
+        "english": { "type": "string", "minLength": 1 },
+        "license": { "type": "string", "minLength": 1 },
+        "icon": { "type": "string", "minLength": 1, "description": "A Lucide alias the store card uses." },
+        "color": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+        "count": { "type": "integer", "minimum": 1 },
+        "categories": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "shapePack": {
       "allOf": [{ "$ref": "#/$defs/asset" }],
       "required": ["english", "license", "icon", "color", "count", "categories"],
       "properties": {

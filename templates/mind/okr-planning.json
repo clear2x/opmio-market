@@ -1,0 +1,129 @@
+{
+  "root": {
+    "id": 1,
+    "text": "OKR 规划",
+    "note": "先对齐目标，再拆解可衡量的关键结果。",
+    "sticker": {
+      "icon": "Target",
+      "color": {
+        "r": 0.0588,
+        "g": 0.4235,
+        "b": 0.7412,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "目标 O1",
+        "note": "把最重要的一件事说清楚。",
+        "marker": "one",
+        "children": [
+          {
+            "id": 6,
+            "text": "KR1 · 次日留存 ≥ 40%｜负责人 阿岚",
+            "children": []
+          },
+          {
+            "id": 7,
+            "text": "KR2 · 激活率 +15%｜负责人 小周",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "举措 · 新手引导改版｜负责人 阿岚",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "目标 O2",
+        "marker": "two",
+        "children": [
+          {
+            "id": 9,
+            "text": "KR1 · 付费转化 +8%｜负责人 小满",
+            "children": []
+          },
+          {
+            "id": 10,
+            "text": "KR2 · 客单价 +5%｜负责人 小满",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "举措 · 定价页 A/B 测试｜负责人 小周",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "目标 O3",
+        "marker": "three",
+        "children": [
+          {
+            "id": 12,
+            "text": "KR1 · 交付周期缩短 20%｜负责人 阿岚",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "KR2 · 线上故障 -30%｜负责人 老陈",
+            "children": []
+          },
+          {
+            "id": 14,
+            "text": "举措 · 自动化回归｜负责人 老陈",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "对齐与复盘",
+        "note": "每周同步一次进度，季度末打分。",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 15,
+            "text": "双周对齐会",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "季度评分 · 0.7",
+            "children": []
+          },
+          {
+            "id": 17,
+            "text": "复盘与下季草案",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "elbow",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 8,
+      "to": 12,
+      "label": "流程复用"
+    },
+    {
+      "from": 15,
+      "to": 10,
+      "label": "进度同步"
+    }
+  ]
+}

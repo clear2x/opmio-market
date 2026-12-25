@@ -1,0 +1,137 @@
+{
+  "root": {
+    "id": 1,
+    "text": "会议纪要",
+    "note": "会议结束前，把结论、待办和下一次时间念一遍。",
+    "sticker": {
+      "icon": "Users",
+      "color": {
+        "r": 0.5294,
+        "g": 0.3922,
+        "b": 0.7216,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "议题",
+        "marker": "one",
+        "children": [
+          {
+            "id": 7,
+            "text": "议题一 · 背景与目标",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "议题二 · 方案对比",
+            "children": []
+          },
+          {
+            "id": 9,
+            "text": "议题三 · 资源与排期",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "结论",
+        "note": "只记录达成一致的决定。",
+        "marker": "two",
+        "children": [
+          {
+            "id": 10,
+            "text": "决定 A · 采用方案二",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "决定 B · 分两期上线",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "待办",
+        "note": "每条待办都要有负责人和截止时间。",
+        "marker": "three",
+        "children": [
+          {
+            "id": 12,
+            "text": "更新排期表｜负责人 阿岚｜周五",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "确认供应商报价｜负责人 小周｜下周一",
+            "children": []
+          },
+          {
+            "id": 14,
+            "text": "补充测试用例｜负责人 老陈｜周三",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "风险与待确认",
+        "marker": "star",
+        "children": [
+          {
+            "id": 15,
+            "text": "依赖第三方接口排期",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "预算尚未最终确认",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "下次会议",
+        "note": "提前一天发出议程。",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 17,
+            "text": "时间 · 下周三 10:00",
+            "children": []
+          },
+          {
+            "id": 18,
+            "text": "议程 · 进度同步与风险复核",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "pill",
+    "routing": "elbow",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "follow"
+  },
+  "relations": [
+    {
+      "from": 13,
+      "to": 10,
+      "label": "支撑决策"
+    },
+    {
+      "from": 15,
+      "to": 17,
+      "label": "重点跟进"
+    }
+  ]
+}

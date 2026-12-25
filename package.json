@@ -9,11 +9,13 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "node scripts/build-icons.mjs && node scripts/build-index.mjs",
-    "check": "node scripts/build-icons.mjs --check && node scripts/build-index.mjs --check",
+    "build": "node scripts/build-icons.mjs && node scripts/build-shapes.mjs && node scripts/build-index.mjs",
+    "check": "node scripts/build-icons.mjs --check && node scripts/build-shapes.mjs --check && node scripts/build-index.mjs --check",
     "validate": "node scripts/validate.mjs",
     "test": "node scripts/validate.mjs",
     "icons": "node scripts/build-icons.mjs",
+    "shapes": "node scripts/build-shapes.mjs",
+    "new": "node scripts/new.mjs",
     "site": "node scripts/build-site.mjs",
     "deploy:cf": "npm run build && node scripts/build-site.mjs && node scripts/deploy-cf.mjs",
     "deploy:r2": "npm run build && node scripts/build-site.mjs && node scripts/publish-r2.mjs"

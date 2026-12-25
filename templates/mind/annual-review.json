@@ -1,0 +1,156 @@
+{
+  "root": {
+    "id": 1,
+    "text": "年度复盘",
+    "note": "不评判，只记录；把经验变成明年的选择。",
+    "sticker": {
+      "icon": "CalendarDays",
+      "color": {
+        "r": 0.7725,
+        "g": 0.3529,
+        "b": 0.0667,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "年度关键词",
+        "note": "用一个词概括这一年。",
+        "marker": "one",
+        "children": [
+          {
+            "id": 7,
+            "text": "关键词 · 聚焦",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "一句话总结",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "做成了什么",
+        "marker": "star",
+        "sticker": {
+          "icon": "CheckCircle2",
+          "color": {
+            "r": 0.7725,
+            "g": 0.3529,
+            "b": 0.0667,
+            "a": 1
+          }
+        },
+        "children": [
+          {
+            "id": 9,
+            "text": "项目 A · 按期上线",
+            "children": []
+          },
+          {
+            "id": 10,
+            "text": "习惯 B · 坚持 100 天",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "关系 C · 拓展协作网络",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "没做成与原因",
+        "note": "区分「没做」和「做了没成」。",
+        "marker": "two",
+        "children": [
+          {
+            "id": 12,
+            "text": "目标 D · 优先级被挤占",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "计划 E · 低估了依赖",
+            "children": []
+          },
+          {
+            "id": 14,
+            "text": "习惯 F · 缺少反馈",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "学到了什么",
+        "marker": "three",
+        "children": [
+          {
+            "id": 15,
+            "text": "认知 · 先验证再投入",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "方法 · 每周复盘",
+            "children": []
+          },
+          {
+            "id": 17,
+            "text": "边界 · 学会说不",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "明年三件事",
+        "note": "只写三件，写多了等于没写。",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 18,
+            "text": "一件事 · 健康作息",
+            "children": []
+          },
+          {
+            "id": 19,
+            "text": "二件事 · 深耕专业",
+            "children": []
+          },
+          {
+            "id": 20,
+            "text": "三件事 · 完成一次公开输出",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "pill",
+    "routing": "straight",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "blank"
+  },
+  "relations": [
+    {
+      "from": 12,
+      "to": 15,
+      "label": "教训转化"
+    },
+    {
+      "from": 17,
+      "to": 20,
+      "label": "为输出留白"
+    }
+  ]
+}

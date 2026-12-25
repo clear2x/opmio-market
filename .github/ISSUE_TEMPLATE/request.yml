@@ -1,0 +1,39 @@
+name: 许愿 / 需求
+description: 想要某种主题、模版、图形、图标、配色或插件？写下场景，让大家一起做
+title: "[许愿] "
+labels: ["request"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 想要的内容类型
+      options:
+        - 模版 template
+        - 图形包 shape-pack
+        - 图标包 icon-pack
+        - 配色 palette
+        - 主题 theme
+        - 插件 plugin
+        - 套件 / 合集 kit
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: 你想完成什么
+      description: 说场景，而不是只说形状。例如「每季度做一次业务复盘，希望打开就能填」。
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 参考或草稿（可选）
+      description: 截图、链接、手绘都可以；请只放公开可访问的链接。
+  - type: checkboxes
+    id: help
+    attributes:
+      label: 你愿意参与吗？
+      options:
+        - label: 如果有人说清楚格式，我愿意试着做一版投稿。
+        - label: 我只是想要，先放在许愿池里。

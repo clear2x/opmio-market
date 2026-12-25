@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 商店目录与画廊
+    url: https://market.opmio.app/index.json
+    about: 查看线上商店目录（Cloudflare 主源）；画廊在 index.json 旁边的 icons/ 与 shapes/ 下。
+  - name: 社区讨论 / 问答
+    url: https://github.com/clear2x/opmio-market/discussions
+    about: 想讨论一个想法、贴出作品截图或问贡献流程，来 Discussions。
