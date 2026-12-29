@@ -1,0 +1,19 @@
+{
+  "id": "royal-panda",
+  "name": "熊猫指挥官",
+  "en": "Royal Panda",
+  "summary": "佩戴鎏金小王冠的熊猫总指挥，自带沉稳气场，统领多机器人完成高标准验收。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "panda",
+  "colors": {
+    "body": "#fdfbf5",
+    "ear_tip": "#1f232b",
+    "cheek": "#f59e8b",
+    "accent_tint": "#d97706"
+  },
+  "accessory": "crown",
+  "eye_style": "sparkle",
+  "tail": "puff"
+}

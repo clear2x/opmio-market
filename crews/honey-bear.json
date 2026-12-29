@@ -1,0 +1,19 @@
+{
+  "id": "honey-bear",
+  "name": "蜂蜜小熊",
+  "en": "Honey Bear",
+  "summary": "暖黄焦糖蜜色毛绒小熊与蝴蝶结，敦厚可爱，陪你安心整理长文与读书笔记。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bear",
+  "colors": {
+    "body": "#d99b52",
+    "ear_inner": "#f7dec0",
+    "ear_tip": "#9c6224",
+    "cheek": "#f29e8e"
+  },
+  "accessory": "bow",
+  "eye_style": "happy",
+  "tail": "puff"
+}

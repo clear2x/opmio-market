@@ -508,6 +508,34 @@ for (const file of fs.existsSync(shapeFolder) ? fs.readdirSync(shapeFolder).filt
   if (!shapePackIds.has(id)) error(`shapes/${file}: has no shapes/${id}/pack.json`);
 }
 
+// ---- Crew packs ------------------------------------------------------------
+
+const crewFolder = path.join(ROOT, 'crews');
+const crewPackIds = new Set();
+for (const file of fs.existsSync(crewFolder) ? fs.readdirSync(crewFolder).filter((name) => name.endsWith('.json')).sort() : []) {
+  const id = file.slice(0, -5);
+  crewPackIds.add(id);
+  const pack = readJson(`crews/${file}`);
+  if (pack) {
+    checkSchema(`crews/${file}`, pack, 'crew-pack');
+    if (pack.id !== id) error(`crews/${file}: id must be ${id}`);
+  }
+}
+
+// ---- Markdown interactive extensions ---------------------------------------
+
+const markdownFolder = path.join(ROOT, 'markdown');
+const markdownPackIds = new Set();
+for (const file of fs.existsSync(markdownFolder) ? fs.readdirSync(markdownFolder).filter((name) => name.endsWith('.json')).sort() : []) {
+  const id = file.slice(0, -5);
+  markdownPackIds.add(id);
+  const pack = readJson(`markdown/${file}`);
+  if (pack) {
+    checkSchema(`markdown/${file}`, pack, 'markdown-pack');
+    if (pack.id !== id) error(`markdown/${file}: id must be ${id}`);
+  }
+}
+
 // ---- Authors ---------------------------------------------------------------
 
 const authorIds = new Set();
@@ -663,7 +691,7 @@ if (pluginIds.length < 6) error(`plugins: need at least 6, found ${pluginIds.len
 const index = readJson('index.json');
 if (index) {
   checkSchema('index.json', index, 'catalog');
-  for (const key of ['plugins', 'themes', 'palettes', 'templates', 'icons', 'shapes']) {
+  for (const key of ['plugins', 'themes', 'palettes', 'templates', 'icons', 'shapes', 'crews', 'markdown']) {
     for (const entry of Array.isArray(index[key]) ? index[key] : []) {
       if (typeof entry.author === 'string' && entry.author.trim() && !authorIds.has(entry.author)) {
         error(`index.json: ${key} ${entry.id} uses author ${JSON.stringify(entry.author)}, which is not in authors.json`);
@@ -723,6 +751,8 @@ if (index) {
         templates: new Set((index.templates ?? []).map((entry) => entry.id)),
         icons: new Set((index.icons ?? []).map((entry) => entry.id)),
         shapes: new Set((index.shapes ?? []).map((entry) => entry.id)),
+        crews: new Set((index.crews ?? []).map((entry) => entry.id)),
+        markdown: new Set((index.markdown ?? []).map((entry) => entry.id)),
         plugins: new Set((index.plugins ?? []).map((entry) => entry.id))
       };
       for (const kit of kits.kits ?? []) {
@@ -814,6 +844,28 @@ if (index) {
         }
         if (entry.count !== (source.shapes ?? []).length) error(`index.json: ${entry.id}.count is ${entry.count}, the bundle has ${(source.shapes ?? []).length}`);
         if (entry.categories !== (source.categories ?? []).length) error(`index.json: ${entry.id}.categories is ${entry.categories}, the bundle has ${(source.categories ?? []).length}`);
+      }
+    },
+    {
+      key: 'crews',
+      ids: crewPackIds,
+      relative: (id) => `crews/${id}.json`,
+      compare: (entry, source) => {
+        if (entry.name !== source.name || entry.english !== source.en || entry.summary !== source.summary) error(`index.json: ${entry.id} crew pack text does not match its source`);
+        for (const key of ['author', 'version', 'license', 'archetype']) {
+          if (entry[key] !== source[key]) error(`index.json: ${entry.id}.${key} does not match its source`);
+        }
+      }
+    },
+    {
+      key: 'markdown',
+      ids: markdownPackIds,
+      relative: (id) => `markdown/${id}.json`,
+      compare: (entry, source) => {
+        if (entry.name !== source.name || entry.english !== source.en || entry.summary !== source.summary) error(`index.json: ${entry.id} markdown pack text does not match its source`);
+        for (const key of ['author', 'version', 'license', 'category', 'badge', 'language', 'icon', 'color']) {
+          if (entry[key] !== source[key]) error(`index.json: ${entry.id}.${key} does not match its source`);
+        }
       }
     }
   ];

@@ -1,0 +1,20 @@
+{
+  "id": "snow-fox",
+  "name": "雪原银狐",
+  "en": "Arctic Fox",
+  "summary": "冰川霜白毛色搭配雾蓝围巾的极地银狐，清冷雅致，极配清透毛玻璃与纸感主题。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "fox",
+  "colors": {
+    "body": "#f4f8fc",
+    "ear_inner": "#bfdbfe",
+    "ear_tip": "#64748b",
+    "cheek": "#93c5fd",
+    "accent_tint": "#3b82f6"
+  },
+  "accessory": "scarf",
+  "eye_style": "sparkle",
+  "tail": "fox"
+}

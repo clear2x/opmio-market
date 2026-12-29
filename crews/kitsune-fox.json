@@ -1,0 +1,20 @@
+{
+  "id": "kitsune-fox",
+  "name": "赤狐灵师",
+  "en": "Kitsune Fox",
+  "summary": "朱红暖橘毛色与蓬松大狐尾，头顶星辰徽记，灵动敏捷地串联知识与灵感。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "fox",
+  "colors": {
+    "body": "#ea7b45",
+    "ear_inner": "#fde4cf",
+    "ear_tip": "#9a3412",
+    "cheek": "#fda4af",
+    "accent_tint": "#f97316"
+  },
+  "accessory": "star",
+  "eye_style": "sparkle",
+  "tail": "fox"
+}

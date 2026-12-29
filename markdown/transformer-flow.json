@@ -1,0 +1,15 @@
+{
+  "id": "transformer-flow",
+  "name": "Transformer 注意力流向",
+  "en": "Transformer Attention Flow",
+  "summary": "动态呈现 Token 经过 Q/K/V 投影、Scaled Dot-Product Attention 与残差前馈过程。",
+  "category": "人工智能",
+  "badge": "AI 原理",
+  "language": "transformer-flow",
+  "icon": "presentation",
+  "color": "#8b5cf6",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: Transformer Self-Attention 数据流\nbadge: AI 原理\nloop: 4.0\nparams:\n  heads: 4 [1..8]\ndraw:\n  - rect(26, 104, 88, 52, surface, 10, Tokens)\n  - rect(154, 46, 76, 36, accent, 8, Q)\n  - rect(154, 112, 76, 36, emerald, 8, K)\n  - rect(154, 178, 76, 36, amber, 8, V)\n  - rect(278, 92, 134, 76, violet, 12, Softmax(QKᵀ/√d)V)\n  - rect(464, 100, 146, 60, cyan, 10, Add & Norm + FFN)\n  - arrow(118, 122, 150, 66, accent, 1.8)\n  - arrow(118, 130, 150, 130, emerald, 1.8)\n  - arrow(118, 138, 150, 194, amber, 1.8)\n  - arrow(234, 66, 274, 112, accent, 1.8)\n  - arrow(234, 130, 274, 130, emerald, 1.8)\n  - arrow(234, 194, 274, 148, amber, 1.8)\n  - arrow(416, 130, 460, 130, violet, 2.2)\n  - circle(278 + 182 * mod(t * 1.5, 1), 130, 5.5, violet, 0.9)\n  - text(320, 238, 多头并行计算上下文加权表示，再经残差连接输出, muted, 12, center)"
+}

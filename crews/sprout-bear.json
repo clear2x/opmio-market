@@ -1,0 +1,18 @@
+{
+  "id": "sprout-bear",
+  "name": "嫩芽小熊",
+  "en": "Sprout Bear",
+  "summary": "头顶一株小绿芽的可可色小熊协作队，温柔治愈，适合做笔记与脑暴。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bear",
+  "colors": {
+    "body": "#cca07a",
+    "ear_inner": "#f0d3b8",
+    "cheek": "#f09ea2"
+  },
+  "accessory": "sprout",
+  "eye_style": "sparkle",
+  "tail": "puff"
+}

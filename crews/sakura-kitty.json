@@ -1,0 +1,19 @@
+{
+  "id": "sakura-kitty",
+  "name": "樱花布偶猫",
+  "en": "Sakura Ragdoll",
+  "summary": "淡樱粉奶油毛色与蝴蝶结饰品的小布偶猫，眨着星星眼轻盈搬运每一个节点。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "cat",
+  "colors": {
+    "body": "#fff5f7",
+    "ear_inner": "#f9a8d4",
+    "ear_tip": "#f472b6",
+    "cheek": "#fda4af"
+  },
+  "accessory": "bow",
+  "eye_style": "sparkle",
+  "tail": "cat"
+}

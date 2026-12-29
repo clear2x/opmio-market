@@ -1,0 +1,20 @@
+{
+  "id": "husky-coder",
+  "name": "哈士奇架构师",
+  "en": "Husky Architect",
+  "summary": "雾灰冰蓝双色毛发配黑框眼镜，专注画架构图与时序图，偶尔卖个萌。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "dog",
+  "colors": {
+    "body": "#cfd8e3",
+    "ear_inner": "#e2e8f0",
+    "ear_tip": "#475569",
+    "cheek": "#93c5fd",
+    "accent_tint": "#3b82f6"
+  },
+  "accessory": "glasses",
+  "eye_style": "classic",
+  "tail": "dog"
+}

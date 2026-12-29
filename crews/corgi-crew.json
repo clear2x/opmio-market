@@ -1,0 +1,19 @@
+{
+  "id": "corgi-crew",
+  "name": "柯基短腿队",
+  "en": "Corgi Squad",
+  "summary": "焦糖奶白柯基与温暖围巾，蓬松圆尾巴一路小跑帮你把复杂流程排得整整齐齐。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "dog",
+  "colors": {
+    "body": "#eab36c",
+    "ear_inner": "#fde6c4",
+    "ear_tip": "#b86b24",
+    "cheek": "#f49d8e"
+  },
+  "accessory": "scarf",
+  "eye_style": "happy",
+  "tail": "puff"
+}

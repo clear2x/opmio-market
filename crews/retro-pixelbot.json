@@ -1,0 +1,19 @@
+{
+  "id": "retro-pixelbot",
+  "name": "复古像素机",
+  "en": "Retro Pixelbot",
+  "summary": "暖米色复古主机外壳与琥珀像素眼，戴着极客眼镜，仿佛老式工作站活了过来。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "robot",
+  "colors": {
+    "body": "#f2e8d5",
+    "visor": "#3d3428",
+    "accent_tint": "#d97706",
+    "cheek": "#f59e0b"
+  },
+  "accessory": "glasses",
+  "eye_style": "led",
+  "tail": "none"
+}

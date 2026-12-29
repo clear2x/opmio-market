@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clear2x/opmio-market/schema/crew-pack.schema.json",
+  "title": "opmio AI crew avatar pack",
+  "description": "A customizable AI collaboration crew avatar pack installed under <settings>/crews/<id>.json.",
+  "type": "object",
+  "required": ["id", "name", "en", "summary", "author", "version", "license", "archetype"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "en": { "type": "string", "minLength": 1 },
+    "summary": { "type": "string", "minLength": 1 },
+    "author": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "license": { "type": "string", "minLength": 1 },
+    "archetype": {
+      "type": "string",
+      "enum": ["robot", "cat", "dog", "panda", "fox", "bunny", "bear", "penguin", "chick", "ghost"]
+    },
+    "colors": {
+      "type": "object",
+      "properties": {
+        "body": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "ear_inner": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "cheek": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "visor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "ear_tip": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "accent_tint": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+      },
+      "additionalProperties": false
+    },
+    "accessory": {
+      "type": "string",
+      "enum": ["none", "antenna", "bow", "crown", "sprout", "star", "halo", "scarf", "glasses"]
+    },
+    "eye_style": {
+      "type": "string",
+      "enum": ["sparkle", "led", "classic", "happy"]
+    },
+    "tail": {
+      "type": "string",
+      "enum": ["none", "cat", "dog", "fox", "puff"]
+    }
+  },
+  "additionalProperties": false
+}

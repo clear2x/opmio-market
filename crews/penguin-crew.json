@@ -1,0 +1,17 @@
+{
+  "id": "penguin-crew",
+  "name": "冰川企鹅",
+  "en": "Glacier Penguin",
+  "summary": "圆润小企鹅协作队，挥着小翅膀戴着角色围巾在画布上稳稳施工。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "penguin",
+  "colors": {
+    "body": "#2e4159",
+    "cheek": "#f29ca8"
+  },
+  "accessory": "scarf",
+  "eye_style": "sparkle",
+  "tail": "none"
+}

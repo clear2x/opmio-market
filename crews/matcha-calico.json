@@ -1,0 +1,19 @@
+{
+  "id": "matcha-calico",
+  "name": "抹茶三花猫",
+  "en": "Matcha Calico",
+  "summary": "柔和抹茶绿与奶白配色的治愈系三花猫，头顶嫩芽，写笔记和导图都很解压。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "cat",
+  "colors": {
+    "body": "#f3f7ee",
+    "ear_inner": "#a7d7b8",
+    "ear_tip": "#5b9a6f",
+    "cheek": "#f3b0a6"
+  },
+  "accessory": "sprout",
+  "eye_style": "happy",
+  "tail": "cat"
+}

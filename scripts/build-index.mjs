@@ -264,6 +264,62 @@ function shapeEntries() {
   });
 }
 
+function crewEntries() {
+  return filesIn('crews', '.json').map((file) => {
+    const id = file.slice(0, -5);
+    const relative = `crews/${file}`;
+    const pack = readJson(path.join(ROOT, relative));
+    if (pack.id !== id) fail(`${relative}: id must match the file name`);
+    for (const key of ['name', 'en', 'summary', 'author', 'version', 'license', 'archetype']) {
+      if (typeof pack[key] !== 'string' || pack[key].trim() === '') fail(`${relative}: ${key} is missing`);
+    }
+    const color = typeof pack.colors?.body === 'string' && pack.colors.body.trim() ? pack.colors.body.trim() : '#f5f5f5';
+    const digestInfo = digest(relative);
+    return {
+      id,
+      name: pack.name,
+      english: pack.en,
+      summary: pack.summary,
+      author: pack.author,
+      version: pack.version,
+      license: pack.license,
+      archetype: pack.archetype,
+      color,
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
+    };
+  });
+}
+
+function markdownEntries() {
+  return filesIn('markdown', '.json').map((file) => {
+    const id = file.slice(0, -5);
+    const relative = `markdown/${file}`;
+    const pack = readJson(path.join(ROOT, relative));
+    if (pack.id !== id) fail(`${relative}: id must match the file name`);
+    for (const key of ['name', 'en', 'summary', 'category', 'badge', 'language', 'icon', 'color', 'author', 'version', 'license', 'template']) {
+      if (typeof pack[key] !== 'string' || pack[key].trim() === '') fail(`${relative}: ${key} is missing`);
+    }
+    const digestInfo = digest(relative);
+    return {
+      id,
+      name: pack.name,
+      english: pack.en,
+      summary: pack.summary,
+      category: pack.category,
+      badge: pack.badge,
+      language: pack.language,
+      icon: pack.icon,
+      color: pack.color,
+      author: pack.author,
+      version: pack.version,
+      license: pack.license,
+      download: assetUrl(relative, digestInfo.sha256),
+      ...digestInfo
+    };
+  });
+}
+
 let source = DEFAULT_SOURCE;
 if (fs.existsSync(INDEX)) {
   try {
@@ -282,17 +338,19 @@ const palettes = paletteEntries();
 const templates = templateEntries();
 const icons = iconEntries();
 const shapes = shapeEntries();
+const crews = crewEntries();
+const markdown = markdownEntries();
 if (themes.length === 0) fail('no themes found');
 if (palettes.length === 0) fail('no palettes found');
 if (templates.length === 0) fail('no templates found');
 if (icons.length === 0) fail('no icon packs found');
-const catalog = { version: 1, source, plugins, themes, palettes, templates, icons, shapes };
+const catalog = { version: 1, source, plugins, themes, palettes, templates, icons, shapes, crews, markdown };
 const text = `${JSON.stringify(catalog, null, 2)}\n`;
 
 for (const plugin of plugins) {
   console.log(`${plugin.id.padEnd(22)} ${plugin.sha256}  ${plugin.size} bytes`);
 }
-for (const asset of [...themes, ...palettes, ...templates, ...icons, ...shapes]) {
+for (const asset of [...themes, ...palettes, ...templates, ...icons, ...shapes, ...crews, ...markdown]) {
   console.log(`${asset.id.padEnd(22)} ${asset.sha256}  ${asset.size} bytes`);
 }
 
@@ -305,5 +363,5 @@ if (CHECK) {
   console.log('index.json is up to date');
 } else {
   fs.writeFileSync(INDEX, text);
-  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s), ${shapes.length} shape pack(s) for ${MARKET_BASE_URL}`);
+  console.log(`wrote index.json with ${plugins.length} plugins, ${themes.length} themes, ${palettes.length} palettes, ${templates.length} templates, ${icons.length} icon pack(s), ${shapes.length} shape pack(s), ${crews.length} crew pack(s), ${markdown.length} markdown extension(s) for ${MARKET_BASE_URL}`);
 }

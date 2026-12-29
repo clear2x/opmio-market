@@ -1,0 +1,19 @@
+{
+  "id": "polar-bear",
+  "name": "极地白熊",
+  "en": "Polar Bear",
+  "summary": "雪白憨厚北极熊围着浅蓝冬日围巾，圆润稳重，给界面带来清爽安静的陪伴感。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bear",
+  "colors": {
+    "body": "#f8fafc",
+    "ear_inner": "#dbeafe",
+    "cheek": "#f5b4c0",
+    "accent_tint": "#0284c7"
+  },
+  "accessory": "scarf",
+  "eye_style": "classic",
+  "tail": "puff"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "solar-orbit",
+  "name": "开普勒行星椭圆轨道",
+  "en": "Kepler Elliptical Orbit",
+  "summary": "交互调节偏心率演示行星绕恒星运转，近日点加速、远日点减速与扫过面积守恒。",
+  "category": "天文地理",
+  "badge": "天文演示",
+  "language": "solar-orbit",
+  "icon": "palette",
+  "color": "#ca8a04",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 开普勒行星椭圆轨道运动演示\nbadge: 天文演示\nloop: 5.0\nparams:\n  ecc: 0.45 [0.0..0.75]\ndraw:\n  - curve(320 + 180 * cos(u * tau), 136 + 180 * (1 - ecc * 0.55) * sin(u * tau), 0, 1, 100, border, 1.8)\n  - circle(320 - 180 * ecc * 0.65, 136, 18, amber, 0.95, coral, ☀)\n  - line(320 - 180 * ecc * 0.65, 136, 320 + 180 * cos(tau * t), 136 + 180 * (1 - ecc * 0.55) * sin(tau * t), cyan, 1.8, dashed)\n  - circle(320 + 180 * cos(tau * t), 136 + 180 * (1 - ecc * 0.55) * sin(tau * t), 9, accent, 1.0)\n  - text(320, 30, 拖动偏心率 ecc，观察焦点太阳与椭圆轨道变化, fg, 13, center)"
+}

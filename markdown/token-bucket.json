@@ -1,0 +1,15 @@
+{
+  "id": "token-bucket",
+  "name": "令牌桶限流算法",
+  "en": "Token Bucket Limiter",
+  "summary": "交互调节令牌生成速率与桶容量，直观理解突发流量放行与超限拒绝机制。",
+  "category": "高并发系统",
+  "badge": "限流算法",
+  "language": "token-bucket",
+  "icon": "workflow",
+  "color": "#d97706",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 令牌桶限流（Token Bucket）动态演示\nbadge: 限流算法\nloop: 3.6\nparams:\n  rate: 4 [1..8]\n  cap: 6 [3..10]\ndraw:\n  - text(320, 32, 恒定速率注入令牌 · 请求拿走令牌即放行, fg, 13, center)\n  - arrow(220, 48, 220, 88, amber, 2.4, 注入令牌)\n  - rect(150, 92, 140, 124, surface, 12)\n  - line(150, 92, 150, 216, accent, 3)\n  - line(290, 92, 290, 216, accent, 3)\n  - line(150, 216, 290, 216, accent, 3)\n  - repeat(i, 5): circle(174 + i * 23, 194 - 16 * mod(i + t * 2, 3), 8, amber, 0.9)\n  - rect(368, 98, 100, 42, emerald, 8, 请求放行)\n  - rect(368, 162, 100, 42, coral, 8, 429 拒绝)\n  - arrow(294, 120, 362, 120, emerald, 2.2)\n  - arrow(294, 182, 362, 182, coral, 1.8, 无令牌)\n  - circle(294 + 66 * mod(t * 2.5, 1), 120, 5, emerald, 0.95)\n  - text(220, 236, 桶容量允许短时突发流量, muted, 12, center)"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "balance-equation",
+  "name": "天平解一元一次方程",
+  "en": "Balance Scale Equation",
+  "summary": "用等臂天平演示「等式两边同时加减或同除」求解 2x + 3 = 11 的等价变形。",
+  "category": "数学教学",
+  "badge": "代数演示",
+  "language": "balance-equation",
+  "icon": "type",
+  "color": "#ea580c",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 天平原理理解等式性质（2x + 3 = 11）\nbadge: 代数演示\nloop: 5.0\nsteps:\n  - caption: 初始平衡：左盘 2x + 3，右盘 11，天平水平平衡\n    draw:\n      - line(140, 148, 500, 148, fg, 3)\n      - line(320, 148, 320, 214, muted, 4)\n      - rect(260, 214, 120, 14, border, 6)\n      - rect(154, 102, 54, 42, accent, 8, x)\n      - rect(214, 102, 54, 42, accent, 8, x)\n      - rect(274, 114, 36, 30, amber, 6, +3)\n      - rect(406, 102, 82, 42, emerald, 8, 11)\n      - text(320, 48, 2x + 3 = 11, fg, 16, center)\n  - caption: 两边同时减去 3：2x = 8，天平继续保持平衡\n    draw:\n      - line(140, 148, 500, 148, fg, 3)\n      - line(320, 148, 320, 214, muted, 4)\n      - rect(260, 214, 120, 14, border, 6)\n      - rect(170, 102, 54, 42, accent, 8, x)\n      - rect(232, 102, 54, 42, accent, 8, x)\n      - rect(412, 102, 74, 42, emerald, 8, 8)\n      - text(320, 48, 两边同减 3 → 2x = 8, accent, 16, center)\n  - caption: 两边同时除以 2：解得 x = 4\n    draw:\n      - line(140, 148, 500, 148, fg, 3)\n      - line(320, 148, 320, 214, muted, 4)\n      - rect(260, 214, 120, 14, border, 6)\n      - rect(194, 102, 64, 42, emerald, 8, x)\n      - rect(412, 102, 64, 42, emerald, 8, 4)\n      - text(320, 48, 两边同除 2 → x = 4 ✓, emerald, 16, center)"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "lru-cache-demo",
+  "name": "LRU 缓存淘汰演示",
+  "en": "LRU Cache Eviction",
+  "summary": "分步演示双向链表 + 哈希表如何以 O(1) 完成热点前移与队尾最久未用淘汰。",
+  "category": "数据结构",
+  "badge": "数据结构",
+  "language": "lru-cache",
+  "icon": "layout-grid",
+  "color": "#7c3aed",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: LRU 缓存 O(1) 热点前移与淘汰\nbadge: 数据结构\nloop: 5.0\nsteps:\n  - caption: 初始缓存容量 4：热点在左（MRU），冷数据在右（LRU）\n    draw:\n      - rect(70, 96, 100, 56, accent, 10, Key A)\n      - rect(196, 96, 100, 56, surface, 10, Key B)\n      - rect(322, 96, 100, 56, surface, 10, Key C)\n      - rect(448, 96, 100, 56, amber, 10, Key D)\n      - arrow(172, 124, 194, 124, muted, 1.8)\n      - arrow(298, 124, 320, 124, muted, 1.8)\n      - arrow(424, 124, 446, 124, muted, 1.8)\n      - text(120, 74, MRU 最新, accent, 12, center)\n      - text(498, 74, LRU 最旧, amber, 12, center)\n  - caption: 访问 Key C 命中：直接通过 HashMap 定位并提到链表表头\n    draw:\n      - rect(70, 96, 100, 56, emerald, 10, Key C ★)\n      - rect(196, 96, 100, 56, accent, 10, Key A)\n      - rect(322, 96, 100, 56, surface, 10, Key B)\n      - rect(448, 96, 100, 56, amber, 10, Key D)\n      - arrow(172, 124, 194, 124, emerald, 1.8)\n      - arrow(298, 124, 320, 124, muted, 1.8)\n      - arrow(424, 124, 446, 124, muted, 1.8)\n      - text(320, 206, get(C) 命中 · O(1) 节点前移, emerald, 13, center)\n  - caption: 写入新键 Key E：容量已满，淘汰队尾 Key D 并插入表头\n    draw:\n      - rect(70, 96, 100, 56, violet, 10, Key E NEW)\n      - rect(196, 96, 100, 56, emerald, 10, Key C)\n      - rect(322, 96, 100, 56, accent, 10, Key A)\n      - rect(448, 96, 100, 56, surface, 10, Key B)\n      - text(576, 124, 淘汰 D, coral, 12, center)\n      - text(320, 206, put(E) 触发队尾淘汰 · 维持固定内存上限, violet, 13, center)"
+}

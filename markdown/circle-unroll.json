@@ -1,0 +1,15 @@
+{
+  "id": "circle-unroll",
+  "name": "圆的周长滚动展开",
+  "en": "Circle Circumference Unroll",
+  "summary": "滚动圆轮一周展开成直线段，拖动半径滑块直观验证 C = 2πr ≈ 6.28r。",
+  "category": "数学几何",
+  "badge": "几何演示",
+  "language": "circle-unroll",
+  "icon": "palette",
+  "color": "#10b981",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 圆的周长滚动展开演示（C = 2πr）\nbadge: 几何演示\nloop: 4.2\nparams:\n  r: 36 [20..48]\ndraw:\n  - line(64, 196, 586, 196, border, 2)\n  - line(92, 196, 92 + tau * r * t, 196, accent, 4.5)\n  - ring(92 + tau * r * t, 196 - r, r, emerald, 3)\n  - line(92 + tau * r * t, 196 - r, 92 + tau * r * t + r * sin(tau * t), 196 - r + r * cos(tau * t), coral, 2.4)\n  - circle(92 + tau * r * t, 196 - r, 4, emerald, 1.0)\n  - circle(92, 196, 5, accent, 1.0)\n  - text(320, 42, 滚动完整一圈展开长度恰好等于 2πr, fg, 14, center)\n  - text(320, 228, 拖动 r 观察半径与周长的正比例关系, muted, 12, center)"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "starlight-ghost",
+  "name": "星光小幽灵",
+  "en": "Starlight Ghost",
+  "summary": "半透明淡紫雾气与头顶光环的软萌小幽灵，轻飘飘滑过画布，灵感随时闪现。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "ghost",
+  "colors": {
+    "body": "#ede9fe",
+    "cheek": "#f0abfc",
+    "accent_tint": "#8b5cf6"
+  },
+  "accessory": "halo",
+  "eye_style": "sparkle",
+  "tail": "none"
+}

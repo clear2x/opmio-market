@@ -33,6 +33,8 @@ market format. The app's store reads [`index.json`](index.json); the catalog car
 | `shapes/` | Atlas 图形库：云服务、流程图、网络拓扑、数据与研发、BPMN、科研图形，节点轮廓 + 文字区、构建包与画廊 | 55 |
 | `authors.json` | 作者注册表（每个条目的 `author` 必须在这里登记） | 1 |
 | `kits.json` | 7 个场景套件：科研论文、系统架构、复盘与 OKR、产品评审、教学课堂、电路实验、水利工程（引用已有条目） | 7 |
+| `crews/` | 可自定义的 AI 协作小队角色形象（机器人、小猫、柴犬、柯基、哈士奇、熊猫、狐狸、小熊、企鹅、小鸭、小幽灵等） | 20 |
+| `markdown/` | 可一键安装的 Markdown 交互演示扩展（网络协议、数据结构、分布式、AI、几何/代数/微积分、物理、生物、天文、转化漏斗） | 16 |
 | `plugins/` | 可安装的 `.opmio-plugin` 包与 WAT 源码：6 个排布插件 + 2 个 API 2 命令插件（四象限板、三列看板）；收录格式支持 API 1–3 | 8 |
 | `locales/` | 语言文件（键是应用里的中文，值是译文） | 1 |
 | `schema/` | 上述每种文件的 JSON Schema | 8 |

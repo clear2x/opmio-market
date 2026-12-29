@@ -1,0 +1,15 @@
+{
+  "id": "tcp-handshake",
+  "name": "TCP 三次握手演示",
+  "en": "TCP 3-Way Handshake",
+  "summary": "动态演示客户端与服务端之间 SYN、SYN-ACK、ACK 报文往返及 RTT 时延变化。",
+  "category": "计算机网络",
+  "badge": "网络协议",
+  "language": "tcp-handshake",
+  "icon": "workflow",
+  "color": "#2563eb",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: TCP 三次握手与 RTT 往返演示\nbadge: 网络协议\nloop: 4.5\nparams:\n  rtt: 1.0 [0.4..2.0]\ndraw:\n  - rect(70, 28, 120, 34, accent, 8, Client)\n  - rect(450, 28, 120, 34, emerald, 8, Server)\n  - line(130, 62, 130, 236, border, 2, dashed)\n  - line(510, 62, 510, 236, border, 2, dashed)\n  - arrow(134, 86, 506, 114, accent, 2.2, 1. SYN seq=x)\n  - arrow(506, 132, 134, 162, emerald, 2.2, 2. SYN-ACK ack=x+1)\n  - arrow(134, 180, 506, 208, violet, 2.2, 3. ACK ack=y+1)\n  - circle(134 + 372 * min(1, t * 3), 86 + 28 * min(1, t * 3), 6, accent, 0.95)\n  - circle(506 - 372 * max(0, min(1, t * 3 - 1)), 132 + 30 * max(0, min(1, t * 3 - 1)), 6, emerald, 0.95)\n  - circle(134 + 372 * max(0, min(1, t * 3 - 2)), 180 + 28 * max(0, min(1, t * 3 - 2)), 6, violet, 0.95)\n  - text(320, 240, ESTABLISHED · 1.5 RTT 握手完成, muted, 12, center)"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "doppler-effect",
+  "name": "多普勒效应声波演示",
+  "en": "Doppler Effect Waves",
+  "summary": "动态模拟运动波源前方波面压缩、后方拉伸，直观解释音调变高与红移现象。",
+  "category": "物理声学",
+  "badge": "物理演示",
+  "language": "doppler-effect",
+  "icon": "cloud",
+  "color": "#0891b2",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 多普勒效应 · 运动波源波面压缩与拉伸\nbadge: 物理演示\nloop: 3.5\nparams:\n  v: 0.45 [0.0..0.8]\ndraw:\n  - repeat(i, 6): ring(170 + 180 * t - i * 32 * v, 136, 16 + i * 24, accent, 1.8)\n  - circle(170 + 180 * t, 136, 9, coral, 1.0)\n  - arrow(182 + 180 * t, 136, 224 + 180 * t, 136, coral, 2.2)\n  - text(496, 136, 波长变短 · 频率升高, accent, 12, center)\n  - text(96, 136, 波长拉长 · 频率降低, muted, 12, center)\n  - text(320, 32, 拖动速度比 v/c 观察前后波面疏密差异, fg, 13, center)"
+}

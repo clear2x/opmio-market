@@ -1,0 +1,19 @@
+{
+  "id": "shiba-crew",
+  "name": "元气柴犬",
+  "en": "Shiba Squad",
+  "summary": "暖金毛色与奶油腮帮的柴犬协作队，摇着小尾巴元气满满地帮你整理思路。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "dog",
+  "colors": {
+    "body": "#f2be7a",
+    "ear_inner": "#f7e0bf",
+    "ear_tip": "#c9833a",
+    "cheek": "#f2a498"
+  },
+  "accessory": "star",
+  "eye_style": "sparkle",
+  "tail": "dog"
+}

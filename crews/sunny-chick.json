@@ -1,0 +1,18 @@
+{
+  "id": "sunny-chick",
+  "name": "阳光小黄鸡",
+  "en": "Sunny Chick",
+  "summary": "明亮柠檬黄绒毛与头顶小绿芽，元气欢快，适合教学课件、思维风暴与创意涂鸦。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "chick",
+  "colors": {
+    "body": "#fde047",
+    "cheek": "#fb923c",
+    "accent_tint": "#f59e0b"
+  },
+  "accessory": "sprout",
+  "eye_style": "happy",
+  "tail": "puff"
+}

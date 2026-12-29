@@ -1,0 +1,15 @@
+{
+  "id": "fourier-epicycles",
+  "name": "傅里叶级数谐波叠加",
+  "en": "Fourier Harmonics",
+  "summary": "旋转圆与多阶正弦谐波实时叠加逼近方波，直观理解时域与频域的分解关系。",
+  "category": "高等数学",
+  "badge": "信号分析",
+  "language": "fourier-epicycles",
+  "icon": "presentation",
+  "color": "#6366f1",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 傅里叶旋转圆与谐波叠加逼近方波\nbadge: 信号分析\nloop: 4.0\nparams:\n  amp: 46 [24..64]\ndraw:\n  - ring(148, 136, amp, accent, 2)\n  - line(148, 136, 148 + amp * cos(tau * t), 136 - amp * sin(tau * t), accent, 2.2)\n  - ring(148 + amp * cos(tau * t), 136 - amp * sin(tau * t), amp * 0.33, emerald, 1.8)\n  - line(148 + amp * cos(tau * t), 136 - amp * sin(tau * t), 148 + amp * cos(tau * t) + amp * 0.33 * cos(3 * tau * t), 136 - amp * sin(tau * t) - amp * 0.33 * sin(3 * tau * t), emerald, 2)\n  - line(148 + amp * cos(tau * t) + amp * 0.33 * cos(3 * tau * t), 136 - amp * sin(tau * t) - amp * 0.33 * sin(3 * tau * t), 268, 136 - amp * sin(tau * t) - amp * 0.33 * sin(3 * tau * t), coral, 1.5, dashed)\n  - curve(268 + u * 310, 136 - amp * sin(tau * (t - u)) - amp * 0.33 * sin(3 * tau * (t - u)), 0, 1, 90, violet, 2.6)\n  - text(320, 32, 基频 sin(ωt) + 三次谐波 (1/3)sin(3ωt) 实时合成波形, fg, 13, center)"
+}

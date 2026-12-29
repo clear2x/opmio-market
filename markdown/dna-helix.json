@@ -1,0 +1,15 @@
+{
+  "id": "dna-helix",
+  "name": "DNA 双螺旋碱基配对",
+  "en": "DNA Double Helix",
+  "summary": "实时旋转的 DNA 双链骨架与 A-T / C-G 互补碱基氢键配对动画。",
+  "category": "生命科学",
+  "badge": "生物演示",
+  "language": "dna-helix",
+  "icon": "palette",
+  "color": "#db2777",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: DNA 双螺旋结构与碱基互补配对（A-T / C-G）\nbadge: 生物演示\nloop: 4.5\nparams:\n  amp: 46 [28..64]\ndraw:\n  - repeat(i, 14): line(84 + i * 36, 134 - amp * sin(i * 0.52 + tau * t), 84 + i * 36, 134 + amp * sin(i * 0.52 + tau * t), amber, 2.0)\n  - curve(84 + u * 470, 134 - amp * sin(u * 6.8 + tau * t), 0, 1, 90, accent, 3.2)\n  - curve(84 + u * 470, 134 + amp * sin(u * 6.8 + tau * t), 0, 1, 90, rose, 3.2)\n  - repeat(i, 14): circle(84 + i * 36, 134 - amp * sin(i * 0.52 + tau * t), 4.5, accent, 0.95)\n  - repeat(i, 14): circle(84 + i * 36, 134 + amp * sin(i * 0.52 + tau * t), 4.5, rose, 0.95)\n  - text(320, 32, 磷酸-脱氧核糖反向平行骨架 · 内部氢键互补配对, fg, 13, center)"
+}

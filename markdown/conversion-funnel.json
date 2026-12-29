@@ -1,0 +1,15 @@
+{
+  "id": "conversion-funnel",
+  "name": "增长转化漏斗测算",
+  "en": "Growth Conversion Funnel",
+  "summary": "拖动曝光→激活→留存→付费各环节转化率，实时可视化产品增长漏斗宽度。",
+  "category": "产品与运营",
+  "badge": "数据分析",
+  "language": "conversion-funnel",
+  "icon": "presentation",
+  "color": "#059669",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 产品增长转化漏斗实时模型\nbadge: 数据分析\nloop: 4.0\nparams:\n  act: 0.62 [0.2..0.95]\n  ret: 0.42 [0.1..0.85]\n  pay: 0.18 [0.05..0.5]\ndraw:\n  - rect(120, 48, 400, 36, accent, 8, 访问曝光 100%)\n  - rect(320 - 200 * act, 96, 400 * act, 36, cyan, 8, 注册激活)\n  - rect(320 - 200 * ret, 144, 400 * ret, 36, emerald, 8, 次周留存)\n  - rect(320 - 200 * pay, 192, max(96, 400 * pay), 36, amber, 8, 付费转化)\n  - text(320, 246, 拖动 act / ret / pay 滑块即时对比瓶颈环节, muted, 12, center)"
+}

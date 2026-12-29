@@ -60,6 +60,8 @@ for (const entry of index.palettes ?? []) stage(`palettes/${entry.id}.json`);
 for (const entry of index.templates ?? []) stage(`templates/${entry.kind}/${entry.id}.json`);
 for (const entry of index.icons ?? []) stage(`icons/${entry.id}.json`);
 for (const entry of index.shapes ?? []) stage(`shapes/${entry.id}.json`);
+for (const entry of index.crews ?? []) stage(`crews/${entry.id}.json`);
+for (const entry of index.markdown ?? []) stage(`markdown/${entry.id}.json`);
 for (const entry of index.plugins ?? []) stage(`plugins/${entry.id}/${entry.id}.opmio-plugin`);
 
 for (const extra of ['templates/catalog.json', 'stickers/index.json', 'icons/gallery.html', 'icons/science.html', 'shapes/gallery.html']) {
@@ -100,6 +102,12 @@ const headers = [
   '/shapes/*.json',
   '  Cache-Control: public, max-age=3600',
   '',
+  '/crews/*.json',
+  '  Cache-Control: public, max-age=3600',
+  '',
+  '/markdown/*.json',
+  '  Cache-Control: public, max-age=3600',
+  '',
   '/plugins/*',
   '  Cache-Control: public, max-age=3600',
   '  Content-Type: application/zip',
@@ -129,5 +137,5 @@ console.log(
   `staged site/: ${files} files, ${(bytes / 1024).toFixed(1)} KiB ` +
     `(${index.themes?.length ?? 0} themes, ${index.palettes?.length ?? 0} palettes, ` +
     `${index.templates?.length ?? 0} templates, ${index.icons?.length ?? 0} icon packs, ` +
-    `${index.shapes?.length ?? 0} shape packs, ${index.plugins?.length ?? 0} plugins)`
+    `${index.shapes?.length ?? 0} shape packs, ${index.crews?.length ?? 0} crew packs, ${index.markdown?.length ?? 0} markdown extensions, ${index.plugins?.length ?? 0} plugins)`
 );

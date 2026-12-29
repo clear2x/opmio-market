@@ -1,0 +1,20 @@
+{
+  "id": "midnight-cat",
+  "name": "暗夜黑猫",
+  "en": "Midnight Cat",
+  "summary": "深邃午夜蓝黑毛色与金色王冠的优雅黑猫协作队，深色主题下高级感拉满。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "cat",
+  "colors": {
+    "body": "#272b3b",
+    "ear_inner": "#6366f1",
+    "ear_tip": "#1e1b4b",
+    "cheek": "#f59e0b",
+    "accent_tint": "#fbbf24"
+  },
+  "accessory": "crown",
+  "eye_style": "sparkle",
+  "tail": "cat"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "http-cache-flow",
+  "name": "HTTP 缓存与 CDN 链路",
+  "en": "HTTP Cache & CDN Flow",
+  "summary": "可视化展示浏览器强缓存、CDN 边缘节点命中与回源校验 304/200 完整链路。",
+  "category": "后端架构",
+  "badge": "架构演示",
+  "language": "http-cache-flow",
+  "icon": "cloud",
+  "color": "#0284c7",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: HTTP 浏览器缓存与 CDN 回源链路\nbadge: 架构演示\nloop: 4.0\nparams:\n  hit: 0.7 [0.1..1.0]\ndraw:\n  - rect(36, 98, 118, 54, accent, 10, 浏览器)\n  - rect(256, 98, 128, 54, emerald, 10, CDN 边缘)\n  - rect(486, 98, 118, 54, violet, 10, 源站 Origin)\n  - arrow(158, 116, 250, 116, accent, 2, GET /asset)\n  - arrow(250, 138, 158, 138, emerald, 2, HIT 200)\n  - arrow(388, 116, 480, 116, amber, 1.8, MISS 回源)\n  - arrow(480, 138, 388, 138, violet, 1.8, 200 / 304)\n  - circle(158 + 92 * mod(t * 2, 1), 116, 5.5, accent, 0.95)\n  - circle(388 + 92 * mod(t * 1.2, 1), 116, 5.5, amber, 0.85)\n  - text(320, 44, Cache-Control: max-age=3600 · ETag 协商校验, fg, 13, center)\n  - text(320, 214, 边缘命中直接返回，仅未命中时触发源站回源, muted, 12, center)"
+}

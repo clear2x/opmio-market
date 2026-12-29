@@ -1,0 +1,15 @@
+{
+  "id": "faraday-induction",
+  "name": "法拉第电磁感应演示",
+  "en": "Faraday Induction",
+  "summary": "条形磁铁往复穿过闭合线圈，实时驱动感应电动势波形与指针偏转。",
+  "category": "物理电磁",
+  "badge": "物理演示",
+  "language": "faraday-induction",
+  "icon": "workflow",
+  "color": "#dc2626",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 法拉第电磁感应 · 磁通量变化产生感应电流\nbadge: 物理演示\nloop: 3.2\nparams:\n  turns: 5 [2..8]\ndraw:\n  - rect(90 + 110 * sin(tau * t), 114, 52, 34, coral, 4, N)\n  - rect(142 + 110 * sin(tau * t), 114, 52, 34, accent, 4, S)\n  - repeat(i, 6): ring(306 + i * 16, 131, 34, amber, 2.4)\n  - wave(132, 34 * cos(tau * t), 2, tau * t, 434, 600, emerald, 2.6)\n  - text(518, 72, 感应电流 I(t), emerald, 12, center)\n  - text(320, 32, 磁铁运动越快，磁通变化率 dΦ/dt 越大，电流峰值越高, fg, 13, center)"
+}

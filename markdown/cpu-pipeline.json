@@ -1,0 +1,15 @@
+{
+  "id": "cpu-pipeline",
+  "name": "CPU 五级流水线演示",
+  "en": "CPU 5-Stage Pipeline",
+  "summary": "清晰展示 IF/ID/EX/MEM/WB 五级流水线并行吞吐与指令重叠执行节奏。",
+  "category": "计算机体系结构",
+  "badge": "体系结构",
+  "language": "cpu-pipeline",
+  "icon": "code",
+  "color": "#4f46e5",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: CPU 五级指令流水线（IF → ID → EX → MEM → WB）\nbadge: 体系结构\nloop: 4.5\nparams:\n  speed: 1.0 [0.5..2.0]\ndraw:\n  - text(54, 48, 指令, muted, 12, center)\n  - text(150, 48, T1, muted, 12, center)\n  - text(240, 48, T2, muted, 12, center)\n  - text(330, 48, T3, muted, 12, center)\n  - text(420, 48, T4, muted, 12, center)\n  - text(510, 48, T5, muted, 12, center)\n  - text(54, 92, I1, fg, 12, center)\n  - rect(114, 72, 72, 34, accent, 6, IF)\n  - rect(204, 72, 72, 34, cyan, 6, ID)\n  - rect(294, 72, 72, 34, emerald, 6, EX)\n  - rect(384, 72, 72, 34, amber, 6, MEM)\n  - rect(474, 72, 72, 34, violet, 6, WB)\n  - text(54, 140, I2, fg, 12, center)\n  - rect(204, 120, 72, 34, accent, 6, IF)\n  - rect(294, 120, 72, 34, cyan, 6, ID)\n  - rect(384, 120, 72, 34, emerald, 6, EX)\n  - rect(474, 120, 72, 34, amber, 6, MEM)\n  - text(54, 188, I3, fg, 12, center)\n  - rect(294, 168, 72, 34, accent, 6, IF)\n  - rect(384, 168, 72, 34, cyan, 6, ID)\n  - rect(474, 168, 72, 34, emerald, 6, EX)\n  - line(114 + 432 * t, 60, 114 + 432 * t, 212, coral, 2.5)\n  - text(320, 236, 时钟扫过时 5 级硬件部件同时工作，理想 CPI ≈ 1, muted, 12, center)"
+}

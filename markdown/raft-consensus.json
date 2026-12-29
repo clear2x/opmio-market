@@ -1,0 +1,15 @@
+{
+  "id": "raft-consensus",
+  "name": "Raft 分布式选主与复制",
+  "en": "Raft Consensus",
+  "summary": "分步呈现 Raft 节点心跳超时、Candidate 拉票过半当选 Leader 与日志复制过程。",
+  "category": "分布式系统",
+  "badge": "分布式",
+  "language": "raft-consensus",
+  "icon": "workflow",
+  "color": "#0d9488",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: Raft 分布式选主与日志复制\nbadge: 分布式\nloop: 5.0\nsteps:\n  - caption: 阶段 1：Node A 选举超时转为 Candidate，广播 RequestVote\n    draw:\n      - circle(160, 130, 38, amber, 0.22, amber, Node A)\n      - circle(460, 74, 34, surface, 0.9, border, Node B)\n      - circle(460, 186, 34, surface, 0.9, border, Node C)\n      - arrow(202, 118, 422, 82, amber, 2.2, RequestVote)\n      - arrow(202, 142, 422, 178, amber, 2.2, RequestVote)\n      - text(160, 192, Candidate · Term 2, amber, 12, center)\n  - caption: 阶段 2：获得多数派投票，Node A 晋升 Leader 并发送心跳\n    draw:\n      - circle(160, 130, 40, emerald, 0.24, emerald, Leader A)\n      - circle(460, 74, 34, accent, 0.16, accent, Follower B)\n      - circle(460, 186, 34, accent, 0.16, accent, Follower C)\n      - arrow(204, 118, 422, 82, emerald, 2.2, AppendEntries)\n      - arrow(204, 142, 422, 178, emerald, 2.2, AppendEntries)\n      - text(320, 232, 多数派确认 · 日志安全提交 Committed, emerald, 12, center)"
+}

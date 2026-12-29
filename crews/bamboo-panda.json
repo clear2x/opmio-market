@@ -1,0 +1,19 @@
+{
+  "id": "bamboo-panda",
+  "name": "竹林大熊猫",
+  "en": "Bamboo Panda",
+  "summary": "圆滚滚国宝大熊猫头顶竹叶嫩芽，慢悠悠却一丝不苟地打磨每处排版细节。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "panda",
+  "colors": {
+    "body": "#fafaf7",
+    "ear_tip": "#26292e",
+    "cheek": "#f4a8b0",
+    "accent_tint": "#16a34a"
+  },
+  "accessory": "sprout",
+  "eye_style": "happy",
+  "tail": "puff"
+}

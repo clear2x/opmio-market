@@ -1,0 +1,15 @@
+{
+  "id": "pythagorean-proof",
+  "name": "勾股定理面积拼接",
+  "en": "Pythagorean Proof",
+  "summary": "直观展示直角三角形三边正方形面积关系 a² + b² = c²，支持拖动直角边比例。",
+  "category": "数学几何",
+  "badge": "几何证明",
+  "language": "pythagorean-proof",
+  "icon": "layout-grid",
+  "color": "#0f766e",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 勾股定理面积可视化（a² + b² = c²）\nbadge: 几何证明\nloop: 4.0\nparams:\n  a: 60 [36..80]\n  b: 80 [40..100]\ndraw:\n  - rect(200 - a, 180 - a, a, a, accent, 4, a²)\n  - rect(200, 180, b, b * 0.65, emerald, 4, b²)\n  - line(200, 180, 200, 180 - a, fg, 2.4)\n  - line(200, 180, 200 + b, 180, fg, 2.4)\n  - line(200, 180 - a, 200 + b, 180, coral, 2.8)\n  - rect(392, 74, 152, 114, violet, 10, c² = a² + b²)\n  - arrow(316, 134, 384, 134, coral, 2.2)\n  - text(320, 34, 拖动 a 与 b 改变直角边长度，始终满足 a² + b² = c², fg, 13, center)"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cyber-mech",
+  "name": "赛博机甲",
+  "en": "Cyber Mech",
+  "summary": "冷冽深灰装甲搭配霓虹青色护目镜的机甲小队，线条凌厉，擅长架构与工程绘图。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "robot",
+  "colors": {
+    "body": "#2c3645",
+    "visor": "#22d3ee",
+    "accent_tint": "#06b6d4",
+    "cheek": "#38bdf8"
+  },
+  "accessory": "antenna",
+  "eye_style": "led",
+  "tail": "none"
+}

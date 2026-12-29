@@ -1,0 +1,18 @@
+{
+  "id": "bunny-crew",
+  "name": "垂耳小兔",
+  "en": "Mochi Bunny",
+  "summary": "长耳朵软萌小白兔协作小队，头戴蝴蝶结，画图时耳朵会轻轻一翘一翘。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bunny",
+  "colors": {
+    "body": "#fffaf6",
+    "ear_inner": "#f7b2c4",
+    "cheek": "#f59eb3"
+  },
+  "accessory": "bow",
+  "eye_style": "sparkle",
+  "tail": "puff"
+}
