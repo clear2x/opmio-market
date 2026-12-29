@@ -8,12 +8,12 @@
 ![icons](https://img.shields.io/badge/icons-238-2f6fed)
 ![shapes](https://img.shields.io/badge/shapes-55-7c3aed)
 
-opmio 的公共内容仓库：主题、配色、图表与思维导图模版、贴纸索引、原创的 **Atlas 图标家族**
+opmio 的公共内容仓库（[官网](https://www.opmio.app/) · [English](https://www.opmio.app/en/) · [市场预览](https://www.opmio.app/market/) · [安装包下载](https://www.opmio.app/download/)）：主题、配色、图表与思维导图模版、贴纸索引、原创的 **Atlas 图标家族**
 （88 枚架构图标 + 五套共 150 枚学科图符）、**Atlas 图形库**（6 套、55 个可填入的节点图形），
 以及 8 个可直接安装的 WebAssembly 插件（6 个排布 + 2 个 API 2 命令插件；收录格式支持 API 1–3）。目录由 Cloudflare 在
 `https://market.opmio.app` 提供（GitHub Raw 为备源），只放文本、小型 wasm 与可复现的构建产物。
 
-The public content repository for [opmio](https://github.com/clear2x/opmio), served from
+The public content repository for [opmio](https://www.opmio.app/en/) ([Download](https://www.opmio.app/download/?lang=en) · [Live Market](https://www.opmio.app/market/?lang=en) · [Showcase](https://www.opmio.app/showcase/?lang=en)), served from
 Cloudflare at `https://market.opmio.app` (GitHub Raw is the fallback): themes, palettes, diagram
 and mind-map templates, a curated Lucide sticker index, the original Atlas icon family (238 icons),
 the Atlas shape library (6 packs, 55 node shapes), and small WebAssembly plugins with an API 1–3
