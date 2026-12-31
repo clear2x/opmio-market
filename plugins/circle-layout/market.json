@@ -3,8 +3,8 @@
   "author": "opmio-market",
   "category": "演示",
   "categoryKey": "demo",
-  "icon": "workflow",
-  "color": "#0f8b8b",
+  "icon": "target",
+  "color": "#0d9488",
   "license": "MIT",
   "description": "把图形均匀放在一个圆环上，数量越多半径越大，适合关系与生态图。",
   "permissions": [

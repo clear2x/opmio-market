@@ -1,0 +1,17 @@
+{
+  "name": "画布缩放进度条",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "sliders-horizontal",
+  "color": "#2563eb",
+  "license": "MIT",
+  "description": "在画布与思维导图左下角缩放控件旁放置一条可拖动的对数缩放进度条，拖动即可丝滑放大缩小画布内容，右键可自由移动至 13 处挂载位置。",
+  "permissions": [
+    {
+      "key": "viewport_control",
+      "title": "控制视图与缩放",
+      "detail": "拖动进度条或点击按钮时实时调节画布与导图缩放倍率"
+    }
+  ]
+}

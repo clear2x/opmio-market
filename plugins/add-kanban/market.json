@@ -3,8 +3,8 @@
   "author": "opmio-market",
   "category": "演示",
   "categoryKey": "demo",
-  "icon": "layout-grid",
-  "color": "#0f6cbd",
+  "icon": "layers",
+  "color": "#2563eb",
   "license": "MIT",
   "description": "在当前页插入一个待办 / 进行中 / 已完成的三列看板，三列对齐，每列都有一张可写字的卡片。",
   "permissions": [

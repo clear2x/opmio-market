@@ -6,5 +6,7 @@
   "permissions": [
     "read_diagram",
     "place_nodes"
-  ]
+  ],
+  "icon": "package",
+  "color": "#0284c7"
 }

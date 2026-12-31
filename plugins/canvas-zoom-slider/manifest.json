@@ -1,0 +1,92 @@
+{
+  "name": "canvas-zoom-slider",
+  "version": "1.1.0",
+  "api": 4,
+  "icon": "sliders-horizontal",
+  "color": "#2563eb",
+  "description": "在画布与思维导图左下角缩放控件旁放置一条可拖动的对数缩放进度条，支持 5%–400% 无级拖动缩放、100% 重置与适应画布。",
+  "permissions": [
+    "viewport_control"
+  ],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "canvas-zoom-bar",
+        "title": "画布缩放进度条",
+        "description": "对数曲线 5%–400% 无级拖动缩放进度条",
+        "slot": "stage_bottom_left",
+        "editors": [
+          "diagram",
+          "mind"
+        ],
+        "icon": "sliders-horizontal",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            {
+              "type": "button",
+              "id": "zoom-out",
+              "icon": "zoom-out",
+              "tooltip": "缩小 15%",
+              "variant": "ghost",
+              "action": {
+                "type": "zoom_by",
+                "factor": 0.85
+              }
+            },
+            {
+              "type": "slider",
+              "id": "zoom-track",
+              "bind": "zoom",
+              "min": 0.05,
+              "max": 4.0,
+              "log_scale": true,
+              "width": 148,
+              "show_value": true,
+              "value_scale": 100.0,
+              "value_suffix": "%",
+              "on_change": {
+                "type": "set_zoom"
+              }
+            },
+            {
+              "type": "button",
+              "id": "zoom-in",
+              "icon": "zoom-in",
+              "tooltip": "放大 15%",
+              "variant": "ghost",
+              "action": {
+                "type": "zoom_by",
+                "factor": 1.15
+              }
+            },
+            {
+              "type": "divider"
+            },
+            {
+              "type": "button",
+              "id": "zoom-reset",
+              "label": "100%",
+              "tooltip": "重置缩放到 100%",
+              "variant": "ghost",
+              "action": {
+                "type": "reset_zoom"
+              }
+            },
+            {
+              "type": "button",
+              "id": "zoom-fit",
+              "icon": "scaling",
+              "tooltip": "适应画布",
+              "variant": "ghost",
+              "action": {
+                "type": "fit_view"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

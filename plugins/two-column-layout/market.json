@@ -3,8 +3,8 @@
   "author": "opmio-market",
   "category": "演示",
   "categoryKey": "demo",
-  "icon": "layout-grid",
-  "color": "#0f6cbd",
+  "icon": "package",
+  "color": "#0284c7",
   "license": "MIT",
   "description": "把图形按顺序排成两列，列距 260、行距 100，图形尺寸不变。",
   "permissions": [

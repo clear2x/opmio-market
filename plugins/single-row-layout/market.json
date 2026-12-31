@@ -3,8 +3,8 @@
   "author": "opmio-market",
   "category": "演示",
   "categoryKey": "demo",
-  "icon": "workflow",
-  "color": "#0c680c",
+  "icon": "git-branch",
+  "color": "#16a34a",
   "license": "MIT",
   "description": "把所有图形排成一行，间距 200，适合时间线与步骤条。",
   "permissions": [

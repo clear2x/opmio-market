@@ -9,8 +9,8 @@
       "version": "1.0.0",
       "category": "演示",
       "categoryKey": "demo",
-      "icon": "layout-grid",
-      "color": "#0f6cbd",
+      "icon": "layers",
+      "color": "#2563eb",
       "license": "MIT",
       "description": "在当前页插入一个待办 / 进行中 / 已完成的三列看板，三列对齐，每列都有一张可写字的卡片。",
       "permissions": [
@@ -20,9 +20,9 @@
           "detail": "在当前页加入四象限板 / 看板的图形"
         }
       ],
-      "download": "https://market.opmio.app/plugins/add-kanban/add-kanban.opmio-plugin?v=58d677f3992a",
-      "sha256": "58d677f3992ac7e68f564decbd4fe0fc9f66b3e147b0b812b24f133f2fd47af2",
-      "size": 2446
+      "download": "https://market.opmio.app/plugins/add-kanban/add-kanban.opmio-plugin?v=2889de8f211f",
+      "sha256": "2889de8f211fc184091aea3845eb4f784e7e18fd3bd1e146cb9a52f38b19f27e",
+      "size": 2474
     },
     {
       "id": "add-quadrant",
@@ -31,8 +31,8 @@
       "version": "1.0.0",
       "category": "分析",
       "categoryKey": "analyze",
-      "icon": "layout-grid",
-      "color": "#c55a11",
+      "icon": "layout-template",
+      "color": "#ea580c",
       "license": "MIT",
       "description": "在当前页插入一个 2×2 的优先级四象限板，把事项按重要与紧急分到四个区域。",
       "permissions": [
@@ -42,9 +42,9 @@
           "detail": "在当前页加入四象限板 / 看板的图形"
         }
       ],
-      "download": "https://market.opmio.app/plugins/add-quadrant/add-quadrant.opmio-plugin?v=689cdd5a6348",
-      "sha256": "689cdd5a63488df7c0a4ec733bd428f97a35129eee7e97bd7553d1f98af17a17",
-      "size": 2503
+      "download": "https://market.opmio.app/plugins/add-quadrant/add-quadrant.opmio-plugin?v=20473d75a9a4",
+      "sha256": "20473d75a9a43e2f827445cbb1696a054640ae13f8c48fe170741205f18bc9db",
+      "size": 2541
     },
     {
       "id": "align-left-layout",
@@ -53,8 +53,8 @@
       "version": "0.1.0",
       "category": "演示",
       "categoryKey": "demo",
-      "icon": "plug",
-      "color": "#515151",
+      "icon": "list-tree",
+      "color": "#475569",
       "license": "MIT",
       "description": "把图形左边缘对齐，按高度依次向下堆叠，间距 24，快速整理散乱的页面。",
       "permissions": [
@@ -69,9 +69,31 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://market.opmio.app/plugins/align-left-layout/align-left-layout.opmio-plugin?v=2ed11787a0a3",
-      "sha256": "2ed11787a0a3bad6fd6eb013e799a36976b304017796abbc099e125f393bd0ef",
-      "size": 2281
+      "download": "https://market.opmio.app/plugins/align-left-layout/align-left-layout.opmio-plugin?v=9e95c0126e6d",
+      "sha256": "9e95c0126e6dab0a6c21464ed54ac19a1ba6cf8c1b7668fde425a8d41af5a89b",
+      "size": 2314
+    },
+    {
+      "id": "canvas-zoom-slider",
+      "name": "画布缩放进度条",
+      "author": "opmio-market",
+      "version": "1.1.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "sliders-horizontal",
+      "color": "#2563eb",
+      "license": "MIT",
+      "description": "在画布与思维导图左下角缩放控件旁放置一条可拖动的对数缩放进度条，拖动即可丝滑放大缩小画布内容，右键可自由移动至 13 处挂载位置。",
+      "permissions": [
+        {
+          "key": "viewport_control",
+          "title": "控制视图与缩放",
+          "detail": "拖动进度条或点击按钮时实时调节画布与导图缩放倍率"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/canvas-zoom-slider/canvas-zoom-slider.opmio-plugin?v=8008b12d8e01",
+      "sha256": "8008b12d8e0179a3d986d72e1705d4c24008ee8bfb353a85d3ee18e99d6ac841",
+      "size": 1784
     },
     {
       "id": "circle-layout",
@@ -80,8 +102,8 @@
       "version": "0.1.0",
       "category": "演示",
       "categoryKey": "demo",
-      "icon": "workflow",
-      "color": "#0f8b8b",
+      "icon": "target",
+      "color": "#0d9488",
       "license": "MIT",
       "description": "把图形均匀放在一个圆环上，数量越多半径越大，适合关系与生态图。",
       "permissions": [
@@ -96,9 +118,9 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://market.opmio.app/plugins/circle-layout/circle-layout.opmio-plugin?v=212d628bb390",
-      "sha256": "212d628bb390507865a0614b9c2efeb4ff481639fc6852272242987e2e88118a",
-      "size": 2543
+      "download": "https://market.opmio.app/plugins/circle-layout/circle-layout.opmio-plugin?v=0b3427b627f8",
+      "sha256": "0b3427b627f8e32b2aa03c042c6d832b2daf77bbb48f413e4c843130a1bb25b0",
+      "size": 2572
     },
     {
       "id": "grid-3x3-layout",
@@ -108,7 +130,7 @@
       "category": "演示",
       "categoryKey": "demo",
       "icon": "layout-grid",
-      "color": "#c55a11",
+      "color": "#d97706",
       "license": "MIT",
       "description": "每九个图形一组，排成 3 × 3 的九宫格，列距 280、行距 140。",
       "permissions": [
@@ -123,9 +145,9 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://market.opmio.app/plugins/grid-3x3-layout/grid-3x3-layout.opmio-plugin?v=27a9e737620a",
-      "sha256": "27a9e737620a9ca77b45627acb970ba8c0a3c18ce7b425d309540d2026338fdb",
-      "size": 2286
+      "download": "https://market.opmio.app/plugins/grid-3x3-layout/grid-3x3-layout.opmio-plugin?v=121614608f61",
+      "sha256": "121614608f615fa55dc95450e8509ff9e89b111035e4a67ab4c9885c537aa960",
+      "size": 2315
     },
     {
       "id": "single-row-layout",
@@ -134,8 +156,8 @@
       "version": "0.1.0",
       "category": "演示",
       "categoryKey": "demo",
-      "icon": "workflow",
-      "color": "#0c680c",
+      "icon": "git-branch",
+      "color": "#16a34a",
       "license": "MIT",
       "description": "把所有图形排成一行，间距 200，适合时间线与步骤条。",
       "permissions": [
@@ -150,9 +172,9 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://market.opmio.app/plugins/single-row-layout/single-row-layout.opmio-plugin?v=d7d40a6625de",
-      "sha256": "d7d40a6625dedf4e80db033e927e4306df6486e288fc4832c636b90500a6a75a",
-      "size": 2225
+      "download": "https://market.opmio.app/plugins/single-row-layout/single-row-layout.opmio-plugin?v=c27103422218",
+      "sha256": "c271034222185ccf739ca370ed12d866051dbd092efe8314cf39595770912510",
+      "size": 2258
     },
     {
       "id": "three-column-layout",
@@ -161,8 +183,8 @@
       "version": "0.1.0",
       "category": "演示",
       "categoryKey": "demo",
-      "icon": "layout-grid",
-      "color": "#8764b8",
+      "icon": "table",
+      "color": "#7c3aed",
       "license": "MIT",
       "description": "把图形按顺序排成三列，列距 240、行距 110，适合看板与分组。",
       "permissions": [
@@ -177,9 +199,9 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://market.opmio.app/plugins/three-column-layout/three-column-layout.opmio-plugin?v=872b22545bb5",
-      "sha256": "872b22545bb580746b923315466b1b97d868106203296997047b8d335018db7c",
-      "size": 2263
+      "download": "https://market.opmio.app/plugins/three-column-layout/three-column-layout.opmio-plugin?v=90bf2dcee5c8",
+      "sha256": "90bf2dcee5c8b2bb7edc483b106ca192727b3d739642de712118b7f2836f1ae9",
+      "size": 2290
     },
     {
       "id": "two-column-layout",
@@ -188,8 +210,8 @@
       "version": "0.1.0",
       "category": "演示",
       "categoryKey": "demo",
-      "icon": "layout-grid",
-      "color": "#0f6cbd",
+      "icon": "package",
+      "color": "#0284c7",
       "license": "MIT",
       "description": "把图形按顺序排成两列，列距 260、行距 100，图形尺寸不变。",
       "permissions": [
@@ -204,9 +226,9 @@
           "detail": "作为一步可以撤销的编辑"
         }
       ],
-      "download": "https://market.opmio.app/plugins/two-column-layout/two-column-layout.opmio-plugin?v=70e46e2685e5",
-      "sha256": "70e46e2685e588582df0ceabf755c0edd2b2f606999c5cd75bb28542c169923d",
-      "size": 2269
+      "download": "https://market.opmio.app/plugins/two-column-layout/two-column-layout.opmio-plugin?v=90d3b585362d",
+      "sha256": "90d3b585362d8b3bd69f1f969f45e13bf9c28f3c9639a5d988d47693f46f13b8",
+      "size": 2298
     }
   ],
   "themes": [

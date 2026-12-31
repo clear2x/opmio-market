@@ -4,7 +4,7 @@
   "category": "演示",
   "categoryKey": "demo",
   "icon": "layout-grid",
-  "color": "#c55a11",
+  "color": "#d97706",
   "license": "MIT",
   "description": "每九个图形一组，排成 3 × 3 的九宫格，列距 280、行距 140。",
   "permissions": [

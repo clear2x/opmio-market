@@ -557,7 +557,15 @@ if (authorsFile) {
 
 // ---- Plugins ---------------------------------------------------------------
 
-const SUPPORTED_ICONS = ['palette', 'type', 'code', 'cloud', 'workflow', 'presentation', 'layout-grid', 'plug'];
+const SUPPORTED_ICONS = [
+  'sliders-horizontal', 'zoom-in', 'zoom-out', 'palette', 'paintbrush', 'type', 'code', 'terminal',
+  'cloud', 'workflow', 'presentation', 'layout-grid', 'layout-template', 'layers', 'shapes',
+  'sparkles', 'brain', 'file-text', 'database', 'server', 'cpu', 'globe', 'wifi', 'shield', 'lock',
+  'rocket', 'zap', 'lightbulb', 'target', 'git-branch', 'list-tree', 'table', 'square-function',
+  'image', 'folder', 'download', 'upload', 'settings', 'clock', 'bookmark', 'tag', 'heart',
+  'trophy', 'feather', 'gem', 'bug', 'package', 'message-square', 'sticker', 'eye', 'anchor',
+  'play', 'copy', 'scaling', 'plug', 'puzzle'
+];
 
 function utf8Has(bytes, text) {
   return bytes.includes(Buffer.from(text, 'utf8'));
@@ -625,7 +633,13 @@ for (const id of fs.existsSync(path.join(ROOT, 'plugins'))
   pluginIds.push(id);
   if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) error(`plugins/${id}: folder name is not a safe id`);
   const folder = `plugins/${id}`;
-  for (const name of ['manifest.json', 'market.json', 'README.md', `${id}.wat`, 'plugin.wasm', `${id}.opmio-plugin`]) {
+  const hasWasm = fs.existsSync(path.join(ROOT, folder, 'plugin.wasm'));
+  const hasScript = fs.existsSync(path.join(ROOT, folder, 'main.js'));
+  const requiredFiles = ['manifest.json', 'market.json', 'README.md', `${id}.opmio-plugin`];
+  if (hasWasm) requiredFiles.push(`${id}.wat`, 'plugin.wasm');
+  else if (hasScript) requiredFiles.push('main.js');
+  else requiredFiles.push('plugin.wasm');
+  for (const name of requiredFiles) {
     if (!fs.existsSync(path.join(ROOT, folder, name))) error(`${folder}: missing ${name}`);
   }
 
@@ -659,7 +673,8 @@ for (const id of fs.existsSync(path.join(ROOT, 'plugins'))
   if (fs.existsSync(packagePath)) {
     try {
       const entries = readPackage(packagePath);
-      for (const name of ['manifest.json', 'plugin.wasm', 'README.md']) {
+      const expectedCode = hasWasm ? 'plugin.wasm' : 'main.js';
+      for (const name of ['manifest.json', expectedCode, 'README.md']) {
         if (!entries.has(name)) error(`${folder}: package has no ${name}`);
       }
       if (entries.has('manifest.json') && manifest) {

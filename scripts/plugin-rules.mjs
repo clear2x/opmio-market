@@ -6,7 +6,7 @@
 //                                and the human-readable permission reasons.
 
 export const API_MIN = 1;
-export const API_MAX = 3;
+export const API_MAX = 4;
 export const PLUGIN_CATEGORIES = { 着色: 'color', 分析: 'analyze', 导出: 'export', 图标: 'icon', 演示: 'demo' };
 export const PLUGIN_CATEGORY_KEYS = Object.fromEntries(Object.entries(PLUGIN_CATEGORIES).map(([name, key]) => [key, name]));
 export const PLUGIN_PERMISSIONS = [
@@ -15,10 +15,36 @@ export const PLUGIN_PERMISSIONS = [
   'add_nodes',
   'add_edges',
   'set_text',
-  'read_selection'
+  'read_selection',
+  'delete_elements',
+  'style_elements',
+  'viewport_control',
+  'read_mindmap',
+  'write_mindmap',
+  'read_markdown',
+  'write_markdown',
+  'clipboard',
+  'storage',
+  'ui_control',
+  'read_files',
+  'write_files',
+  'network'
 ];
 export const API2_PERMISSIONS = new Set(['add_nodes', 'add_edges', 'set_text', 'read_selection']);
-export const CONTRIBUTES_KEYS = ['themes', 'fonts', 'locales', 'shapes', 'commands', 'panels', 'snippets'];
+export const API3_PERMISSIONS = new Set([
+  'delete_elements',
+  'style_elements',
+  'viewport_control',
+  'read_mindmap',
+  'write_mindmap',
+  'read_markdown',
+  'write_markdown',
+  'clipboard',
+  'storage',
+  'ui_control'
+]);
+export const API4_PERMISSIONS = new Set(['read_files', 'write_files', 'network']);
+export const CONTRIBUTES_KEYS = ['themes', 'fonts', 'locales', 'shapes', 'commands', 'panels', 'widgets', 'demos', 'snippets'];
 
 const SLUG = /^[a-z0-9][a-z0-9._-]*$/;
 const SEMVER = /^\d+\.\d+\.\d+$/;
@@ -35,6 +61,12 @@ export function checkPlugin(id, manifest, market) {
     errors.push(`manifest.api must be an integer in ${API_MIN}..${API_MAX}`);
   }
   if (typeof manifest.description !== 'string' || !manifest.description.trim()) errors.push('manifest.description is missing');
+  if (manifest.icon !== undefined && (typeof manifest.icon !== 'string' || !manifest.icon.trim())) {
+    errors.push('manifest.icon must be a non-empty string when present');
+  }
+  if (manifest.color !== undefined && (typeof manifest.color !== 'string' || !/^#[0-9a-fA-F]{6}$/.test(manifest.color))) {
+    errors.push('manifest.color must be #rrggbb when present');
+  }
   const api = Number.isInteger(manifest.api) ? manifest.api : 1;
   if (!Array.isArray(manifest.permissions)) {
     errors.push('manifest.permissions must be an array');
@@ -44,7 +76,9 @@ export function checkPlugin(id, manifest, market) {
       if (!PLUGIN_PERMISSIONS.includes(permission)) errors.push(`manifest.permissions has unknown permission ${JSON.stringify(permission)}`);
       if (seen.has(permission)) errors.push(`manifest.permissions repeats ${permission}`);
       seen.add(permission);
-      if (api === 1 && API2_PERMISSIONS.has(permission)) errors.push(`manifest.permissions uses ${permission}, which needs API 2`);
+      if (api < 2 && API2_PERMISSIONS.has(permission)) errors.push(`manifest.permissions uses ${permission}, which needs API 2`);
+      if (api < 3 && API3_PERMISSIONS.has(permission)) errors.push(`manifest.permissions uses ${permission}, which needs API 3`);
+      if (api < 4 && API4_PERMISSIONS.has(permission)) errors.push(`manifest.permissions uses ${permission}, which needs API 4`);
     }
   }
   if (manifest.contributes !== undefined) {

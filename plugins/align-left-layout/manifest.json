@@ -6,5 +6,7 @@
   "permissions": [
     "read_diagram",
     "place_nodes"
-  ]
+  ],
+  "icon": "list-tree",
+  "color": "#475569"
 }

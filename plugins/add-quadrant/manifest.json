@@ -14,5 +14,7 @@
         "description": "在当前页插入一个 2×2 的优先级四象限板。"
       }
     ]
-  }
+  },
+  "icon": "layout-template",
+  "color": "#ea580c"
 }

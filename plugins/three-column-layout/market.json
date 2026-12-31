@@ -3,8 +3,8 @@
   "author": "opmio-market",
   "category": "演示",
   "categoryKey": "demo",
-  "icon": "layout-grid",
-  "color": "#8764b8",
+  "icon": "table",
+  "color": "#7c3aed",
   "license": "MIT",
   "description": "把图形按顺序排成三列，列距 240、行距 110，适合看板与分组。",
   "permissions": [

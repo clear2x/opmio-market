@@ -6,5 +6,7 @@
   "permissions": [
     "read_diagram",
     "place_nodes"
-  ]
+  ],
+  "icon": "git-branch",
+  "color": "#16a34a"
 }

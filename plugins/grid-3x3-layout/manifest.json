@@ -6,5 +6,7 @@
   "permissions": [
     "read_diagram",
     "place_nodes"
-  ]
+  ],
+  "icon": "layout-grid",
+  "color": "#d97706"
 }

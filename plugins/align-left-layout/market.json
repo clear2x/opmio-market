@@ -3,8 +3,8 @@
   "author": "opmio-market",
   "category": "演示",
   "categoryKey": "demo",
-  "icon": "plug",
-  "color": "#515151",
+  "icon": "list-tree",
+  "color": "#475569",
   "license": "MIT",
   "description": "把图形左边缘对齐，按高度依次向下堆叠，间距 24，快速整理散乱的页面。",
   "permissions": [
