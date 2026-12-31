@@ -1,0 +1,37 @@
+{
+  "name": "网文排版与多平台发稿",
+  "author": "opmio-market",
+  "category": "导出",
+  "categoryKey": "export",
+  "icon": "upload",
+  "color": "#059669",
+  "license": "MIT",
+  "description": "把本地 Markdown 小说稿一键转成网文平台发稿格式：自动去除粗体/引用/伏笔待办等草稿标记，按起点与番茄（首行双全角空格 + 段间空行）、晋江（紧凑缩进）或纯文本规范重排并统计精确计费净字数；支持一键复制到剪贴板、按章节拆分导出本地 TXT 文件，以及可选的 Webhook 远程草稿同步。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "读取当前小说章节内容用于排版清洗与分章拆分"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制按平台规范排版后的净稿，直接粘贴到网文作家后台"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "记住你常用的发稿平台预设与 Webhook 草稿箱配置"
+    },
+    {
+      "key": "write_files",
+      "title": "写入与删除本地文件",
+      "detail": "将排版后的整稿或按章拆分的 TXT 导出到插件 data/exports/ 目录"
+    },
+    {
+      "key": "network",
+      "title": "访问网络",
+      "detail": "可选：当你手动点击推送时，将排版后的章节 JSON 发送到你配置的自定义 Webhook 草稿箱"
+    }
+  ]
+}

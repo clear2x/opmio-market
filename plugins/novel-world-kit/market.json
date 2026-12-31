@@ -1,0 +1,47 @@
+{
+  "name": "小说设定工坊",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "bookmark",
+  "color": "#2563eb",
+  "license": "MIT",
+  "description": "把 opmio 的 Markdown、架构图与思维导图真正串成小说创作台：一键插入新章模板/角色卡/伏笔条；在画布一键原子生成人物关系网与三方势力阵营图；在导图一键展开起承转合四幕结构；并在面板实时统计正文各角色出场频次与未回收伏笔清单，支持导出本地设定集。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "自动扫描正文中的角色出场次数、首次出现行号与伏笔待办回收状态"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键向正文插入章节模板、角色档案卡片与伏笔标记"
+    },
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "在画布一键生成人物关系网与三方势力阵营节点"
+    },
+    {
+      "key": "add_edges",
+      "title": "连接图形",
+      "detail": "为人物关系网与势力阵营节点自动添加带标签的关系连线"
+    },
+    {
+      "key": "write_mindmap",
+      "title": "修改思维导图",
+      "detail": "在导图选中节点下快速展开起承转合分卷大纲分支"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "持久化保存角色追踪名单与伏笔状态"
+    },
+    {
+      "key": "write_files",
+      "title": "写入与删除本地文件",
+      "detail": "将整理好的角色表与伏笔回收清单导出为本地 Markdown 设定集文件"
+    }
+  ]
+}

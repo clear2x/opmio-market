@@ -1,0 +1,37 @@
+{
+  "name": "网文敏感词与文风体检",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "shield",
+  "color": "#dc2626",
+  "license": "MIT",
+  "description": "专为小说与网文连载打造的发稿前自检工具：检测常见审核高危词（并支持从本地 custom-words.txt 导入你的专属词库）、揪出「竟然/缓缓/微微/不禁」等高频口癖与水词、统计手机端超 140 字窒息长段与对话占比、修复中英文引号/逗号混用，支持一键脱敏与一键标点规范化。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "扫描当前章节的敏感词、高频口癖、段落长度、对话占比与标点混用"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "支持点击按钮一键脱敏敏感词或一键规范化全角中文标点"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制完整体检报告"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "保存你的自定义敏感词与屏蔽口癖词表"
+    },
+    {
+      "key": "read_files",
+      "title": "读取本地文件",
+      "detail": "可选：从插件数据目录的 custom-words.txt 导入外部自定义敏感词库"
+    }
+  ]
+}

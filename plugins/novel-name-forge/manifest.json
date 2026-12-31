@@ -1,0 +1,48 @@
+{
+  "name": "novel-name-forge",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "sparkles",
+  "color": "#7c3aed",
+  "description": "全题材小说起名与灵感工坊：内置古风仙侠、现代都市、西幻科幻人名、宗门势力、地名秘境与功法法宝六大精选词库，一键插入正文、复制或收藏到专属命名本。",
+  "permissions": [
+    "write_markdown",
+    "clipboard",
+    "storage"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "novel-name-forge.open",
+        "title": "打开小说起名工坊",
+        "description": "按题材随机生成高质量人名、宗门、地名与功法，并可收藏复用",
+        "permissions": ["write_markdown", "clipboard", "storage"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "name-forge-launcher",
+        "title": "小说起名工坊",
+        "description": "一键打开六大题材起名与收藏本",
+        "slot": "stage_top_right",
+        "editors": ["all"],
+        "icon": "sparkles",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "sparkles", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "起名工坊",
+              "tooltip": "生成古风/现代/西幻人名、宗门、地名与功法，一键插入正文",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

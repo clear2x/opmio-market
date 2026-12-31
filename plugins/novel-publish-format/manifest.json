@@ -1,0 +1,50 @@
+{
+  "name": "novel-publish-format",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "upload",
+  "color": "#059669",
+  "description": "网文排版与多平台发稿助手：一键清洗 Markdown 标记并按起点/番茄、晋江或纯文本标准自动加首行全角缩进与段距，复制即发，支持按章节导出本地 TXT 与可选 Webhook 草稿推送。",
+  "permissions": [
+    "read_markdown",
+    "clipboard",
+    "storage",
+    "write_files",
+    "network"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "novel-publish-format.open",
+        "title": "打开网文排版与发稿面板",
+        "description": "按主流网文平台规范一键清洗排版、复制发稿或导出本地章节 TXT",
+        "permissions": ["read_markdown", "clipboard"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "novel-publish-pill",
+        "title": "网文排版发稿",
+        "description": "一键打开起点/番茄/晋江排版清洗与导出面板",
+        "slot": "stage_bottom_right",
+        "editors": ["markdown"],
+        "icon": "upload",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "upload", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "网文发稿",
+              "tooltip": "按起点/番茄/晋江标准一键排版复制，或导出本地 TXT",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

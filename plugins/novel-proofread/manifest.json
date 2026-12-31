@@ -1,0 +1,50 @@
+{
+  "name": "novel-proofread",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "shield",
+  "color": "#dc2626",
+  "description": "网文敏感词与文风体检：检测审核高危词（支持导入本地自定义词库）、高频口癖/水词、手机端过长段落、对话占比与中英文标点混用，支持一键脱敏与标点规范化。",
+  "permissions": [
+    "read_markdown",
+    "write_markdown",
+    "clipboard",
+    "storage",
+    "read_files"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "novel-proofread.open",
+        "title": "打开网文敏感词与文风体检面板",
+        "description": "扫描当前章节的敏感词、高频口癖、段落节奏与标点规范",
+        "permissions": ["read_markdown"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "novel-proofread-pill",
+        "title": "敏感词与文风体检",
+        "description": "一键打开网文敏感词、高频口癖与节奏体检面板",
+        "slot": "stage_top_left",
+        "editors": ["markdown"],
+        "icon": "shield",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "shield", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "敏感词与文风",
+              "tooltip": "检查当前章节的敏感词、重复口癖、手机端长段与标点问题",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

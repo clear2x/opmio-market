@@ -1,0 +1,117 @@
+{
+  "name": "novel-focus-bar",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "feather",
+  "color": "#d97706",
+  "description": "小说沉浸码字条与冲刺打卡窗：实时追踪今日目标字数进度条，一键切换护眼宣纸与无干扰专注模式，记录每轮冲刺净增字数、写速与历史打卡。",
+  "permissions": [
+    "read_markdown",
+    "write_markdown",
+    "storage",
+    "ui_control"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "novel-focus-bar.open",
+        "title": "打开码字冲刺与打卡面板",
+        "description": "设置字数冲刺目标、查看实时写速与历史码字打卡",
+        "permissions": ["read_markdown", "storage"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "novel-focus-hud",
+        "title": "码字专注条",
+        "description": "日更字数进度条、宣纸护眼一键切换与冲刺计时窗",
+        "slot": "stage_bottom_center",
+        "editors": ["markdown"],
+        "icon": "feather",
+        "initial_state": {
+          "paper_mode": "warm_parchment"
+        },
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "feather", "size": 13, "tone": "accent" },
+            {
+              "type": "progress",
+              "label": "",
+              "bind": "word_count",
+              "min": 0,
+              "max": 3000,
+              "width": 72,
+              "show_value": true,
+              "value_suffix": " 字"
+            },
+            { "type": "divider" },
+            {
+              "type": "segmented",
+              "id": "paper",
+              "bind": "state.paper_mode",
+              "options": [
+                {
+                  "label": "宣纸",
+                  "value": "warm_parchment",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper_mode", "value": "warm_parchment" },
+                      { "type": "set_markdown_paper", "paper": "warm_parchment" },
+                      { "type": "set_markdown_style", "style": "serif" }
+                    ]
+                  }
+                },
+                {
+                  "label": "护眼",
+                  "value": "sage_eyecare",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper_mode", "value": "sage_eyecare" },
+                      { "type": "set_markdown_paper", "paper": "sage_eyecare" },
+                      { "type": "set_markdown_style", "style": "eyecare" }
+                    ]
+                  }
+                },
+                {
+                  "label": "书稿",
+                  "value": "editorial_book",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper_mode", "value": "editorial_book" },
+                      { "type": "set_markdown_paper", "paper": "editorial_book" },
+                      { "type": "set_markdown_style", "style": "editorial" }
+                    ]
+                  }
+                }
+              ]
+            },
+            { "type": "divider" },
+            {
+              "type": "toggle",
+              "id": "dock",
+              "label": "专注",
+              "icon": "eye",
+              "tooltip": "收起或展开左侧栏，快速进入无干扰码字",
+              "bind": "dock_shown",
+              "action": { "type": "toggle_dock" }
+            },
+            {
+              "type": "button",
+              "id": "sprint",
+              "label": "冲刺",
+              "icon": "clock",
+              "tooltip": "打开冲刺目标、写速统计与每日码字打卡面板",
+              "variant": "primary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

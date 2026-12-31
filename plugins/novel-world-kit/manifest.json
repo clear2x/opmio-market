@@ -1,0 +1,127 @@
+{
+  "name": "novel-world-kit",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "bookmark",
+  "color": "#2563eb",
+  "description": "小说世界观与设定工坊：打通 Markdown、人物关系画布与剧情导图。一键插章节/角色卡/伏笔模板、原子生成人物关系网与势力阵营图、自动统计当前正文角色出场与未回收伏笔，并导出本地设定集。",
+  "permissions": [
+    "read_markdown",
+    "write_markdown",
+    "add_nodes",
+    "add_edges",
+    "write_mindmap",
+    "storage",
+    "write_files"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "novel-world-kit.open",
+        "title": "打开小说设定与伏笔追踪面板",
+        "description": "扫描正文角色出场次数与未回收伏笔，一键生成关系图与设定集",
+        "permissions": ["read_markdown", "storage"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "novel-world-rail",
+        "title": "小说设定工坊",
+        "description": "跨三大编辑器的章纲模板、人物关系图、导图三幕剧与伏笔追踪",
+        "slot": "left_rail",
+        "editors": ["all"],
+        "icon": "bookmark",
+        "ui": {
+          "type": "column",
+          "gap": 8,
+          "children": [
+            {
+              "type": "card",
+              "title": "正文模板",
+              "compact": true,
+              "children": [
+                {
+                  "type": "row",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "button",
+                      "id": "tpl-chapter",
+                      "label": "新章",
+                      "tooltip": "在 Markdown 末尾插入新章节开头与冲突钩子模板",
+                      "variant": "secondary",
+                      "action": {
+                        "type": "append_markdown",
+                        "text": "\n## 第 X 章 章节标题\n\n> **时间 / 地点**：  \n> **主视角**：  \n> **本章冲突与钩子**：\n\n"
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "id": "tpl-char",
+                      "label": "角色",
+                      "tooltip": "在 Markdown 末尾插入标准角色档案模板",
+                      "variant": "secondary",
+                      "action": {
+                        "type": "append_markdown",
+                        "text": "\n### 角色档案：姓名\n\n- **身份 / 阵营**：\n- **外貌与标志特征**：\n- **核心欲望 / 执念**：\n- **致命弱点 / 秘密**：\n- **人物弧光**：起点 → 转折 → 终点\n\n"
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "id": "tpl-clue",
+                      "label": "伏笔",
+                      "tooltip": "在 Markdown 末尾插入一条待回收伏笔待办",
+                      "variant": "secondary",
+                      "action": {
+                        "type": "append_markdown",
+                        "text": "\n- [ ] [伏笔] 埋设位置：第 X 章 ｜ 线索内容：待补充 ｜ 预计回收：第 Y 章\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "title": "剧情与关系网",
+              "compact": true,
+              "children": [
+                {
+                  "type": "column",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "button",
+                      "id": "mind-acts",
+                      "label": "导图展开起承转合",
+                      "tooltip": "在思维导图当前选中节点下插入「起/承/转/合」四幕剧子节点",
+                      "variant": "secondary",
+                      "action": {
+                        "type": "batch",
+                        "actions": [
+                          { "type": "add_mind_child", "text": "起 · 激励事件与破局" },
+                          { "type": "add_mind_child", "text": "承 · 升级试炼与盟友集结" },
+                          { "type": "add_mind_child", "text": "转 · 至暗时刻与真相反转" },
+                          { "type": "add_mind_child", "text": "合 · 终局对决与余韵回收" }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "id": "open-panel",
+                      "label": "角色追踪 & 关系图",
+                      "icon": "bookmark",
+                      "tooltip": "打开小说设定工坊：统计角色出场、追踪未收伏笔、原子生成画布关系网与势力图",
+                      "variant": "primary",
+                      "action": { "type": "run_script_panel" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

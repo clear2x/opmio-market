@@ -1,0 +1,32 @@
+{
+  "name": "码字专注条",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "feather",
+  "color": "#d97706",
+  "license": "MIT",
+  "description": "面向长篇与网文作者的沉浸码字助手：在 Markdown 底部挂载实时字数进度条、宣纸/护眼/书稿纸张快切、字号调节与无干扰开关；点击「冲刺打卡」可开启本轮字数冲刺，实时计算净增字数与每小时写速，并持久记录每日码字打卡。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "统计当前文档真实字数与本轮冲刺净增字数"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键切换宣纸、护眼、书稿纸张与衬线排版样式"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "在插件私有存储中保存每日目标字数与历史码字打卡记录"
+    },
+    {
+      "key": "ui_control",
+      "title": "控制界面与主题",
+      "detail": "一键收起/展开侧栏与切换专注主题"
+    }
+  ]
+}

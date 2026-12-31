@@ -280,6 +280,211 @@
       "size": 2204
     },
     {
+      "id": "novel-focus-bar",
+      "name": "码字专注条",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "feather",
+      "color": "#d97706",
+      "license": "MIT",
+      "description": "面向长篇与网文作者的沉浸码字助手：在 Markdown 底部挂载实时字数进度条、宣纸/护眼/书稿纸张快切、字号调节与无干扰开关；点击「冲刺打卡」可开启本轮字数冲刺，实时计算净增字数与每小时写速，并持久记录每日码字打卡。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "统计当前文档真实字数与本轮冲刺净增字数"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键切换宣纸、护眼、书稿纸张与衬线排版样式"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "在插件私有存储中保存每日目标字数与历史码字打卡记录"
+        },
+        {
+          "key": "ui_control",
+          "title": "控制界面与主题",
+          "detail": "一键收起/展开侧栏与切换专注主题"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/novel-focus-bar/novel-focus-bar.opmio-plugin?v=6430e4c7cfe5",
+      "sha256": "6430e4c7cfe595e075277735fa03c1492ed2c0e2e87072a73300803a8e804283",
+      "size": 5922
+    },
+    {
+      "id": "novel-name-forge",
+      "name": "小说起名工坊",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "sparkles",
+      "color": "#7c3aed",
+      "license": "MIT",
+      "description": "卡壳起名救星：涵盖古风仙侠男女名、现代都市名、西幻科幻名、宗门势力、山川秘境与功法法宝六大精选词库。每次生成 8 组不重样候选，支持一键插入当前 Markdown 正文、复制剪贴板或加入作品命名收藏本持久化保存。",
+      "permissions": [
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "将选中的人名、地名或宗门名称一键插入当前文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "点击候选名称直接复制到剪贴板，方便贴进正文或画布节点"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "在插件私有存储中保存你的作品收藏命名本"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/novel-name-forge/novel-name-forge.opmio-plugin?v=647045ee4bc2",
+      "sha256": "647045ee4bc24b5e39369e710966f01d2e641215edb4fa23841091da61d73ade",
+      "size": 5701
+    },
+    {
+      "id": "novel-proofread",
+      "name": "网文敏感词与文风体检",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "shield",
+      "color": "#dc2626",
+      "license": "MIT",
+      "description": "专为小说与网文连载打造的发稿前自检工具：检测常见审核高危词（并支持从本地 custom-words.txt 导入你的专属词库）、揪出「竟然/缓缓/微微/不禁」等高频口癖与水词、统计手机端超 140 字窒息长段与对话占比、修复中英文引号/逗号混用，支持一键脱敏与一键标点规范化。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "扫描当前章节的敏感词、高频口癖、段落长度、对话占比与标点混用"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "支持点击按钮一键脱敏敏感词或一键规范化全角中文标点"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制完整体检报告"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "保存你的自定义敏感词与屏蔽口癖词表"
+        },
+        {
+          "key": "read_files",
+          "title": "读取本地文件",
+          "detail": "可选：从插件数据目录的 custom-words.txt 导入外部自定义敏感词库"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/novel-proofread/novel-proofread.opmio-plugin?v=ccb1ce4f9d56",
+      "sha256": "ccb1ce4f9d562625e4bda62d152b3d7418656bbb24082637325b5fbccde51301",
+      "size": 6927
+    },
+    {
+      "id": "novel-publish-format",
+      "name": "网文排版与多平台发稿",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "导出",
+      "categoryKey": "export",
+      "icon": "upload",
+      "color": "#059669",
+      "license": "MIT",
+      "description": "把本地 Markdown 小说稿一键转成网文平台发稿格式：自动去除粗体/引用/伏笔待办等草稿标记，按起点与番茄（首行双全角空格 + 段间空行）、晋江（紧凑缩进）或纯文本规范重排并统计精确计费净字数；支持一键复制到剪贴板、按章节拆分导出本地 TXT 文件，以及可选的 Webhook 远程草稿同步。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "读取当前小说章节内容用于排版清洗与分章拆分"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制按平台规范排版后的净稿，直接粘贴到网文作家后台"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "记住你常用的发稿平台预设与 Webhook 草稿箱配置"
+        },
+        {
+          "key": "write_files",
+          "title": "写入与删除本地文件",
+          "detail": "将排版后的整稿或按章拆分的 TXT 导出到插件 data/exports/ 目录"
+        },
+        {
+          "key": "network",
+          "title": "访问网络",
+          "detail": "可选：当你手动点击推送时，将排版后的章节 JSON 发送到你配置的自定义 Webhook 草稿箱"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/novel-publish-format/novel-publish-format.opmio-plugin?v=14cea3e1fb8c",
+      "sha256": "14cea3e1fb8c4925664a144f3e1048288fb45f5416ce8bab4fa3d303dce04d0f",
+      "size": 6126
+    },
+    {
+      "id": "novel-world-kit",
+      "name": "小说设定工坊",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "bookmark",
+      "color": "#2563eb",
+      "license": "MIT",
+      "description": "把 opmio 的 Markdown、架构图与思维导图真正串成小说创作台：一键插入新章模板/角色卡/伏笔条；在画布一键原子生成人物关系网与三方势力阵营图；在导图一键展开起承转合四幕结构；并在面板实时统计正文各角色出场频次与未回收伏笔清单，支持导出本地设定集。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "自动扫描正文中的角色出场次数、首次出现行号与伏笔待办回收状态"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键向正文插入章节模板、角色档案卡片与伏笔标记"
+        },
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "在画布一键生成人物关系网与三方势力阵营节点"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "为人物关系网与势力阵营节点自动添加带标签的关系连线"
+        },
+        {
+          "key": "write_mindmap",
+          "title": "修改思维导图",
+          "detail": "在导图选中节点下快速展开起承转合分卷大纲分支"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "持久化保存角色追踪名单与伏笔状态"
+        },
+        {
+          "key": "write_files",
+          "title": "写入与删除本地文件",
+          "detail": "将整理好的角色表与伏笔回收清单导出为本地 Markdown 设定集文件"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/novel-world-kit/novel-world-kit.opmio-plugin?v=9d646df2e79f",
+      "sha256": "9d646df2e79f176ba74eae62778d7ff633b44b57d5f46f6c927a864b7b0cd48f",
+      "size": 7129
+    },
+    {
       "id": "present-bar",
       "name": "演示条",
       "author": "opmio-market",

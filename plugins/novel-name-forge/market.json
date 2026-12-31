@@ -1,0 +1,27 @@
+{
+  "name": "小说起名工坊",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "sparkles",
+  "color": "#7c3aed",
+  "license": "MIT",
+  "description": "卡壳起名救星：涵盖古风仙侠男女名、现代都市名、西幻科幻名、宗门势力、山川秘境与功法法宝六大精选词库。每次生成 8 组不重样候选，支持一键插入当前 Markdown 正文、复制剪贴板或加入作品命名收藏本持久化保存。",
+  "permissions": [
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "将选中的人名、地名或宗门名称一键插入当前文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "点击候选名称直接复制到剪贴板，方便贴进正文或画布节点"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "在插件私有存储中保存你的作品收藏命名本"
+    }
+  ]
+}
