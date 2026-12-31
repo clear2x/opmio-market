@@ -293,14 +293,23 @@ npm run check
 
 ## 插件
 
+插件有三种形态，任选其一（也可组合：一个插件同时带 `plugin.wasm` 与 `main.js`）：
+
+| 形态 | 入口 | 适合 |
+| --- | --- | --- |
+| WASM 计算插件 | `<id>.wat` → `plugin.wasm` | 排布算法、一次批量构图 |
+| 声明式挂件 | `manifest.json` 的 `contributes.widgets`（+ 可选 `main.js` 说明面板） | 缩放滑块、主题切换、工具条、启动按钮（API 4） |
+| 脚本面板 | `main.js` | 复杂交互、文档分析、文件 / 网络（API 3–4） |
+
 ### 目录与清单
 
 ```text
 plugins/<id>/
-├── manifest.json
-├── <id>.wat
-├── plugin.wasm
-├── <id>.opmio-plugin
+├── manifest.json          # 必填
+├── <id>.wat               # WASM 插件：手写源码
+├── plugin.wasm            # WASM 插件：由 WAT 汇编
+├── main.js                # 脚本面板 / 挂件说明面板
+├── <id>.opmio-plugin      # zip：manifest + wasm 或 main.js + README（不含 market.json）
 ├── README.md
 └── market.json
 ```
@@ -313,28 +322,55 @@ plugins/<id>/
   "version": "0.1.0",
   "api": 2,
   "description": "一句中文说明。",
-  "permissions": ["add_nodes"]
+  "permissions": ["add_nodes", "add_edges"],
+  "contributes": {
+    "commands": [{ "id": "<id>.insert", "title": "插入起步图", "description": "一句话说明。" }]
+  }
 }
 ```
 
-- `name` 必须与文件夹同名；`version` 是 `x.y.z`；`api` 可为 `1`、`2`、`3`。
-  已发布的 opmio 2.6.1 支持 API 1–2；API 3（`Invoke`，一个插件多条命令）与形状包随下一版应用发布。
-- 权限按需声明，只能从六个里选：`read_diagram`、`place_nodes`（API 1）；
-  `add_nodes`、`add_edges`、`set_text`、`read_selection`（API 2 起）。API 1 清单不能声明 API 2 权限。
-  排布插件要同时声明 `read_diagram` 与 `place_nodes`；命令插件只申请它真正用到的权限。
+- `name` 必须与文件夹同名；`version` 是 `x.y.z`；`api` 可为 `1`、`2`、`3`、`4`。
+  API 4（声明式挂件、脚本面板、`read_files` / `write_files` / `network`）需要 opmio 2.8.6 及以上。
+- 权限按需声明，只能从 19 项里选，且不能低于它的最低 API：`read_diagram`、`place_nodes`（API 1）；
+  `add_nodes`、`add_edges`、`set_text`、`read_selection`（API 2 起）；`delete_elements`、`style_elements`、
+  `viewport_control`、`read_mindmap`、`write_mindmap`、`read_markdown`、`write_markdown`、`clipboard`、
+  `storage`、`ui_control`（API 3 起）；`read_files`、`write_files`、`network`（API 4 起，敏感权限，
+  首次使用时弹窗确认）。排布插件要同时声明 `read_diagram` 与 `place_nodes`；其余插件只申请它真正用到的权限
+  （声明式挂件里 `set_theme` 要 `ui_control`、`mind_layout` 要 `write_mindmap`、`fit_view` / `set_tool` 不要权限）。
 - `market.json` 只用于生成目录：`name`（展示名）、`author`、`category`（`着色` `分析` `导出` `图标` `演示`
   之一）、`categoryKey`（`color` `analyze` `export` `icon` `demo`，与 `category` 对应）、`icon`、
   `color`、`license`、`description` 与 `permissions` 的标题/说明。`permissions[].key` 必须与
-  `manifest.permissions` 完全一致（顺序相同），不进入安装包。
-- 可选的 `contributes` 会随清单进入应用：`themes`、`fonts`、`locales`、`shapes`、
-  `commands`、`panels`、`snippets`。相应文件放在插件目录的 `themes/`、`fonts/`、`locales/`、
-  `shapes/` 下；完整字段见应用仓库 `examples/plugins/README.md`。插件目前以 WASM 形式收录，
-  打包仍是 `manifest.json` + `plugin.wasm` + `README.md`（若有贡献资源一并按子目录放进 zip）。
+  `manifest.permissions` 完全一致（顺序相同，可为空数组），不进入安装包。`icon` 用 `scripts/validate.mjs`
+  里 `SUPPORTED_ICONS` 之一，否则商店会显示一个插头。
+- 可选的 `contributes` 会随清单进入应用：`themes`、`fonts`、`locales`、`shapes`、`snippets`、
+  `commands`、`panels`、`widgets`、`demos`。相应文件放在插件目录的 `themes/`、`fonts/`、`locales/`、
+  `shapes/` 下；完整字段、13 处挂件插槽、挂件节点与动作见应用仓库 `docs/plugin-development.md`。
+- 打包：WASM 插件是 `manifest.json` + `plugin.wasm` + `README.md`，脚本面板是 `manifest.json` + `main.js` +
+  `README.md`（若有贡献资源一并按子目录放进 zip）；根目录直接放文件，不要套一层外目录。
+
+### 声明式挂件（API 4）
+
+挂件是 `contributes.widgets[]` 里的一段 JSON：`slot`（如 `stage_bottom_left`、`stage_bottom_center`、
+`title_bar_right`）、`editors`（`diagram` / `mind` / `markdown` 子集，省略为全部）、`ui` 根节点（舞台插槽
+里根节点必须是单行 `row`，总宽控制在 450 以内，否则会和原生工具栏、缩放胶囊挤在一起）。按钮、分段控件、
+开关通过 `bind` 读实时状态（`zoom`、`theme`、`tool`、`dock_shown`、`state.<key>`…），通过 `action` 调宿主
+能力。零权限的挂件（只用 `fit_view`、`set_tool`、`toggle_dock` 这类动作）`permissions` 写 `[]`。
+参考 `plugins/canvas-zoom-slider`、`plugins/present-bar`、`plugins/theme-quick-switch`。
+
+### 脚本面板（`main.js`）
+
+默认导出一个 `View`，`import { View, div } from 'gpui-kit'`、`import { h_flex, v_flex } from 'gpui-base'`，
+`import * as opmio from 'opmio'`。颜色只从 `opmio.getTheme()` 取，不写死黑白。`opmio.getDiagram()` 的
+`nodes[].text` 是富文本对象（`{ text, align, style }`）而非字符串，取文字要兼容两种形状。权限未授予时
+调用返回 `{ ok: false, permission_needed }`；`requestPermission` 只在 `init()` 里调，不要在 `render()` 里调。
+分析逻辑写成具名导出的纯函数，方便在 Node 里用 mock 测试。参考 `plugins/doc-checkup`。
 
 ### ABI
 
-- WASM 插件只允许导入 `opmio.api_version`（API 1–3）与 `opmio.request`（API 2 起）；导出
+- WASM 插件只允许导入 `opmio.api_version`（API 1–4）与 `opmio.request`（API 2 起）；导出
   `memory`、`alloc`、`free`、`handle`。`handle(ptr, len)` 的低 32 位返回回答指针，高 32 位返回长度。
+  一次加入节点与连线用 `ApplyOps`（variant `6`），`Op::AddNode` 标签 `0`、`Op::AddEdge` 标签 `1`，
+  连线用同一批次里靠前的 `key` 引用节点；参考 `plugins/add-flowchart`。
 - 请求/回答使用 postcard；布局请求是 variant `1`，节点依次是 `id`、`x y w h`（4 个 little-endian f32）、
   文本长度、文本；回答是 variant `1`、数量、每个 `id` 与四个 f32。API 2 起插件可以反过来向宿主发
   `AddNodes`、`AddEdges`、`SetText`、`ReadSelection`、`ApplyOps` 请求；API 3 的 `Invoke` 把被选中的
@@ -362,9 +398,10 @@ cargo run --release -- plugins/<id>/<id>.wat plugins/<id>/plugin.wasm
 ```
 
 打完 wasm 后，把 `manifest.json`、`plugin.wasm`、`README.md` 压成 `<id>.opmio-plugin`
-（zip，根目录就是这三个文件），再运行：
+（zip，根目录直接放这三个文件；脚本面板插件换成 `main.js`），再运行：
 
 ```bash
+cd plugins/<id> && zip -q -X <id>.opmio-plugin manifest.json plugin.wasm README.md
 npm run build
 npm run validate
 ```
@@ -400,7 +437,8 @@ are plain `Mind` JSON. Icon packs are original 24 × 24 stroke SVGs with a pack.
 live in `shapes/<id>/pack.json`: each shape has an SVG outline in its own `w × h` box and an
 optional `text` rect in 0..1 fractions; `npm run new -- shape-pack <id>` scaffolds one, and
 `npm run build` writes `shapes/<id>.json` plus `shapes/gallery.html`. Plugins are WAT compiled to
-wasm; `api` may be 1–3, permissions come from the six the app enforces, and `manifest.permissions`
+wasm, declarative widgets in `manifest.json`, or `main.js` script panels; `api` may be 1–4, permissions
+come from the 19 the app enforces (each with its minimum API), and `manifest.permissions`
 must match `market.json`. Run `npm run build`, `npm run validate` and `npm run check` before opening
 a PR. Photos, previews and discussion belong in the PR or Discussions; a first contribution can
 also start as a 「提交作品」 issue form.

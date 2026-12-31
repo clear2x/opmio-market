@@ -1,0 +1,130 @@
+{
+  "name": "mind-structure-bar",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "brain",
+  "color": "#7c3aed",
+  "description": "在思维导图底部居中放一条结构切换条：导图、逻辑、组织、时间线、鱼骨、括号六种结构一键切换，并可全部折叠或展开。",
+  "permissions": [
+    "write_mindmap"
+  ],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "mind-structure",
+        "title": "导图结构切换条",
+        "description": "六种导图结构一键切换，全部折叠 / 展开",
+        "slot": "stage_bottom_center",
+        "editors": [
+          "mind"
+        ],
+        "icon": "brain",
+        "initial_state": {
+          "structure": "mind"
+        },
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            {
+              "type": "icon",
+              "name": "brain",
+              "size": 13,
+              "tone": "accent"
+            },
+            {
+              "type": "segmented",
+              "id": "structure",
+              "bind": "state.structure",
+              "options": [
+                {
+                  "label": "导图",
+                  "value": "mind",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "structure", "value": "mind" },
+                      { "type": "mind_layout", "layout": "mind" }
+                    ]
+                  }
+                },
+                {
+                  "label": "逻辑",
+                  "value": "logic",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "structure", "value": "logic" },
+                      { "type": "mind_layout", "layout": "logic" }
+                    ]
+                  }
+                },
+                {
+                  "label": "组织",
+                  "value": "org",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "structure", "value": "org" },
+                      { "type": "mind_layout", "layout": "org" }
+                    ]
+                  }
+                },
+                {
+                  "label": "时间线",
+                  "value": "timeline",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "structure", "value": "timeline" },
+                      { "type": "mind_layout", "layout": "timeline" }
+                    ]
+                  }
+                },
+                {
+                  "label": "鱼骨",
+                  "value": "fishbone",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "structure", "value": "fishbone" },
+                      { "type": "mind_layout", "layout": "fishbone" }
+                    ]
+                  }
+                },
+                {
+                  "label": "括号",
+                  "value": "bracket",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "structure", "value": "bracket" },
+                      { "type": "mind_layout", "layout": "bracket" }
+                    ]
+                  }
+                }
+              ]
+            },
+            { "type": "divider" },
+            {
+              "type": "button",
+              "id": "fold",
+              "label": "全部折叠",
+              "tooltip": "折叠所有分支，只留一级主题",
+              "variant": "ghost",
+              "action": { "type": "mind_collapse_all" }
+            },
+            {
+              "type": "button",
+              "id": "unfold",
+              "label": "全部展开",
+              "tooltip": "展开所有分支",
+              "variant": "ghost",
+              "action": { "type": "mind_expand_all" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

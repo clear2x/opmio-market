@@ -1,0 +1,21 @@
+{
+  "name": "add-org-chart",
+  "version": "1.0.0",
+  "api": 2,
+  "description": "在当前页插入一张三层组织架构起步：负责人、三个部门与六个岗位，连线已接好。",
+  "permissions": [
+    "add_nodes",
+    "add_edges"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "add-org-chart.insert",
+        "title": "插入组织架构起步",
+        "description": "插入负责人 → 三个部门 → 六个岗位，共 10 个图形与 9 条连线。"
+      }
+    ]
+  },
+  "icon": "list-tree",
+  "color": "#7c3aed"
+}

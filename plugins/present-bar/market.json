@@ -1,0 +1,11 @@
+{
+  "name": "演示条",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "presentation",
+  "color": "#0ea5e9",
+  "license": "MIT",
+  "description": "在画布底部居中放一条演示条：画笔随手标注、一键回到选择、适应画布与 100%、收起或展开侧栏与检查器，讲图时不用再找菜单；不需要任何权限，右键可移到其他位置。",
+  "permissions": []
+}

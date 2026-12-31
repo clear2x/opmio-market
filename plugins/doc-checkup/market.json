@@ -1,0 +1,27 @@
+{
+  "name": "文档体检",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "bug",
+  "color": "#059669",
+  "license": "MIT",
+  "description": "给当前文档做一次只读体检：画布查图形重叠、空文字与重复文字，Markdown 查标题跳级、未完成任务、空链接与过长段落，导图查分支过深与过长主题，结果按严重程度列在面板里。点画布左上角的「文档体检」即可打开，右键可移动这个胶囊。",
+  "permissions": [
+    {
+      "key": "read_diagram",
+      "title": "读取文档内容",
+      "detail": "读取画布图形的位置与文字，用于查重叠、空文字与重复文字"
+    },
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "读取正文，用于查标题跳级、代码块、链接与段落长度"
+    },
+    {
+      "key": "read_mindmap",
+      "title": "读取思维导图",
+      "detail": "读取导图大纲，用于查分支深度与过长主题"
+    }
+  ]
+}

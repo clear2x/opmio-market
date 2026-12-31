@@ -225,7 +225,7 @@
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 8C7 8 7 16 12 16 17 16 17 8 21 8M3 16C7 16 7 8 12 8 17 8 17 16 21 16\"/> <path d=\"M5.3 9.2V14.8M12 8V16M18.7 9.2V14.8\"/> <circle cx=\"12\" cy=\"8\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/> <circle cx=\"12\" cy=\"16\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
     },
     {
-      "id": "replication",
+      "id": "replication-fork",
       "name": "复制叉",
       "en": "Replication Fork",
       "category": "genetics",
@@ -474,7 +474,7 @@
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"6.2\" cy=\"6.6\" r=\"2.15\"/> <circle cx=\"17.8\" cy=\"7\" r=\"2.15\"/> <circle cx=\"12\" cy=\"17.2\" r=\"2.15\"/> <path d=\"M9.2 6.7 14.2 6.9M12.2 7.9 14.2 6.9 12.3 5.8\"/> <path d=\"M7.7 9.3 10.3 14M8.4 12.9 10.3 14 10.3 11.9\"/> <path d=\"M16.3 9.6 13.8 14M13.8 11.9 13.8 14 15.6 12.9\"/>\n</svg>"
     },
     {
-      "id": "heart",
+      "id": "anatomical-heart",
       "name": "心脏",
       "en": "Heart",
       "category": "physiology",

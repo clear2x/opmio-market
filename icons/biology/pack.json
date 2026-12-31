@@ -133,7 +133,7 @@
       "keywords": ["基因", "gene", "locus", "位点", "dna", "遗传", "等位基因", "allele"]
     },
     {
-      "id": "replication",
+      "id": "replication-fork",
       "name": "复制叉",
       "en": "Replication Fork",
       "category": "genetics",
@@ -245,7 +245,7 @@
       "keywords": ["食物网", "food web", "食物链", "food chain", "生态", "ecosystem", "营养级", "trophic"]
     },
     {
-      "id": "heart",
+      "id": "anatomical-heart",
       "name": "心脏",
       "en": "Heart",
       "category": "physiology",

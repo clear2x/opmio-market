@@ -1,0 +1,21 @@
+{
+  "name": "add-flowchart",
+  "version": "1.0.0",
+  "api": 2,
+  "description": "在当前页插入一个带判断分支的流程图起步：开始、步骤、判断、两条分支与结束，连线已接好。",
+  "permissions": [
+    "add_nodes",
+    "add_edges"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "add-flowchart.insert",
+        "title": "插入流程图起步",
+        "description": "插入开始 → 步骤 → 判断 → 两条分支 → 结束，共 6 个图形与 6 条连线。"
+      }
+    ]
+  },
+  "icon": "workflow",
+  "color": "#2563eb"
+}

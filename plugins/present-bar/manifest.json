@@ -1,0 +1,85 @@
+{
+  "name": "present-bar",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "presentation",
+  "color": "#0ea5e9",
+  "description": "在画布底部居中放一条演示条：画笔标注、回到选择、适应画布、100%、收起或展开侧栏与检查器，讲图时不用找菜单。",
+  "permissions": [],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "present",
+        "title": "演示条",
+        "description": "画笔标注、适应画布、100%、收起侧栏与检查器",
+        "slot": "stage_bottom_center",
+        "editors": [
+          "diagram"
+        ],
+        "icon": "presentation",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            {
+              "type": "icon",
+              "name": "presentation",
+              "size": 13,
+              "tone": "accent"
+            },
+            {
+              "type": "toggle",
+              "id": "pen",
+              "icon": "feather",
+              "tooltip": "画笔：讲图时随手标注",
+              "bind": "tool==pen",
+              "action": { "type": "set_tool", "tool": "pen" }
+            },
+            {
+              "type": "toggle",
+              "id": "select",
+              "label": "选择",
+              "tooltip": "回到选择工具",
+              "bind": "tool==select",
+              "action": { "type": "set_tool", "tool": "select" }
+            },
+            { "type": "divider" },
+            {
+              "type": "button",
+              "id": "fit",
+              "icon": "scaling",
+              "tooltip": "适应画布",
+              "variant": "ghost",
+              "action": { "type": "fit_view" }
+            },
+            {
+              "type": "button",
+              "id": "reset",
+              "label": "100%",
+              "tooltip": "重置缩放到 100%",
+              "variant": "ghost",
+              "action": { "type": "reset_zoom" }
+            },
+            { "type": "divider" },
+            {
+              "type": "toggle",
+              "id": "dock",
+              "icon": "layers",
+              "tooltip": "显示或隐藏左侧栏",
+              "bind": "dock_shown",
+              "action": { "type": "toggle_dock" }
+            },
+            {
+              "type": "toggle",
+              "id": "inspector",
+              "icon": "settings",
+              "tooltip": "显示或隐藏右侧检查器",
+              "bind": "inspector_shown",
+              "action": { "type": "toggle_inspector" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

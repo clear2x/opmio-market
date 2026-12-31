@@ -36,7 +36,7 @@
         "text": "做成了什么",
         "marker": "star",
         "sticker": {
-          "icon": "CheckCircle2",
+          "icon": "CircleCheck",
           "color": {
             "r": 0.7725,
             "g": 0.3529,

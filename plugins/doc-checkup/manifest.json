@@ -1,0 +1,22 @@
+{
+  "name": "doc-checkup",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "bug",
+  "color": "#059669",
+  "description": "给当前文档做体检：画布查空文字、重叠与重复文字；Markdown 查标题跳级、无语言代码块、空链接与过长段落；导图查过深分支与过长主题。",
+  "permissions": ["read_diagram", "read_markdown", "read_mindmap"],
+  "contributes": {
+    "widgets": [{
+      "id": "checkup-launcher",
+      "title": "文档体检",
+      "description": "一键打开文档体检面板",
+      "slot": "stage_top_left",
+      "icon": "bug",
+      "ui": { "type": "row", "gap": 6, "children": [
+        { "type": "icon", "name": "bug", "size": 13, "tone": "accent" },
+        { "type": "button", "id": "open", "label": "文档体检", "tooltip": "检查当前文档的重叠、空文字、标题跳级等问题", "variant": "secondary", "action": { "type": "run_script_panel" } }
+      ] }
+    }]
+  }
+}

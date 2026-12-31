@@ -30,7 +30,10 @@ function readJson(file) {
 }
 
 // Curated gallery order; packs outside this list follow alphabetically.
-const PACK_ORDER = ['cloud-basic', 'flowchart', 'network-topology', 'devops-data', 'bpmn-core', 'science-figures'];
+const PACK_ORDER = [
+  'cloud-basic', 'flowchart', 'network-topology', 'devops-data', 'bpmn-core', 'science-figures',
+  'circuit-symbols', 'home-plan', 'chemistry-lab', 'industry-scenes', 'ui-wireframe',
+];
 
 function packFolders() {
   if (!fs.existsSync(SHAPES)) return [];

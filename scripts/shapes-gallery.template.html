@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas 图形库 — 把结构画成可填入的轮廓 · opmio market</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23131a23'/%3E%3Cpath d='M12 4l8 8-8 8-8-8z' fill='none' stroke='%23fff' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23fff'/%3E%3C/svg%3E">
-<meta name="description" content="Atlas 图形库：__SHAPES_PACK_COUNT__ 套、__SHAPES_COUNT__ 个原创矢量图形，覆盖云服务、流程图、网络拓扑、数据与研发、BPMN 与科研场景。">
+<meta name="description" content="Atlas 图形库：__SHAPES_PACK_COUNT__ 套、__SHAPES_COUNT__ 个原创矢量图形，覆盖云服务、流程图、网络拓扑、BPMN、电路、房屋设计、化学实验、行业场景与界面原型。">
 <style>
 :root{
   --paper:#f1eee6; --surface:#faf8f2; --card:#fffdf8; --ink:#131a23; --ink-2:#3d4857; --muted:#566174;
@@ -90,15 +90,20 @@ html:not([data-theme="dark"]) .sun{display:none} html:not([data-theme="dark"]) .
 .plate-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:2px 6px 13px;color:#edf2fb}
 .plate-head b{font-weight:500;font-size:15px;letter-spacing:.01em}
 .plate-head span{font:600 12px/1.4 var(--mono);letter-spacing:.08em;color:#b4c2dd;text-transform:uppercase}
-.hero-row{display:grid;grid-template-columns:174px 1fr;gap:10px;align-items:center;padding:9px 10px;margin-top:7px;border-radius:15px;background:color-mix(in srgb, var(--c) 14%, transparent);border:1px solid color-mix(in srgb, var(--c) 40%, transparent);text-align:left;width:100%;transition:transform .2s, background .2s}
-.hero-row:hover{transform:translateX(3px);background:color-mix(in srgb, var(--c) 21%, transparent)}
-.hero-row .lbl{min-width:0}
-.hero-row .num{display:block;font:600 12px/1.4 var(--mono);letter-spacing:.02em;color:#f1f5fc}
-.hero-row .nm{display:block;margin-top:4px;font-size:13.5px;font-weight:600;color:#eef3fc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero-row .en{display:block;margin-top:1px;font:500 12px/1.4 var(--mono);letter-spacing:.01em;color:#b7c5dd;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero-row .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
-.hero-tile{height:58px;border-radius:12px;display:grid;place-items:center;padding:8px;background:color-mix(in srgb, var(--c) 17%, transparent);border:1px solid color-mix(in srgb, var(--c) 42%, transparent)}
-.hero-tile .shape-svg{width:100%;height:100%;max-height:42px;color:#eef3fc}
+#hero-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.hero-cell{display:flex;flex-direction:column;gap:9px;min-width:0;padding:10px 10px 9px;border-radius:15px;background:color-mix(in srgb, var(--c) 14%, transparent);border:1px solid color-mix(in srgb, var(--c) 40%, transparent);text-align:left;color:inherit;transition:transform .2s, background .2s}
+.hero-cell:hover{transform:translateY(-2px);background:color-mix(in srgb, var(--c) 22%, transparent)}
+.hero-cell .lbl{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:baseline;min-width:0;min-height:50px}
+.hero-cell .num{font:600 11px/1.4 var(--mono);letter-spacing:.02em;color:#f1f5fc}
+.hero-cell .nm{font-size:13px;font-weight:600;color:#eef3fc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-cell .en{grid-column:2;font:500 10.5px/1.35 var(--mono);letter-spacing:.02em;color:#b7c5dd;text-transform:uppercase;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.hero-cell .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+.hero-cell.more{--c:#2563eb;border-style:dashed}
+.hero-cell.more .num{color:#9db6ff}
+.hero-cell.more .tiles{grid-template-columns:1fr}
+.hero-cell.more .hero-tile{font:600 12px/1.4 var(--mono);letter-spacing:.06em;color:#dbe6ff;text-transform:uppercase}
+.hero-tile{height:60px;border-radius:12px;display:grid;place-items:center;padding:8px;background:color-mix(in srgb, var(--c) 17%, transparent);border:1px solid color-mix(in srgb, var(--c) 42%, transparent)}
+.hero-tile .shape-svg{width:100%;height:100%;max-height:44px;color:#eef3fc}
 .hero-tile .shape-svg path{fill:color-mix(in srgb, var(--c) 28%, transparent);stroke:#eef3fc}
 .pl-caption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 10px;padding:12px 10px 3px;color:#a7b6d1;font:500 12px/1.4 var(--mono);letter-spacing:.03em;text-transform:uppercase}
 .pl-caption i{font-style:normal;display:flex;align-items:center;gap:6px}
@@ -114,7 +119,7 @@ html:not([data-theme="dark"]) .sun{display:none} html:not([data-theme="dark"]) .
 .packinfo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;min-height:33px;font-size:12px;color:var(--muted)}
 .packinfo .dl{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 11px;border:1px solid var(--line-2);border-radius:999px;color:var(--ink-2);font-weight:600;font-size:12px;transition:background .2s, border-color .2s}
 .packinfo .dl:hover{background:var(--card);border-color:var(--ink-2)}
-.packbar{display:flex;gap:8px;margin-top:24px;overflow-x:auto;padding-bottom:3px}
+.packbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding-bottom:3px}
 .packtab{display:inline-flex;align-items:center;gap:9px;height:42px;padding:0 15px;border-radius:14px;border:1px solid var(--line);background:var(--surface);white-space:nowrap;font-size:13px;font-weight:600;color:var(--ink-2);transition:transform .2s, border-color .2s, background .2s, color .2s}
 .packtab:hover{border-color:var(--line-2);transform:translateY(-1px)}
 .packtab .dot{width:8px;height:8px;border-radius:50%;background:var(--c,var(--muted));flex:none}
@@ -232,6 +237,7 @@ dialog.detail::backdrop{background:rgba(7,11,19,.55);-webkit-backdrop-filter:blu
 @media (max-width:1020px){
   .hero{grid-template-columns:1fr;gap:32px;padding-top:10px}
   .plate{max-width:620px}
+  .packbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;-webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 40px),transparent)}
   .system-top{grid-template-columns:1fr;gap:14px}
   .anatomy{grid-template-columns:1fr}
   #use{grid-template-columns:1fr;gap:24px}
@@ -250,6 +256,7 @@ dialog.detail::backdrop{background:rgba(7,11,19,.55);-webkit-backdrop-filter:blu
   .hero h1{font-size:clamp(38px,11.5vw,56px);letter-spacing:-.045em}
   .hero h1 .l2{padding-left:.2em}
   .facts{gap:18px 22px}
+  #hero-rows{grid-template-columns:repeat(2,1fr)}
   .libtitle h2{font-size:34px}
   .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px}
   .card .tile{height:110px;padding:12px}
@@ -303,7 +310,7 @@ try {
       <div class="hero-copy">
         <p class="eyebrow"><span class="dots" id="hero-dots" aria-hidden="true"></span> OPMIO MARKET · ATLAS SHAPES</p>
         <h1 id="hero-title"><span class="l1">把结构，画成</span><span class="l2"><em>可填入</em>的轮廓。</span></h1>
-        <p class="lede"><b>__SHAPES_PACK_COUNT__ 套、__SHAPES_COUNT__ 个原创矢量图形</b>，从云服务、流程图到网络拓扑、BPMN 与科研图形。每个图形只由几条路径和一个文字区组成：填充与描边跟着节点走，标签放进预留的位置——装进图形面板，点一下就能放到画布上。</p>
+        <p class="lede"><b>__SHAPES_PACK_COUNT__ 套、__SHAPES_COUNT__ 个原创矢量图形</b>，从云服务、流程图、电路到房屋设计、化学实验与各行各业。每个图形只由几条路径和一个文字区组成：填充与描边跟着节点走，标签放进预留的位置——装进图形面板，点一下就能放到画布上。</p>
         <div class="actions">
           <a class="btn primary" href="#library">浏览全部 __SHAPES_COUNT__ 个 <span aria-hidden="true">↓</span></a>
           <a class="btn ghost" href="../index.json" target="_blank" rel="noreferrer">商店目录 <span class="mono">INDEX.JSON</span></a>
@@ -318,10 +325,10 @@ try {
       </div>
       <div class="plate" aria-label="图形库样本">
         <div class="plate-in">
-          <div class="plate-head"><b>六套图形，一盘样本</b><span>PLATE 01 / 01</span></div>
+          <div class="plate-head"><b>__SHAPES_PACK_COUNT__ 套图形，一盘样本</b><span>PLATE 01 / 01</span></div>
           <div id="hero-rows"></div>
         </div>
-        <div class="pl-caption"><i><span class="pl-dot"></span> atlas / shapes · click a row to browse</i><span>own fill &amp; stroke · one text zone</span></div>
+        <div class="pl-caption"><i><span class="pl-dot"></span> atlas / shapes · click a pack to browse</i><span>own fill &amp; stroke · one text zone</span></div>
       </div>
     </section>
 
@@ -339,7 +346,7 @@ try {
         <div class="chips" id="chips" role="group" aria-label="按类别筛选"></div>
         <label class="search">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-          <input id="q" type="search" placeholder="搜索路由器、数据库、判断、烧杯…" autocomplete="off" spellcheck="false" aria-label="搜索图形">
+          <input id="q" type="search" placeholder="搜索电阻、门窗、烧瓶、沙发…" autocomplete="off" spellcheck="false" aria-label="搜索图形">
           <kbd aria-hidden="true">/</kbd>
         </label>
       </div>
@@ -365,7 +372,7 @@ try {
         <div class="anat"><code>03 · TEXT</code><b>x y w h ∈ 0..1</b><p>一个按比例给出的文字区，文字居中落在里面。一个形状只有一个标签区——所以它最适合“轮廓 + 名字”。</p></div>
       </div>
       <div class="packlist" id="packlist"></div>
-      <div class="tip"><b>适合什么：</b>云服务、流程图、网络拓扑、数据与研发、BPMN 事件与网关、科研器具这类“一眼认轮廓、中间放名字”的图形。<b>暂不适合：</b>需要多个独立文字栏的 UML 类图分栏，或每条路径单独上色的复杂插画——那超出了单个轮廓 + 一个文字区的格式；等格式扩展后再补。</div>
+      <div class="tip"><b>适合什么：</b>云服务、流程图、网络拓扑、数据与研发、BPMN 事件与网关、电路符号、门窗家具、化学器皿、行业场景、界面线框这类“一眼认轮廓、中间放名字”的图形。<b>暂不适合：</b>需要多个独立文字栏的 UML 类图分栏，或每条路径单独上色的复杂插画——那超出了单个轮廓 + 一个文字区的格式；等格式扩展后再补。</div>
     </section>
 
     <section id="use" aria-labelledby="use-title">
@@ -454,6 +461,28 @@ try {
 
   function esc(value) { return String(value).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
+  // Representative shapes (slugs inside each pack) for the hero plate and the pack list; packs not
+  // listed fall back to their first shapes.
+  var SAMPLES = {
+    'cloud-basic': ['load-balancer', 'database', 'cloud'],
+    'flowchart': ['process', 'decision', 'document'],
+    'network-topology': ['router', 'firewall', 'switch'],
+    'devops-data': ['pipeline', 'data-warehouse', 'monitoring'],
+    'bpmn-core': ['start-event', 'task', 'exclusive-gateway'],
+    'science-figures': ['flask', 'beaker', 'callout'],
+    'circuit-symbols': ['resistor', 'npn-transistor', 'and-gate'],
+    'home-plan': ['door', 'bed-double', 'sofa-3'],
+    'chemistry-lab': ['round-bottom-flask', 'distillation', 'alcohol-lamp'],
+    'industry-scenes': ['factory', 'truck', 'hospital'],
+    'ui-wireframe': ['phone', 'modal', 'chart']
+  };
+  function samplesOf(pack, count) {
+    var picked = (SAMPLES[pack.id] || []).map(function (slug) {
+      return pack.shapes.find(function (shape) { return shape.id === pack.id + '/' + slug; });
+    }).filter(Boolean);
+    return picked.length ? picked.slice(0, count) : pack.shapes.slice(0, count);
+  }
+
   // One shape as an inline SVG. `label` draws its name in the text rectangle;
   // `nonScaling` keeps preview strokes readable at small sizes.
   function shapeSvg(shape, options) {
@@ -491,16 +520,19 @@ try {
 
   function renderHero() {
     var rows = document.getElementById('hero-rows');
-    rows.innerHTML = packs.map(function (pack, index) {
-      var tiles = pack.shapes.slice(0, 3).map(function (shape) {
+    // One specimen cell per pack; the closing cell leads to the full library.
+    var cells = packs.map(function (pack, index) {
+      var tiles = samplesOf(pack, 2).map(function (shape) {
         return '<span class="hero-tile">' + shapeSvg(shape, { label: false, strokeWidth: 1.3, decorative: true }) + '</span>';
       }).join('');
-      return '<button type="button" class="hero-row" data-pack="' + pack.id + '" style="--c:' + pack.color + '">' +
-        '<span class="lbl"><span class="num">0' + (index + 1) + ' / ' + esc(pack.id.toUpperCase()) + '</span><span class="nm">' + esc(pack.name) + '</span><span class="en">' + esc(pack.en) + '</span></span>' +
+      return '<button type="button" class="hero-cell" data-pack="' + pack.id + '" style="--c:' + pack.color + '">' +
+        '<span class="lbl"><span class="num">' + String(index + 1).padStart(2, '0') + '</span><span class="nm">' + esc(pack.name) + '</span><span class="en">' + esc(pack.en) + '</span></span>' +
         '<span class="tiles">' + tiles + '</span></button>';
-    }).join('');
-    Array.prototype.forEach.call(rows.querySelectorAll('.hero-row'), function (row) {
-      row.addEventListener('click', function () { selectPack(row.getAttribute('data-pack')); });
+    });
+    cells.push('<a class="hero-cell more" href="#library"><span class="lbl"><span class="num">+</span><span class="nm">浏览全部</span><span class="en">' + allShapes.length + ' shapes</span></span><span class="tiles"><span class="hero-tile">library ↓</span></span></a>');
+    rows.innerHTML = cells.join('');
+    Array.prototype.forEach.call(rows.querySelectorAll('.hero-cell[data-pack]'), function (cell) {
+      cell.addEventListener('click', function () { selectPack(cell.getAttribute('data-pack')); });
     });
   }
 
@@ -587,7 +619,7 @@ try {
   }
 
   function updatePlaceholder() {
-    search.placeholder = state.pack === 'all' ? '搜索路由器、数据库、判断、烧杯…' : '搜索' + packById[state.pack].name + '…';
+    search.placeholder = state.pack === 'all' ? '搜索电阻、门窗、烧瓶、沙发…' : '搜索' + packById[state.pack].name + '…';
   }
 
   function buildPackList() {
@@ -597,7 +629,7 @@ try {
       row.type = 'button';
       row.className = 'packrow';
       row.style.setProperty('--c', pack.color);
-      var sampleIds = pack.heroSamples || pack.shapes.slice(0, 3).map(function (s) { return s.id; });
+      var sampleIds = samplesOf(pack, 3).map(function (s) { return s.id; });
       var sampleHtml = sampleIds.map(function (id) {
         var shape = pack.shapes.find(function (s) { return s.id === id; });
         return shape ? '<span>' + shapeSvg(shape, { label: false, strokeWidth: 1.2, decorative: true }) + '</span>' : '';

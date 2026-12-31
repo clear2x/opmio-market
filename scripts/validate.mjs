@@ -247,7 +247,7 @@ for (const file of filesIn('themes', '.json')) {
 if (themeIds.size < 8) error(`themes: need at least 8, found ${themeIds.size}`);
 if (lightThemes < 5 || darkThemes < 3) warn(`themes: expected at least 5 light and 3 dark, found ${lightThemes} light and ${darkThemes} dark`);
 
-const BUILT_IN_THEMES = ['light', 'fluent', 'fluent-dark', 'skeuo', 'skeuo-dark', 'soft', 'mint', 'clear', 'liquid', 'steel', 'paper', 'dark', 'navy'];
+const BUILT_IN_THEMES = ['light', 'fluent', 'fluent-dark', 'skeuo', 'skeuo-dark', 'soft', 'mint', 'clear', 'liquid', 'steel', 'paper', 'dark', 'navy', 'github', 'github-dark'];
 for (const id of themeIds) {
   if (BUILT_IN_THEMES.includes(id)) error(`themes: ${id} collides with a built-in theme`);
 }
@@ -286,6 +286,10 @@ for (const file of filesIn('palettes', '.json')) {
   }
 }
 if (paletteIds.size < 5) error(`palettes: need at least 5, found ${paletteIds.size}`);
+const BUILT_IN_PALETTES = ['classic', 'office', 'business', 'vivid', 'fresh', 'deepblue', 'greys'];
+for (const id of paletteIds) {
+  if (BUILT_IN_PALETTES.includes(id)) error(`palettes: ${id} collides with a built-in palette`);
+}
 
 // ---- Diagram templates -----------------------------------------------------
 
@@ -426,7 +430,20 @@ function checkIconSvg(relative, svg) {
   if (/NaN|undefined|Infinity/.test(svg)) error(`${relative}: bad number in the drawing`);
 }
 
+const BUILT_IN_ICONS = new Set([
+  'arrow-down', 'arrow-left', 'arrow-right', 'arrow-up', 'arrow-up-right', 'at-sign', 'bell', 'bookmark',
+  'calendar', 'check', 'circle', 'circle-alert', 'circle-check', 'circle-x', 'clock', 'cloud', 'code',
+  'contact', 'copy', 'cpu', 'database', 'diamond', 'download', 'face-slightly-smiling', 'file', 'file-text',
+  'flag', 'folder', 'folder-open', 'git-branch', 'heart', 'hexagon', 'house', 'image', 'info', 'laptop',
+  'layers', 'lightbulb', 'link', 'lock', 'mail', 'map-pin', 'message-circle', 'message-square', 'minus',
+  'monitor', 'package', 'paperclip', 'pause', 'pencil', 'phone', 'play', 'plus', 'power', 'puzzle',
+  'redo-2', 'refresh-cw', 'repeat', 'rocket', 'search', 'send', 'server', 'settings', 'shield',
+  'smartphone', 'square', 'star', 'target', 'terminal', 'trash', 'triangle', 'triangle-alert', 'undo-2',
+  'upload', 'user', 'user-check', 'user-plus', 'users', 'wifi', 'workflow', 'zap'
+]);
+
 const iconPackIds = new Set();
+const iconIdsGlobal = new Map();
 const iconFolder = path.join(ROOT, 'icons');
 const iconPackFolders = fs.existsSync(iconFolder)
   ? fs.readdirSync(iconFolder, { withFileTypes: true }).filter((entry) => entry.isDirectory() && !entry.name.startsWith('.')).map((entry) => entry.name).sort()
@@ -447,6 +464,9 @@ for (const id of iconPackFolders) {
   for (const icon of pack.icons ?? []) {
     if (iconIds.has(icon.id)) error(`${base}/pack.json: duplicate icon ${icon.id}`);
     iconIds.add(icon.id);
+    if (BUILT_IN_ICONS.has(icon.id)) error(`${base}/pack.json: icon ${icon.id} collides with a built-in opmio icon`);
+    if (iconIdsGlobal.has(icon.id)) error(`${base}/pack.json: icon ${icon.id} is already used by icons/${iconIdsGlobal.get(icon.id)}`);
+    else iconIdsGlobal.set(icon.id, id);
     if (!categoryIds.has(icon.category)) error(`${base}/pack.json: ${icon.id} is in unknown category ${JSON.stringify(icon.category)}`);
     if (icon.keywords.length < 3) warn(`${base}/pack.json: ${icon.id} has only ${icon.keywords.length} keyword(s)`);
   }
@@ -478,6 +498,7 @@ for (const id of iconPackFolders) {
 
 // ---- Shape packs -----------------------------------------------------------
 
+const BUILT_IN_SHAPE_PACKS = new Set(['builtin-uml', 'builtin-er']);
 const shapePackIds = new Set();
 const shapeFolder = path.join(ROOT, 'shapes');
 const shapePackFolders = fs.existsSync(shapeFolder)
@@ -485,6 +506,7 @@ const shapePackFolders = fs.existsSync(shapeFolder)
   : [];
 const shapeIdsSeen = new Map();
 for (const id of shapePackFolders) {
+  if (BUILT_IN_SHAPE_PACKS.has(id)) error(`shapes/${id}: collides with a built-in shape pack`);
   shapePackIds.add(id);
   const base = `shapes/${id}`;
   const pack = readJson(`${base}/pack.json`);
@@ -510,10 +532,12 @@ for (const file of fs.existsSync(shapeFolder) ? fs.readdirSync(shapeFolder).filt
 
 // ---- Crew packs ------------------------------------------------------------
 
+const BUILT_IN_CREWS = new Set(['robot', 'cat', 'dog', 'panda', 'fox']);
 const crewFolder = path.join(ROOT, 'crews');
 const crewPackIds = new Set();
 for (const file of fs.existsSync(crewFolder) ? fs.readdirSync(crewFolder).filter((name) => name.endsWith('.json')).sort() : []) {
   const id = file.slice(0, -5);
+  if (BUILT_IN_CREWS.has(id)) error(`crews/${file}: id ${id} collides with a built-in crew avatar`);
   crewPackIds.add(id);
   const pack = readJson(`crews/${file}`);
   if (pack) {
@@ -524,8 +548,13 @@ for (const file of fs.existsSync(crewFolder) ? fs.readdirSync(crewFolder).filter
 
 // ---- Markdown interactive extensions ---------------------------------------
 
+const BUILT_IN_MARKDOWN_LANGS = new Set([
+  'opmio-plot', 'opmio-algo', 'opmio-sim', 'opmio-stage', 'opmio-diagram',
+  'opmio-math', 'opmio-chart', 'opmio-mind', 'mermaid'
+]);
 const markdownFolder = path.join(ROOT, 'markdown');
 const markdownPackIds = new Set();
+const markdownLangsSeen = new Map();
 for (const file of fs.existsSync(markdownFolder) ? fs.readdirSync(markdownFolder).filter((name) => name.endsWith('.json')).sort() : []) {
   const id = file.slice(0, -5);
   markdownPackIds.add(id);
@@ -533,6 +562,10 @@ for (const file of fs.existsSync(markdownFolder) ? fs.readdirSync(markdownFolder
   if (pack) {
     checkSchema(`markdown/${file}`, pack, 'markdown-pack');
     if (pack.id !== id) error(`markdown/${file}: id must be ${id}`);
+    const lang = typeof pack.language === 'string' ? pack.language.trim().toLowerCase() : '';
+    if (BUILT_IN_MARKDOWN_LANGS.has(lang)) error(`markdown/${file}: language ${lang} collides with a built-in Markdown language`);
+    if (lang && markdownLangsSeen.has(lang)) error(`markdown/${file}: language ${lang} is already used by markdown/${markdownLangsSeen.get(lang)}.json`);
+    else if (lang) markdownLangsSeen.set(lang, id);
   }
 }
 
@@ -564,7 +597,9 @@ const SUPPORTED_ICONS = [
   'rocket', 'zap', 'lightbulb', 'target', 'git-branch', 'list-tree', 'table', 'square-function',
   'image', 'folder', 'download', 'upload', 'settings', 'clock', 'bookmark', 'tag', 'heart',
   'trophy', 'feather', 'gem', 'bug', 'package', 'message-square', 'sticker', 'eye', 'anchor',
-  'play', 'copy', 'scaling', 'plug', 'puzzle'
+  'play', 'copy', 'scaling', 'plug', 'puzzle',
+  'dna', 'flask-conical', 'telescope', 'waves', 'waves-horizontal', 'atom', 'microscope',
+  'droplets', 'circuit-board', 'house', 'home', 'building-2', 'smartphone', 'leaf', 'compass', 'flame'
 ];
 
 function utf8Has(bytes, text) {
@@ -710,6 +745,9 @@ if (index) {
     for (const entry of Array.isArray(index[key]) ? index[key] : []) {
       if (typeof entry.author === 'string' && entry.author.trim() && !authorIds.has(entry.author)) {
         error(`index.json: ${key} ${entry.id} uses author ${JSON.stringify(entry.author)}, which is not in authors.json`);
+      }
+      if (typeof entry.icon === 'string' && entry.icon.trim() && !SUPPORTED_ICONS.includes(entry.icon)) {
+        warn(`index.json: ${key} ${entry.id} uses icon ${JSON.stringify(entry.icon)}, which is not in SUPPORTED_ICONS`);
       }
     }
   }

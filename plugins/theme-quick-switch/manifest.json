@@ -1,0 +1,50 @@
+{
+  "name": "theme-quick-switch",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "palette",
+  "color": "#db2777",
+  "description": "在顶部标题栏右侧放一条主题快切：九套内置主题一键切换，当前主题高亮，画布、思维导图与 Markdown 通用。",
+  "permissions": [
+    "ui_control"
+  ],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "theme",
+        "title": "主题快切",
+        "description": "九套内置主题一键切换，当前主题高亮",
+        "slot": "title_bar_right",
+        "icon": "palette",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            {
+              "type": "icon",
+              "name": "palette",
+              "size": 13,
+              "tone": "accent"
+            },
+            {
+              "type": "segmented",
+              "id": "theme",
+              "bind": "theme",
+              "options": [
+                { "label": "明亮", "value": "light", "action": { "type": "set_theme", "theme": "light" } },
+                { "label": "柔和", "value": "soft", "action": { "type": "set_theme", "theme": "soft" } },
+                { "label": "护眼", "value": "mint", "action": { "type": "set_theme", "theme": "mint" } },
+                { "label": "清透", "value": "clear", "action": { "type": "set_theme", "theme": "clear" } },
+                { "label": "流光", "value": "liquid", "action": { "type": "set_theme", "theme": "liquid" } },
+                { "label": "银灰", "value": "steel", "action": { "type": "set_theme", "theme": "steel" } },
+                { "label": "纸感", "value": "paper", "action": { "type": "set_theme", "theme": "paper" } },
+                { "label": "深色", "value": "dark", "action": { "type": "set_theme", "theme": "dark" } },
+                { "label": "午夜", "value": "navy", "action": { "type": "set_theme", "theme": "navy" } }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "导图结构切换条",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "brain",
+  "color": "#7c3aed",
+  "license": "MIT",
+  "description": "在思维导图底部居中放一条结构切换条，导图、逻辑、组织、时间线、鱼骨、括号六种结构一键切换，并可全部折叠或展开；右键可移到其他位置。",
+  "permissions": [
+    {
+      "key": "write_mindmap",
+      "title": "修改思维导图",
+      "detail": "切换导图结构、折叠或展开全部分支"
+    }
+  ]
+}

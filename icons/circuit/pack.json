@@ -197,7 +197,7 @@
       "keywords": ["电源轨", "vcc", "电源", "supply rail", "power rail", "供电", "正电源", "vdd"]
     },
     {
-      "id": "switch",
+      "id": "spst-switch",
       "name": "单刀开关",
       "en": "SPST Switch",
       "category": "switch-protect",
@@ -229,7 +229,7 @@
       "keywords": ["熔断器", "保险丝", "fuse", "过流保护", "熔丝", "overcurrent", "保护"]
     },
     {
-      "id": "circuit-breaker",
+      "id": "electrical-breaker",
       "name": "断路器",
       "en": "Circuit Breaker",
       "category": "switch-protect",

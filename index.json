@@ -3,6 +3,33 @@
   "source": "opmio-market 公共市场",
   "plugins": [
     {
+      "id": "add-flowchart",
+      "name": "流程图起步",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "workflow",
+      "color": "#2563eb",
+      "license": "MIT",
+      "description": "在当前页插入一个带判断分支的流程图起步：开始、第一步、判断、是 / 否两条分支与结束，六个图形和六条连线一次接好。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "在当前页加入开始、步骤、判断、两条分支与结束六个图形"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "把六个图形按流程顺序连成六条连线，并给判断的两条分支写上「是」「否」"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/add-flowchart/add-flowchart.opmio-plugin?v=ab057bae76e3",
+      "sha256": "ab057bae76e3849be62a1131a3114b2e43ad6dfb30e0b1d04370aa463243d4e8",
+      "size": 2893
+    },
+    {
       "id": "add-kanban",
       "name": "三列看板",
       "author": "opmio-market",
@@ -25,6 +52,33 @@
       "size": 2474
     },
     {
+      "id": "add-org-chart",
+      "name": "组织架构图起步",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "list-tree",
+      "color": "#7c3aed",
+      "license": "MIT",
+      "description": "在当前页插入一张三层组织架构起步：负责人下面是产品、研发、市场三个部门，每个部门带两个岗位，十个图形与九条连线已接好。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "在当前页加入负责人、三个部门与六个岗位共十个图形"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "把负责人连到三个部门、每个部门连到它的两个岗位，共九条连线"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/add-org-chart/add-org-chart.opmio-plugin?v=f0a0303d32ba",
+      "sha256": "f0a0303d32bab543ac8c51010f63ff2b004b06d74a294038099ecac0224c242c",
+      "size": 3023
+    },
+    {
       "id": "add-quadrant",
       "name": "四象限板",
       "author": "opmio-market",
@@ -45,6 +99,28 @@
       "download": "https://market.opmio.app/plugins/add-quadrant/add-quadrant.opmio-plugin?v=20473d75a9a4",
       "sha256": "20473d75a9a43e2f827445cbb1696a054640ae13f8c48fe170741205f18bc9db",
       "size": 2541
+    },
+    {
+      "id": "add-timeline",
+      "name": "时间线起步",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "clock",
+      "color": "#0891b2",
+      "license": "MIT",
+      "description": "在当前页插入一条横向时间线：一根细轴线横贯页面，起点、阶段与目标五个彩色标签沿轴线上下交替。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "在当前页加入一根细轴线与五个里程碑标签，共六个图形"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/add-timeline/add-timeline.opmio-plugin?v=00e8152bb978",
+      "sha256": "00e8152bb9788c9396ee326454a39ca866419658846763dc473d9b9d92ef7497",
+      "size": 2510
     },
     {
       "id": "align-left-layout",
@@ -123,6 +199,38 @@
       "size": 2572
     },
     {
+      "id": "doc-checkup",
+      "name": "文档体检",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "bug",
+      "color": "#059669",
+      "license": "MIT",
+      "description": "给当前文档做一次只读体检：画布查图形重叠、空文字与重复文字，Markdown 查标题跳级、未完成任务、空链接与过长段落，导图查分支过深与过长主题，结果按严重程度列在面板里。点画布左上角的「文档体检」即可打开，右键可移动这个胶囊。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取画布图形的位置与文字，用于查重叠、空文字与重复文字"
+        },
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "读取正文，用于查标题跳级、代码块、链接与段落长度"
+        },
+        {
+          "key": "read_mindmap",
+          "title": "读取思维导图",
+          "detail": "读取导图大纲，用于查分支深度与过长主题"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/doc-checkup/doc-checkup.opmio-plugin?v=c050bcf6b0eb",
+      "sha256": "c050bcf6b0eb960c5c87d66c05662a4ad1f72c6669051576cd3fc48d9d3c13db",
+      "size": 7469
+    },
+    {
       "id": "grid-3x3-layout",
       "name": "九宫格",
       "author": "opmio-market",
@@ -150,6 +258,44 @@
       "size": 2315
     },
     {
+      "id": "mind-structure-bar",
+      "name": "导图结构切换条",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "brain",
+      "color": "#7c3aed",
+      "license": "MIT",
+      "description": "在思维导图底部居中放一条结构切换条，导图、逻辑、组织、时间线、鱼骨、括号六种结构一键切换，并可全部折叠或展开；右键可移到其他位置。",
+      "permissions": [
+        {
+          "key": "write_mindmap",
+          "title": "修改思维导图",
+          "detail": "切换导图结构、折叠或展开全部分支"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/mind-structure-bar/mind-structure-bar.opmio-plugin?v=b2d4a6414f59",
+      "sha256": "b2d4a6414f59ae260c9d071fabf5d2da3ea94b57f9b6713e4c3dd8616c3194ca",
+      "size": 2204
+    },
+    {
+      "id": "present-bar",
+      "name": "演示条",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "presentation",
+      "color": "#0ea5e9",
+      "license": "MIT",
+      "description": "在画布底部居中放一条演示条：画笔随手标注、一键回到选择、适应画布与 100%、收起或展开侧栏与检查器，讲图时不用再找菜单；不需要任何权限，右键可移到其他位置。",
+      "permissions": [],
+      "download": "https://market.opmio.app/plugins/present-bar/present-bar.opmio-plugin?v=ab7ecaa2f817",
+      "sha256": "ab7ecaa2f81728f05b23734a35e5a81993bc4fab84d46efa585ddc34717c0760",
+      "size": 2164
+    },
+    {
       "id": "single-row-layout",
       "name": "单行横排",
       "author": "opmio-market",
@@ -175,6 +321,28 @@
       "download": "https://market.opmio.app/plugins/single-row-layout/single-row-layout.opmio-plugin?v=c27103422218",
       "sha256": "c271034222185ccf739ca370ed12d866051dbd092efe8314cf39595770912510",
       "size": 2258
+    },
+    {
+      "id": "theme-quick-switch",
+      "name": "主题快切",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "着色",
+      "categoryKey": "color",
+      "icon": "palette",
+      "color": "#db2777",
+      "license": "MIT",
+      "description": "在顶部标题栏右侧放一条主题快切：明亮、柔和、护眼、清透、流光、银灰、纸感、深色、午夜九套内置主题一键切换，当前主题高亮，画布、思维导图与 Markdown 通用；右键可移到其他位置。",
+      "permissions": [
+        {
+          "key": "ui_control",
+          "title": "控制界面与主题",
+          "detail": "点击时切换应用主题"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/theme-quick-switch/theme-quick-switch.opmio-plugin?v=3202891c97a7",
+      "sha256": "3202891c97a7149b4c7bca500a49be9d637cd4ff74bf1348576bda36b15f7bc8",
+      "size": 2126
     },
     {
       "id": "three-column-layout",
@@ -1010,9 +1178,9 @@
       "icon": "layout-grid",
       "color": "#c55a11",
       "nodes": 20,
-      "download": "https://market.opmio.app/templates/mind/annual-review.json?v=e2e5a6b848f9",
-      "sha256": "e2e5a6b848f90563386c178f203dc7f1cbcab036e5a3b398fcbf94a84a6386c4",
-      "size": 3380
+      "download": "https://market.opmio.app/templates/mind/annual-review.json?v=6ddcaabbda00",
+      "sha256": "6ddcaabbda00adae1e0a0d3ba15b324721b79e3d324ef8c7e77a26c3d59c703b",
+      "size": 3379
     }
   ],
   "icons": [
@@ -1044,9 +1212,9 @@
       "color": "#14966b",
       "count": 30,
       "categories": 5,
-      "download": "https://market.opmio.app/icons/biology.json?v=cb7f5290c61f",
-      "sha256": "cb7f5290c61f53cf8a8ef0a510f601afd2b575e933bcfa39b806790f6821c2bb",
-      "size": 29011
+      "download": "https://market.opmio.app/icons/biology.json?v=a0ae51ce70b3",
+      "sha256": "a0ae51ce70b3c0be5197dc4ce8806e7751ab756866cbb4c7232bc2cd8fe41dbb",
+      "size": 29027
     },
     {
       "id": "chemistry",
@@ -1076,9 +1244,9 @@
       "color": "#d97706",
       "count": 30,
       "categories": 5,
-      "download": "https://market.opmio.app/icons/circuit.json?v=f0d117f77b68",
-      "sha256": "f0d117f77b689373a0830580bcf943bc5267adbe87feedb5218a3fd05bbd14f9",
-      "size": 24765
+      "download": "https://market.opmio.app/icons/circuit.json?v=154b51fa7240",
+      "sha256": "154b51fa7240f5e03cdc19fd1eee394c4f25e17ecb2c4f207db1d80b26f271e1",
+      "size": 24773
     },
     {
       "id": "research",
@@ -1092,9 +1260,9 @@
       "color": "#6d5bd0",
       "count": 30,
       "categories": 5,
-      "download": "https://market.opmio.app/icons/research.json?v=1c31ab48e1e0",
-      "sha256": "1c31ab48e1e06648ecf123016f59a7b8787c2186fa0e8d560454191599023d59",
-      "size": 31085
+      "download": "https://market.opmio.app/icons/research.json?v=297caa4b2f50",
+      "sha256": "297caa4b2f504f52d2a2b75ab9a51c4cd4a740cd025475fc4a4228ef64239d6d",
+      "size": 31091
     },
     {
       "id": "water",
@@ -1129,6 +1297,38 @@
       "download": "https://market.opmio.app/shapes/bpmn-core.json?v=80e32c13d295",
       "sha256": "80e32c13d29522ce7164c736c145f0c2b313d97e6d4f409980ea3f8a04d922f0",
       "size": 7285
+    },
+    {
+      "id": "chemistry-lab",
+      "name": "化学实验图形",
+      "english": "Chemistry Lab Shapes",
+      "summary": "46 个原创化学实验图形：圆底烧瓶、容量瓶、蒸馏烧瓶、试管架、量筒、滴定管、分液漏斗、冷凝管等玻璃仪器，酒精灯、煤气灯、坩埚、三脚架等加热器具，温度计、pH 计、天平、铁架台等计量器具，蒸馏、过滤、滴定、回流等成套装置，以及安全防护与实验记录图形。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "sparkles",
+      "color": "#059669",
+      "count": 46,
+      "categories": 6,
+      "download": "https://market.opmio.app/shapes/chemistry-lab.json?v=7be576207dd9",
+      "sha256": "7be576207dd9219ebfd798c06a93981a1e0e631bfe31a455a54ac7732e8dcd1e",
+      "size": 48753
+    },
+    {
+      "id": "circuit-symbols",
+      "name": "电路图形",
+      "english": "Circuit Diagram Shapes",
+      "summary": "48 个原创电路符号，覆盖无源元件、半导体器件、电源与参考、开关与保护、信号与测量、数字与逻辑六大类，统一引线与标签区，适合快速绘制电路示意与教学图。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "zap",
+      "color": "#d97706",
+      "count": 48,
+      "categories": 6,
+      "download": "https://market.opmio.app/shapes/circuit-symbols.json?v=9093eb0f8a35",
+      "sha256": "9093eb0f8a357a120f05a0e52caa1f4dc3859bdcd1b2c2a61fc1692ca53eeb72",
+      "size": 47655
     },
     {
       "id": "cloud-basic",
@@ -1179,6 +1379,38 @@
       "size": 7661
     },
     {
+      "id": "home-plan",
+      "name": "房屋设计图形",
+      "english": "Home Design Shapes",
+      "summary": "49 个原创房屋平面图图形，覆盖墙体与门窗、楼梯与设施、客厅与卧室家具、厨房与卫生间设备、照明电气符号和标注符号，按统一的平面图画法绘制。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "layout-grid",
+      "color": "#b2643c",
+      "count": 49,
+      "categories": 7,
+      "download": "https://market.opmio.app/shapes/home-plan.json?v=e0423bdc493c",
+      "sha256": "e0423bdc493c53e1b88a3c649dd94636b6800511ef11d96a6430a513318fc189",
+      "size": 40874
+    },
+    {
+      "id": "industry-scenes",
+      "name": "行业场景图形",
+      "english": "Industry Scene Shapes",
+      "summary": "40 个原创行业场景图形，覆盖企业与组织、生产制造、物流供应链、能源电力、医疗健康、零售电商、农业食品、文旅教育八大行业，统一符号加名字布局，适合行业分析与方案汇报。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "globe",
+      "color": "#4f46e5",
+      "count": 40,
+      "categories": 8,
+      "download": "https://market.opmio.app/shapes/industry-scenes.json?v=2bcd5f12293d",
+      "sha256": "2bcd5f12293df063e911f2c73fa420dafe52abf111b2b4e0af861d091cbc55ee",
+      "size": 47149
+    },
+    {
       "id": "network-topology",
       "name": "网络拓扑图形",
       "english": "Network Topology Shapes",
@@ -1209,6 +1441,22 @@
       "download": "https://market.opmio.app/shapes/science-figures.json?v=c82e7f48cb42",
       "sha256": "c82e7f48cb42cae24083ad2364f6fb2f736019b946b50374cbd19a6d181bb04f",
       "size": 7656
+    },
+    {
+      "id": "ui-wireframe",
+      "name": "界面原型图形",
+      "english": "UI Wireframe Shapes",
+      "summary": "40 个原创界面原型图形，覆盖设备框架、输入控件、导航、内容媒体占位、反馈状态与标注流转，统一线框语汇，适合在白板上拼搭界面草图。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "layout-template",
+      "color": "#db2777",
+      "count": 40,
+      "categories": 6,
+      "download": "https://market.opmio.app/shapes/ui-wireframe.json?v=643549934204",
+      "sha256": "643549934204fd30eea97f30a8d2aff4a2aeae88455be4367594bd5476195632",
+      "size": 32963
     }
   ],
   "crews": [

@@ -229,7 +229,7 @@
       "keywords": ["巡视器", "火星车", "月球车", "rover", "火星探测", "行星探测", "mast", "wheels"]
     },
     {
-      "id": "rocket",
+      "id": "space-rocket",
       "name": "火箭",
       "en": "Rocket",
       "category": "exploration",

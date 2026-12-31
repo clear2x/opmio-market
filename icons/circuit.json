@@ -373,7 +373,7 @@
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.4 4.8h15.2\"/> <path d=\"M12 20.4V8.4M10.2 9.8 12 7.2l1.8 2.6\"/>\n</svg>"
     },
     {
-      "id": "switch",
+      "id": "spst-switch",
       "name": "单刀开关",
       "en": "SPST Switch",
       "category": "switch-protect",
@@ -443,7 +443,7 @@
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.1 12h17.8\"/> <rect x=\"6.4\" y=\"9.7\" width=\"11.2\" height=\"4.6\" rx=\"0.5\"/>\n</svg>"
     },
     {
-      "id": "circuit-breaker",
+      "id": "electrical-breaker",
       "name": "断路器",
       "en": "Circuit Breaker",
       "category": "switch-protect",

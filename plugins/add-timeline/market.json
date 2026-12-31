@@ -1,0 +1,17 @@
+{
+  "name": "时间线起步",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "clock",
+  "color": "#0891b2",
+  "license": "MIT",
+  "description": "在当前页插入一条横向时间线：一根细轴线横贯页面，起点、阶段与目标五个彩色标签沿轴线上下交替。",
+  "permissions": [
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "在当前页加入一根细轴线与五个里程碑标签，共六个图形"
+    }
+  ]
+}

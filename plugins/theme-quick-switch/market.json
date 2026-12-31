@@ -1,0 +1,17 @@
+{
+  "name": "主题快切",
+  "author": "opmio-market",
+  "category": "着色",
+  "categoryKey": "color",
+  "icon": "palette",
+  "color": "#db2777",
+  "license": "MIT",
+  "description": "在顶部标题栏右侧放一条主题快切：明亮、柔和、护眼、清透、流光、银灰、纸感、深色、午夜九套内置主题一键切换，当前主题高亮，画布、思维导图与 Markdown 通用；右键可移到其他位置。",
+  "permissions": [
+    {
+      "key": "ui_control",
+      "title": "控制界面与主题",
+      "detail": "点击时切换应用主题"
+    }
+  ]
+}

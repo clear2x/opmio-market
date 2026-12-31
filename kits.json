@@ -87,7 +87,67 @@
         "palettes": ["blueprint", "terminal"],
         "templates": ["experiment-design"],
         "icons": ["circuit", "research"],
-        "shapes": ["science-figures"],
+        "shapes": ["circuit-symbols", "science-figures"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "home-design",
+      "name": "房屋设计包",
+      "en": "Home Design Kit",
+      "summary": "门窗楼梯与全套家具的平面图形，配上工作室配色与琥珀主题，画户型、软装方案与装修计划。",
+      "audience": "室内设计师、装修业主、房产经纪与家居博主",
+      "items": {
+        "themes": ["amber", "atelier"],
+        "palettes": ["workshop", "print"],
+        "templates": ["roadmap", "meeting-notes"],
+        "icons": [],
+        "shapes": ["home-plan", "flowchart"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "chemistry-lab",
+      "name": "化学实验包",
+      "en": "Chemistry Lab Kit",
+      "summary": "玻璃仪器、加热器具与成套装置的图形，加上实验设计模版与期刊配色，画实验流程与装置图。",
+      "audience": "化学教师、中学生与高校实验室、实验记录与论文作者",
+      "items": {
+        "themes": ["scholar", "graphite"],
+        "palettes": ["journal", "okabe-ito"],
+        "templates": ["experiment-design", "lesson-plan"],
+        "icons": ["chemistry", "research"],
+        "shapes": ["chemistry-lab", "science-figures", "circuit-symbols"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "industry-analysis",
+      "name": "行业分析包",
+      "en": "Industry Analysis Kit",
+      "summary": "覆盖制造、物流、能源、医疗、零售、农业、文旅与企业的场景图形，配靛青主题与海岸配色，画行业全景与商业画布。",
+      "audience": "咨询顾问、行业研究员、产品与市场团队",
+      "items": {
+        "themes": ["indigo", "office"],
+        "palettes": ["coast", "print"],
+        "templates": ["system-architecture", "retro-quadrant", "okr-planning"],
+        "icons": ["atlas"],
+        "shapes": ["industry-scenes", "flowchart"],
+        "plugins": []
+      }
+    },
+    {
+      "id": "ui-wireframe",
+      "name": "界面原型包",
+      "en": "UI Wireframe Kit",
+      "summary": "设备框架、控件、导航与状态反馈的线框图形，配晨雾主题与柑橘配色，在白板上快速搭界面草图与用户流程。",
+      "audience": "产品经理、交互与视觉设计师、创业团队",
+      "items": {
+        "themes": ["morning-mist", "polar-night"],
+        "palettes": ["citrus", "dusk"],
+        "templates": ["user-journey", "release-flow", "roadmap"],
+        "icons": ["atlas"],
+        "shapes": ["ui-wireframe", "flowchart"],
         "plugins": []
       }
     },
