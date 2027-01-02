@@ -1,0 +1,48 @@
+{
+  "name": "markdown-outline-toc",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "list-tree",
+  "color": "#7c3aed",
+  "description": "Markdown 长文大纲与待办看板：实时显示各章节字数与阅读时长，支持在面板直接勾选/取消正文待办项，一键给全部标题自动编号或清除编号，并生成目录树。",
+  "permissions": [
+    "read_markdown",
+    "write_markdown",
+    "clipboard"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "markdown-outline-toc.open",
+        "title": "打开大纲与待办看板",
+        "description": "查看章节字数分布、交互勾选待办并自动编号标题",
+        "permissions": ["read_markdown"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "md-outline-btn",
+        "title": "大纲看板",
+        "description": "查看章节字数与待办进度，一键编号标题",
+        "slot": "stage_top_right",
+        "editors": ["markdown"],
+        "icon": "list-tree",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "list-tree", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "大纲 & 待办",
+              "tooltip": "打开章节字数分布、交互勾选待办与标题自动编号面板",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

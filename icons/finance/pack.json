@@ -1,0 +1,446 @@
+{
+  "format": 1,
+  "id": "finance",
+  "name": "金融与商业图符",
+  "en": "Finance & Business Icons",
+  "tagline": "从 K 线、报表到增长漏斗，一套讲清商业逻辑。",
+  "summary": "30 枚原创金融与商业分析线稿图符：交易行情、财务报表、支付银行、风控合规与商业增长指标。",
+  "description": "适用于商业模式画布、财务汇报、投研分析、SaaS 增长指标与金融科技架构图的原创线稿图符。保持 24 × 24 网格与 1.75 统一描边，涵盖市场行情、财务会计、银行支付、风险合规与商业增长五大类共 30 枚。",
+  "note": "原创金融与商业线稿，MIT 开源发布。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "trophy",
+  "color": "#0f766e",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "market",
+      "name": "市场交易",
+      "en": "Markets & Trading",
+      "color": "#0f766e",
+      "description": "K 线、牛熊趋势、盘口与资产组合。"
+    },
+    {
+      "id": "accounting",
+      "name": "财务报表",
+      "en": "Accounting & Ledger",
+      "color": "#2563eb",
+      "description": "资产负债表、现金流、利润率与税务台账。"
+    },
+    {
+      "id": "banking",
+      "name": "银行支付",
+      "en": "Banking & Payments",
+      "color": "#7c3aed",
+      "description": "金库、跨境电汇、扫码支付与托管担保。"
+    },
+    {
+      "id": "risk",
+      "name": "风控合规",
+      "en": "Risk & Compliance",
+      "color": "#d97706",
+      "description": "KYC 认证、风控仪表、对冲平衡与合同印章。"
+    },
+    {
+      "id": "growth",
+      "name": "商业增长",
+      "en": "Growth & SaaS",
+      "color": "#e11d48",
+      "description": "转化漏斗、留存闭环、ARR 与定价分层。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "candlestick-chart",
+      "name": "K 线行情",
+      "en": "Candlestick Chart",
+      "category": "market",
+      "summary": "包含高低影线与实体柱的金融 K 线图。",
+      "keywords": [
+        "k线",
+        "candlestick",
+        "股票",
+        "交易"
+      ]
+    },
+    {
+      "id": "bull-trend",
+      "name": "上升趋势",
+      "en": "Bullish Trend",
+      "category": "market",
+      "summary": "持续走高突破阻力位的上涨走势箭头。",
+      "keywords": [
+        "牛市",
+        "上涨",
+        "增长趋势",
+        "bull"
+      ]
+    },
+    {
+      "id": "bear-trend",
+      "name": "下行趋势",
+      "en": "Bearish Trend",
+      "category": "market",
+      "summary": "阶段性回调或下行趋势折线箭头。",
+      "keywords": [
+        "熊市",
+        "下跌",
+        "回撤",
+        "bear"
+      ]
+    },
+    {
+      "id": "portfolio-pie",
+      "name": "资产配置盘",
+      "en": "Portfolio Allocation",
+      "category": "market",
+      "summary": "多类资产权重切分的环形配置图。",
+      "keywords": [
+        "资产配置",
+        "portfolio",
+        "投资组合",
+        "权重"
+      ]
+    },
+    {
+      "id": "order-book",
+      "name": "买卖盘口",
+      "en": "Order Book",
+      "category": "market",
+      "summary": "买盘与卖盘挂单深度对比条。",
+      "keywords": [
+        "盘口",
+        "order-book",
+        "撮合",
+        "深度"
+      ]
+    },
+    {
+      "id": "dividend-coin",
+      "name": "分红收益",
+      "en": "Dividend Coin",
+      "category": "market",
+      "summary": "周期派息与资本回报货币符号。",
+      "keywords": [
+        "分红",
+        "股息",
+        "收益",
+        "dividend"
+      ]
+    },
+    {
+      "id": "balance-sheet",
+      "name": "资产负债表",
+      "en": "Balance Sheet",
+      "category": "accounting",
+      "summary": "资产与负债权益平衡的双栏财务表。",
+      "keywords": [
+        "资产负债表",
+        "财报",
+        "balance-sheet",
+        "会计"
+      ]
+    },
+    {
+      "id": "cash-flow",
+      "name": "现金流向",
+      "en": "Cash Flow",
+      "category": "accounting",
+      "summary": "资金流入与流出双向循环的现金流符号。",
+      "keywords": [
+        "现金流",
+        "cashflow",
+        "资金流",
+        "回款"
+      ]
+    },
+    {
+      "id": "profit-margin",
+      "name": "毛利百分比",
+      "en": "Profit Margin",
+      "category": "accounting",
+      "summary": "衡量营收盈利效率的百分比徽标。",
+      "keywords": [
+        "利润率",
+        "毛利",
+        "margin",
+        "百分比"
+      ]
+    },
+    {
+      "id": "tax-ledger",
+      "name": "税务台账",
+      "en": "Tax Ledger",
+      "category": "accounting",
+      "summary": "装订规范的记账凭证与税务核对册。",
+      "keywords": [
+        "税务",
+        "台账",
+        "账本",
+        "ledger"
+      ]
+    },
+    {
+      "id": "invoice-sheet",
+      "name": "商业发票",
+      "en": "Commercial Invoice",
+      "category": "accounting",
+      "summary": "锯齿底边的结算单据与收据票据。",
+      "keywords": [
+        "发票",
+        "账单",
+        "invoice",
+        "结算"
+      ]
+    },
+    {
+      "id": "audit-stamp",
+      "name": "审计核章",
+      "en": "Audit Stamp",
+      "category": "accounting",
+      "summary": "财务复核盖章与合规审验印章。",
+      "keywords": [
+        "审计",
+        "印章",
+        "核准",
+        "stamp"
+      ]
+    },
+    {
+      "id": "bank-building",
+      "name": "银行机构",
+      "en": "Bank Institution",
+      "category": "banking",
+      "summary": "经典柱廊建筑轮廓代表的银行与清算行。",
+      "keywords": [
+        "银行",
+        "bank",
+        "金融机构",
+        "清算"
+      ]
+    },
+    {
+      "id": "wire-transfer",
+      "name": "跨境汇款",
+      "en": "Wire Transfer",
+      "category": "banking",
+      "summary": "跨账户与跨地区实时资金清算流转。",
+      "keywords": [
+        "转账",
+        "电汇",
+        "清算",
+        "transfer"
+      ]
+    },
+    {
+      "id": "credit-card-chip",
+      "name": "银行卡芯片",
+      "en": "Payment Card",
+      "category": "banking",
+      "summary": "带安全芯片的银行卡与在线收单通道。",
+      "keywords": [
+        "银行卡",
+        "信用卡",
+        "支付",
+        "card"
+      ]
+    },
+    {
+      "id": "qr-pay",
+      "name": "扫码收款",
+      "en": "QR Payment",
+      "category": "banking",
+      "summary": "移动端二维码收付款与聚合支付入口。",
+      "keywords": [
+        "扫码支付",
+        "二维码",
+        "qr",
+        "收款"
+      ]
+    },
+    {
+      "id": "escrow-lock",
+      "name": "资金托管",
+      "en": "Escrow Account",
+      "category": "banking",
+      "summary": "受第三方安全监管锁定的担保托管资金。",
+      "keywords": [
+        "托管",
+        "担保",
+        "escrow",
+        "资金安全"
+      ]
+    },
+    {
+      "id": "wallet-safe",
+      "name": "数字钱包",
+      "en": "Digital Wallet",
+      "category": "banking",
+      "summary": "承载多币种余额与快捷扣款的数字钱包。",
+      "keywords": [
+        "钱包",
+        "wallet",
+        "余额",
+        "账户"
+      ]
+    },
+    {
+      "id": "kyc-badge",
+      "name": "KYC 实名认证",
+      "en": "KYC Verification",
+      "category": "risk",
+      "summary": "客户身份核验与反洗钱准入徽章。",
+      "keywords": [
+        "kyc",
+        "实名",
+        "身份认证",
+        "准入"
+      ]
+    },
+    {
+      "id": "risk-gauge",
+      "name": "风险评级表",
+      "en": "Risk Gauge",
+      "category": "risk",
+      "summary": "划分低中高风险区间的实时预警仪表盘。",
+      "keywords": [
+        "风控",
+        "风险评级",
+        "risk",
+        "预警"
+      ]
+    },
+    {
+      "id": "compliance-doc",
+      "name": "合规审计文档",
+      "en": "Compliance Doc",
+      "category": "risk",
+      "summary": "通过法规审查并打勾签发的合规文档。",
+      "keywords": [
+        "合规",
+        "法务",
+        "compliance",
+        "内控"
+      ]
+    },
+    {
+      "id": "hedge-balance",
+      "name": "对冲天平",
+      "en": "Risk Hedging Scale",
+      "category": "risk",
+      "summary": "多空头寸与收益风险平衡的杠杆天平。",
+      "keywords": [
+        "对冲",
+        "天平",
+        "风险平衡",
+        "hedge"
+      ]
+    },
+    {
+      "id": "contract-seal",
+      "name": "合同签署",
+      "en": "Contract Seal",
+      "category": "risk",
+      "summary": "带法务签章与确认线的正式商业合同。",
+      "keywords": [
+        "合同",
+        "签约",
+        "contract",
+        "协议"
+      ]
+    },
+    {
+      "id": "cap-table",
+      "name": "股权结构表",
+      "en": "Cap Table",
+      "category": "risk",
+      "summary": "创始团队、投资方与期权池股权占比结构。",
+      "keywords": [
+        "股权",
+        "融资",
+        "captable",
+        "股东"
+      ]
+    },
+    {
+      "id": "funnel-stage",
+      "name": "转化漏斗",
+      "en": "Conversion Funnel",
+      "category": "growth",
+      "summary": "从获客曝光逐层筛选至付费成交的漏斗。",
+      "keywords": [
+        "漏斗",
+        "转化率",
+        "funnel",
+        "销售"
+      ]
+    },
+    {
+      "id": "retention-loop",
+      "name": "留存飞轮",
+      "en": "Retention Loop",
+      "category": "growth",
+      "summary": "用户复访、产出与口碑推荐的增长飞轮。",
+      "keywords": [
+        "留存",
+        "飞轮",
+        "retention",
+        "复购"
+      ]
+    },
+    {
+      "id": "unit-economics",
+      "name": "LTV/CAC 模型",
+      "en": "Unit Economics",
+      "category": "growth",
+      "summary": "客户生命周期价值与获客成本双柱对比。",
+      "keywords": [
+        "ltv",
+        "cac",
+        "单位经济",
+        "roi"
+      ]
+    },
+    {
+      "id": "arr-metric",
+      "name": "ARR 经常性收入",
+      "en": "ARR Metric",
+      "category": "growth",
+      "summary": "阶梯式稳步攀升的年度订阅收入指标。",
+      "keywords": [
+        "arr",
+        "mrr",
+        "订阅收入",
+        "saas"
+      ]
+    },
+    {
+      "id": "pricing-tier",
+      "name": "分级定价方案",
+      "en": "Pricing Tiers",
+      "category": "growth",
+      "summary": "免费版、专业版与企业版三栏定价卡片。",
+      "keywords": [
+        "定价",
+        "会员",
+        "pricing",
+        "套餐"
+      ]
+    },
+    {
+      "id": "supply-link",
+      "name": "供应链协同",
+      "en": "Supply Chain Link",
+      "category": "growth",
+      "summary": "上游原料、生产与下游履约节点紧扣链环。",
+      "keywords": [
+        "供应链",
+        "履约",
+        "物流链",
+        "supply"
+      ]
+    }
+  ]
+}

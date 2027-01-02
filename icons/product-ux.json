@@ -1,0 +1,476 @@
+{
+  "format": 1,
+  "id": "product-ux",
+  "name": "产品与交互设计图符",
+  "en": "Product & UX Design Icons",
+  "tagline": "手势、控件、用户研究与敏捷交付的完整设计符号。",
+  "summary": "30 枚原创产品经理与交互设计师线稿图符：触控手势、界面组件、用户研究、增长转化与设计研发交付。",
+  "description": "面向产品 PRD、交互流程图、用户旅程地图与设计评审会打造的原创线稿图标包。24 × 24 网格、1.75 描边，覆盖交互手势、界面控件、用户研究、商业增长与敏捷协作五大类共 30 枚。",
+  "note": "原创产品与交互设计线稿，MIT 开源发布。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "smartphone",
+  "color": "#db2777",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "gestures",
+      "name": "交互手势",
+      "en": "Gestures",
+      "color": "#db2777",
+      "description": "点击、滑动、缩放、拖拽与鼠标触发动作。"
+    },
+    {
+      "id": "components",
+      "name": "界面组件",
+      "en": "UI Components",
+      "color": "#2563eb",
+      "description": "弹窗、抽屉、开关、标签栏与骨架加载态。"
+    },
+    {
+      "id": "research-ux",
+      "name": "用户研究",
+      "en": "User Research",
+      "color": "#0891b2",
+      "description": "用户画像、访谈、旅程地图、A/B 分流与热力图。"
+    },
+    {
+      "id": "conversion",
+      "name": "增长转化",
+      "en": "Growth & Monetization",
+      "color": "#d97706",
+      "description": "新手引导、推送红点、付费墙与裂变邀请。"
+    },
+    {
+      "id": "handoff",
+      "name": "协作交付",
+      "en": "Design Handoff",
+      "color": "#059669",
+      "description": "设计稿框架、Token、标注交付与迭代看板。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "tap-gesture",
+      "name": "轻点触控",
+      "en": "Tap Gesture",
+      "category": "gestures",
+      "summary": "移动端单指点击交互与波纹反馈。",
+      "keywords": [
+        "点击",
+        "触控",
+        "tap",
+        "手势"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M12 10v9M9 16l3 3 3-3\"/>\n</svg>"
+    },
+    {
+      "id": "swipe-gesture",
+      "name": "左右滑动",
+      "en": "Swipe Gesture",
+      "category": "gestures",
+      "summary": "横向滑动切换页面或触发列表操作。",
+      "keywords": [
+        "滑动",
+        "swipe",
+        "手势",
+        "切换"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4\"/>\n</svg>"
+    },
+    {
+      "id": "pinch-zoom",
+      "name": "双指缩放",
+      "en": "Pinch Zoom",
+      "category": "gestures",
+      "summary": "画布与图片双指捏合放大缩小手势。",
+      "keywords": [
+        "缩放",
+        "pinch",
+        "捏合",
+        "手势"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 4l6 6M4 9V4h5M20 20l-6-6M20 15v5h-5\"/>\n</svg>"
+    },
+    {
+      "id": "drag-handle",
+      "name": "拖拽排序",
+      "en": "Drag Handle",
+      "category": "gestures",
+      "summary": "列表与看板卡片可拖拽重排的六点把手。",
+      "keywords": [
+        "拖拽",
+        "排序",
+        "drag",
+        "句柄"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"9\" cy=\"6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9\" cy=\"12\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"12\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9\" cy=\"18\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"18\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "cursor-click",
+      "name": "指针点击",
+      "en": "Pointer Click",
+      "category": "gestures",
+      "summary": "桌面端鼠标指针命中触发交互态。",
+      "keywords": [
+        "鼠标",
+        "指针",
+        "cursor",
+        "click"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 4l6 15 2.2-5.2L19 11.5 5 4z\"/><path d=\"M14 14l5 5\"/>\n</svg>"
+    },
+    {
+      "id": "long-press",
+      "name": "长按唤起",
+      "en": "Long Press",
+      "category": "gestures",
+      "summary": "按住触发快捷菜单的双圈按压反馈。",
+      "keywords": [
+        "长按",
+        "press",
+        "菜单",
+        "触发"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"3\"/><circle cx=\"12\" cy=\"12\" r=\"7.5\"/>\n</svg>"
+    },
+    {
+      "id": "modal-dialog",
+      "name": "模态弹窗",
+      "en": "Modal Dialog",
+      "category": "components",
+      "summary": "居中覆盖确认框与标题栏关闭按钮。",
+      "keywords": [
+        "弹窗",
+        "modal",
+        "对话框",
+        "弹层"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 9h18M16 7h2M7 14h10\"/>\n</svg>"
+    },
+    {
+      "id": "toast-banner",
+      "name": "轻提示条",
+      "en": "Toast Notification",
+      "category": "components",
+      "summary": "操作完成后的非阻塞浮层反馈胶囊。",
+      "keywords": [
+        "轻提示",
+        "toast",
+        "反馈",
+        "snackbar"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"4\"/><circle cx=\"8\" cy=\"12\" r=\"1.4\"/><path d=\"M12 12h5\"/>\n</svg>"
+    },
+    {
+      "id": "drawer-panel",
+      "name": "侧边抽屉",
+      "en": "Side Drawer",
+      "category": "components",
+      "summary": "由屏幕边缘滑出的辅助详情抽屉面板。",
+      "keywords": [
+        "抽屉",
+        "侧边栏",
+        "drawer",
+        "面板"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M14 4v16M16.5 9h2M16.5 13h2\"/>\n</svg>"
+    },
+    {
+      "id": "tab-bar",
+      "name": "底部导航栏",
+      "en": "Bottom Tab Bar",
+      "category": "components",
+      "summary": "移动端多页签切换底栏布局组件。",
+      "keywords": [
+        "标签栏",
+        "tabbar",
+        "导航",
+        "移动端"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 15h18M7.5 17.5h1M11.5 17.5h1M15.5 17.5h1\"/>\n</svg>"
+    },
+    {
+      "id": "toggle-pill",
+      "name": "开关控件",
+      "en": "Toggle Switch",
+      "category": "components",
+      "summary": "二元状态切换的圆角滑动开关。",
+      "keywords": [
+        "开关",
+        "toggle",
+        "设置项",
+        "控件"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"4\"/><circle cx=\"16\" cy=\"12\" r=\"2.2\"/>\n</svg>"
+    },
+    {
+      "id": "skeleton-loader",
+      "name": "骨架屏加载",
+      "en": "Skeleton Loader",
+      "category": "components",
+      "summary": "内容加载前的占位灰块与脉冲骨架态。",
+      "keywords": [
+        "骨架屏",
+        "skeleton",
+        "加载",
+        "占位"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"7\" cy=\"8\" r=\"2.5\"/><path d=\"M12 7h8M12 10h5\"/><rect x=\"4\" y=\"14\" width=\"16\" height=\"5\" rx=\"1.5\"/>\n</svg>"
+    },
+    {
+      "id": "persona-card",
+      "name": "用户画像卡",
+      "en": "User Persona",
+      "category": "research-ux",
+      "summary": "记录典型目标用户特征与痛点的画像卡。",
+      "keywords": [
+        "画像",
+        "persona",
+        "用户研究",
+        "目标人群"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><circle cx=\"12\" cy=\"9\" r=\"2.5\"/><path d=\"M8 16c.8-2 2.2-3 4-3s3.2 1 4 3\"/>\n</svg>"
+    },
+    {
+      "id": "user-interview",
+      "name": "用户访谈",
+      "en": "User Interview",
+      "category": "research-ux",
+      "summary": "产品设计师与真实用户一对一深度对话。",
+      "keywords": [
+        "访谈",
+        "调研",
+        "interview",
+        "倾听"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 5h10v7H8l-4 3V5z\"/><path d=\"M14 10h6v8l-3-2.5h-6V14\"/>\n</svg>"
+    },
+    {
+      "id": "journey-map",
+      "name": "体验旅程图",
+      "en": "Journey Map",
+      "category": "research-ux",
+      "summary": "记录用户情绪起伏与关键触点的旅程曲线。",
+      "keywords": [
+        "旅程图",
+        "journey",
+        "体验地图",
+        "触点"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 16c3-7 5-7 8 0s5-7 8-8\"/><circle cx=\"4\" cy=\"16\" r=\"1.5\"/><circle cx=\"12\" cy=\"16\" r=\"1.5\"/><circle cx=\"20\" cy=\"8\" r=\"1.5\"/>\n</svg>"
+    },
+    {
+      "id": "ab-split",
+      "name": "A/B 实验分流",
+      "en": "A/B Split Test",
+      "category": "research-ux",
+      "summary": "将线上流量均分至对照组与实验组验证效果。",
+      "keywords": [
+        "ab测试",
+        "分流",
+        "灰度实验",
+        "experiment"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 12h6l5-6h5M10 12l5 6h5M17 4l3 2-3 2M17 16l3 2-3 2\"/>\n</svg>"
+    },
+    {
+      "id": "heatmap-spot",
+      "name": "点击热力图",
+      "en": "Click Heatmap",
+      "category": "research-ux",
+      "summary": "呈现页面视觉焦点与高频点击聚集区域。",
+      "keywords": [
+        "热力图",
+        "heatmap",
+        "眼动",
+        "点击分析"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"10\" cy=\"11\" r=\"4\"/><circle cx=\"10\" cy=\"11\" r=\"1.5\"/><circle cx=\"16\" cy=\"14\" r=\"2\"/>\n</svg>"
+    },
+    {
+      "id": "usability-test",
+      "name": "可用性测试",
+      "en": "Usability Test",
+      "category": "research-ux",
+      "summary": "观察用户完成核心任务的流畅度与卡点。",
+      "keywords": [
+        "可用性",
+        "测试",
+        "usability",
+        "走查"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M8 9l1.5 1.5L12 8M14 9h3M8 15l1.5 1.5L12 14M14 15h3\"/>\n</svg>"
+    },
+    {
+      "id": "onboarding-step",
+      "name": "新手引导步",
+      "en": "Onboarding Step",
+      "category": "conversion",
+      "summary": "分步点亮的新用户激活引导路径。",
+      "keywords": [
+        "新手引导",
+        "onboarding",
+        "激活",
+        "步骤"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"5\" cy=\"12\" r=\"2.2\"/><circle cx=\"12\" cy=\"12\" r=\"2.2\"/><circle cx=\"19\" cy=\"12\" r=\"2.2\"/><path d=\"M7.2 12h2.6M14.2 12h2.6\"/>\n</svg>"
+    },
+    {
+      "id": "notification-dot",
+      "name": "消息红点",
+      "en": "Notification Badge",
+      "category": "conversion",
+      "summary": "带有未读徽标角标的触达提醒图标。",
+      "keywords": [
+        "通知",
+        "红点",
+        "push",
+        "触达"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"6\" width=\"14\" height=\"14\" rx=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"2.8\"/>\n</svg>"
+    },
+    {
+      "id": "paywall-crown",
+      "name": "会员付费墙",
+      "en": "Pro Paywall",
+      "category": "conversion",
+      "summary": "商业化订阅升级与专业权益皇冠标识。",
+      "keywords": [
+        "会员",
+        "付费墙",
+        "pro",
+        "商业化"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 17l2-9 6 4 6-4 2 9H4zM4 20h16\"/>\n</svg>"
+    },
+    {
+      "id": "referral-gift",
+      "name": "裂变邀请礼",
+      "en": "Referral Gift",
+      "category": "conversion",
+      "summary": "老带新口碑分享与激励礼包机制。",
+      "keywords": [
+        "裂变",
+        "邀请",
+        "礼包",
+        "referral"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"9\" width=\"16\" height=\"11\" rx=\"1.5\"/><path d=\"M3 9h18M12 9v11M12 9c-1.5-3-5-3-5-1s3.5 1 5 1zm0 0c1.5-3 5-3 5-1s-3.5 1-5 1z\"/>\n</svg>"
+    },
+    {
+      "id": "nps-score",
+      "name": "NPS 满意度",
+      "en": "NPS Score",
+      "category": "conversion",
+      "summary": "量化用户推荐意愿的净推荐值星标卡。",
+      "keywords": [
+        "nps",
+        "满意度",
+        "口碑",
+        "评分"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.3 7.2 18.9l.9-5.4-3.9-3.8 5.4-.8L12 4z\"/>\n</svg>"
+    },
+    {
+      "id": "cohort-grid",
+      "name": "留存队列阵",
+      "en": "Cohort Retention",
+      "category": "conversion",
+      "summary": "按注册周次追踪次留/七留的三角队列矩阵。",
+      "keywords": [
+        "留存矩阵",
+        "cohort",
+        "同期群",
+        "数据分析"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"4\" width=\"4\" height=\"4\" rx=\"0.6\"/><rect x=\"10\" y=\"4\" width=\"4\" height=\"4\" rx=\"0.6\"/><rect x=\"16\" y=\"4\" width=\"4\" height=\"4\" rx=\"0.6\"/><rect x=\"4\" y=\"10\" width=\"4\" height=\"4\" rx=\"0.6\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\"0.6\"/><rect x=\"4\" y=\"16\" width=\"4\" height=\"4\" rx=\"0.6\"/>\n</svg>"
+    },
+    {
+      "id": "design-frame",
+      "name": "画板框架",
+      "en": "Design Artboard",
+      "category": "handoff",
+      "summary": "带井字延展裁剪线的界面设计画板。",
+      "keywords": [
+        "画板",
+        "frame",
+        "figma",
+        "设计稿"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7 3v18M17 3v18M3 7h18M3 17h18\"/>\n</svg>"
+    },
+    {
+      "id": "design-token",
+      "name": "设计 Token",
+      "en": "Design Token",
+      "category": "handoff",
+      "summary": "统一色板、字号与圆角的设计系统变量令牌。",
+      "keywords": [
+        "token",
+        "设计系统",
+        "样式变量",
+        "主题"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <polygon points=\"12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5\"/><circle cx=\"12\" cy=\"12\" r=\"2.8\"/>\n</svg>"
+    },
+    {
+      "id": "handoff-spec",
+      "name": "标注走查尺",
+      "en": "Handoff Spec",
+      "category": "handoff",
+      "summary": "精确标示间距像素与尺寸规范的研发交付尺。",
+      "keywords": [
+        "标注",
+        "走查",
+        "handoff",
+        "像素规范"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 15l11-11 5 5-11 11H4v-5zM11 8l2 2M8 11l2 2\"/>\n</svg>"
+    },
+    {
+      "id": "prototype-link",
+      "name": "交互原型连线",
+      "en": "Prototype Link",
+      "category": "handoff",
+      "summary": "连接两个界面草图表达跳转逻辑的原型线。",
+      "keywords": [
+        "原型",
+        "跳转",
+        "prototype",
+        "交互流"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"5\" width=\"6\" height=\"9\" rx=\"1\"/><rect x=\"15\" y=\"10\" width=\"6\" height=\"9\" rx=\"1\"/><path d=\"M9 9.5c3 0 3 5 6 5\"/>\n</svg>"
+    },
+    {
+      "id": "sprint-board",
+      "name": "敏捷迭代板",
+      "en": "Sprint Board",
+      "category": "handoff",
+      "summary": "按列管理需求状态的研发敏捷迭代看板。",
+      "keywords": [
+        "看板",
+        "sprint",
+        "敏捷",
+        "scrum"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M9 4v16M15 4v16M5 9h2M11 12h2M17 8h2\"/>\n</svg>"
+    },
+    {
+      "id": "release-tag",
+      "name": "版本发布标",
+      "en": "Release Tag",
+      "category": "handoff",
+      "summary": "标记正式发版里程碑的语义版本标签。",
+      "keywords": [
+        "发版",
+        "版本号",
+        "release",
+        "tag"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 12V5a1 1 0 0 1 1-1h7l8 8-7 7-9-7z\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.3\"/>\n</svg>"
+    }
+  ]
+}

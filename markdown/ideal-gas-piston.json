@@ -1,0 +1,15 @@
+{
+  "id": "ideal-gas-piston",
+  "name": "理想气体等温压缩",
+  "en": "Ideal Gas Isothermal Piston",
+  "summary": "调节活塞体积 V，直观演示波义耳定律 PV = nRT 下分子碰撞频率与压强同步变化。",
+  "category": "热力学物理",
+  "badge": "热学仿真",
+  "language": "ideal-gas-piston",
+  "icon": "flame",
+  "color": "#ea580c",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 理想气体等温压缩 PV = 常数 分子动理论演示\nbadge: 热学仿真\ngrid: false\nloop: 3.0\nparams:\n  vol: 0.65 [0.3..1.0]\ndraw:\n  - rect(48, 52, 260, 156, surface, 6)\n  - rect(48 + 236 * vol, 52, 18, 156, amber, 4)\n  - line(66 + 236 * vol, 130, 326, 130, muted, 4)\n  - repeat(i, 9): circle(66 + mod((i * 43 + t * 210 * (1.5 - vol * 0.6)), max(34, 218 * vol - 12)), 72 + mod((i * 57 + t * 170), 116), 5.5, coral, 0.9)\n  - line(376, 212, 594, 212, border, 1.8)\n  - line(376, 48, 376, 212, border, 1.8)\n  - curve(384 + (0.25 + u * 0.75) * 195, 212 - min(152, 42 / (0.25 + u * 0.75)), 0, 1, 70, accent, 2.4)\n  - circle(384 + vol * 195, 212 - min(152, 42 / vol), 7.5, coral, 0.95, fg)\n  - text(178, 232, 气缸体积 V 压缩 -> 碰撞频率增大, muted, 11, center)\n  - text(486, 232, P-V 等温双曲线, accent, 11, center)"
+}

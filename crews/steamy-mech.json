@@ -1,0 +1,19 @@
+{
+  "id": "steamy-mech",
+  "name": "蒸汽铜甲",
+  "en": "Steampunk Copper Mech",
+  "summary": "复古黄铜装甲与琥珀色光学目镜的机械小队，严谨沉稳，适合工业与电路设计。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "robot",
+  "colors": {
+    "body": "#b47b44",
+    "visor": "#f59e0b",
+    "accent_tint": "#d97706",
+    "cheek": "#fcd34d"
+  },
+  "accessory": "glasses",
+  "eye_style": "led",
+  "tail": "none"
+}

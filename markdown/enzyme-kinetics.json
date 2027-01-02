@@ -1,0 +1,15 @@
+{
+  "id": "enzyme-kinetics",
+  "name": "酶促反应米氏方程",
+  "en": "Michaelis-Menten Kinetics",
+  "summary": "交互调节 Vmax 与 Km，直观理解底物浓度升高时反应速率由线性走向饱和的过程。",
+  "category": "生命科学",
+  "badge": "生物化学",
+  "language": "enzyme-kinetics",
+  "icon": "dna",
+  "color": "#10b981",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 酶促反应米氏方程 v = Vmax·[S] / (Km + [S])\nbadge: 生物化学\ngrid: true\nloop: 4.0\nparams:\n  vmax: 145 [80..175]\n  km: 1.8 [0.5..4.5]\ndraw:\n  - line(66, 218, 586, 218, border, 1.8)\n  - line(66, 36, 66, 218, border, 1.8)\n  - line(66, 218 - vmax, 586, 218 - vmax, coral, 1.5, dashed)\n  - text(548, 206 - vmax, Vmax 上限, coral, 10.5, center)\n  - line(66, 218 - vmax * 0.5, 66 + (km / 10) * 500, 218 - vmax * 0.5, amber, 1.4, dashed)\n  - line(66 + (km / 10) * 500, 218 - vmax * 0.5, 66 + (km / 10) * 500, 218, amber, 1.4, dashed)\n  - curve(66 + u * 500, 218 - (vmax * (u * 10)) / (km + (u * 10)), 0, 1, 100, emerald, 2.6)\n  - circle(66 + t * 500, 218 - (vmax * (t * 10)) / (km + (t * 10)), 6.5, accent, 0.95)\n  - text(66 + (km / 10) * 500, 236, [S] = Km (½Vmax), amber, 10.5, center)\n  - text(320, 22, 拖动 Vmax 与米氏常数 Km，观察酶结合位点饱和趋势, fg, 11.5, center)"
+}

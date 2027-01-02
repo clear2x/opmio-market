@@ -1,0 +1,19 @@
+{
+  "id": "emperor-penguin",
+  "name": "帝企鹅架构师",
+  "en": "Emperor Penguin Architect",
+  "summary": "深海蓝羽配暖金颈环与小皇冠的沉稳帝企鹅，稳健可靠，擅长云原生与分布式系统设计。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "penguin",
+  "colors": {
+    "body": "#1e293b",
+    "ear_inner": "#fbbf24",
+    "cheek": "#f59e0b",
+    "accent_tint": "#0ea5e9"
+  },
+  "accessory": "crown",
+  "eye_style": "classic",
+  "tail": "none"
+}

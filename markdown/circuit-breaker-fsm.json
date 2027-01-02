@@ -1,0 +1,15 @@
+{
+  "id": "circuit-breaker-fsm",
+  "name": "微服务熔断器状态机",
+  "en": "Circuit Breaker FSM",
+  "summary": "分步演示微服务熔断器在 Closed、Open、Half-Open 三态间自动保护下游与探测恢复。",
+  "category": "分布式系统",
+  "badge": "稳定性治理",
+  "language": "circuit-breaker-fsm",
+  "icon": "zap",
+  "color": "#d97706",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 微服务熔断器三态流转状态机\nbadge: 稳定性治理\ngrid: false\nloop: 3.2\nparams:\n  threshold: 50 [20..80]\ndraw:\n  - circle(146, 132, 46, emerald, 0.22, emerald, Closed 闭合)\n  - circle(320, 132, 46, coral, 0.22, coral, Open 熔断)\n  - circle(494, 132, 46, amber, 0.22, amber, Half-Open)\n  - arrow(194, 118, 272, 118, coral, 1.8, 失败率超阈值)\n  - arrow(368, 118, 446, 118, amber, 1.8, 冷却超时)\n  - arrow(452, 152, 362, 152, coral, 1.5, 探测失败)\n  - curve(494 - 348 * u, 178 + 46 * sin(pi * u), 0, 1, 48, emerald, 1.8)\n  - text(320, 236, 探测成功 -> 恢复正常闭合 · 当前错误率阈值可调, muted, 11, center)\nsteps:\n  - caption: 状态 1（Closed）：正常放行请求并统计滑动窗口错误率\n    draw:\n      - ring(146, 132, 48 + t * (12 + threshold * 0.2), emerald, 2.2)\n      - text(320, 32, 正常放行流量 · 错误率低于阈值, emerald, 12, center)\n  - caption: 状态 2（Open）：错误率突破阈值，立刻快速失败保护下游不发生雪崩\n    draw:\n      - ring(320, 132, 48 + t * (12 + threshold * 0.2), coral, 2.2)\n      - text(320, 32, 熔断开启：直接返回降级兜底响应，进入冷却窗口, coral, 12, center)\n  - caption: 状态 3（Half-Open）：冷却结束放行少量探针请求，成功则闭合恢复，失败则重新熔断\n    draw:\n      - ring(494, 132, 48 + t * (12 + threshold * 0.2), amber, 2.2)\n      - text(320, 32, 半开探测中：验证下游是否已恢复健康, amber, 12, center)"
+}

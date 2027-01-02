@@ -1,0 +1,70 @@
+{
+  "name": "mermaid-markdown-snips",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "sparkles",
+  "color": "#db2777",
+  "description": "Markdown 组件与图示速插工坊：一键插入 Callout 提示卡、方案对比表、REST API 规格表、ADR 决策头、常用 LaTeX 数学公式、opmio 原生图示与函数曲线交互块。",
+  "permissions": [
+    "write_markdown",
+    "clipboard"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "mermaid-markdown-snips.open",
+        "title": "打开文档组件与图示速插面板",
+        "description": "快速插入提示卡片、对比矩阵、LaTeX 公式与 opmio 原生交互演示块",
+        "permissions": ["write_markdown"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "md-snips-rail",
+        "title": "组件速插",
+        "description": "Markdown 左侧栏快捷组件与图示插入卡片",
+        "slot": "left_rail",
+        "editors": ["markdown"],
+        "icon": "sparkles",
+        "ui": {
+          "type": "card",
+          "title": "文档组件速插",
+          "compact": true,
+          "children": [
+            {
+              "type": "row",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "button",
+                  "id": "tip-card",
+                  "label": "提示卡",
+                  "tooltip": "插入 GitHub 风格 [!TIP] 提示卡片",
+                  "variant": "secondary",
+                  "action": { "type": "append_markdown", "text": "\n> [!TIP]\n> 在这里写关键提示、最佳实践或速记要点。\n\n" }
+                },
+                {
+                  "type": "button",
+                  "id": "warn-card",
+                  "label": "警示卡",
+                  "tooltip": "插入 [!WARNING] 风险警示卡片",
+                  "variant": "secondary",
+                  "action": { "type": "append_markdown", "text": "\n> [!WARNING]\n> 注意边界条件、兼容性或潜在风险说明。\n\n" }
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "id": "open-snips",
+              "label": "更多表格 / 公式 / 图示",
+              "icon": "sparkles",
+              "tooltip": "打开组件速插面板：API 表、对比表、ADR 决策卡、LaTeX、opmio-diagram 与交互演示",
+              "variant": "primary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

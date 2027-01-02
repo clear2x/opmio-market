@@ -1,0 +1,32 @@
+{
+  "name": "配色方案与对比度工坊",
+  "author": "opmio-market",
+  "category": "着色",
+  "categoryKey": "color",
+  "icon": "paintbrush",
+  "color": "#9333ea",
+  "license": "MIT",
+  "description": "做图表和演示不再靠感觉挑颜色：内置 8 套专业场景配色方案（商务蓝、色盲友好 Okabe-Ito、Nature 期刊、莫兰迪柔雾、云架构分层、看板语义等），实时计算每块颜色在深/浅文字下的 WCAG 2.1 对比度等级（AA / AAA），支持一键复制 Hex、复制 CSS 变量、插入 Markdown 色卡表或直接往画布放一整条彩色图例。",
+  "permissions": [
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "一键把选中配色方案作为彩色图例色块条插入当前画布"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键将配色方案与对比度表插入当前 Markdown 设计文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制单个 Hex 色值或整套 CSS Custom Properties 变量"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "记住你最近选用的配色方案"
+    }
+  ]
+}

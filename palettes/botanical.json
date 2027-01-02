@@ -1,0 +1,27 @@
+{
+  "id": "botanical",
+  "name": "植物标本",
+  "summary": "鼠尾草绿、矢车菊蓝、雏菊黄与亚麻米，自然清雅，适合教学与科普",
+  "author": "opmio-market",
+  "fills": [
+    "#ddebe0",
+    "#dce8f5",
+    "#f5f0cf",
+    "#f0e9dc",
+    "#e9e2f0",
+    "#f4e1de",
+    "#d8ebe8",
+    "#e6eadb"
+  ],
+  "lines": [
+    "#3c754d",
+    "#3a669c",
+    "#99821e",
+    "#7c6a4d",
+    "#6e578c",
+    "#a35147",
+    "#2f756e",
+    "#5d6e3f"
+  ],
+  "order": 23
+}

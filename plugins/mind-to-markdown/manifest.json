@@ -1,0 +1,49 @@
+{
+  "name": "mind-to-markdown",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "list-tree",
+  "color": "#0d9488",
+  "description": "将当前思维导图一键转换为标准多级标题文稿、行动待办清单、PPT 演示页提纲或 Excel/Notion 可导入的扁平 CSV 路径表。",
+  "permissions": [
+    "read_mindmap",
+    "write_markdown",
+    "clipboard",
+    "write_files"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "mind-to-markdown.open",
+        "title": "导图转结构化文稿",
+        "description": "把思维导图转为文章大纲、待办任务树、演示提纲或 CSV 表格",
+        "permissions": ["read_mindmap"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "mind-to-md-btn",
+        "title": "导图转文稿",
+        "description": "一键把思维导图转为 Markdown 文章 / 待办 / PPT 提纲 / CSV",
+        "slot": "stage_bottom_right",
+        "editors": ["mind"],
+        "icon": "list-tree",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "list-tree", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "转文稿",
+              "tooltip": "把当前思维导图导出为文章大纲 / 待办清单 / 演示提纲 / CSV",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

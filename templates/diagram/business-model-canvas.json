@@ -1,0 +1,561 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": {
+        "x": -410,
+        "y": -170,
+        "w": 155,
+        "h": 220
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8863,
+          "g": 0.9098,
+          "b": 0.9412,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.2784,
+            "g": 0.3333,
+            "b": 0.4118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "重要伙伴\n云服务商\n社区创作者\n分销渠道",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": -242,
+        "y": -170,
+        "w": 155,
+        "h": 104
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8588,
+          "g": 0.9176,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.1451,
+            "g": 0.3882,
+            "b": 0.9216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "关键业务\n核心产品研发\n模板与插件生态",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": -242,
+        "y": -54,
+        "w": 155,
+        "h": 104
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8118,
+          "g": 0.9804,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0314,
+            "g": 0.5686,
+            "b": 0.698,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "核心资源\n跨平台引擎\n品牌与开源社区",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": -74,
+        "y": -170,
+        "w": 165,
+        "h": 220
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 10
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9294,
+          "g": 0.9137,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "价值主张\n极速本地绘图\n文档与导图一体\nAI 协作提效",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": 104,
+        "y": -170,
+        "w": 155,
+        "h": 104
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9882,
+          "b": 0.9059,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "客户关系\n产品内自助引导\n创作者社群运营",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": 104,
+        "y": -54,
+        "w": 155,
+        "h": 104
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9882,
+          "b": 0.9059,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "触达渠道\n官网下载\nGitHub 与口碑",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 7,
+      "rect": {
+        "x": 272,
+        "y": -170,
+        "w": 155,
+        "h": 220
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8588,
+          "g": 0.9176,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.1451,
+            "g": 0.3882,
+            "b": 0.9216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "客户细分\n研发与架构师\n产品经理与咨询\n科研师生与作者",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 8,
+      "rect": {
+        "x": -410,
+        "y": 68,
+        "w": 412,
+        "h": 92
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9961,
+          "g": 0.9529,
+          "b": 0.7804,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.7059,
+            "g": 0.3255,
+            "b": 0.0353,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "成本结构\n研发人力 · 边缘分发与云存储 · 社区激励与客服",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 9,
+      "rect": {
+        "x": 15,
+        "y": 68,
+        "w": 412,
+        "h": 92
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 10
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9882,
+          "b": 0.9059,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "收入来源\n个人 Pro 订阅 · 团队协作席位 · 企业私有化授权",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": 101,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 4,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.1451,
+            "g": 0.3882,
+            "b": 0.9216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 102,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 7,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "交付价值",
+      "label_along": null
+    },
+    {
+      "id": 103,
+      "from": {
+        "node": 7,
+        "port": null
+      },
+      "to": {
+        "node": 9,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": "付费转化",
+      "label_along": null
+    }
+  ]
+}

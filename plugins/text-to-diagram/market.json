@@ -1,0 +1,32 @@
+{
+  "name": "文本大纲一键生图",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "workflow",
+  "color": "#2563eb",
+  "license": "MIT",
+  "description": "复制一段流程描述或打开一篇 Markdown 文档，直接变成整齐连好线的画布图表！自动识别箭头链语法（如「用户 -> 网关 --鉴权--> 服务 -> 数据库」）、Markdown 标题树（`# / ## / ###`）和有序步骤列表，支持横向流水线、纵向流程与分层树三种排布，全部通过原子批处理一次落图且支持撤销。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "将当前打开的 Markdown 标题大纲或流程行解析为画布图形"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "读取剪贴板里的箭头语法（A -> B）或缩进大纲一键生图"
+    },
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "把解析出的模块与步骤作为配色整齐的节点插入画布"
+    },
+    {
+      "key": "add_edges",
+      "title": "连接图形",
+      "detail": "自动按箭头关系或父子层级连线并保留标签"
+    }
+  ]
+}

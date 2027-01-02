@@ -1,0 +1,111 @@
+{
+  "root": {
+    "id": 1,
+    "text": "产品上线发布全清单",
+    "sticker": {
+      "icon": "ListChecks",
+      "color": {
+        "r": 0.0863,
+        "g": 0.6392,
+        "b": 0.2902,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "研发与质量关口",
+        "marker": "one",
+        "children": [
+          {
+            "id": 3,
+            "text": "核心主流程自动化回归全绿",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "数据迁移脚本可幂等回滚",
+            "children": []
+          },
+          {
+            "id": 5,
+            "text": "三平台安装包签名与校验",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "监控与应急预案",
+        "marker": "two",
+        "children": [
+          {
+            "id": 7,
+            "text": "错误率 / 延迟告警阈值就绪",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "值班表与一键降级开关",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "对外物料与宣发",
+        "marker": "three",
+        "children": [
+          {
+            "id": 10,
+            "text": "更新日志与新功能演示视频",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "官网文案与商店卡片核对",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "社群公告与用户邮件推送",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "text": "发布后 72h 复盘",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 14,
+            "text": "首日安装成功率与崩溃率",
+            "children": []
+          },
+          {
+            "id": 15,
+            "text": "收集首批用户反馈与补丁排期",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "elbow",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 6,
+      "to": 13,
+      "label": "上线验收指标"
+    }
+  ]
+}

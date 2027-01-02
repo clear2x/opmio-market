@@ -1,0 +1,27 @@
+{
+  "id": "pastel-candy",
+  "name": "柔和马卡龙",
+  "summary": "轻盈明快的奶油黄、薄荷青、薰衣草与蜜桃粉，适合脑暴与导图",
+  "author": "opmio-market",
+  "fills": [
+    "#fff2cc",
+    "#d7f3eb",
+    "#ebe0fa",
+    "#fde0e7",
+    "#dcedff",
+    "#e4f4d4",
+    "#ffe5d4",
+    "#ece8f2"
+  ],
+  "lines": [
+    "#b28412",
+    "#268872",
+    "#7751b5",
+    "#b84b6b",
+    "#3874b8",
+    "#568d31",
+    "#bf6430",
+    "#6e6087"
+  ],
+  "order": 19
+}

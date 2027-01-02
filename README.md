@@ -1,43 +1,41 @@
 # opmio market
 
 ![license](https://img.shields.io/badge/license-MIT-2ea44f)
-![plugins](https://img.shields.io/badge/plugins-16-0f6cbd)
-![themes](https://img.shields.io/badge/themes-13-8764b8)
-![palettes](https://img.shields.io/badge/palettes-12-c55a11)
-![templates](https://img.shields.io/badge/templates-15-548235)
-![icons](https://img.shields.io/badge/icons-238-2f6fed)
-![shapes](https://img.shields.io/badge/shapes-278-7c3aed)
+![plugins](https://img.shields.io/badge/plugins-38-0f6cbd)
+![themes](https://img.shields.io/badge/themes-17-8764b8)
+![palettes](https://img.shields.io/badge/palettes-20-c55a11)
+![templates](https://img.shields.io/badge/templates-31-548235)
+![icons](https://img.shields.io/badge/icons-358-2f6fed)
+![shapes](https://img.shields.io/badge/shapes-384-7c3aed)
 
-opmio 的公共内容仓库（[官网](https://www.opmio.app/) · [English](https://www.opmio.app/en/) · [市场预览](https://www.opmio.app/market/) · [安装包下载](https://www.opmio.app/download/)）：主题、配色、图表与思维导图模版、贴纸索引、原创的 **Atlas 图标家族**
-（88 枚架构图标 + 五套共 150 枚学科图符）、**Atlas 图形库**（11 套、278 个可填入的节点图形），
-以及 16 个可直接安装的插件：6 个 WASM 排布、5 个 WASM 起步图 / 命令插件，以及 5 个 API 4 挂件与脚本面板（缩放进度条、主题快切、演示条、导图结构切换、文档体检）；收录格式支持 API 1–4。目录由 Cloudflare 在
+opmio 的公共内容仓库（[官网](https://www.opmio.app/) · [English](https://www.opmio.app/en/) · [市场预览](https://www.opmio.app/market/) · [安装包下载](https://www.opmio.app/download/)）：17 套完整主题、20 套配色、31 套图表与思维导图模版、84 枚贴纸索引、原创的 **Atlas 图标家族**（10 套共 358 枚线稿图标）、**Atlas 图形库**（15 套共 384 个可填入节点图形）、36 款 AI 协作小队形象、36 款 Markdown 交互演示扩展，以及 **38 个实用可安装插件**（6 个 WASM 排布、5 个 WASM 起步图、27 个 API 4 实用脚本面板与挂件，覆盖导出、分析、着色、图标与演示全分类）；收录格式支持 API 1–4。目录由 Cloudflare 在
 `https://market.opmio.app` 提供（GitHub Raw 为备源），只放文本、小型 wasm 与可复现的构建产物。
 
 The public content repository for [opmio](https://www.opmio.app/en/) ([Download](https://www.opmio.app/download/?lang=en) · [Live Market](https://www.opmio.app/market/?lang=en) · [Showcase](https://www.opmio.app/showcase/?lang=en)), served from
-Cloudflare at `https://market.opmio.app` (GitHub Raw is the fallback): themes, palettes, diagram
-and mind-map templates, a curated Lucide sticker index, the original Atlas icon family (238 icons),
-the Atlas shape library (11 packs, 278 node shapes), and 16 installable plugins (WASM layouts and starter
+Cloudflare at `https://market.opmio.app` (GitHub Raw is the fallback): 17 complete themes, 20 palettes, 31 diagram
+and mind-map templates, 84 curated Lucide stickers, the original Atlas icon family (10 packs, 358 icons),
+the Atlas shape library (15 packs, 384 node shapes), 36 AI crew avatars, 36 interactive Markdown stage extensions, and 38 practical installable plugins (WASM layouts and starter
 diagrams, API 4 widgets and script panels) with an API 1–4 market format. The app's store reads [`index.json`](index.json); the catalog carries `themes`,
-`palettes`, `templates`, `icons`, `shapes` and `plugins`.
+`palettes`, `templates`, `icons`, `shapes`, `crews`, `markdown` and `plugins`.
 
 ## 内容一览
 
 | 目录 | 内容 | 数量 |
 | --- | --- | --- |
-| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——10 个浅色、3 个深色；含吉卜力式手绘田园主题「风之丘」 | 13 |
-| `palettes/` | 8 组「填充 + 描边」配色（含 6 组新配色：色觉友好、学术期刊、印刷灰阶、中国色、青绿山水、终端夜色） | 12 |
-| `templates/diagram/` | 可直接读成 `opmio_model::Diagram` 的图表（发布、复盘、架构、旅程、故障复盘、RAG、教学、实验设计） | 8 |
-| `templates/mind/` | 可直接读成 `Mind` 的思维导图树（读书、路线图、周回顾、OKR、会议、课程、年度复盘） | 7 |
-| `stickers/` | 按用途分组的 Lucide 图标名 | 48 |
-| `icons/` | Atlas 图标家族：架构图标 + 电路、水利、科研、生物、化学五套学科图符，原创 24 × 24 SVG、分类清单、构建包与画廊 | 238 |
-| `shapes/` | Atlas 图形库：云服务、流程图、网络拓扑、数据与研发、BPMN、科研图形，以及电路、房屋设计、化学实验、行业场景、界面原型五套领域图形，节点轮廓 + 文字区、构建包与画廊 | 278 |
+| `themes/` | 完整 `ThemeFile`——带 `data`，应用导出的文件，每个约 1 MB——12 个浅色、5 个深色；含「风之丘」「北境霜雪」「焙茶宣纸」「黑曜终端」「星云暮紫」等 | 17 |
+| `palettes/` | 8 组「填充 + 描边」通过 WCAG 对比度校验的配色（含北欧极简、莫兰迪柔雾、赛博深空、金融投研、植物标本、色觉友好、学术期刊、中国色、青绿山水等） | 20 |
+| `templates/diagram/` | 可直接读成 `opmio_model::Diagram` 的图表（微服务、AI Agent、SWOT、C4、湖仓管道、AARRR 漏斗、CI/CD GitOps、商业模式画布、发布、复盘、RAG、教学、实验设计等） | 16 |
+| `templates/mind/` | 可直接读成 `Mind` 的思维导图树（PRD、系统架构清单、学术论文、长篇小说总纲、成长规划、项目立项、第二大脑、上线清单、OKR、会议、课程、周/年复盘等） | 15 |
+| `stickers/` | 按用途分 7 组的 Lucide 图标名（灵感、工作、技术、数据、创意写作、科学自然、产品交互） | 84 |
+| `icons/` | Atlas 图标家族：架构图标 + 电路、水利、科研、生物、化学 + AI 机器学习、金融商业、教育数理、产品交互共 10 套原创 24 × 24 SVG | 358 |
+| `shapes/` | Atlas 图形库：15 套领域矢量图形（含新增 AI 大模型架构、云原生 K8s、UML 软件工程、物理力学光学及 11 套既有图形包），节点轮廓 + 文字区与画廊 | 384 |
 | `authors.json` | 作者注册表（每个条目的 `author` 必须在这里登记） | 1 |
-| `kits.json` | 11 个场景套件：科研论文、系统架构、复盘与 OKR、产品评审、教学课堂、电路实验、水利工程、房屋设计、化学实验、行业分析、界面原型（引用已有条目） | 11 |
-| `crews/` | 可自定义的 AI 协作小队角色形象（机器人、小猫、柴犬、柯基、哈士奇、熊猫、狐狸、小熊、企鹅、小鸭、小幽灵等） | 20 |
-| `markdown/` | 可一键安装的 Markdown 交互演示扩展（网络协议、数据结构、分布式、AI、几何/代数/微积分、物理、生物、天文、转化漏斗） | 16 |
-| `plugins/` | 可安装的 `.opmio-plugin` 包与源码：6 个 WASM 排布 + 5 个 WASM 起步图 / 命令（四象限板、三列看板、流程图、组织架构图、时间线）+ 5 个 API 4 挂件 / 脚本面板（缩放进度条、主题快切、演示条、导图结构切换条、文档体检）；收录格式支持 API 1–4 | 16 |
+| `kits.json` | 18 个场景套件（已全部联动推荐主题、配色、模版、图符、图形、交互演示、协作小队与实用插件） | 18 |
+| `crews/` | 可自定义的 AI 协作小队角色形象（涵盖机器人、猫、狗、熊猫、狐狸、兔、熊、企鹅、小鸡、小幽灵全 10 种原型） | 36 |
+| `markdown/` | 可一键安装的 Markdown 交互演示扩展（算法、数据库、网络安全、分布式、AI/ML、概率几何、力学光学、电路热学、生物与金融经济） | 36 |
+| `plugins/` | 可安装的 `.opmio-plugin` 包与源码：6 个 WASM 排布 + 5 个 WASM 起步图 + 27 个 API 4 实用挂件与脚本面板（覆盖导出、分析、着色、图标、演示五大分类） | 38 |
 | `locales/` | 语言文件（键是应用里的中文，值是译文） | 1 |
-| `schema/` | 上述每种文件的 JSON Schema | 8 |
+| `schema/` | 上述每种文件的 JSON Schema（2020-12） | 10 |
 
 ## 目录
 
@@ -319,18 +317,12 @@ npm run deploy:cf  # = build + site + wrangler deploy -c wrangler.jsonc
 ### 插件
 
 1. **商店安装**：在 opmio 的「商店 → 插件」里按分类（`着色` `分析` `导出` `图标` `演示`）挑插件。
-   应用会校验哈希，解包到 `<设置目录>/plugins/<id>/`。现有十六个插件：
-   - `分析`：**四象限板** `add-quadrant`（API 2，权限 `add_nodes`）——在当前页一次加入 2×2 优先级矩阵的 5 个图形；
-   - `分析`：**组织架构图起步** `add-org-chart`（API 2，`add_nodes` `add_edges`）——三层 10 个图形与 9 条连线，一次接好；
-   - `分析`：**时间线起步** `add-timeline`（API 2，`add_nodes`）——一根细轴线，起点 / 阶段 / 目标五个标签上下交替；
-   - `分析`：**文档体检** `doc-checkup`（API 4，`read_diagram` `read_markdown` `read_mindmap`）——只读检查重叠、空文字、标题跳级、未完成任务等，画布 / 导图 / Markdown 都能用；
-   - `演示`：**三列看板** `add-kanban`（API 2，权限 `add_nodes`）——一次加入待办 / 进行中 / 已完成三列共 6 个图形；
-   - `演示`：**流程图起步** `add-flowchart`（API 2，`add_nodes` `add_edges`）——开始 → 步骤 → 判断 → 两条带「是 / 否」的分支 → 结束，6 个图形 6 条连线；
-   - `演示`：**缩放进度条** `canvas-zoom-slider`（API 4，`viewport_control`）——画布与导图左下角的对数缩放滑块；
-   - `演示`：**演示条** `present-bar`（API 4，无需权限）——画笔、适应画布、100%、收起侧栏与检查器；
-   - `演示`：**导图结构切换条** `mind-structure-bar`（API 4，`write_mindmap`）——导图 / 逻辑 / 组织 / 时间线 / 鱼骨 / 括号一键切换，全部折叠或展开；
-   - `着色`：**主题快切** `theme-quick-switch`（API 4，`ui_control`）——标题栏右侧九套内置主题一键切换；
-   - `演示`：六套排布插件（API 1）——左对齐、双列、三列、单行、九宫格、环形。
+   应用会校验哈希，解包到 `<设置目录>/plugins/<id>/`。现有 **38 个实用插件**：
+   - `导出`（5 个）：**画布转文档大纲** `diagram-to-markdown`、**导图转结构化文稿** `mind-to-markdown`、**文档多格式导出器** `md-multi-export`、**本地快照与版本备份** `doc-snapshot-backup`、**网文排版与多平台发稿** `novel-publish-format`；
+   - `分析`（9 个）：**文档体检** `doc-checkup`、**文档大纲与待办看板** `markdown-outline-toc`、**图表版面与编号助手** `diagram-metrics-audit`、**会议纪要与行动项提取** `meeting-action-extractor`、**番茄专注与工作日志** `pomodoro-worklog`、**网文敏感词与文风体检** `novel-proofread`、**四象限板** `add-quadrant`、**组织架构图起步** `add-org-chart`、**时间线起步** `add-timeline`；
+   - `着色`（4 个）：**主题快切** `theme-quick-switch`、**文档排版与护眼台** `markdown-reading-studio`、**配色方案与对比度工坊** `palette-contrast-studio`、**画布网格与对齐快控** `canvas-grid-snapping`；
+   - `图标`（2 个）：**图例与状态徽章工坊** `diagram-legend-badges`、**文档组件与图示速插** `mermaid-markdown-snips`；
+   - `演示`（18 个）：**文本大纲一键生图** `text-to-diagram`、**商业与架构起步库** `starter-frameworks`、**导图思维模型速展** `mind-brainstorm-kit`、**接口调试与文档生成** `http-api-inspector`、**缩放进度条** `canvas-zoom-slider`、**演示条** `present-bar`、**导图结构切换条** `mind-structure-bar`、**码字专注条** `novel-focus-bar`、**小说起名工坊** `novel-name-forge`、**小说设定工坊** `novel-world-kit`、**三列看板** `add-kanban`、**流程图起步** `add-flowchart`，以及 6 套 WASM 排布插件（左对齐、双列、三列、单行、九宫格、环形）。
 
    收录格式支持 API 1–4（WASM 排布与命令、声明式挂件、脚本面板，可附带主题/字体/语言/图形资源），见下方 ABI 与
    [`CONTRIBUTING.md`](CONTRIBUTING.md#插件)。API 4 插件（挂件与脚本面板）需要 opmio 2.8.6 及以上；旧版应用会忽略它们。
@@ -361,9 +353,7 @@ npm run deploy:cf  # = build + site + wrangler deploy -c wrangler.jsonc
 `<设置目录>/themes/<id>.json`，下次启动会自动读取。主题 `id` 必须唯一且不能与内置主题重名
 （`light`、`fluent`、`dark`、`paper`、`navy` 等）。
 
-市场现有 13 套主题：琥珀、画室、森林书房、石墨、靛青、手稿、晨雾、Office、极夜、樱纸、学术、海盐、
-**风之丘**（`windy-hill`，吉卜力式手绘田园：麦秆奶油纸面、松绿墨色、晴空蓝选中态、陶土色提示、
-宋体故事书气质；亚麻界面 · 网格画布 · 纸片形状）。
+市场现有 17 套主题（12 浅 / 5 深）：琥珀、画室、森林书房、石墨、靛青、手稿、晨雾、Office、极夜、樱纸、学术、海盐、**风之丘**（`windy-hill`）、**北境霜雪**（`nordic-frost`）、**焙茶宣纸**（`tea-parchment`）、**黑曜终端**（`obsidian-code`）与**星云暮紫**（`violet-nebula`）。
 
 主题是一个文件，管到应用的每个地方：颜色、圆角、间距，以及图形、思维导图和 Markdown 正文的画法。
 想把自己的主题放上来：在应用里做好并「导出当前主题…」，照 [CONTRIBUTING.md 的「主题」](CONTRIBUTING.md#主题)
@@ -385,7 +375,7 @@ npm run deploy:cf  # = build + site + wrangler deploy -c wrangler.jsonc
 ### 图标包 · Atlas 图标家族
 
 所有图标共用同一套语言：24 × 24 网格、1.75 描边、圆角端点、`currentColor` 纯描边 SVG，
-一套 2 KB 以内，可无损缩放，也能在 Figma、Keynote 或代码里直接改路径。目前共 6 套、238 枚：
+一套 2 KB 以内，可无损缩放，也能在 Figma、Keynote 或代码里直接改路径。目前共 10 套、358 枚：
 
 | 包 id | 名称 | 枚数 | 类别 | 适合画什么 |
 | --- | --- | --- | --- | --- |
@@ -395,6 +385,10 @@ npm run deploy:cf  # = build + site + wrangler deploy -c wrangler.jsonc
 | `research` | 科研图符 | 30 | 5 | 论文插图与科研图：显微镜、望远镜、误差棒、热图、等高线、原子、行星与科研方法 |
 | `biology` | 生物图符 | 30 | 5 | 生物与生态图：动物 / 植物细胞、DNA、染色体、病毒、抗体、叶绿体、神经元、心脏 |
 | `chemistry` | 化学图符 | 30 | 5 | 化学与实验图：烧杯、锥形瓶、冷凝管、滴定、苯环、晶体点阵、反应箭头与元素周期表 |
+| `ai-ml` | AI 与机器学习图符 | 30 | 5 | 大模型与 AI 应用架构：神经网络、注意力头、RAG 检索、Agent 回路、MCP 桥接、LoRA 微调、安全护栏与基准评测 |
+| `finance` | 金融与商业图符 | 30 | 5 | 商业分析与金融科技：K 线、资产负债表、现金流、跨境汇款、KYC 风控、转化漏斗、ARR 与股权结构 |
+| `education` | 教育与数理图符 | 30 | 5 | 课堂教学与学术论文：微积分、矩阵、韦恩图、三棱镜、凸透镜、弹簧斜面、记忆闪卡、试卷与同行评审 |
+| `product-ux` | 产品与交互设计图符 | 30 | 5 | PRD 与设计评审：触控手势、弹窗抽屉、用户画像、旅程地图、A/B 分流、热力图、设计 Token 与迭代看板 |
 
 - [`icons/science.html`](icons/science.html) 是五套学科图符的联合画廊：按学科页签切换、搜索全部 150 枚、
   按类别筛选、深浅色、16–64 px 分尺寸预览、复制或下载 SVG；[`icons/gallery.html`](icons/gallery.html)
@@ -419,7 +413,7 @@ Atlas 图标均为原创作品，随仓库以 MIT 发布；Atlas 架构图标中
 ### 图形包 · Atlas 图形库
 
 给商店「图形」页签与图形面板用的原创矢量图形：每个图形是一组 SVG 轮廓（写在它自己的 `w × h`
-盒子里）和一个可选的文字区；填充与描边由节点当前样式决定，文字放进预留的标签区。目前 11 套、278 个：
+盒子里）和一个可选的文字区；填充与描边由节点当前样式决定，文字放进预留的标签区。目前 15 套、384 个：
 
 | 包 id | 名称 | 图形数 | 类别 | 包含什么 |
 | --- | --- | --- | --- | --- |
@@ -434,11 +428,15 @@ Atlas 图标均为原创作品，随仓库以 MIT 发布；Atlas 架构图标中
 | `chemistry-lab` | 化学实验图形 | 46 | 玻璃仪器 / 加热与反应 / 计量与称量 / 成套装置 / 安全防护 / 流程与记录 | 圆底烧瓶、平底烧瓶、容量瓶、蒸馏烧瓶、试管、试管架、量筒、滴定管、分液漏斗、漏斗、蒸发皿、试剂瓶、洗气瓶、冷凝管、酒精灯、煤气灯、酒精喷灯、坩埚、三脚架、电热板、水浴锅、研钵、温度计、pH 计、电子天平、铁架台、秒表、气体发生装置、蒸馏装置、过滤装置、滴定装置、回流装置、加热装置、护目镜、实验服、防护手套、通风橱、灭火器、洗眼器、警示标识、反应箭头、实验步骤、实验现象、数据记录、结论、化学方程式 |
 | `industry-scenes` | 行业场景图形 | 40 | 企业与组织 / 生产制造 / 物流供应链 / 能源电力 / 医疗健康 / 零售电商 / 农业食品 / 文旅教育 | 公司、部门、团队、合作伙伴、会议、工厂、机械臂、传送带、AGV 小车、数控机床、仓库、卡车、货轮、港口吊机、集装箱、太阳能板、风力发电机、储能电站、充电桩、变电站、医院、医生、患者、药品、救护车、门店、购物车、支付、包裹、直播带货、农田、温室、拖拉机、粮仓、食品、学校、博物馆、酒店、景点、体育场 |
 | `ui-wireframe` | 界面原型图形 | 40 | 设备与框架 / 输入控件 / 导航 / 内容与媒体 / 反馈与状态 / 标注与流转 | 手机、平板、浏览器窗口、弹窗、卡片、分栏布局、按钮、输入框、多行输入、复选框、单选框、开关、滑块、下拉框、步进器、导航栏、标签栏、面包屑、分页、抽屉、步骤条、图片占位、视频、头像、列表项、表格、图表、轮播、横幅、标签、进度条、提示条、轻提示、加载中、成功状态、错误状态、热点、注释、转场箭头、用户角色 |
+| `ai-architecture` | AI 与大模型架构图形 | 28 | 模型引擎 / 检索记忆 / 智能体编排 / 训练算力 / 安全评测 | 大模型引擎、Transformer 块、多模态模型、视觉/语音编码、模型路由器、流式输出、向量数据库、Embedding、RAG 检索器、长期记忆库、知识图谱、提示词模板、AI 智能体、MCP 工具服务、代码沙箱、工作流编排、工具箱、GPU 算力池、微调 LoRA、KV 缓存、训练语料、特征仓库、安全护栏、评测基准、人工审核、Token 计费、链路追踪 |
+| `aws-k8s-infra` | 云原生与 K8s 架构图形 | 26 | K8s 工作负载 / 服务与网络 / 存储与配置 / 边缘与安全 / 弹性与观测 | K8s 集群、Pod、Deployment、StatefulSet、DaemonSet、CronJob、Service、Ingress、Service Mesh、VPC、可用区子网、NAT 网关、PVC、ConfigMap、Secret、对象存储桶、镜像仓库、CDN 边缘、WAF、DNS、Serverless 函数、云事件总线、HPA 弹性伸缩、时序监控库、日志聚合、分布式链路追踪 |
+| `uml-software` | UML 与软件工程图形 | 26 | 用例与角色 / 组件与部署 / 状态与活动 / 时序与交互 / 标注与契约 | 参与者 Actor、用例椭圆、系统边界、子系统、组件、棒棒糖接口、部署节点、包目录、工件、数据表模式、初始/终止/历史状态、状态盒、分叉汇合条、发送/接收信号、定时器、生命线头、激活条、组合片段、边界/控制/实体对象、折角注解、外部系统 |
+| `physics-mechanics` | 物理力学与光学图形 | 26 | 经典力学 / 几何光学 / 电磁与场 / 热学与测量 | 物块、光滑斜面、定/动滑轮、弹簧振子、单摆、杠杆支点、力学小车、凸/凹透镜、平面镜、三棱镜、平行光源、光屏、双缝挡板、条形磁铁、平行极板、螺线管、匀强磁场、带电粒子、气缸活塞、U 形压强计、天平、直尺、波形发生器、直角坐标系 |
 
 - [`shapes/gallery.html`](shapes/gallery.html) 是图形库画廊：按包切换、分类筛选、搜索、深浅色、复制图形
   JSON、下载 SVG。
 - 源码在 `shapes/<id>/pack.json`，构建包 `shapes/<id>.json` 就是应用安装的 shape pack；`index.json`
-  的 `shapes` 数组列出全部 11 套。格式、路径约束（填充并描边每条路径、单一文字区）与贡献规则见
+  的 `shapes` 数组列出全部 15 套。格式、路径约束（填充并描边每条路径、单一文字区）与贡献规则见
   [`CONTRIBUTING.md` 的「图形包」](CONTRIBUTING.md#图形包)。
 - 图形是应用 2.6.2 起的新页签；当前已发布版本看不到该页签，但目录里带 `shapes` 不影响旧版读取。
 
@@ -453,23 +451,30 @@ const decision = pack.shapes.find((shape) => shape.id === 'flowchart/decision');
 
 ### 场景套件 · `kits.json`
 
-[`kits.json`](kits.json) 把已有条目按“要完成什么”组合成 11 个套件，线上地址
+[`kits.json`](kits.json) 把已有条目按“要完成什么”组合成 18 个套件，线上地址
 `https://market.opmio.app/kits.json`（应用当前会忽略这个独立文件，供官网、合集页与后续“一键装整套”
 使用）。每个套件只引用已有 id，校验会检查引用都存在：
 
-| 套件 id | 名称 | 适合谁 | 组合了哪些内容 |
+| 套件 id | 名称 | 适合谁 | 组合亮点 |
 | --- | --- | --- | --- |
-| `research-paper` | 科研论文包 | 研究生、科研人员 | `scholar` `manuscript` 主题；`journal` `okabe-ito` 配色；`experiment-design` `rag-pipeline` 模版；`research` 图标；`science-figures` 图形 |
-| `system-architecture` | 系统架构包 | 后端、架构师 | `indigo` `graphite` 主题；`blueprint` 配色；`system-architecture` 模版；`atlas` 图标；`cloud-basic` `network-topology` `devops-data` 图形 |
-| `review-okr` | 复盘与 OKR 包 | 团队负责人、个人复盘 | `office` `atelier` 主题；`print` `coast` 配色；`weekly-review` `retro-quadrant` `okr-planning` `annual-review` `incident-review` 模版；`flowchart` 图形 |
-| `product-review` | 产品评审包 | 产品经理、设计师 | `morning-mist` 主题；`citrus` 配色；`user-journey` `release-flow` `meeting-notes` `roadmap` 模版；`atlas` 图标；`flowchart` `bpmn-core` 图形 |
-| `classroom` | 教学课堂包 | 教师、讲师、学生 | `windy-hill` `sakura-paper` `forest-study` 主题；`meadow` `citrus` 配色；`lesson-plan` `course-notes` `reading-notes` 模版；`research` 图标；`flowchart` `science-figures` 图形 |
-| `circuit-lab` | 电路实验包 | 电子工程师、实验教师 | `graphite` 主题；`blueprint` `terminal` 配色；`experiment-design` 模版；`circuit` `research` 图标；`circuit-symbols` `science-figures` 图形 |
-| `water-engineering` | 水利工程包 | 水利/水文工程师、地理教师 | `sea-salt` 主题；`shanshui` `blueprint` 配色；`system-architecture` 模版；`water` 图标；`flowchart` `network-topology` 图形 |
-| `home-design` | 房屋设计包 | 室内设计师、装修业主、房产经纪 | `amber` `atelier` 主题；`workshop` `print` 配色；`roadmap` `meeting-notes` 模版；`home-plan` `flowchart` 图形 |
-| `chemistry-lab` | 化学实验包 | 化学教师、高校实验室、论文作者 | `scholar` `graphite` 主题；`journal` `okabe-ito` 配色；`experiment-design` `lesson-plan` 模版；`chemistry` `research` 图标；`chemistry-lab` `science-figures` `circuit-symbols` 图形 |
-| `industry-analysis` | 行业分析包 | 咨询顾问、行业研究员、产品与市场团队 | `indigo` `office` 主题；`coast` `print` 配色；`system-architecture` `retro-quadrant` `okr-planning` 模版；`atlas` 图标；`industry-scenes` `flowchart` 图形 |
-| `ui-wireframe` | 界面原型包 | 产品经理、交互与视觉设计师 | `morning-mist` `polar-night` 主题；`citrus` `dusk` 配色；`user-journey` `release-flow` `roadmap` 模版；`atlas` 图标；`ui-wireframe` `flowchart` 图形 |
+| `research-paper` | 科研论文包 | 研究生、科研人员 | 学术主题 + 期刊配色 + 科研/教育图符 + 论文大纲与统计交互演示 + 排版/体检插件 |
+| `system-architecture` | 系统架构包 | 后端、架构师 | 蓝图/北欧配色 + 微服务/C4 模版 + 云/K8s/网络图形 + 文本生图/版面审计/徽章插件 |
+| `ai-engineering` | AI 与大模型工程包 | AI 应用工程师、算法研究员 | 暗色代码主题 + AI/ML 图符 + AI 架构图形 + Transformer/反向传播/CNN 演示 + API/文本生图插件 |
+| `cloud-native-devops` | 云原生与 DevOps 包 | SRE、平台工程团队 | 终端/霓虹配色 + GitOps/微服务模版 + K8s/DevOps 图形 + TLS/限流/熔断演示 + 快照/API 插件 |
+| `software-architecture` | 软件工程与 UML 包 | 软件工程师、计算机学生 | C4/系统设计模版 + UML 图形 + 快排/二分/B+ 树/LRU 演示 + 文本生图/文档速插插件 |
+| `novel-creation` | 网文与小说创作包 | 网文作者、小说与编剧 | 暖茶宣纸/风起之丘主题 + 小说大纲模版 + 5 款小说创作插件 + 本地快照备份 |
+| `review-okr` | 复盘与 OKR 包 | 团队负责人、个人复盘 | 周/季/年度复盘与项目启动模版 + 会议行动项提取 + 导图思维模型 + 番茄日志插件 |
+| `product-review` | 产品评审包 | 产品经理、设计师 | PRD/用户旅程/增长漏斗/发布清单模版 + 产品交互图符 + 线框/BPMN 图形 + 会议/框架插件 |
+| `finance-strategy` | 金融投研与商业分析包 | 咨询顾问、投研分析师 | 金融信任配色 + 商业画布/SWOT 模版 + 金融图符 + 复利/供需演示 + 对比度/演示插件 |
+| `physics-math-stem` | 数理化教学与科普包 | 数理教师、科普博主、理工生 | 教育/科研图符 + 力学光学图形 + 7 个物理数学动画演示 + 护眼排版/组件速插插件 |
+| `efficient-writing` | 高效写作与知识管理包 | 知识工作者、技术博主 | 第二大脑/成长规划模版 + 大纲待办看板 + 多格式导出 + 导图转文稿 + 番茄与快照插件 |
+| `classroom` | 教学课堂包 | 教师、讲师、学生 | 教案/课堂/读书笔记模版 + 教育/科研图符 + 几何/轨道演示 + 演示条与导图转文稿插件 |
+| `circuit-lab` | 电路实验包 | 电子工程师、实验教师 | 蓝图/终端配色 + 电路图符 + 48 个电路元件图形 + RC 充放电/电磁感应演示 + 网格快控插件 |
+| `home-design` | 房屋设计包 | 室内设计师、装修业主 | 工作室/莫兰迪配色 + 49 个户型家具平面图形 + 网格快控/缩放滑块/配色对比度插件 |
+| `chemistry-lab` | 化学实验包 | 化学教师、高校实验室 | 学术/期刊配色 + 化学图符 + 46 个化学实验装置图形 + 配平/气体/酶促反应演示 |
+| `industry-analysis` | 行业分析包 | 咨询顾问、行业研究员 | 商业画布/SWOT/OKR 模版 + 金融/架构图符 + 40 个行业场景图形 + 框架/导出插件 |
+| `ui-wireframe` | 界面原型包 | 产品经理、交互与视觉设计师 | 产品交互图符 + 40 个线框原型图形 + 贝塞尔曲线演示 + 配色对比度/徽章/网格插件 |
+| `water-engineering` | 水利工程包 | 水利/水文工程师、地理教师 | 海盐主题 + 青绿山水配色 + 水利图符 + 拓扑图形 + 多普勒演示 + 版面审计插件 |
 
 ## 插件 ABI（摘要）
 
@@ -553,25 +558,24 @@ GitHub Actions 在每次 push 与 PR 上运行 `validate`，另有一个 `catalo
 ## 许可
 
 仓库内容以 [MIT](LICENSE) 发布。Lucide 图标名属于 [Lucide](https://lucide.dev)，
-其图标以 ISC 许可发布；本仓库不重新分发图标文件。Atlas 图标家族（架构图标与五套学科图符）
+其图标以 ISC 许可发布；本仓库不重新分发图标文件。Atlas 图标家族（架构图标与九套学科图符）
 均为原创线稿，同样以 MIT 发布；Atlas 架构图标中提及的产品名称只用于说明用途，商标归各自所有者。
 
 ---
 
 **English.** This repository is the public catalog for opmio's store. It contains
-original theme/palette JSON, diagram and mind-map templates, a Lucide sticker index, the original
-Atlas architecture icons (88 icons in 7 categories, [`icons/gallery.html`](icons/gallery.html)) and
-the Atlas field series — circuit, water, research, biology and chemistry packs, 30 icons each, browsable
-in [`icons/science.html`](icons/science.html) — plus 16 plugins: hand-written WAT layout plugins compiled to
-WASM, WASM starter diagrams (flowchart, org chart, timeline) and API 2 command plugins (quadrant board and
-kanban), alongside API 4 declarative widgets (zoom slider, theme quick switch, present bar, mind structure bar)
-and a script-panel document checkup. `index.json`
-follows the app's `Catalog` shape with `plugins`, `themes`, `palettes`,
-`templates`, `icons` (6 packs, 238 icons) and `shapes` (11 packs, 278 node shapes), and is served
-from Cloudflare at `https://market.opmio.app/index.json` (GitHub Raw stays as the fallback and
-source of truth). Every download is content-addressed with SHA-256 and carries a `?v=<sha prefix>`
-version query; `npm run build && npm run deploy:cf` publishes the staged `site/` through Workers
-Static Assets, and `npm run deploy:r2` uploads the same tree to R2 once R2 is enabled on the
-account. Every entry's `author` lives in `authors.json`; new creators can start with
-`npm run new -- palette|shape-pack <id>` or the 「提交作品」 issue form. Run `npm run validate`
-before sending a pull request. Content is MIT licensed.
+17 complete themes, 20 WCAG-verified palettes, 31 diagram and mind-map templates, an 84-icon Lucide
+sticker index, 10 original Atlas icon packs (358 icons across architecture and 9 discipline packs,
+browsable in [`icons/gallery.html`](icons/gallery.html) and [`icons/science.html`](icons/science.html)),
+15 original Atlas vector shape packs (384 node shapes, [`shapes/gallery.html`](shapes/gallery.html)),
+36 AI crew avatar packs, 36 interactive Markdown `opmio-stage` demos, 18 curated scenario kits
+(`kits.json`), and 38 plugins spanning hand-written WAT/WASM layouts and starters, API 4 declarative
+widgets, and practical script-panel utilities (export, audit, color/WCAG, frameworks, text-to-diagram,
+meeting extraction, HTTP API inspection, snapshots, pomodoro worklog, and fiction writing tools).
+`index.json` follows the app's `Catalog` shape and is served from Cloudflare at
+`https://market.opmio.app/index.json` (GitHub Raw stays as the fallback and source of truth). Every
+download is content-addressed with SHA-256 and carries a `?v=<sha prefix>` version query;
+`npm run build && npm run deploy:cf` publishes the staged `site/` through Workers Static Assets,
+and `npm run deploy:r2` uploads the same tree to R2 once R2 is enabled on the account. Every entry's
+`author` lives in `authors.json`; new creators can start with `npm run new -- palette|shape-pack <id>`
+or the 「提交作品」 issue form. Run `npm run validate` before sending a pull request. Content is MIT licensed.

@@ -1,0 +1,19 @@
+{
+  "id": "espresso-bear",
+  "name": "拿铁咖啡熊",
+  "en": "Espresso Latte Bear",
+  "summary": "烘焙深棕配奶泡耳廓与圆框眼镜的稳重咖啡熊，条理清晰，擅长财务投研与商业分析。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bear",
+  "colors": {
+    "body": "#8c6244",
+    "ear_inner": "#eddcc9",
+    "cheek": "#e8a48c",
+    "accent_tint": "#78350f"
+  },
+  "accessory": "glasses",
+  "eye_style": "classic",
+  "tail": "puff"
+}

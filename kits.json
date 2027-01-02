@@ -5,60 +5,502 @@
       "id": "research-paper",
       "name": "科研论文包",
       "en": "Research Paper Kit",
-      "summary": "从实验设计到论文插图：学术主题、期刊配色、科研图形与图符一次配齐。",
+      "summary": "从实验设计到论文插图：学术主题、期刊配色、科研图形、论文大纲与排版插件一次配齐。",
       "audience": "研究生、科研人员、论文与开题报告作者",
       "items": {
-        "themes": ["scholar", "manuscript"],
-        "palettes": ["journal", "okabe-ito"],
-        "templates": ["experiment-design", "rag-pipeline"],
-        "icons": ["research"],
-        "shapes": ["science-figures"],
-        "plugins": []
+        "themes": [
+          "scholar",
+          "manuscript",
+          "tea-parchment"
+        ],
+        "palettes": [
+          "journal",
+          "okabe-ito"
+        ],
+        "templates": [
+          "experiment-design",
+          "rag-pipeline",
+          "paper-writing-outline"
+        ],
+        "icons": [
+          "research",
+          "education"
+        ],
+        "shapes": [
+          "science-figures"
+        ],
+        "markdown": [
+          "normal-distribution",
+          "fourier-epicycles",
+          "enzyme-kinetics"
+        ],
+        "crews": [
+          "red-panda",
+          "scholar-duck"
+        ],
+        "plugins": [
+          "doc-checkup",
+          "markdown-outline-toc",
+          "markdown-reading-studio",
+          "mermaid-markdown-snips"
+        ]
       }
     },
     {
       "id": "system-architecture",
       "name": "系统架构包",
       "en": "System Architecture Kit",
-      "summary": "画云架构与部署拓扑：架构图符、云与网络图形、蓝图配色和靛青主题。",
+      "summary": "画云架构与部署拓扑：架构图符、云与网络图形、蓝图配色、文本生图与版面审计插件。",
       "audience": "后端与架构师、技术方案与评审作者",
       "items": {
-        "themes": ["indigo", "graphite"],
-        "palettes": ["blueprint"],
-        "templates": ["system-architecture"],
-        "icons": ["atlas"],
-        "shapes": ["cloud-basic", "network-topology", "devops-data"],
-        "plugins": []
+        "themes": [
+          "indigo",
+          "graphite",
+          "obsidian-code"
+        ],
+        "palettes": [
+          "blueprint",
+          "nordic"
+        ],
+        "templates": [
+          "system-architecture",
+          "microservices-mesh",
+          "c4-container-map",
+          "system-design-interview"
+        ],
+        "icons": [
+          "atlas"
+        ],
+        "shapes": [
+          "cloud-basic",
+          "network-topology",
+          "devops-data",
+          "aws-k8s-infra"
+        ],
+        "markdown": [
+          "tcp-handshake",
+          "load-balancer-rr",
+          "circuit-breaker-fsm",
+          "raft-consensus"
+        ],
+        "crews": [
+          "cyber-mech",
+          "emperor-penguin"
+        ],
+        "plugins": [
+          "text-to-diagram",
+          "starter-frameworks",
+          "diagram-to-markdown",
+          "diagram-metrics-audit",
+          "diagram-legend-badges",
+          "canvas-zoom-slider"
+        ]
+      }
+    },
+    {
+      "id": "ai-engineering",
+      "name": "AI 与大模型工程包",
+      "en": "AI & LLM Engineering Kit",
+      "summary": "从 RAG 检索、Agent 编排到模型训练评估：专属 AI 图符、架构图形与交互原理解析一次配齐。",
+      "audience": "AI 应用工程师、算法研究员与技术布道师",
+      "items": {
+        "themes": [
+          "obsidian-code",
+          "violet-nebula"
+        ],
+        "palettes": [
+          "cyber-neon",
+          "blueprint"
+        ],
+        "templates": [
+          "ai-agent-workflow",
+          "rag-pipeline",
+          "data-lakehouse"
+        ],
+        "icons": [
+          "ai-ml",
+          "atlas"
+        ],
+        "shapes": [
+          "ai-architecture",
+          "cloud-basic"
+        ],
+        "markdown": [
+          "transformer-flow",
+          "gradient-descent",
+          "backprop-chain",
+          "cnn-convolution"
+        ],
+        "crews": [
+          "astro-bot",
+          "cyber-mech"
+        ],
+        "plugins": [
+          "text-to-diagram",
+          "http-api-inspector",
+          "diagram-to-markdown",
+          "diagram-legend-badges",
+          "canvas-grid-snapping"
+        ]
+      }
+    },
+    {
+      "id": "cloud-native-devops",
+      "name": "云原生与 DevOps 包",
+      "en": "Cloud Native & DevOps Kit",
+      "summary": "Kubernetes 集群、GitOps 流水线、网络拓扑与稳定性演进的全套图形与实用插件。",
+      "audience": "SRE、云原生架构师与平台工程团队",
+      "items": {
+        "themes": [
+          "obsidian-code",
+          "graphite"
+        ],
+        "palettes": [
+          "terminal",
+          "cyber-neon",
+          "blueprint"
+        ],
+        "templates": [
+          "cicd-gitops-pipeline",
+          "microservices-mesh",
+          "incident-review"
+        ],
+        "icons": [
+          "atlas"
+        ],
+        "shapes": [
+          "aws-k8s-infra",
+          "devops-data",
+          "network-topology"
+        ],
+        "markdown": [
+          "tls-handshake",
+          "load-balancer-rr",
+          "circuit-breaker-fsm",
+          "token-bucket"
+        ],
+        "crews": [
+          "husky-coder",
+          "emperor-penguin"
+        ],
+        "plugins": [
+          "starter-frameworks",
+          "diagram-metrics-audit",
+          "diagram-legend-badges",
+          "http-api-inspector",
+          "doc-snapshot-backup"
+        ]
+      }
+    },
+    {
+      "id": "software-architecture",
+      "name": "软件工程与 UML 包",
+      "en": "Software Engineering & UML Kit",
+      "summary": "用例、组件、状态机与时序图形配齐，再搭文本一键生图与接口文档工具，写设计文档快人一步。",
+      "audience": "软件工程师、技术负责人与计算机专业学生",
+      "items": {
+        "themes": [
+          "nordic-frost",
+          "indigo"
+        ],
+        "palettes": [
+          "nordic",
+          "blueprint"
+        ],
+        "templates": [
+          "c4-container-map",
+          "release-flow",
+          "system-design-interview"
+        ],
+        "icons": [
+          "atlas"
+        ],
+        "shapes": [
+          "uml-software",
+          "flowchart"
+        ],
+        "markdown": [
+          "quicksort-partition",
+          "binary-search-trace",
+          "btree-index-lookup",
+          "lru-cache-demo"
+        ],
+        "crews": [
+          "ink-cat",
+          "retro-pixelbot"
+        ],
+        "plugins": [
+          "text-to-diagram",
+          "diagram-to-markdown",
+          "doc-checkup",
+          "http-api-inspector",
+          "mermaid-markdown-snips"
+        ]
+      }
+    },
+    {
+      "id": "novel-creation",
+      "name": "网文与小说创作包",
+      "en": "Novel & Fiction Writing Kit",
+      "summary": "暖茶宣纸主题配齐五款小说创作插件（码字冲刺、起名工坊、敏感词体检、设定追踪、多平台排版发稿）。",
+      "audience": "网文作者、长篇小说创作者与编剧",
+      "items": {
+        "themes": [
+          "tea-parchment",
+          "windy-hill"
+        ],
+        "palettes": [
+          "autumn-maple",
+          "china-tone"
+        ],
+        "templates": [
+          "novel-story-outline"
+        ],
+        "icons": [],
+        "shapes": [
+          "flowchart"
+        ],
+        "markdown": [],
+        "crews": [
+          "lantern-ghost",
+          "moon-bunny"
+        ],
+        "plugins": [
+          "novel-focus-bar",
+          "novel-name-forge",
+          "novel-proofread",
+          "novel-publish-format",
+          "novel-world-kit",
+          "doc-snapshot-backup"
+        ]
       }
     },
     {
       "id": "review-okr",
       "name": "复盘与 OKR 包",
       "en": "Review & OKR Kit",
-      "summary": "周复盘、季度复盘与目标对齐：一套从记录到行动项的完整结构。",
+      "summary": "周复盘、季度复盘、会议行动项提取与目标对齐：一套从记录到闭环落地的完整工具箱。",
       "audience": "团队负责人、项目经理、个人年度复盘者",
       "items": {
-        "themes": ["office", "atelier"],
-        "palettes": ["print", "coast"],
-        "templates": ["weekly-review", "retro-quadrant", "okr-planning", "annual-review", "incident-review"],
+        "themes": [
+          "office",
+          "atelier"
+        ],
+        "palettes": [
+          "print",
+          "coast",
+          "autumn-maple"
+        ],
+        "templates": [
+          "weekly-review",
+          "retro-quadrant",
+          "okr-planning",
+          "annual-review",
+          "incident-review",
+          "project-kickoff"
+        ],
         "icons": [],
-        "shapes": ["flowchart"],
-        "plugins": []
+        "shapes": [
+          "flowchart"
+        ],
+        "markdown": [],
+        "crews": [
+          "koala-chill",
+          "golden-helper"
+        ],
+        "plugins": [
+          "meeting-action-extractor",
+          "mind-brainstorm-kit",
+          "mind-to-markdown",
+          "pomodoro-worklog",
+          "add-quadrant"
+        ]
       }
     },
     {
       "id": "product-review",
       "name": "产品评审包",
       "en": "Product Review Kit",
-      "summary": "用户旅程、发布流程、会议纪要与路线图：把一次产品评审讲清楚。",
+      "summary": "PRD 结构、用户旅程、增长漏斗、会议纪要与产品交互图符，把一次产品评审讲透。",
       "audience": "产品经理、设计师、创业团队",
       "items": {
-        "themes": ["morning-mist"],
-        "palettes": ["citrus"],
-        "templates": ["user-journey", "release-flow", "meeting-notes", "roadmap"],
-        "icons": ["atlas"],
-        "shapes": ["flowchart", "bpmn-core"],
-        "plugins": []
+        "themes": [
+          "morning-mist",
+          "nordic-frost"
+        ],
+        "palettes": [
+          "citrus",
+          "morandi"
+        ],
+        "templates": [
+          "prd-spec",
+          "user-journey",
+          "product-funnel-growth",
+          "release-flow",
+          "meeting-notes",
+          "roadmap",
+          "product-launch-checklist"
+        ],
+        "icons": [
+          "product-ux",
+          "atlas"
+        ],
+        "shapes": [
+          "ui-wireframe",
+          "flowchart",
+          "bpmn-core"
+        ],
+        "markdown": [
+          "conversion-funnel"
+        ],
+        "crews": [
+          "orange-tabby",
+          "cloud-bunny"
+        ],
+        "plugins": [
+          "meeting-action-extractor",
+          "starter-frameworks",
+          "mind-brainstorm-kit",
+          "present-bar",
+          "diagram-to-markdown"
+        ]
+      }
+    },
+    {
+      "id": "finance-strategy",
+      "name": "金融投研与商业分析包",
+      "en": "Finance & Strategy Kit",
+      "summary": "商业模式画布、SWOT、金融图符、复利与供需交互模型，适合咨询顾问与商业分析汇报。",
+      "audience": "咨询顾问、投研分析师、商业与运营负责人",
+      "items": {
+        "themes": [
+          "scholar",
+          "nordic-frost"
+        ],
+        "palettes": [
+          "finance-trust",
+          "morandi"
+        ],
+        "templates": [
+          "business-model-canvas",
+          "swot-analysis",
+          "product-funnel-growth"
+        ],
+        "icons": [
+          "finance"
+        ],
+        "shapes": [
+          "industry-scenes",
+          "flowchart"
+        ],
+        "markdown": [
+          "compound-interest",
+          "supply-demand-eq",
+          "conversion-funnel"
+        ],
+        "crews": [
+          "espresso-bear",
+          "royal-panda"
+        ],
+        "plugins": [
+          "starter-frameworks",
+          "mind-brainstorm-kit",
+          "diagram-metrics-audit",
+          "palette-contrast-studio",
+          "present-bar"
+        ]
+      }
+    },
+    {
+      "id": "physics-math-stem",
+      "name": "数理化教学与科普包",
+      "en": "STEM Teaching & Science Kit",
+      "summary": "数学与物理图符、力学光学图形、10+ 动态物理数学交互演示与护眼排版插件，让课件活起来。",
+      "audience": "大中小学数理教师、科普博主与理工科学生",
+      "items": {
+        "themes": [
+          "tea-parchment",
+          "scholar",
+          "windy-hill"
+        ],
+        "palettes": [
+          "solarized-soft",
+          "botanical",
+          "okabe-ito"
+        ],
+        "templates": [
+          "lesson-plan",
+          "course-notes",
+          "experiment-design"
+        ],
+        "icons": [
+          "education",
+          "research"
+        ],
+        "shapes": [
+          "physics-mechanics",
+          "science-figures"
+        ],
+        "markdown": [
+          "projectile-motion",
+          "damped-oscillator",
+          "snell-refraction",
+          "normal-distribution",
+          "bezier-curve",
+          "fourier-epicycles",
+          "ideal-gas-piston"
+        ],
+        "crews": [
+          "scholar-duck",
+          "red-panda"
+        ],
+        "plugins": [
+          "mermaid-markdown-snips",
+          "markdown-reading-studio",
+          "present-bar",
+          "canvas-zoom-slider"
+        ]
+      }
+    },
+    {
+      "id": "efficient-writing",
+      "name": "高效写作与知识管理包",
+      "en": "Knowledge & Writing Studio Kit",
+      "summary": "第二大脑知识库、大纲待办看板、多格式导出、番茄工作日志与本地版本快照一站配齐。",
+      "audience": "知识工作者、技术博主、效率工具爱好者",
+      "items": {
+        "themes": [
+          "nordic-frost",
+          "tea-parchment"
+        ],
+        "palettes": [
+          "morandi",
+          "pastel-candy"
+        ],
+        "templates": [
+          "knowledge-base-map",
+          "career-growth-plan",
+          "reading-notes"
+        ],
+        "icons": [
+          "product-ux"
+        ],
+        "shapes": [
+          "flowchart"
+        ],
+        "markdown": [],
+        "crews": [
+          "samoyed-smile",
+          "jade-panda"
+        ],
+        "plugins": [
+          "markdown-outline-toc",
+          "md-multi-export",
+          "markdown-reading-studio",
+          "mind-to-markdown",
+          "pomodoro-worklog",
+          "doc-snapshot-backup"
+        ]
       }
     },
     {
@@ -68,87 +510,258 @@
       "summary": "从教学设计到课程笔记：让一节课的目标、过程与复习都在同一张图里。",
       "audience": "教师、教研员、培训讲师与学生",
       "items": {
-        "themes": ["windy-hill", "sakura-paper", "forest-study"],
-        "palettes": ["meadow", "citrus"],
-        "templates": ["lesson-plan", "course-notes", "reading-notes"],
-        "icons": ["research"],
-        "shapes": ["flowchart", "science-figures"],
-        "plugins": []
+        "themes": [
+          "windy-hill",
+          "sakura-paper",
+          "forest-study"
+        ],
+        "palettes": [
+          "meadow",
+          "citrus",
+          "botanical"
+        ],
+        "templates": [
+          "lesson-plan",
+          "course-notes",
+          "reading-notes"
+        ],
+        "icons": [
+          "education",
+          "research"
+        ],
+        "shapes": [
+          "flowchart",
+          "science-figures",
+          "physics-mechanics"
+        ],
+        "markdown": [
+          "pythagorean-proof",
+          "circle-unroll",
+          "solar-orbit"
+        ],
+        "crews": [
+          "golden-helper",
+          "sunny-chick"
+        ],
+        "plugins": [
+          "present-bar",
+          "mind-structure-bar",
+          "mind-to-markdown",
+          "markdown-reading-studio"
+        ]
       }
     },
     {
       "id": "circuit-lab",
       "name": "电路实验包",
       "en": "Circuit Lab Kit",
-      "summary": "电路图符、科研图形、实验设计与终端/蓝图配色，适合电子笔记与实验记录。",
+      "summary": "电路图符、48 个电路元件图形、RC 响应与法拉第感应交互演示，适合电子笔记与实验记录。",
       "audience": "电子工程师、物理与电子实验教师、硬件爱好者",
       "items": {
-        "themes": ["graphite"],
-        "palettes": ["blueprint", "terminal"],
-        "templates": ["experiment-design"],
-        "icons": ["circuit", "research"],
-        "shapes": ["circuit-symbols", "science-figures"],
-        "plugins": []
+        "themes": [
+          "graphite",
+          "obsidian-code"
+        ],
+        "palettes": [
+          "blueprint",
+          "terminal"
+        ],
+        "templates": [
+          "experiment-design"
+        ],
+        "icons": [
+          "circuit",
+          "research"
+        ],
+        "shapes": [
+          "circuit-symbols",
+          "science-figures"
+        ],
+        "markdown": [
+          "rc-charging-curve",
+          "faraday-induction"
+        ],
+        "crews": [
+          "steamy-mech",
+          "pixel-chick"
+        ],
+        "plugins": [
+          "canvas-zoom-slider",
+          "canvas-grid-snapping",
+          "doc-checkup"
+        ]
       }
     },
     {
       "id": "home-design",
       "name": "房屋设计包",
       "en": "Home Design Kit",
-      "summary": "门窗楼梯与全套家具的平面图形，配上工作室配色与琥珀主题，画户型、软装方案与装修计划。",
+      "summary": "门窗楼梯与全套家具的平面图形，配上工作室配色、网格快控与缩放滑块，画户型与装修计划。",
       "audience": "室内设计师、装修业主、房产经纪与家居博主",
       "items": {
-        "themes": ["amber", "atelier"],
-        "palettes": ["workshop", "print"],
-        "templates": ["roadmap", "meeting-notes"],
+        "themes": [
+          "amber",
+          "atelier"
+        ],
+        "palettes": [
+          "workshop",
+          "print",
+          "morandi"
+        ],
+        "templates": [
+          "roadmap",
+          "meeting-notes"
+        ],
         "icons": [],
-        "shapes": ["home-plan", "flowchart"],
-        "plugins": []
+        "shapes": [
+          "home-plan",
+          "flowchart"
+        ],
+        "markdown": [],
+        "crews": [
+          "honey-bear",
+          "corgi-crew"
+        ],
+        "plugins": [
+          "canvas-zoom-slider",
+          "canvas-grid-snapping",
+          "palette-contrast-studio"
+        ]
       }
     },
     {
       "id": "chemistry-lab",
       "name": "化学实验包",
       "en": "Chemistry Lab Kit",
-      "summary": "玻璃仪器、加热器具与成套装置的图形，加上实验设计模版与期刊配色，画实验流程与装置图。",
+      "summary": "玻璃仪器、加热器具与成套装置图形，加上化学配平交互演示与期刊配色，画实验流程与装置图。",
       "audience": "化学教师、中学生与高校实验室、实验记录与论文作者",
       "items": {
-        "themes": ["scholar", "graphite"],
-        "palettes": ["journal", "okabe-ito"],
-        "templates": ["experiment-design", "lesson-plan"],
-        "icons": ["chemistry", "research"],
-        "shapes": ["chemistry-lab", "science-figures", "circuit-symbols"],
-        "plugins": []
+        "themes": [
+          "scholar",
+          "graphite"
+        ],
+        "palettes": [
+          "journal",
+          "okabe-ito"
+        ],
+        "templates": [
+          "experiment-design",
+          "lesson-plan"
+        ],
+        "icons": [
+          "chemistry",
+          "research"
+        ],
+        "shapes": [
+          "chemistry-lab",
+          "science-figures"
+        ],
+        "markdown": [
+          "balance-equation",
+          "ideal-gas-piston",
+          "enzyme-kinetics"
+        ],
+        "crews": [
+          "red-panda",
+          "scholar-duck"
+        ],
+        "plugins": [
+          "canvas-zoom-slider",
+          "doc-checkup",
+          "mermaid-markdown-snips"
+        ]
       }
     },
     {
       "id": "industry-analysis",
       "name": "行业分析包",
       "en": "Industry Analysis Kit",
-      "summary": "覆盖制造、物流、能源、医疗、零售、农业、文旅与企业的场景图形，配靛青主题与海岸配色，画行业全景与商业画布。",
+      "summary": "覆盖制造、物流、能源、医疗、零售、农业与文旅的场景图形，配商业框架插件画行业全景与画布。",
       "audience": "咨询顾问、行业研究员、产品与市场团队",
       "items": {
-        "themes": ["indigo", "office"],
-        "palettes": ["coast", "print"],
-        "templates": ["system-architecture", "retro-quadrant", "okr-planning"],
-        "icons": ["atlas"],
-        "shapes": ["industry-scenes", "flowchart"],
-        "plugins": []
+        "themes": [
+          "indigo",
+          "office"
+        ],
+        "palettes": [
+          "coast",
+          "finance-trust",
+          "print"
+        ],
+        "templates": [
+          "business-model-canvas",
+          "swot-analysis",
+          "system-architecture",
+          "okr-planning"
+        ],
+        "icons": [
+          "finance",
+          "atlas"
+        ],
+        "shapes": [
+          "industry-scenes",
+          "flowchart"
+        ],
+        "markdown": [
+          "supply-demand-eq",
+          "conversion-funnel"
+        ],
+        "crews": [
+          "espresso-bear",
+          "arctic-fox"
+        ],
+        "plugins": [
+          "starter-frameworks",
+          "diagram-to-markdown",
+          "diagram-metrics-audit",
+          "present-bar"
+        ]
       }
     },
     {
       "id": "ui-wireframe",
       "name": "界面原型包",
       "en": "UI Wireframe Kit",
-      "summary": "设备框架、控件、导航与状态反馈的线框图形，配晨雾主题与柑橘配色，在白板上快速搭界面草图与用户流程。",
+      "summary": "设备框架、控件、导航与产品交互图符，配色彩对比度工坊与线框图形，快速搭界面草图。",
       "audience": "产品经理、交互与视觉设计师、创业团队",
       "items": {
-        "themes": ["morning-mist", "polar-night"],
-        "palettes": ["citrus", "dusk"],
-        "templates": ["user-journey", "release-flow", "roadmap"],
-        "icons": ["atlas"],
-        "shapes": ["ui-wireframe", "flowchart"],
-        "plugins": []
+        "themes": [
+          "morning-mist",
+          "polar-night",
+          "nordic-frost"
+        ],
+        "palettes": [
+          "citrus",
+          "dusk",
+          "pastel-candy"
+        ],
+        "templates": [
+          "user-journey",
+          "prd-spec",
+          "release-flow",
+          "roadmap"
+        ],
+        "icons": [
+          "product-ux",
+          "atlas"
+        ],
+        "shapes": [
+          "ui-wireframe",
+          "flowchart"
+        ],
+        "markdown": [
+          "bezier-curve"
+        ],
+        "crews": [
+          "cloud-bunny",
+          "sakura-kitty"
+        ],
+        "plugins": [
+          "palette-contrast-studio",
+          "canvas-grid-snapping",
+          "diagram-legend-badges",
+          "present-bar"
+        ]
       }
     },
     {
@@ -158,12 +771,35 @@
       "summary": "水利图符、流程图与网络拓扑图形、青绿山水与蓝图配色，以及海盐主题。",
       "audience": "水利与水文工程师、生态与地理教师、工程汇报作者",
       "items": {
-        "themes": ["sea-salt"],
-        "palettes": ["shanshui", "blueprint"],
-        "templates": ["system-architecture"],
-        "icons": ["water"],
-        "shapes": ["flowchart", "network-topology"],
-        "plugins": []
+        "themes": [
+          "sea-salt"
+        ],
+        "palettes": [
+          "shanshui",
+          "blueprint"
+        ],
+        "templates": [
+          "system-architecture"
+        ],
+        "icons": [
+          "water"
+        ],
+        "shapes": [
+          "flowchart",
+          "network-topology"
+        ],
+        "markdown": [
+          "doppler-effect"
+        ],
+        "crews": [
+          "penguin-crew",
+          "jade-panda"
+        ],
+        "plugins": [
+          "canvas-zoom-slider",
+          "diagram-metrics-audit",
+          "diagram-to-markdown"
+        ]
       }
     }
   ]

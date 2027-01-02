@@ -1,0 +1,27 @@
+{
+  "id": "autumn-maple",
+  "name": "秋林暖枫",
+  "summary": "枫叶红、银杏黄、松针绿与栗木棕，温暖有层次，适合年度复盘与时间线",
+  "author": "opmio-market",
+  "fills": [
+    "#f7dfd9",
+    "#f7ebc8",
+    "#dce8db",
+    "#eee2d5",
+    "#e4e3ee",
+    "#f5e2cf",
+    "#dde7e6",
+    "#ebe6df"
+  ],
+  "lines": [
+    "#a84432",
+    "#a87d1a",
+    "#436e47",
+    "#7d5636",
+    "#565180",
+    "#b56124",
+    "#3f6e6b",
+    "#6d6255"
+  ],
+  "order": 22
+}

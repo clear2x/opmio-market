@@ -1,0 +1,476 @@
+{
+  "format": 1,
+  "id": "finance",
+  "name": "金融与商业图符",
+  "en": "Finance & Business Icons",
+  "tagline": "从 K 线、报表到增长漏斗，一套讲清商业逻辑。",
+  "summary": "30 枚原创金融与商业分析线稿图符：交易行情、财务报表、支付银行、风控合规与商业增长指标。",
+  "description": "适用于商业模式画布、财务汇报、投研分析、SaaS 增长指标与金融科技架构图的原创线稿图符。保持 24 × 24 网格与 1.75 统一描边，涵盖市场行情、财务会计、银行支付、风险合规与商业增长五大类共 30 枚。",
+  "note": "原创金融与商业线稿，MIT 开源发布。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "trophy",
+  "color": "#0f766e",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "market",
+      "name": "市场交易",
+      "en": "Markets & Trading",
+      "color": "#0f766e",
+      "description": "K 线、牛熊趋势、盘口与资产组合。"
+    },
+    {
+      "id": "accounting",
+      "name": "财务报表",
+      "en": "Accounting & Ledger",
+      "color": "#2563eb",
+      "description": "资产负债表、现金流、利润率与税务台账。"
+    },
+    {
+      "id": "banking",
+      "name": "银行支付",
+      "en": "Banking & Payments",
+      "color": "#7c3aed",
+      "description": "金库、跨境电汇、扫码支付与托管担保。"
+    },
+    {
+      "id": "risk",
+      "name": "风控合规",
+      "en": "Risk & Compliance",
+      "color": "#d97706",
+      "description": "KYC 认证、风控仪表、对冲平衡与合同印章。"
+    },
+    {
+      "id": "growth",
+      "name": "商业增长",
+      "en": "Growth & SaaS",
+      "color": "#e11d48",
+      "description": "转化漏斗、留存闭环、ARR 与定价分层。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "candlestick-chart",
+      "name": "K 线行情",
+      "en": "Candlestick Chart",
+      "category": "market",
+      "summary": "包含高低影线与实体柱的金融 K 线图。",
+      "keywords": [
+        "k线",
+        "candlestick",
+        "股票",
+        "交易"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M7 4v3M7 15v5M17 6v3M17 17v3\"/><rect x=\"5\" y=\"7\" width=\"4\" height=\"8\" rx=\"0.8\"/><rect x=\"15\" y=\"9\" width=\"4\" height=\"8\" rx=\"0.8\"/>\n</svg>"
+    },
+    {
+      "id": "bull-trend",
+      "name": "上升趋势",
+      "en": "Bullish Trend",
+      "category": "market",
+      "summary": "持续走高突破阻力位的上涨走势箭头。",
+      "keywords": [
+        "牛市",
+        "上涨",
+        "增长趋势",
+        "bull"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 17l5-5 4 3 7-8\"/><path d=\"M15 7h5v5\"/>\n</svg>"
+    },
+    {
+      "id": "bear-trend",
+      "name": "下行趋势",
+      "en": "Bearish Trend",
+      "category": "market",
+      "summary": "阶段性回调或下行趋势折线箭头。",
+      "keywords": [
+        "熊市",
+        "下跌",
+        "回撤",
+        "bear"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 7l5 5 4-3 7 8\"/><path d=\"M15 17h5v-5\"/>\n</svg>"
+    },
+    {
+      "id": "portfolio-pie",
+      "name": "资产配置盘",
+      "en": "Portfolio Allocation",
+      "category": "market",
+      "summary": "多类资产权重切分的环形配置图。",
+      "keywords": [
+        "资产配置",
+        "portfolio",
+        "投资组合",
+        "权重"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v8h8M12 12l-5.6 5.6\"/>\n</svg>"
+    },
+    {
+      "id": "order-book",
+      "name": "买卖盘口",
+      "en": "Order Book",
+      "category": "market",
+      "summary": "买盘与卖盘挂单深度对比条。",
+      "keywords": [
+        "盘口",
+        "order-book",
+        "撮合",
+        "深度"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 4v16M4 7h6M6 11h4M5 15h5M14 9h6M14 13h4M14 17h5\"/>\n</svg>"
+    },
+    {
+      "id": "dividend-coin",
+      "name": "分红收益",
+      "en": "Dividend Coin",
+      "category": "market",
+      "summary": "周期派息与资本回报货币符号。",
+      "keywords": [
+        "分红",
+        "股息",
+        "收益",
+        "dividend"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 7v10M9.5 10c0-1.1 1.1-1.8 2.5-1.8s2.5.7 2.5 1.8c0 2-5 1.8-5 4 0 1.2 1.1 2 2.5 2s2.5-.8 2.5-2\"/>\n</svg>"
+    },
+    {
+      "id": "balance-sheet",
+      "name": "资产负债表",
+      "en": "Balance Sheet",
+      "category": "accounting",
+      "summary": "资产与负债权益平衡的双栏财务表。",
+      "keywords": [
+        "资产负债表",
+        "财报",
+        "balance-sheet",
+        "会计"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M4 8h16M12 8v13M7 12h2M15 12h2M7 16h2M15 16h2\"/>\n</svg>"
+    },
+    {
+      "id": "cash-flow",
+      "name": "现金流向",
+      "en": "Cash Flow",
+      "category": "accounting",
+      "summary": "资金流入与流出双向循环的现金流符号。",
+      "keywords": [
+        "现金流",
+        "cashflow",
+        "资金流",
+        "回款"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 9h14l-3-3M20 15H6l3 3\"/><circle cx=\"12\" cy=\"12\" r=\"1.6\"/>\n</svg>"
+    },
+    {
+      "id": "profit-margin",
+      "name": "毛利百分比",
+      "en": "Profit Margin",
+      "category": "accounting",
+      "summary": "衡量营收盈利效率的百分比徽标。",
+      "keywords": [
+        "利润率",
+        "毛利",
+        "margin",
+        "百分比"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"2.2\"/><circle cx=\"16.5\" cy=\"16.5\" r=\"2.2\"/>\n</svg>"
+    },
+    {
+      "id": "tax-ledger",
+      "name": "税务台账",
+      "en": "Tax Ledger",
+      "category": "accounting",
+      "summary": "装订规范的记账凭证与税务核对册。",
+      "keywords": [
+        "税务",
+        "台账",
+        "账本",
+        "ledger"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6 4h11a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z\"/><path d=\"M8 9h7M8 13h7M8 17h4\"/>\n</svg>"
+    },
+    {
+      "id": "invoice-sheet",
+      "name": "商业发票",
+      "en": "Commercial Invoice",
+      "category": "accounting",
+      "summary": "锯齿底边的结算单据与收据票据。",
+      "keywords": [
+        "发票",
+        "账单",
+        "invoice",
+        "结算"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 3h14v17l-2.3-1.6L14.3 20 12 18.4 9.7 20l-2.4-1.6L5 20V3z\"/><path d=\"M8 8h8M8 12h8M8 16h5\"/>\n</svg>"
+    },
+    {
+      "id": "audit-stamp",
+      "name": "审计核章",
+      "en": "Audit Stamp",
+      "category": "accounting",
+      "summary": "财务复核盖章与合规审验印章。",
+      "keywords": [
+        "审计",
+        "印章",
+        "核准",
+        "stamp"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M9 11V7a3 3 0 0 1 6 0v4\"/><rect x=\"5\" y=\"11\" width=\"14\" height=\"5\" rx=\"1.5\"/><path d=\"M4 19h16\"/>\n</svg>"
+    },
+    {
+      "id": "bank-building",
+      "name": "银行机构",
+      "en": "Bank Institution",
+      "category": "banking",
+      "summary": "经典柱廊建筑轮廓代表的银行与清算行。",
+      "keywords": [
+        "银行",
+        "bank",
+        "金融机构",
+        "清算"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3 9l9-5 9 5H3z\"/><path d=\"M5 9v8M9.5 9v8M14.5 9v8M19 9v8M3 20h18\"/>\n</svg>"
+    },
+    {
+      "id": "wire-transfer",
+      "name": "跨境汇款",
+      "en": "Wire Transfer",
+      "category": "banking",
+      "summary": "跨账户与跨地区实时资金清算流转。",
+      "keywords": [
+        "转账",
+        "电汇",
+        "清算",
+        "transfer"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M4.5 10h15M4.5 14h15M12 4a12 12 0 0 1 0 16M12 4a12 12 0 0 0 0 16\"/>\n</svg>"
+    },
+    {
+      "id": "credit-card-chip",
+      "name": "银行卡芯片",
+      "en": "Payment Card",
+      "category": "banking",
+      "summary": "带安全芯片的银行卡与在线收单通道。",
+      "keywords": [
+        "银行卡",
+        "信用卡",
+        "支付",
+        "card"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 10h18M7 15h4\"/>\n</svg>"
+    },
+    {
+      "id": "qr-pay",
+      "name": "扫码收款",
+      "en": "QR Payment",
+      "category": "banking",
+      "summary": "移动端二维码收付款与聚合支付入口。",
+      "keywords": [
+        "扫码支付",
+        "二维码",
+        "qr",
+        "收款"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"4\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"4\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"4\" y=\"14\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M14 14h2v2h-2zM18 14h2v6h-6v-2\"/>\n</svg>"
+    },
+    {
+      "id": "escrow-lock",
+      "name": "资金托管",
+      "en": "Escrow Account",
+      "category": "banking",
+      "summary": "受第三方安全监管锁定的担保托管资金。",
+      "keywords": [
+        "托管",
+        "担保",
+        "escrow",
+        "资金安全"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3M12 14v2.5\"/>\n</svg>"
+    },
+    {
+      "id": "wallet-safe",
+      "name": "数字钱包",
+      "en": "Digital Wallet",
+      "category": "banking",
+      "summary": "承载多币种余额与快捷扣款的数字钱包。",
+      "keywords": [
+        "钱包",
+        "wallet",
+        "余额",
+        "账户"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"6\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M15 11h6v4h-6a2 2 0 0 1 0-4z\"/><circle cx=\"16.5\" cy=\"13\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+    },
+    {
+      "id": "kyc-badge",
+      "name": "KYC 实名认证",
+      "en": "KYC Verification",
+      "category": "risk",
+      "summary": "客户身份核验与反洗钱准入徽章。",
+      "keywords": [
+        "kyc",
+        "实名",
+        "身份认证",
+        "准入"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"8.5\" cy=\"11\" r=\"2\"/><path d=\"M6 16c.6-1.4 1.5-2 2.5-2s1.9.6 2.5 2M14 10h4M14 14h3\"/>\n</svg>"
+    },
+    {
+      "id": "risk-gauge",
+      "name": "风险评级表",
+      "en": "Risk Gauge",
+      "category": "risk",
+      "summary": "划分低中高风险区间的实时预警仪表盘。",
+      "keywords": [
+        "风控",
+        "风险评级",
+        "risk",
+        "预警"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 17a8 8 0 1 1 16 0\"/><path d=\"M12 17l-4.5-4.5\"/><circle cx=\"12\" cy=\"17\" r=\"1.5\"/>\n</svg>"
+    },
+    {
+      "id": "compliance-doc",
+      "name": "合规审计文档",
+      "en": "Compliance Doc",
+      "category": "risk",
+      "summary": "通过法规审查并打勾签发的合规文档。",
+      "keywords": [
+        "合规",
+        "法务",
+        "compliance",
+        "内控"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6 3h9l4 4v14H6V3z\"/><path d=\"M15 3v4h4M9 13l2 2 4-4\"/>\n</svg>"
+    },
+    {
+      "id": "hedge-balance",
+      "name": "对冲天平",
+      "en": "Risk Hedging Scale",
+      "category": "risk",
+      "summary": "多空头寸与收益风险平衡的杠杆天平。",
+      "keywords": [
+        "对冲",
+        "天平",
+        "风险平衡",
+        "hedge"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 4v16M5 8h14M8 20h8M5 8l-2 5h4l-2-5zM19 8l-2 5h4l-2-5z\"/>\n</svg>"
+    },
+    {
+      "id": "contract-seal",
+      "name": "合同签署",
+      "en": "Contract Seal",
+      "category": "risk",
+      "summary": "带法务签章与确认线的正式商业合同。",
+      "keywords": [
+        "合同",
+        "签约",
+        "contract",
+        "协议"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><path d=\"M8 8h8M8 12h6\"/><circle cx=\"14.5\" cy=\"16.5\" r=\"2\"/>\n</svg>"
+    },
+    {
+      "id": "cap-table",
+      "name": "股权结构表",
+      "en": "Cap Table",
+      "category": "risk",
+      "summary": "创始团队、投资方与期权池股权占比结构。",
+      "keywords": [
+        "股权",
+        "融资",
+        "captable",
+        "股东"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 10h16M11 4v16M11 15h9\"/>\n</svg>"
+    },
+    {
+      "id": "funnel-stage",
+      "name": "转化漏斗",
+      "en": "Conversion Funnel",
+      "category": "growth",
+      "summary": "从获客曝光逐层筛选至付费成交的漏斗。",
+      "keywords": [
+        "漏斗",
+        "转化率",
+        "funnel",
+        "销售"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 5h16l-5.5 7v7l-5-2.5V12L4 5z\"/>\n</svg>"
+    },
+    {
+      "id": "retention-loop",
+      "name": "留存飞轮",
+      "en": "Retention Loop",
+      "category": "growth",
+      "summary": "用户复访、产出与口碑推荐的增长飞轮。",
+      "keywords": [
+        "留存",
+        "飞轮",
+        "retention",
+        "复购"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M17 6a7 7 0 0 0-11 2M7 18a7 7 0 0 0 11-2\"/><path d=\"M17 3v3.5h-3.5M7 21v-3.5h3.5\"/>\n</svg>"
+    },
+    {
+      "id": "unit-economics",
+      "name": "LTV/CAC 模型",
+      "en": "Unit Economics",
+      "category": "growth",
+      "summary": "客户生命周期价值与获客成本双柱对比。",
+      "keywords": [
+        "ltv",
+        "cac",
+        "单位经济",
+        "roi"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 20h16\"/><rect x=\"6\" y=\"10\" width=\"4.5\" height=\"10\" rx=\"1\"/><rect x=\"13.5\" y=\"5\" width=\"4.5\" height=\"15\" rx=\"1\"/>\n</svg>"
+    },
+    {
+      "id": "arr-metric",
+      "name": "ARR 经常性收入",
+      "en": "ARR Metric",
+      "category": "growth",
+      "summary": "阶梯式稳步攀升的年度订阅收入指标。",
+      "keywords": [
+        "arr",
+        "mrr",
+        "订阅收入",
+        "saas"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4 19h16M5 16h4v-4h4V8h5V5\"/>\n</svg>"
+    },
+    {
+      "id": "pricing-tier",
+      "name": "分级定价方案",
+      "en": "Pricing Tiers",
+      "category": "growth",
+      "summary": "免费版、专业版与企业版三栏定价卡片。",
+      "keywords": [
+        "定价",
+        "会员",
+        "pricing",
+        "套餐"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"7\" width=\"5\" height=\"12\" rx=\"1\"/><rect x=\"9.5\" y=\"4\" width=\"5\" height=\"15\" rx=\"1\"/><rect x=\"16\" y=\"7\" width=\"5\" height=\"12\" rx=\"1\"/>\n</svg>"
+    },
+    {
+      "id": "supply-link",
+      "name": "供应链协同",
+      "en": "Supply Chain Link",
+      "category": "growth",
+      "summary": "上游原料、生产与下游履约节点紧扣链环。",
+      "keywords": [
+        "供应链",
+        "履约",
+        "物流链",
+        "supply"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"9\" width=\"7\" height=\"6\" rx=\"3\"/><rect x=\"14\" y=\"9\" width=\"7\" height=\"6\" rx=\"3\"/><path d=\"M8.5 12h7\"/>\n</svg>"
+    }
+  ]
+}

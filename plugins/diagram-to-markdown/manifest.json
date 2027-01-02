@@ -1,0 +1,49 @@
+{
+  "name": "diagram-to-markdown",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "file-text",
+  "color": "#0284c7",
+  "description": "将当前画布图表一键转换为结构化 Markdown 说明文档、流程步骤清单、节点属性表或 Mermaid/CSV 文本，支持直接复制、写入当前文档或导出本地文件。",
+  "permissions": [
+    "read_diagram",
+    "write_markdown",
+    "clipboard",
+    "write_files"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "diagram-to-markdown.open",
+        "title": "画布转文档大纲",
+        "description": "将当前画布图形与连线转换成结构化 Markdown 文档或 CSV 清单",
+        "permissions": ["read_diagram"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "diagram-to-md-btn",
+        "title": "画布转文档",
+        "description": "一键把画布图表转为 Markdown 文档或节点表",
+        "slot": "stage_bottom_right",
+        "editors": ["diagram"],
+        "icon": "file-text",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "file-text", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "转文档",
+              "tooltip": "把当前画布图形与连线转为 Markdown 文档 / 表格 / CSV",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

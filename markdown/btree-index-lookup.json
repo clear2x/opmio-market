@@ -1,0 +1,15 @@
+{
+  "id": "btree-index-lookup",
+  "name": "B+ 树索引检索路径",
+  "en": "B+ Tree Index Lookup",
+  "summary": "动态演示数据库查询如何从根节点经内部索引页精准命中叶子页并顺序范围扫描。",
+  "category": "数据库原理",
+  "badge": "存储引擎",
+  "language": "btree-index-lookup",
+  "icon": "database",
+  "color": "#0284c7",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: B+ 树索引检索与叶子链表范围扫描\nbadge: 存储引擎\ngrid: false\nloop: 4.0\nparams:\n  leaf: 2 [0..3]\ndraw:\n  - rect(230, 22, 180, 36, violet, 8, Root 索引页 [30 | 60])\n  - rect(92, 98, 176, 36, accent, 8, Branch A [10 | 20])\n  - rect(372, 98, 176, 36, accent, 8, Branch B [45 | 75])\n  - repeat(i, 4): rect(36 + i * 148, 184, 124, 40, surface, 8, Leaf Page)\n  - arrow(274, 58, 188, 96, border, 1.6)\n  - arrow(366, 58, 452, 96, border, 1.6)\n  - arrow(146, 134, 98, 182, border, 1.5)\n  - arrow(214, 134, 246, 182, border, 1.5)\n  - arrow(426, 134, 394, 182, border, 1.5)\n  - arrow(494, 134, 542, 182, border, 1.5)\n  - arrow(162, 204, 182, 204, emerald, 1.8)\n  - arrow(310, 204, 330, 204, emerald, 1.8)\n  - arrow(458, 204, 478, 204, emerald, 1.8)\n  - rect(36 + floor(leaf) * 148, 184, 124, 40, emerald, 8, 命中叶子页)\n  - circle(320 + ((180 + step(floor(leaf), 2) * 280) - 320) * min(1, t * 2), 40 + 76 * min(1, t * 2), 6.5, amber, 0.95)\n  - circle((180 + step(floor(leaf), 2) * 280) + ((98 + floor(leaf) * 148) - (180 + step(floor(leaf), 2) * 280)) * max(0, t * 2 - 1), 116 + 88 * max(0, t * 2 - 1), 6.5, emerald, 0.95)\n  - text(320, 246, 3 层 B+ 树即可索引千万级记录 · 叶子双向链表支持高速范围查询, muted, 11, center)"
+}

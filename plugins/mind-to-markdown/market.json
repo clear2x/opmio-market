@@ -1,0 +1,32 @@
+{
+  "name": "导图转结构化文稿",
+  "author": "opmio-market",
+  "category": "导出",
+  "categoryKey": "export",
+  "icon": "list-tree",
+  "color": "#0d9488",
+  "license": "MIT",
+  "description": "头脑风暴画完导图，不用手动抄写文档：一键把思维导图树转换成「多级标题长文框架」「带缩进的行动待办树」「分页 PPT 演讲提纲」或「层级路径 CSV 表格」，支持一键复制、插入当前 Markdown 或导出本地文件。",
+  "permissions": [
+    {
+      "key": "read_mindmap",
+      "title": "读取思维导图",
+      "detail": "读取当前思维导图的主题层级与大纲内容"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "将转换后的结构化大纲一键追加到当前 Markdown 文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制转换后的文稿、待办清单或 CSV 表格"
+    },
+    {
+      "key": "write_files",
+      "title": "写入与删除本地文件",
+      "detail": "将转换后的 .md 或 .csv 文件保存到本插件 data/exports/ 目录"
+    }
+  ]
+}

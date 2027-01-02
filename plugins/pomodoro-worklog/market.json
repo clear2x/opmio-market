@@ -1,0 +1,27 @@
+{
+  "name": "番茄专注与工作日志",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "clock",
+  "color": "#dc2626",
+  "license": "MIT",
+  "description": "在画架构图、理思维导图或写技术文档时保持深度专注：支持 15/25/50 分钟番茄专注段与任务场景标签（架构设计、文档写作、导图梳理、论文科研、评审复盘），自动持久化最近 14 天每日专注记录，并可一键生成站会工作日志插入 Markdown 或复制到剪贴板。",
+  "permissions": [
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键把今日番茄专注工作日志追加到当前 Markdown 文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制今日专注日报用于团队站会或周报"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "持久化保存每日完成的番茄钟数量、专注时长与分类标签统计"
+    }
+  ]
+}

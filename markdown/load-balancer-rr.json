@@ -1,0 +1,15 @@
+{
+  "id": "load-balancer-rr",
+  "name": "负载均衡流量分发",
+  "en": "Load Balancer Distribution",
+  "summary": "动态演示加权轮询流量调度器将并发请求分发到三台后端实例并实时应对权重变化。",
+  "category": "分布式系统",
+  "badge": "高可用架构",
+  "language": "load-balancer-rr",
+  "icon": "server",
+  "color": "#4f46e5",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 负载均衡加权流量调度与后端实例分发\nbadge: 高可用架构\ngrid: false\nloop: 3.2\nparams:\n  rate: 1.2 [0.5..2.4]\ndraw:\n  - rect(32, 102, 102, 56, accent, 10, 请求流量)\n  - rect(216, 94, 128, 72, violet, 12, Load Balancer)\n  - rect(468, 28, 136, 48, emerald, 8, Node-1 (w=3))\n  - rect(468, 106, 136, 48, cyan, 8, Node-2 (w=2))\n  - rect(468, 184, 136, 48, amber, 8, Node-3 (w=1))\n  - arrow(138, 130, 212, 130, accent, 2.0)\n  - arrow(348, 116, 464, 52, emerald, 1.8)\n  - arrow(348, 130, 464, 130, cyan, 1.8)\n  - arrow(348, 144, 464, 208, amber, 1.8)\n  - repeat(i, 3): circle(138 + 74 * mod(t * rate + i * 0.33, 1), 130, 5, accent, 0.95)\n  - repeat(i, 3): circle(348 + 116 * mod(t * rate + i * 0.33, 1), 116 - 64 * mod(t * rate + i * 0.33, 1), 5.5, emerald, 0.95)\n  - repeat(i, 2): circle(348 + 116 * mod(t * rate + i * 0.5, 1), 130, 5.5, cyan, 0.95)\n  - circle(348 + 116 * mod(t * rate, 1), 144 + 64 * mod(t * rate, 1), 5.5, amber, 0.95)\n  - text(320, 246, 调节请求速率 rate，观察加权轮询按 3:2:1 稳定分摊并发压力, muted, 11, center)"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "会议纪要与行动项提取",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "message-square",
+  "color": "#0891b2",
+  "license": "MIT",
+  "description": "开完会不用手工整理纪要发群：自动解析 Markdown 中的 [结论]/[决定]、带 @负责人 的行动项待办以及 [风险]/[阻塞] 条目，按负责人统计任务数；支持一键复制飞书/钉钉/企微群发摘要、插入周会/评审模板，以及在画布一键生成任务推进看板。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "解析当前会议纪要中的结论、行动项、@负责人与风险"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键插入标准周会、评审或复盘会议模板"
+    },
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "将提取出的行动项一键生成画布任务看板卡片"
+    },
+    {
+      "key": "add_edges",
+      "title": "连接图形",
+      "detail": "在画布看板中连接会议议题与各负责人任务列"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制整理好的会议结论与行动项群发摘要"
+    }
+  ]
+}

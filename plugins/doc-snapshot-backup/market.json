@@ -1,0 +1,52 @@
+{
+  "name": "本地快照与版本备份",
+  "author": "opmio-market",
+  "category": "导出",
+  "categoryKey": "export",
+  "icon": "folder",
+  "color": "#475569",
+  "license": "MIT",
+  "description": "大幅修改重要架构图、导图或长文前一键存档：把当前内容保存到插件隔离目录，记录字数/节点数与时间戳；随时对比当前内容与任意历史快照的新增/删减行数差异，支持一键复制快照或把 Markdown 回滚到指定快照。",
+  "permissions": [
+    {
+      "key": "read_diagram",
+      "title": "读取文档内容",
+      "detail": "读取当前图表节点与连线以生成 JSON 快照"
+    },
+    {
+      "key": "read_mindmap",
+      "title": "读取思维导图",
+      "detail": "读取当前导图大纲以生成文本快照"
+    },
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "读取当前 Markdown 全文用于创建快照与差异对比"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "当你点击「恢复到此快照」时，将选中的历史快照写回当前 Markdown（支持撤销）"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制任意历史快照内容到剪贴板"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "保存快照索引列表（时间、编辑器类型、摘要指标）"
+    },
+    {
+      "key": "read_files",
+      "title": "读取本地文件",
+      "detail": "从插件 data/snapshots/ 目录读回历史快照内容用于对比与恢复"
+    },
+    {
+      "key": "write_files",
+      "title": "写入与删除本地文件",
+      "detail": "将新创建的版本快照写入插件 data/snapshots/ 目录"
+    }
+  ]
+}

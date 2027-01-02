@@ -1,0 +1,52 @@
+{
+  "name": "http-api-inspector",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "globe",
+  "color": "#0891b2",
+  "description": "开发者 HTTP 接口联调与文档生成器：发送外部或公开 REST API 请求、测算响应耗时并解析 JSON 字段结构，一键生成 Markdown 接口文档表或画布数据模型卡片。",
+  "permissions": [
+    "network",
+    "write_markdown",
+    "add_nodes",
+    "add_edges",
+    "clipboard",
+    "storage"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "http-api-inspector.open",
+        "title": "打开接口联调与文档生成",
+        "description": "请求 HTTP 接口、解析 JSON 字段并一键生成 Markdown 文档或画布数据结构图",
+        "permissions": ["network"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "http-api-rail",
+        "title": "API 联调生图",
+        "description": "左侧栏快捷打开 HTTP 接口联调与文档生成面板",
+        "slot": "left_rail",
+        "editors": ["markdown", "diagram"],
+        "icon": "globe",
+        "ui": {
+          "type": "card",
+          "title": "API 联调与文档",
+          "compact": true,
+          "children": [
+            {
+              "type": "button",
+              "id": "open-api",
+              "label": "接口调试 & 生成文档",
+              "icon": "globe",
+              "tooltip": "发起 HTTP GET 请求，解析 JSON 响应并一键生成 Markdown 接口表或画布模型图",
+              "variant": "primary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

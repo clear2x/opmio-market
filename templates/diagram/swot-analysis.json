@@ -1,0 +1,434 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": {
+        "x": -150,
+        "y": -240,
+        "w": 300,
+        "h": 50
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 10
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8863,
+          "g": 0.9098,
+          "b": 0.9412,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.2784,
+            "g": 0.3333,
+            "b": 0.4118,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "SWOT 战略分析：产品/业务议题",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": -330,
+        "y": -155,
+        "w": 310,
+        "h": 150
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 12
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9882,
+          "b": 0.9059,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "S · 内部优势（Strengths）\n• 核心技术或产品体验壁垒\n• 既有用户口碑与团队执行力",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": 20,
+        "y": -155,
+        "w": 310,
+        "h": 150
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 12
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9961,
+          "g": 0.9529,
+          "b": 0.7804,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.7059,
+            "g": 0.3255,
+            "b": 0.0353,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "W · 内部劣势（Weaknesses）\n• 品牌声量与获客渠道偏弱\n• 关键能力短板与资源约束",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": -330,
+        "y": 25,
+        "w": 310,
+        "h": 150
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 12
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8588,
+          "g": 0.9176,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.1451,
+            "g": 0.3882,
+            "b": 0.9216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "O · 外部机会（Opportunities）\n• 行业新需求与 AI 效率红利\n• 生态合作与出海增量市场",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": 20,
+        "y": 25,
+        "w": 310,
+        "h": 150
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 12
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9961,
+          "g": 0.8863,
+          "b": 0.8863,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.8627,
+            "g": 0.149,
+            "b": 0.149,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "T · 外部威胁（Threats）\n• 头部竞品跟进与价格战\n• 政策合规与供应链波动",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": -150,
+        "y": 210,
+        "w": 300,
+        "h": 50
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 10
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9294,
+          "g": 0.9137,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "战略结论：发挥 S 抓住 O，补齐 W 规避 T",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": 101,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 2,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 102,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 3,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.7059,
+            "g": 0.3255,
+            "b": 0.0353,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 103,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    },
+    {
+      "id": 104,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": null,
+      "label_along": null
+    }
+  ]
+}

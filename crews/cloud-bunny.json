@@ -1,0 +1,19 @@
+{
+  "id": "cloud-bunny",
+  "name": "云朵垂耳兔",
+  "en": "Cloud Lop Bunny",
+  "summary": "晴空浅蓝绒毛配小皇冠的软萌云朵兔，轻松明快，适合产品体验地图与创意演示。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bunny",
+  "colors": {
+    "body": "#e0f2fe",
+    "ear_inner": "#bae6fd",
+    "cheek": "#f9a8d4",
+    "accent_tint": "#0284c7"
+  },
+  "accessory": "crown",
+  "eye_style": "happy",
+  "tail": "puff"
+}

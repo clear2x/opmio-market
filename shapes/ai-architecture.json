@@ -1,0 +1,781 @@
+{
+  "format": 1,
+  "id": "ai-architecture",
+  "name": "AI 与大模型架构图形",
+  "en": "AI & LLM Architecture Shapes",
+  "tagline": "大模型、RAG、Agent 与算力基座的专属节点轮廓。",
+  "summary": "28 个原创 AI 与大模型架构图形，涵盖推理引擎、向量检索、智能体编排、微调算力与安全护栏，适合画 AI 系统方案与技术架构图。",
+  "description": "面向 LLM 应用架构、RAG 检索流水线、多智能体编排与大模型训练基础设施设计的 28 个原创矢量节点图形。所有图形均采用闭合轮廓路径，自带清晰的顶层图标细节与底部标签文字区，随 opmio 节点主题与配色自动着色。",
+  "note": "全部轮廓为原创绘制的通用 AI 系统图形语汇，MIT 许可发布，不复制任何厂商专有图标。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "sparkles",
+  "color": "#7c3aed",
+  "categories": [
+    {
+      "id": "models",
+      "name": "模型引擎",
+      "en": "Models & Inference",
+      "color": "#7c3aed",
+      "description": "大语言模型、多模态、扩散模型与推理路由。"
+    },
+    {
+      "id": "knowledge",
+      "name": "检索记忆",
+      "en": "RAG & Memory",
+      "color": "#0891b2",
+      "description": "向量库、Embedding、知识图谱与长期记忆。"
+    },
+    {
+      "id": "agents",
+      "name": "智能体编排",
+      "en": "Agent Orchestration",
+      "color": "#059669",
+      "description": "Agent、工具调用、MCP、沙箱与工作流编排。"
+    },
+    {
+      "id": "compute",
+      "name": "训练算力",
+      "en": "Training & Compute",
+      "color": "#2563eb",
+      "description": "GPU 算力池、微调、数据集、KV 缓存与特征库。"
+    },
+    {
+      "id": "safety",
+      "name": "安全评测",
+      "en": "Safety & Eval",
+      "color": "#d97706",
+      "description": "安全护栏、人工复核、评测基准与 Token 计费。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "ai-architecture/llm-engine",
+      "name": "大模型引擎",
+      "en": "LLM Engine",
+      "category": "models",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 24 8 H 116 Q 130 8 130 22 V 78 Q 130 92 116 92 H 24 Q 10 92 10 78 V 22 Q 10 8 24 8 Z",
+        "M 70 20 L 74.76 29.24 L 84 34 L 74.76 38.76 L 70 48 L 65.24 38.76 L 56 34 L 65.24 29.24 Z",
+        "M 31 34 A 5 5 0 1 1 41 34 A 5 5 0 1 1 31 34 Z",
+        "M 99 34 A 5 5 0 1 1 109 34 A 5 5 0 1 1 99 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "大模型",
+        "llm",
+        "推理引擎",
+        "foundation"
+      ]
+    },
+    {
+      "id": "ai-architecture/transformer-block",
+      "name": "Transformer 块",
+      "en": "Transformer Block",
+      "category": "models",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 22 8 H 118 Q 128 8 128 18 V 82 Q 128 92 118 92 H 22 Q 12 92 12 82 V 18 Q 12 8 22 8 Z",
+        "M 31 18 H 109 Q 114 18 114 23 V 27 Q 114 32 109 32 H 31 Q 26 32 26 27 V 23 Q 26 18 31 18 Z",
+        "M 31 38 H 109 Q 114 38 114 43 V 47 Q 114 52 109 52 H 31 Q 26 52 26 47 V 43 Q 26 38 31 38 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "transformer",
+        "注意力层",
+        "解码器",
+        "模型层"
+      ]
+    },
+    {
+      "id": "ai-architecture/multimodal-model",
+      "name": "多模态模型",
+      "en": "Multimodal Model",
+      "category": "models",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 28 8 L 112 8 L 128 24 L 128 76 L 112 92 L 28 92 L 12 76 L 12 24 Z",
+        "M 37 34 A 9 9 0 1 1 55 34 A 9 9 0 1 1 37 34 Z",
+        "M 66 25 H 76 Q 80 25 80 29 V 39 Q 80 43 76 43 H 66 Q 62 43 62 39 V 29 Q 62 25 66 25 Z",
+        "M 96 24 L 107 43 L 85 43 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "多模态",
+        "vlm",
+        "视觉语言",
+        "音视频"
+      ]
+    },
+    {
+      "id": "ai-architecture/vision-encoder",
+      "name": "视觉编码器",
+      "en": "Vision Encoder",
+      "category": "models",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 76 Q 126 88 114 88 H 22 Q 10 88 10 76 V 22 Q 10 10 22 10 Z",
+        "M 42 36 A 26 13 0 1 1 94 36 A 26 13 0 1 1 42 36 Z",
+        "M 61 36 A 7 7 0 1 1 75 36 A 7 7 0 1 1 61 36 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "视觉编码",
+        "vit",
+        "图像理解",
+        "ocr"
+      ]
+    },
+    {
+      "id": "ai-architecture/speech-audio",
+      "name": "语音合成识别",
+      "en": "ASR / TTS Audio",
+      "category": "models",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 76 Q 126 88 114 88 H 22 Q 10 88 10 76 V 22 Q 10 10 22 10 Z",
+        "M 42 28 H 42 Q 46 28 46 32 V 42 Q 46 46 42 46 H 42 Q 38 46 38 42 V 32 Q 38 28 42 28 Z",
+        "M 56 20 H 56 Q 60 20 60 24 V 50 Q 60 54 56 54 H 56 Q 52 54 52 50 V 24 Q 52 20 56 20 Z",
+        "M 70 24 H 70 Q 74 24 74 28 V 46 Q 74 50 70 50 H 70 Q 66 50 66 46 V 28 Q 66 24 70 24 Z",
+        "M 84 18 H 84 Q 88 18 88 22 V 52 Q 88 56 84 56 H 84 Q 80 56 80 52 V 22 Q 80 18 84 18 Z",
+        "M 98 28 H 98 Q 102 28 102 32 V 42 Q 102 46 98 46 H 98 Q 94 46 94 42 V 32 Q 94 28 98 28 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "语音",
+        "asr",
+        "tts",
+        "音频模型"
+      ]
+    },
+    {
+      "id": "ai-architecture/model-router",
+      "name": "模型路由器",
+      "en": "Model Router",
+      "category": "models",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 37.76 8 L 102.24000000000001 8 L 132 50 L 102.24000000000001 92 L 37.76 92 L 8 50 Z",
+        "M 37 34 A 7 7 0 1 1 51 34 A 7 7 0 1 1 37 34 Z",
+        "M 63 34 A 7 7 0 1 1 77 34 A 7 7 0 1 1 63 34 Z",
+        "M 89 34 A 7 7 0 1 1 103 34 A 7 7 0 1 1 89 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "模型路由",
+        "router",
+        "moe",
+        "调度"
+      ]
+    },
+    {
+      "id": "ai-architecture/streaming-output",
+      "name": "流式输出",
+      "en": "Streaming Output",
+      "category": "models",
+      "w": 140,
+      "h": 96,
+      "paths": [
+        "M 22 10 H 118 Q 130 10 130 22 V 74 Q 130 86 118 86 H 22 Q 10 86 10 74 V 22 Q 10 10 22 10 Z",
+        "M 32 28 L 62 28 L 62 22 L 78 34 L 62 46 L 62 40 L 32 40 Z",
+        "M 87 34 A 5 5 0 1 1 97 34 A 5 5 0 1 1 87 34 Z",
+        "M 101 34 A 5 5 0 1 1 111 34 A 5 5 0 1 1 101 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "流式",
+        "sse",
+        "streaming",
+        "实时输出"
+      ]
+    },
+    {
+      "id": "ai-architecture/vector-database",
+      "name": "向量数据库",
+      "en": "Vector Database",
+      "category": "knowledge",
+      "w": 124,
+      "h": 112,
+      "paths": [
+        "M 12 22 V 90 C 12 106.2 112 106.2 112 90 V 22 C 112 32.8 12 32.8 12 22 Z",
+        "M 12 22 A 50 12 0 1 1 112 22 A 50 12 0 1 1 12 22 Z",
+        "M 41.5 52 A 4.5 4.5 0 1 1 50.5 52 A 4.5 4.5 0 1 1 41.5 52 Z",
+        "M 59.5 44 A 4.5 4.5 0 1 1 68.5 44 A 4.5 4.5 0 1 1 59.5 44 Z",
+        "M 75.5 54 A 4.5 4.5 0 1 1 84.5 54 A 4.5 4.5 0 1 1 75.5 54 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.64,
+        "w": 0.8,
+        "h": 0.24
+      },
+      "keywords": [
+        "向量数据库",
+        "vector-db",
+        "milvus",
+        "pgvector"
+      ]
+    },
+    {
+      "id": "ai-architecture/embedding-encoder",
+      "name": "Embedding 编码",
+      "en": "Embedding Encoder",
+      "category": "knowledge",
+      "w": 140,
+      "h": 98,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 78 Q 130 88 120 88 H 20 Q 10 88 10 78 V 20 Q 10 10 20 10 Z",
+        "M 26 22 H 42 V 46 H 26 Z",
+        "M 48 22 H 64 V 46 H 48 Z",
+        "M 70 22 H 86 V 46 H 70 Z",
+        "M 92 22 H 108 V 46 H 92 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "embedding",
+        "向量化",
+        "嵌入",
+        "语义编码"
+      ]
+    },
+    {
+      "id": "ai-architecture/rag-retriever",
+      "name": "RAG 检索器",
+      "en": "RAG Retriever",
+      "category": "knowledge",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 22 8 H 118 Q 130 8 130 20 V 80 Q 130 92 118 92 H 22 Q 10 92 10 80 V 20 Q 10 8 22 8 Z",
+        "M 44 34 A 12 12 0 1 1 68 34 A 12 12 0 1 1 44 34 Z",
+        "M 64 42 L 76 52 L 72 56 L 60 46 Z",
+        "M 86 22 H 106 Q 110 22 110 26 V 46 Q 110 50 106 50 H 86 Q 82 50 82 46 V 26 Q 82 22 86 22 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "rag",
+        "检索",
+        "重排",
+        "召回"
+      ]
+    },
+    {
+      "id": "ai-architecture/memory-store",
+      "name": "长期记忆库",
+      "en": "Long-Term Memory",
+      "category": "knowledge",
+      "w": 132,
+      "h": 104,
+      "paths": [
+        "M 28 10 H 104 Q 120 10 120 26 V 78 Q 120 94 104 94 H 28 Q 12 94 12 78 V 26 Q 12 10 28 10 Z",
+        "M 34 22 H 98 Q 104 22 104 28 V 28 Q 104 34 98 34 H 34 Q 28 34 28 28 V 28 Q 28 22 34 22 Z",
+        "M 34 39 H 80 Q 86 39 86 45 V 45 Q 86 51 80 51 H 34 Q 28 51 28 45 V 45 Q 28 39 34 39 Z",
+        "M 90 45 A 6 6 0 1 1 102 45 A 6 6 0 1 1 90 45 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "记忆库",
+        "memory",
+        "上下文",
+        "状态持久化"
+      ]
+    },
+    {
+      "id": "ai-architecture/knowledge-graph",
+      "name": "知识图谱",
+      "en": "Knowledge Graph",
+      "category": "knowledge",
+      "w": 140,
+      "h": 104,
+      "paths": [
+        "M 22 8 H 118 Q 130 8 130 20 V 84 Q 130 96 118 96 H 22 Q 10 96 10 84 V 20 Q 10 8 22 8 Z",
+        "M 63 24 A 7 7 0 1 1 77 24 A 7 7 0 1 1 63 24 Z",
+        "M 37 46 A 7 7 0 1 1 51 46 A 7 7 0 1 1 37 46 Z",
+        "M 89 46 A 7 7 0 1 1 103 46 A 7 7 0 1 1 89 46 Z",
+        "M 65 46 A 5 5 0 1 1 75 46 A 5 5 0 1 1 65 46 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "知识图谱",
+        "graphrag",
+        "实体关系",
+        "图库"
+      ]
+    },
+    {
+      "id": "ai-architecture/prompt-template",
+      "name": "提示词模板",
+      "en": "Prompt Template",
+      "category": "knowledge",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 14 10 L 102 10 L 122 30 L 122 90 L 14 90 Z",
+        "M 102 10 L 122 30 L 102 30 Z",
+        "M 32 28 H 80 Q 84 28 84 32 V 32 Q 84 36 80 36 H 32 Q 28 36 28 32 V 32 Q 28 28 32 28 Z",
+        "M 32 42 H 66 Q 70 42 70 46 V 46 Q 70 50 66 50 H 32 Q 28 50 28 46 V 46 Q 28 42 32 42 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "提示词",
+        "prompt",
+        "模板",
+        "指令"
+      ]
+    },
+    {
+      "id": "ai-architecture/agent-node",
+      "name": "AI 智能体",
+      "en": "AI Agent",
+      "category": "agents",
+      "w": 140,
+      "h": 104,
+      "paths": [
+        "M 32 14 H 108 Q 126 14 126 32 V 76 Q 126 94 108 94 H 32 Q 14 94 14 76 V 32 Q 14 14 32 14 Z",
+        "M 52 6 H 88 Q 94 6 94 12 V 12 Q 94 18 88 18 H 52 Q 46 18 46 12 V 12 Q 46 6 52 6 Z",
+        "M 42 38 A 8 8 0 1 1 58 38 A 8 8 0 1 1 42 38 Z",
+        "M 82 38 A 8 8 0 1 1 98 38 A 8 8 0 1 1 82 38 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "智能体",
+        "agent",
+        "自主代理",
+        "copilot"
+      ]
+    },
+    {
+      "id": "ai-architecture/mcp-server",
+      "name": "MCP 工具服务",
+      "en": "MCP Tool Server",
+      "category": "agents",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 28 24 H 50 Q 56 24 56 30 V 42 Q 56 48 50 48 H 28 Q 22 48 22 42 V 30 Q 22 24 28 24 Z",
+        "M 90 24 H 112 Q 118 24 118 30 V 42 Q 118 48 112 48 H 90 Q 84 48 84 42 V 30 Q 84 24 90 24 Z",
+        "M 58 32 H 82 Q 86 32 86 36 V 36 Q 86 40 82 40 H 58 Q 54 40 54 36 V 36 Q 54 32 58 32 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "mcp",
+        "工具服务",
+        "上下文协议",
+        "connector"
+      ]
+    },
+    {
+      "id": "ai-architecture/tool-sandbox",
+      "name": "代码执行沙箱",
+      "en": "Code Sandbox",
+      "category": "agents",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 26 20 H 114 Q 120 20 120 26 V 48 Q 120 54 114 54 H 26 Q 20 54 20 48 V 26 Q 20 20 26 20 Z",
+        "M 32 30 L 44 37 L 32 44 L 36 46 L 50 37 L 36 28 Z",
+        "M 61 39 H 81 Q 84 39 84 42 V 42 Q 84 45 81 45 H 61 Q 58 45 58 42 V 42 Q 58 39 61 39 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "沙箱",
+        "sandbox",
+        "代码执行",
+        "容器隔离"
+      ]
+    },
+    {
+      "id": "ai-architecture/orchestrator",
+      "name": "工作流编排器",
+      "en": "Workflow Orchestrator",
+      "category": "agents",
+      "w": 144,
+      "h": 100,
+      "paths": [
+        "M 22 8 H 122 Q 134 8 134 20 V 80 Q 134 92 122 92 H 22 Q 10 92 10 80 V 20 Q 10 8 22 8 Z",
+        "M 28 34 A 8 8 0 1 1 44 34 A 8 8 0 1 1 28 34 Z",
+        "M 72 22 L 84 34 L 72 46 L 60 34 Z",
+        "M 100 34 A 8 8 0 1 1 116 34 A 8 8 0 1 1 100 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "编排",
+        "workflow",
+        "dag",
+        "多智能体"
+      ]
+    },
+    {
+      "id": "ai-architecture/tool-registry",
+      "name": "工具箱注册表",
+      "en": "Tool Registry",
+      "category": "agents",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 22 20 H 114 Q 124 20 124 30 V 82 Q 124 92 114 92 H 22 Q 12 92 12 82 V 30 Q 12 20 22 20 Z",
+        "M 50 8 H 86 Q 92 8 92 14 V 18 Q 92 24 86 24 H 50 Q 44 24 44 18 V 14 Q 44 8 50 8 Z",
+        "M 26 34 H 50 V 50 H 26 Z",
+        "M 56 34 H 80 V 50 H 56 Z",
+        "M 86 34 H 110 V 50 H 86 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "工具箱",
+        "function",
+        "插件库",
+        "registry"
+      ]
+    },
+    {
+      "id": "ai-architecture/gpu-pool",
+      "name": "GPU 算力集群",
+      "en": "GPU Compute Pool",
+      "category": "compute",
+      "w": 144,
+      "h": 102,
+      "paths": [
+        "M 20 10 H 124 Q 134 10 134 20 V 82 Q 134 92 124 92 H 20 Q 10 92 10 82 V 20 Q 10 10 20 10 Z",
+        "M 24 22 H 50 V 48 H 24 Z",
+        "M 59 22 H 85 V 48 H 59 Z",
+        "M 94 22 H 120 V 48 H 94 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "gpu",
+        "算力池",
+        "h100",
+        "推理集群"
+      ]
+    },
+    {
+      "id": "ai-architecture/finetune-lora",
+      "name": "微调与 LoRA",
+      "en": "Fine-Tune / LoRA",
+      "category": "compute",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 30 22 H 52 Q 58 22 58 28 V 44 Q 58 50 52 50 H 30 Q 24 50 24 44 V 28 Q 24 22 30 22 Z",
+        "M 70 22 L 104 30 L 104 42 L 70 50 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "微调",
+        "lora",
+        "sft",
+        "dpo"
+      ]
+    },
+    {
+      "id": "ai-architecture/kv-cache-node",
+      "name": "KV 缓存节点",
+      "en": "KV Cache Node",
+      "category": "compute",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 20 10 H 116 Q 126 10 126 20 V 78 Q 126 88 116 88 H 20 Q 10 88 10 78 V 20 Q 10 10 20 10 Z",
+        "M 30 22 H 56 Q 62 22 62 28 V 44 Q 62 50 56 50 H 30 Q 24 50 24 44 V 28 Q 24 22 30 22 Z",
+        "M 80 22 H 106 Q 112 22 112 28 V 44 Q 112 50 106 50 H 80 Q 74 50 74 44 V 28 Q 74 22 80 22 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "kv缓存",
+        "prefix-cache",
+        "显存",
+        "推理优化"
+      ]
+    },
+    {
+      "id": "ai-architecture/dataset-bucket",
+      "name": "训练语料集",
+      "en": "Training Dataset",
+      "category": "compute",
+      "w": 132,
+      "h": 104,
+      "paths": [
+        "M 22 12 H 110 Q 120 12 120 22 V 82 Q 120 92 110 92 H 22 Q 12 92 12 82 V 22 Q 12 12 22 12 Z",
+        "M 31 24 H 101 Q 106 24 106 29 V 29 Q 106 34 101 34 H 31 Q 26 34 26 29 V 29 Q 26 24 31 24 Z",
+        "M 31 40 H 101 Q 106 40 106 45 V 45 Q 106 50 101 50 H 31 Q 26 50 26 45 V 45 Q 26 40 31 40 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "数据集",
+        "语料",
+        "dataset",
+        "标注数据"
+      ]
+    },
+    {
+      "id": "ai-architecture/feature-store",
+      "name": "特征仓库",
+      "en": "Feature Store",
+      "category": "compute",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 68 8 L 122 28 L 122 90 L 14 90 L 14 28 Z",
+        "M 32 36 H 54 V 54 H 32 Z",
+        "M 60 36 H 82 V 54 H 60 Z",
+        "M 88 36 H 110 V 54 H 88 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "特征库",
+        "feature-store",
+        "mlops",
+        "特征工程"
+      ]
+    },
+    {
+      "id": "ai-architecture/guardrail",
+      "name": "安全护栏",
+      "en": "Safety Guardrail",
+      "category": "safety",
+      "w": 124,
+      "h": 112,
+      "paths": [
+        "M 62 8 L 112 23.36 V 59.84 C 112 84.80000000000001 82 98.24 62 104 C 42 98.24 12 84.80000000000001 12 59.84 V 23.36 Z",
+        "M 44 44 L 56 56 L 82 30 L 76 24 L 56 44 L 50 38 Z"
+      ],
+      "text": {
+        "x": 0.14,
+        "y": 0.62,
+        "w": 0.72,
+        "h": 0.24
+      },
+      "keywords": [
+        "安全护栏",
+        "guardrail",
+        "审核",
+        "合规"
+      ]
+    },
+    {
+      "id": "ai-architecture/eval-benchmark",
+      "name": "评测基准",
+      "en": "Eval Benchmark",
+      "category": "safety",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 116 Q 126 10 126 20 V 80 Q 126 90 116 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 28 38 H 44 V 54 H 28 Z",
+        "M 52 28 H 68 V 54 H 52 Z",
+        "M 76 20 H 92 V 54 H 76 Z",
+        "M 100 32 H 112 V 54 H 100 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "评测",
+        "benchmark",
+        "打分",
+        "质量监控"
+      ]
+    },
+    {
+      "id": "ai-architecture/human-review",
+      "name": "人工审核环",
+      "en": "Human Review",
+      "category": "safety",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 78 Q 126 90 114 90 H 22 Q 10 90 10 78 V 22 Q 10 10 22 10 Z",
+        "M 59 28 A 9 9 0 1 1 77 28 A 9 9 0 1 1 59 28 Z",
+        "M 55 40 H 81 Q 88 40 88 47 V 47 Q 88 54 81 54 H 55 Q 48 54 48 47 V 47 Q 48 40 55 40 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "人工复核",
+        "hitl",
+        "rlhf",
+        "标注"
+      ]
+    },
+    {
+      "id": "ai-architecture/token-meter",
+      "name": "Token 计费器",
+      "en": "Token Meter",
+      "category": "safety",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 76 Q 126 88 114 88 H 22 Q 10 88 10 76 V 22 Q 10 10 22 10 Z",
+        "M 35 35 A 11 11 0 1 1 57 35 A 11 11 0 1 1 35 35 Z",
+        "M 69.5 27 H 106.5 Q 110 27 110 30.5 V 30.5 Q 110 34 106.5 34 H 69.5 Q 66 34 66 30.5 V 30.5 Q 66 27 69.5 27 Z",
+        "M 69.5 39 H 94.5 Q 98 39 98 42.5 V 42.5 Q 98 46 94.5 46 H 69.5 Q 66 46 66 42.5 V 42.5 Q 66 39 69.5 39 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "token",
+        "计费",
+        "配额",
+        "限流"
+      ]
+    },
+    {
+      "id": "ai-architecture/trace-observer",
+      "name": "链路追踪观测",
+      "en": "LLM Trace Observer",
+      "category": "safety",
+      "w": 140,
+      "h": 98,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 78 Q 130 88 120 88 H 20 Q 10 88 10 78 V 20 Q 10 10 20 10 Z",
+        "M 28 22 H 62 Q 66 22 66 26 V 26 Q 66 30 62 30 H 28 Q 24 30 24 26 V 26 Q 24 22 28 22 Z",
+        "M 48 34 H 92 Q 96 34 96 38 V 38 Q 96 42 92 42 H 48 Q 44 42 44 38 V 38 Q 44 34 48 34 Z",
+        "M 68 46 H 106 Q 110 46 110 50 V 50 Q 110 54 106 54 H 68 Q 64 54 64 50 V 50 Q 64 46 68 46 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "链路追踪",
+        "trace",
+        "可观测",
+        "langfuse"
+      ]
+    }
+  ]
+}

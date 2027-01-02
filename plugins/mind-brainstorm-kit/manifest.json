@@ -1,0 +1,86 @@
+{
+  "name": "mind-brainstorm-kit",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "brain",
+  "color": "#7c3aed",
+  "description": "思维导图思维模型速展器：一键在选中主题下展开 5W2H、SCQA、SWOT、KPT 复盘、SMART 目标、六顶思考帽、PEST 宏观分析或 STAR 复盘分支。",
+  "permissions": [
+    "read_mindmap",
+    "write_mindmap",
+    "clipboard"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "mind-brainstorm-kit.open",
+        "title": "打开导图思维模型速展",
+        "description": "一键向导图当前选中节点展开 8 套经典思考模型分支",
+        "permissions": ["write_mindmap"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "mind-models-rail",
+        "title": "思维模型速展",
+        "description": "思维导图左侧栏快速展开思考框架分支",
+        "slot": "left_rail",
+        "editors": ["mind"],
+        "icon": "brain",
+        "ui": {
+          "type": "card",
+          "title": "思维模型速展",
+          "compact": true,
+          "children": [
+            {
+              "type": "row",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "button",
+                  "id": "quick-swot",
+                  "label": "SWOT",
+                  "tooltip": "在当前选中主题下快速展开优势/劣势/机会/威胁四分支",
+                  "variant": "secondary",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "add_mind_child", "text": "S · 优势（Strengths）" },
+                      { "type": "add_mind_child", "text": "W · 劣势（Weaknesses）" },
+                      { "type": "add_mind_child", "text": "O · 机会（Opportunities）" },
+                      { "type": "add_mind_child", "text": "T · 威胁（Threats）" }
+                    ]
+                  }
+                },
+                {
+                  "type": "button",
+                  "id": "quick-kpt",
+                  "label": "KPT 复盘",
+                  "tooltip": "在当前选中主题下快速展开保持/问题/尝试三分支",
+                  "variant": "secondary",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "add_mind_child", "text": "Keep · 值得继续保持" },
+                      { "type": "add_mind_child", "text": "Problem · 暴露的问题" },
+                      { "type": "add_mind_child", "text": "Try · 下次改进尝试" }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "id": "open-models",
+              "label": "全部 8 套思维模型",
+              "icon": "brain",
+              "tooltip": "打开 5W2H、SCQA、SMART、六顶思考帽、PEST、STAR 等完整思考框架库",
+              "variant": "primary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "diagram-metrics-audit",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "target",
+  "color": "#059669",
+  "description": "面向架构图与汇报图的深度版面分析与批量编号工具：检测画布宽高比（16:9 / A4 适配）、细微对齐偏差、尺寸离散度与无标签连线，并支持一键按阅读顺序给图形批量编号或清除空白。",
+  "permissions": [
+    "read_diagram",
+    "read_selection",
+    "set_text",
+    "clipboard"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "diagram-metrics-audit.open",
+        "title": "打开图表版面与连通性分析",
+        "description": "分析画布宽高比、微对齐偏差，支持一键批量给节点编号",
+        "permissions": ["read_diagram"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "metrics-audit-btn",
+        "title": "版面分析",
+        "description": "检查画布比例、微错位与一键批量编号",
+        "slot": "stage_top_right",
+        "editors": ["diagram"],
+        "icon": "target",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "target", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "版面分析",
+              "tooltip": "检查 16:9/A4 适配、微对齐偏差，并支持一键批量给节点编号",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

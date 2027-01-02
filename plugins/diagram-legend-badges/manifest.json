@@ -1,0 +1,62 @@
+{
+  "name": "diagram-legend-badges",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "shapes",
+  "color": "#ea580c",
+  "description": "画布图例与状态徽章工坊：一键向图表插入语义状态胶囊（P0 紧急/进行中/已完成/已阻塞/待评审）、架构分层横幅、便签注释卡与完整色彩图例块。",
+  "permissions": [
+    "add_nodes",
+    "add_edges"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "diagram-legend-badges.open",
+        "title": "打开图例与状态徽章工坊",
+        "description": "一键插入状态胶囊、架构分层横幅与配色图例盒",
+        "permissions": ["add_nodes"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "legend-badges-rail",
+        "title": "状态徽章与图例",
+        "description": "左侧栏一键插状态标签与图例工坊入口",
+        "slot": "left_rail",
+        "editors": ["diagram"],
+        "icon": "shapes",
+        "ui": {
+          "type": "card",
+          "title": "图例与状态徽章",
+          "compact": true,
+          "children": [
+            {
+              "type": "row",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "button",
+                  "id": "add-note",
+                  "label": "注释卡",
+                  "tooltip": "快速插入一张折角便签注释",
+                  "variant": "secondary",
+                  "action": { "type": "add_shape", "shape": "note", "text": "备注说明：\n待补充要点" }
+                },
+                {
+                  "type": "button",
+                  "id": "open-badges",
+                  "label": "徽章 & 图例",
+                  "icon": "shapes",
+                  "tooltip": "打开状态徽章、架构分层横幅与图例工坊",
+                  "variant": "primary",
+                  "action": { "type": "run_script_panel" }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

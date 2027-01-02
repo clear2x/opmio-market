@@ -1,0 +1,20 @@
+{
+  "id": "arctic-fox",
+  "name": "极光银狐",
+  "en": "Aurora Silver Fox",
+  "summary": "冰蓝银白毛色配极光紫耳尖与星徽的灵巧银狐，思维敏捷，擅长方案推演与头脑风暴。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "fox",
+  "colors": {
+    "body": "#e2ecf5",
+    "ear_tip": "#7c3aed",
+    "ear_inner": "#ddd6fe",
+    "cheek": "#c4b5fd",
+    "accent_tint": "#8b5cf6"
+  },
+  "accessory": "star",
+  "eye_style": "sparkle",
+  "tail": "fox"
+}

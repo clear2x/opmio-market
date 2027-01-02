@@ -1,0 +1,72 @@
+{
+  "name": "palette-contrast-studio",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "paintbrush",
+  "color": "#9333ea",
+  "description": "配色方案与 WCAG 对比度工坊：内置 8 套专业场景色卡，自动测算深浅文字可读对比度（AA/AAA），一键复制 Hex/CSS 变量、插入 Markdown 色卡表，或在画布直接生成配色图例条。",
+  "permissions": [
+    "add_nodes",
+    "write_markdown",
+    "clipboard",
+    "storage"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "palette-contrast-studio.open",
+        "title": "打开配色与对比度工坊",
+        "description": "查看专业配色卡与 WCAG 对比度，一键生成画布图例色条",
+        "permissions": ["clipboard"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "palette-studio-card",
+        "title": "配色工坊",
+        "description": "右侧检查器顶部的快速色卡预览与配色工坊入口",
+        "slot": "right_inspector",
+        "editors": ["diagram", "markdown"],
+        "icon": "paintbrush",
+        "initial_state": {
+          "pick": "#2563eb"
+        },
+        "ui": {
+          "type": "card",
+          "title": "配色与对比度",
+          "compact": true,
+          "children": [
+            {
+              "type": "color_swatch",
+              "id": "quick-swatch",
+              "bind": "state.pick",
+              "colors": ["#2563eb", "#059669", "#d97706", "#dc2626", "#7c3aed", "#0891b2"],
+              "on_change": { "type": "set_state", "key": "pick" }
+            },
+            {
+              "type": "row",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "button",
+                  "id": "cp-hex",
+                  "label": "复制色值",
+                  "tooltip": "复制当前选中的 Hex 颜色值",
+                  "variant": "secondary",
+                  "action": { "type": "copy_to_clipboard", "text": "{state.pick}" }
+                },
+                {
+                  "type": "button",
+                  "id": "open-studio",
+                  "label": "色卡工坊",
+                  "variant": "primary",
+                  "action": { "type": "run_script_panel" }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

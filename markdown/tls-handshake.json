@@ -1,0 +1,15 @@
+{
+  "id": "tls-handshake",
+  "name": "TLS 1.3 加密握手",
+  "en": "TLS 1.3 Handshake",
+  "summary": "分步演示 TLS 1.3 1-RTT 密钥协商、证书校验与对称加密通信建立过程。",
+  "category": "计算机网络",
+  "badge": "网络安全",
+  "language": "tls-handshake",
+  "icon": "shield",
+  "color": "#059669",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: TLS 1.3 1-RTT 安全加密握手流程\nbadge: 网络安全\ngrid: false\nloop: 3.4\nparams:\n  latency: 1.0 [0.5..2.0]\ndraw:\n  - rect(46, 18, 134, 36, accent, 8, Browser 客户端)\n  - rect(460, 18, 134, 36, emerald, 8, HTTPS 服务端)\n  - line(113, 54, 113, 240, border, 1.6, dashed)\n  - line(527, 54, 527, 240, border, 1.6, dashed)\nsteps:\n  - caption: 第 1 步（0.5 RTT）：客户端发送 ClientHello + ECDHE KeyShare 公钥参数\n    draw:\n      - arrow(116, 86, 116 + 408 * min(1, t * latency * 1.2), 86 + 26 * min(1, t * latency * 1.2), accent, 2.3, ClientHello + KeyShare)\n      - circle(116 + 408 * min(1, t * latency * 1.2), 86 + 26 * min(1, t * latency * 1.2), 6, accent, 0.95)\n  - caption: 第 2 步（1.0 RTT）：服务端返回 ServerHello + 证书 + Finished，双方派出会话密钥\n    draw:\n      - arrow(116, 86, 524, 112, accent, 1.4, ClientHello)\n      - arrow(524, 132, 524 - 408 * min(1, t * latency * 1.2), 132 + 28 * min(1, t * latency * 1.2), emerald, 2.3, ServerHello + Cert + Finished)\n      - circle(524 - 408 * min(1, t * latency * 1.2), 132 + 28 * min(1, t * latency * 1.2), 6, emerald, 0.95)\n  - caption: 第 3 步：客户端回复 Finished 并立即携带加密 HTTP 应用数据（仅 1-RTT）\n    draw:\n      - rect(206, 168, 228, 32, violet, 8, AES-GCM 端到端加密隧道)\n      - arrow(116, 184, 524, 184, violet, 2.2)\n      - circle(116 + 408 * mod(t * latency, 1), 184, 6, amber, 0.95)\n      - text(320, 232, TLS 1.3 相比 1.2 减少 1 个 RTT 且具备前向保密性, emerald, 11.5, center)"
+}

@@ -1,0 +1,105 @@
+{
+  "root": {
+    "id": 1,
+    "text": "项目立项 Kickoff",
+    "sticker": {
+      "icon": "Rocket",
+      "color": {
+        "r": 0.0078,
+        "g": 0.5176,
+        "b": 0.7804,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "目标与范围边界",
+        "marker": "one",
+        "children": [
+          {
+            "id": 3,
+            "text": "成功定义与验收标准",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "MVP 必做清单 vs 二期需求",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "里程碑排期",
+        "marker": "two",
+        "children": [
+          {
+            "id": 6,
+            "text": "M1 方案评审冻结",
+            "children": []
+          },
+          {
+            "id": 7,
+            "text": "M2 联调与冒烟测试",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "M3 灰度发布与全量",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "角色分工（RACI）",
+        "children": [
+          {
+            "id": 10,
+            "text": "项目负责 PM / Tech Lead",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "前后端 / 设计 / 测试接口人",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "text": "风险台账与预案",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 13,
+            "text": "外部接口延期应对方案",
+            "children": []
+          },
+          {
+            "id": 14,
+            "text": "每周同步与阻塞升级机制",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "elbow",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 6,
+      "to": 12,
+      "label": "阻塞预警"
+    }
+  ]
+}

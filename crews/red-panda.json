@@ -1,0 +1,19 @@
+{
+  "id": "red-panda",
+  "name": "小熊猫研究员",
+  "en": "Red Panda Researcher",
+  "summary": "栗红毛色配奶油脸颊与嫩绿小芽的活力小熊猫，好奇心满格，擅长论文研读与实验设计。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "panda",
+  "colors": {
+    "body": "#c25934",
+    "ear_inner": "#fef3c7",
+    "cheek": "#fdba74",
+    "accent_tint": "#16a34a"
+  },
+  "accessory": "sprout",
+  "eye_style": "sparkle",
+  "tail": "fox"
+}

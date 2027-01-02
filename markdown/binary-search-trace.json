@@ -1,0 +1,15 @@
+{
+  "id": "binary-search-trace",
+  "name": "二分查找区间收敛",
+  "en": "Binary Search Convergence",
+  "summary": "交互调节目标索引位置，观察 low、mid、high 三指针每轮折半收敛到目标值。",
+  "category": "算法与数据结构",
+  "badge": "查找算法",
+  "language": "binary-search-trace",
+  "icon": "target",
+  "color": "#0d9488",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 二分查找 O(log n) 区间折半收敛演示\nbadge: 查找算法\ngrid: false\nloop: 3.6\nparams:\n  target: 5 [0..7]\ndraw:\n  - repeat(i, 8): rect(64 + i * 64, 104, 54, 46, surface, 8)\n  - rect(64 + floor(target) * 64, 104, 54, 46, emerald, 8, 目标)\nsteps:\n  - caption: 第 1 轮：搜索区间 [0..7]，检查中点 mid = 3，与目标比较后砍掉一半区间\n    draw:\n      - rect(64, 96, 502, 62, accent, 10)\n      - arrow(283, 56, 283, 98, amber, 2.2, mid=3)\n      - circle(283 + (64 + floor(target) * 64 + 27 - 283) * t, 184, 6, accent, 0.95)\n      - text(320, 232, 当前区间长度 N = 8 · 剩余查找步数 <= 3, muted, 11.5, center)\n  - caption: 第 2 轮：搜索空间折半至长度 4，重新计算中点并继续逼近目标\n    draw:\n      - rect(64 + step(floor(target), 4) * 256, 96, 246, 62, cyan, 10)\n      - arrow(155 + step(floor(target), 4) * 256, 56, 155 + step(floor(target), 4) * 256, 98, amber, 2.2, mid)\n      - circle(155 + step(floor(target), 4) * 256 + (64 + floor(target) * 64 + 27 - (155 + step(floor(target), 4) * 256)) * t, 184, 6, cyan, 0.95)\n      - text(320, 232, 区间折半至 4 个元素，单调有序性保证不漏检, muted, 11.5, center)\n  - caption: 第 3 轮：区间精准锁定目标元素，仅需 3 次比较即可命中\n    draw:\n      - ring(91 + floor(target) * 64, 127, 26 + t * 14, emerald, 2.0)\n      - arrow(91 + floor(target) * 64, 54, 91 + floor(target) * 64, 98, emerald, 2.4, 命中!)\n      - text(320, 232, 命中索引 · 对数级收敛 O(log₂ n), emerald, 12, center)"
+}

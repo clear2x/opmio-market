@@ -1,0 +1,32 @@
+{
+  "name": "文档多格式导出器",
+  "author": "opmio-market",
+  "category": "导出",
+  "categoryKey": "export",
+  "icon": "download",
+  "color": "#2563eb",
+  "license": "MIT",
+  "description": "写完 Markdown 要贴到邮件、飞书、公众号后台或博客？一键转换为语义干净的 HTML 片段、剥离语法符号的邮件/IM 纯文本、自动编号目录树或独立待办清单，支持一键复制到剪贴板、写回文档目录或保存本地文件。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "读取当前 Markdown 正文用于格式转换与提取"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "可选：一键将生成的目录树插入当前 Markdown 文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制转换后的 HTML、纯文本、目录或任务表"
+    },
+    {
+      "key": "write_files",
+      "title": "写入与删除本地文件",
+      "detail": "将导出结果保存为本地 .html / .txt / .md 文件"
+    }
+  ]
+}

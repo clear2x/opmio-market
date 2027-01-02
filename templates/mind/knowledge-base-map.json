@@ -1,0 +1,111 @@
+{
+  "root": {
+    "id": 1,
+    "text": "个人第二大脑知识库",
+    "sticker": {
+      "icon": "Brain",
+      "color": {
+        "r": 0.4863,
+        "g": 0.2275,
+        "b": 0.9294,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "Inbox 灵感收集箱",
+        "children": [
+          {
+            "id": 3,
+            "text": "日常随记与书摘剪藏",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "每周日晚清空归类",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "Projects 进行中项目",
+        "marker": "one",
+        "children": [
+          {
+            "id": 6,
+            "text": "当前季度核心交付项目",
+            "children": []
+          },
+          {
+            "id": 7,
+            "text": "项目复盘与模板提取",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "text": "Areas 长期责任领域",
+        "marker": "two",
+        "children": [
+          {
+            "id": 9,
+            "text": "职业专业技能库",
+            "children": []
+          },
+          {
+            "id": 10,
+            "text": "财务、健康与人际管理",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "text": "Resources 兴趣专题",
+        "marker": "three",
+        "children": [
+          {
+            "id": 12,
+            "text": "AI 与工具工作流",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "设计审美与写作素材库",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "text": "Archives 历史归档",
+        "children": [
+          {
+            "id": 15,
+            "text": "已完结项目冷备检索",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 3,
+      "to": 5,
+      "label": "按需转化项目"
+    }
+  ]
+}

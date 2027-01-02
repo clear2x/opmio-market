@@ -118,5 +118,133 @@
     "summary": "年度关键词、得失、收获与明年三件事，适合年末系统复盘",
     "icon": "layout-grid",
     "color": "#c55a11"
+  },
+  {
+    "id": "microservices-mesh",
+    "kind": "diagram",
+    "name": "微服务事件架构",
+    "summary": "网关、鉴权、业务微服务、消息队列与读写分离存储的典型云原生架构",
+    "icon": "cloud",
+    "color": "#2563eb"
+  },
+  {
+    "id": "ai-agent-workflow",
+    "kind": "diagram",
+    "name": "AI Agent 编排回路",
+    "summary": "意图理解、记忆检索、ReAct 规划、工具执行与反思评估的智能体闭环",
+    "icon": "sparkles",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "swot-analysis",
+    "kind": "diagram",
+    "name": "SWOT 战略矩阵",
+    "summary": "优势、劣势、机会与威胁四象限战略分析框架，适合产品立项与竞品评估",
+    "icon": "layout-grid",
+    "color": "#059669"
+  },
+  {
+    "id": "c4-container-map",
+    "kind": "diagram",
+    "name": "C4 容器架构图",
+    "summary": "以 C4 模型呈现前端应用、API 网关、核心服务、存储与外部依赖的容器边界",
+    "icon": "layers",
+    "color": "#0284c7"
+  },
+  {
+    "id": "data-lakehouse",
+    "kind": "diagram",
+    "name": "湖仓一体数据管道",
+    "summary": "从业务埋点与 CDC 采集、实时计算到 ODS/DWD/ADS 分层与 BI 看板的全链路",
+    "icon": "database",
+    "color": "#0891b2"
+  },
+  {
+    "id": "product-funnel-growth",
+    "kind": "diagram",
+    "name": "AARRR 增长漏斗",
+    "summary": "获客、激活、留存、变现到口碑推荐五阶段漏斗及召回闭环",
+    "icon": "presentation",
+    "color": "#ea580c"
+  },
+  {
+    "id": "cicd-gitops-pipeline",
+    "kind": "diagram",
+    "name": "CI/CD GitOps 流水线",
+    "summary": "代码提交、自动化测试、安全扫描、镜像推送到 GitOps 金丝雀发布的完整交付链",
+    "icon": "workflow",
+    "color": "#16a34a"
+  },
+  {
+    "id": "business-model-canvas",
+    "kind": "diagram",
+    "name": "商业模式画布 BMC",
+    "summary": "一页纸讲清重要伙伴、关键业务、价值主张、渠道、客户细分、成本与收入结构",
+    "icon": "layout-grid",
+    "color": "#8764b8"
+  },
+  {
+    "id": "prd-spec",
+    "kind": "mind",
+    "name": "产品需求 PRD 结构",
+    "summary": "背景目标、用户场景、核心功能流、边界异常与数据验收指标的完整 PRD 导图",
+    "icon": "file-text",
+    "color": "#2563eb"
+  },
+  {
+    "id": "system-design-interview",
+    "kind": "mind",
+    "name": "系统架构设计清单",
+    "summary": "需求估算、API 与数据模型、高并发扩展、容灾与可观测性的架构评审全清单",
+    "icon": "cpu",
+    "color": "#4f46e5"
+  },
+  {
+    "id": "paper-writing-outline",
+    "kind": "mind",
+    "name": "学术论文写作框架",
+    "summary": "研究动机、相关工作、方法设计、消融实验与讨论展望的 IMRaD 论文全结构",
+    "icon": "bookmark",
+    "color": "#0f766e"
+  },
+  {
+    "id": "novel-story-outline",
+    "kind": "mind",
+    "name": "长篇小说大纲与设定",
+    "summary": "世界观规则、主线起承转合、核心角色弧光、势力博弈与伏笔回收总控图",
+    "icon": "feather",
+    "color": "#d97706"
+  },
+  {
+    "id": "career-growth-plan",
+    "kind": "mind",
+    "name": "个人成长与技能树",
+    "summary": "专业纵深、跨界广度、代表作品沉淀、影响力建设与季度复盘路径",
+    "icon": "trophy",
+    "color": "#ca8a04"
+  },
+  {
+    "id": "project-kickoff",
+    "kind": "mind",
+    "name": "项目立项与风险管理",
+    "summary": "范围边界、里程碑排期、RACI 角色分工、关键依赖风险与沟通节奏",
+    "icon": "rocket",
+    "color": "#0284c7"
+  },
+  {
+    "id": "knowledge-base-map",
+    "kind": "mind",
+    "name": "第二大脑知识体系",
+    "summary": "参考 PARA 方法构建输入收集、项目实战、领域沉淀与定期整理闭环",
+    "icon": "brain",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "product-launch-checklist",
+    "kind": "mind",
+    "name": "产品发布上线全清单",
+    "summary": "研发封版、监控告警、官网与商店物料、客服预案及发布后指标复盘",
+    "icon": "rocket",
+    "color": "#16a34a"
   }
 ]

@@ -1,0 +1,19 @@
+{
+  "id": "moon-bunny",
+  "name": "玉兔诗童",
+  "en": "Moonlit Jade Bunny",
+  "summary": "月白绒毛配桂花金蝴蝶结的温柔玉兔，文采斐然，擅长散文、故事与长篇小说创作。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bunny",
+  "colors": {
+    "body": "#fdfbf7",
+    "ear_inner": "#fde68a",
+    "cheek": "#fecdd3",
+    "accent_tint": "#d97706"
+  },
+  "accessory": "bow",
+  "eye_style": "sparkle",
+  "tail": "puff"
+}

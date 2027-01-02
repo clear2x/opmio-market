@@ -1,0 +1,49 @@
+{
+  "name": "text-to-diagram",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "workflow",
+  "color": "#2563eb",
+  "description": "文本大纲与箭头语法一键生图：读取当前 Markdown 或系统剪贴板中的箭头流（A -> B）、标题层级或列表步骤，一键按横向流/纵向流/树状层级原子生成画布图形与连线。",
+  "permissions": [
+    "read_markdown",
+    "clipboard",
+    "add_nodes",
+    "add_edges"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "text-to-diagram.open",
+        "title": "文本大纲一键生图",
+        "description": "从剪贴板或 Markdown 文档解析箭头流与大纲，一键生成画布流程图或架构树",
+        "permissions": ["add_nodes", "add_edges"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "text-to-diagram-btn",
+        "title": "文本生图",
+        "description": "从剪贴板或 Markdown 一键生成画布流程图",
+        "slot": "stage_top_left",
+        "editors": ["diagram"],
+        "icon": "workflow",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "workflow", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "文本生图",
+              "tooltip": "读取剪贴板或 Markdown 的箭头流与大纲，一键生成画布图表",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

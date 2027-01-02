@@ -1,0 +1,22 @@
+{
+  "name": "画布网格与对齐快控",
+  "author": "opmio-market",
+  "category": "着色",
+  "categoryKey": "color",
+  "icon": "sliders-horizontal",
+  "color": "#4f46e5",
+  "license": "MIT",
+  "description": "在画布顶部居中提供极简快控胶囊：一键开关网格、智能吸附对齐、触发一键自动布局、撤销/重做，并实时显示当前页图形数与连线数；右键可拖拽到任意插槽。",
+  "permissions": [
+    {
+      "key": "viewport_control",
+      "title": "控制视图与缩放",
+      "detail": "一键开关画布背景网格与智能对齐吸附"
+    },
+    {
+      "key": "place_nodes",
+      "title": "摆放图形",
+      "detail": "点击「自动布局」或「撤销/重做」时整理画布节点位置"
+    }
+  ]
+}

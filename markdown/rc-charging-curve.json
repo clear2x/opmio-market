@@ -1,0 +1,15 @@
+{
+  "id": "rc-charging-curve",
+  "name": "RC 充放电指数响应",
+  "en": "RC Circuit Response",
+  "summary": "交互调节时间常数 τ = RC，实时对比电容充电电压 Vc(t) 与充电电流 I(t) 变化曲线。",
+  "category": "模拟电路",
+  "badge": "电路分析",
+  "language": "rc-charging-curve",
+  "icon": "circuit-board",
+  "color": "#16a34a",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 一阶 RC 电路电容充电电压与电流响应\nbadge: 电路分析\ngrid: true\nloop: 4.0\nparams:\n  tau_rc: 1.2 [0.3..3.0]\ndraw:\n  - line(68, 220, 586, 220, border, 1.8)\n  - line(68, 36, 68, 220, border, 1.8)\n  - line(68, 56, 586, 56, muted, 1.3, dashed)\n  - text(552, 46, V₀ 稳态电压, muted, 10.5, center)\n  - curve(68 + u * 500, 220 - 164 * (1 - exp(-(u * 6) / tau_rc)), 0, 1, 100, emerald, 2.6)\n  - curve(68 + u * 500, 220 - 164 * exp(-(u * 6) / tau_rc), 0, 1, 100, amber, 2.0)\n  - circle(68 + t * 500, 220 - 164 * (1 - exp(-(t * 6) / tau_rc)), 6.5, emerald, 0.95)\n  - circle(68 + t * 500, 220 - 164 * exp(-(t * 6) / tau_rc), 5.5, amber, 0.95)\n  - line(68 + min(1, tau_rc / 6) * 500, 56, 68 + min(1, tau_rc / 6) * 500, 220, cyan, 1.5, dashed)\n  - text(68 + min(1, tau_rc / 6) * 500, 238, t = τ (63.2%), cyan, 10.5, center)\n  - text(320, 22, 绿线 Vc(t) = V₀(1 - e^(-t/τ)) · 橙线 I(t) = I₀e^(-t/τ), fg, 11.5, center)"
+}

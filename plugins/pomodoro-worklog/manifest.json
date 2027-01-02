@@ -1,0 +1,48 @@
+{
+  "name": "pomodoro-worklog",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "clock",
+  "color": "#dc2626",
+  "description": "面向画图、导图与写作的番茄专注钟与每日工作日志：自定义 15/25/50 分钟专注段与任务标签，自动持久化每日专注统计，支持一键生成站会日报插入 Markdown 或复制。",
+  "permissions": [
+    "write_markdown",
+    "clipboard",
+    "storage"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "pomodoro-worklog.open",
+        "title": "打开番茄专注与工作日志",
+        "description": "开启专注计时段、记录任务标签并导出今日工作日志",
+        "permissions": ["storage"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "pomo-pill",
+        "title": "番茄专注钟",
+        "description": "状态栏左侧一键打开番茄专注与工作日志",
+        "slot": "status_bar_left",
+        "editors": ["all"],
+        "icon": "clock",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "clock", "size": 12, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "番茄工作日志",
+              "tooltip": "开启专注计时并记录每日番茄数与工作日志",
+              "variant": "ghost",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

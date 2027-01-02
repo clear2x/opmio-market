@@ -1,0 +1,685 @@
+{
+  "format": 1,
+  "id": "uml-software",
+  "name": "UML 与软件工程图形",
+  "en": "UML & Software Engineering Shapes",
+  "tagline": "用例、组件、状态与时序：规范画清软件设计。",
+  "summary": "26 个原创 UML 与软件工程节点图形，覆盖用例、部署节点、组件接口、活动状态机、时序生命线与架构注解。",
+  "description": "补充 opmio 内置类图与 ER 图之外的完整软件工程图形语汇：包含角色与用例、组件与棒棒糖接口、三维部署节点与包目录、状态机初终态与汇合条、时序激活条与组合片段、边界/控制/实体三层类以及折角注释与契约。",
+  "note": "原创绘制的通用软件工程与 UML 轮廓语汇，MIT 许可发布。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "code",
+  "color": "#2563eb",
+  "categories": [
+    {
+      "id": "usecase",
+      "name": "用例与角色",
+      "en": "Use Case",
+      "color": "#2563eb",
+      "description": "参与者、用例椭圆、系统边界与目标。"
+    },
+    {
+      "id": "structure",
+      "name": "组件与部署",
+      "en": "Components & Deployment",
+      "color": "#0891b2",
+      "description": "组件盒、包目录、部署节点、工件与接口。"
+    },
+    {
+      "id": "behavior",
+      "name": "状态与活动",
+      "en": "State & Activity",
+      "color": "#7c3aed",
+      "description": "初态、终态、状态盒、并发条、信号与定时器。"
+    },
+    {
+      "id": "sequence",
+      "name": "时序与交互",
+      "en": "Sequence & Objects",
+      "color": "#059669",
+      "description": "生命线头、激活条、组合片段与三层架构对象。"
+    },
+    {
+      "id": "annotations",
+      "name": "标注与契约",
+      "en": "Notes & Contracts",
+      "color": "#d97706",
+      "description": "折角注解、约束标签、外部系统与服务契约。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "uml-software/actor",
+      "name": "参与者 Actor",
+      "en": "UML Actor",
+      "category": "usecase",
+      "w": 96,
+      "h": 120,
+      "paths": [
+        "M 36 22 A 12 12 0 1 1 60 22 A 12 12 0 1 1 36 22 Z",
+        "M 26.5 40 H 69.5 Q 74 40 74 44.5 V 44.5 Q 74 49 69.5 49 H 26.5 Q 22 49 22 44.5 V 44.5 Q 22 40 26.5 40 Z",
+        "M 48 36 H 48 Q 53 36 53 41 V 63 Q 53 68 48 68 H 48 Q 43 68 43 63 V 41 Q 43 36 48 36 Z",
+        "M 44 64 L 30 86 L 37 90 L 48 72 L 59 90 L 66 86 L 52 64 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.78,
+        "w": 0.84,
+        "h": 0.18
+      },
+      "keywords": [
+        "角色",
+        "actor",
+        "参与者",
+        "用例"
+      ]
+    },
+    {
+      "id": "uml-software/use-case",
+      "name": "用例椭圆",
+      "en": "Use Case Oval",
+      "category": "usecase",
+      "w": 150,
+      "h": 86,
+      "paths": [
+        "M 9 43 A 66 34 0 1 1 141 43 A 66 34 0 1 1 9 43 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.38,
+        "w": 0.76,
+        "h": 0.26
+      },
+      "keywords": [
+        "用例",
+        "use-case",
+        "场景",
+        "椭圆"
+      ]
+    },
+    {
+      "id": "uml-software/system-boundary",
+      "name": "系统边界框",
+      "en": "System Boundary",
+      "category": "usecase",
+      "w": 160,
+      "h": 110,
+      "paths": [
+        "M 10 10 H 150 V 100 H 10 Z",
+        "M 10 10 H 150 V 36 H 10 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.11,
+        "w": 0.8,
+        "h": 0.2
+      },
+      "keywords": [
+        "系统边界",
+        "boundary",
+        "范围框",
+        "uml"
+      ]
+    },
+    {
+      "id": "uml-software/subsystem",
+      "name": "子系统模块",
+      "en": "Subsystem",
+      "category": "usecase",
+      "w": 148,
+      "h": 100,
+      "paths": [
+        "M 16 10 H 132 Q 138 10 138 16 V 84 Q 138 90 132 90 H 16 Q 10 90 10 84 V 16 Q 10 10 16 10 Z",
+        "M 10 10 H 138 V 32 H 10 Z",
+        "M 104 15 H 126 V 27 H 104 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.44,
+        "w": 0.8,
+        "h": 0.34
+      },
+      "keywords": [
+        "子系统",
+        "subsystem",
+        "模块",
+        "领域"
+      ]
+    },
+    {
+      "id": "uml-software/component",
+      "name": "UML 组件",
+      "en": "UML Component",
+      "category": "structure",
+      "w": 148,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 138 V 88 H 22 Z",
+        "M 10 24 H 34 V 40 H 10 Z",
+        "M 10 56 H 34 V 72 H 10 Z"
+      ],
+      "text": {
+        "x": 0.26,
+        "y": 0.32,
+        "w": 0.64,
+        "h": 0.36
+      },
+      "keywords": [
+        "组件",
+        "component",
+        "模块",
+        "微内核"
+      ]
+    },
+    {
+      "id": "uml-software/interface-lollipop",
+      "name": "棒棒糖接口",
+      "en": "Provided Interface",
+      "category": "structure",
+      "w": 110,
+      "h": 110,
+      "paths": [
+        "M 35 34 A 20 20 0 1 1 75 34 A 20 20 0 1 1 35 34 Z",
+        "M 55 54 H 55 Q 59 54 59 58 V 74 Q 59 78 55 78 H 55 Q 51 78 51 74 V 58 Q 51 54 55 54 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.72,
+        "w": 0.84,
+        "h": 0.22
+      },
+      "keywords": [
+        "接口",
+        "interface",
+        "lollipop",
+        "契约"
+      ]
+    },
+    {
+      "id": "uml-software/deployment-node",
+      "name": "部署节点立方",
+      "en": "Deployment Node",
+      "category": "structure",
+      "w": 148,
+      "h": 108,
+      "paths": [
+        "M 10 24 H 120 V 98 H 10 Z",
+        "M 10 24 L 28 10 L 138 10 L 120 24 Z",
+        "M 120 24 L 138 10 L 138 84 L 120 98 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.42,
+        "w": 0.7,
+        "h": 0.36
+      },
+      "keywords": [
+        "部署节点",
+        "node",
+        "服务器",
+        "主机"
+      ]
+    },
+    {
+      "id": "uml-software/package",
+      "name": "包目录 Package",
+      "en": "UML Package",
+      "category": "structure",
+      "w": 148,
+      "h": 104,
+      "paths": [
+        "M 10 10 H 64 V 30 H 10 Z",
+        "M 10 28 H 138 V 94 H 10 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.44,
+        "w": 0.76,
+        "h": 0.36
+      },
+      "keywords": [
+        "包",
+        "package",
+        "命名空间",
+        "目录"
+      ]
+    },
+    {
+      "id": "uml-software/artifact",
+      "name": "构建工件",
+      "en": "Artifact",
+      "category": "structure",
+      "w": 130,
+      "h": 106,
+      "paths": [
+        "M 16 10 L 92 10 L 114 32 L 114 96 L 16 96 Z",
+        "M 92 10 L 114 32 L 92 32 Z",
+        "M 34 38 H 72 Q 76 38 76 42 V 42 Q 76 46 72 46 H 34 Q 30 46 30 42 V 42 Q 30 38 34 38 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "工件",
+        "artifact",
+        "二进制",
+        "制品"
+      ]
+    },
+    {
+      "id": "uml-software/database-schema",
+      "name": "数据表模式",
+      "en": "Schema Cylinder",
+      "category": "structure",
+      "w": 124,
+      "h": 112,
+      "paths": [
+        "M 14 22 V 90 C 14 106.2 110 106.2 110 90 V 22 C 110 32.8 14 32.8 14 22 Z",
+        "M 14 22 A 48 12 0 1 1 110 22 A 48 12 0 1 1 14 22 Z",
+        "M 37.5 42 H 86.5 Q 90 42 90 45.5 V 45.5 Q 90 49 86.5 49 H 37.5 Q 34 49 34 45.5 V 45.5 Q 34 42 37.5 42 Z",
+        "M 37.5 54 H 86.5 Q 90 54 90 57.5 V 57.5 Q 90 61 86.5 61 H 37.5 Q 34 61 34 57.5 V 57.5 Q 34 54 37.5 54 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.66,
+        "w": 0.76,
+        "h": 0.22
+      },
+      "keywords": [
+        "数据表",
+        "schema",
+        "库表",
+        "存储"
+      ]
+    },
+    {
+      "id": "uml-software/initial-state",
+      "name": "初始状态点",
+      "en": "Initial State",
+      "category": "behavior",
+      "w": 90,
+      "h": 90,
+      "paths": [
+        "M 25 36 A 20 20 0 1 1 65 36 A 20 20 0 1 1 25 36 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.7,
+        "w": 0.84,
+        "h": 0.24
+      },
+      "keywords": [
+        "初始状态",
+        "start",
+        "起点",
+        "状态机"
+      ]
+    },
+    {
+      "id": "uml-software/final-state",
+      "name": "终止牛眼态",
+      "en": "Final State",
+      "category": "behavior",
+      "w": 90,
+      "h": 90,
+      "paths": [
+        "M 21 36 A 24 24 0 1 1 69 36 A 24 24 0 1 1 21 36 Z",
+        "M 33 36 A 12 12 0 1 1 57 36 A 12 12 0 1 1 33 36 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.72,
+        "w": 0.84,
+        "h": 0.22
+      },
+      "keywords": [
+        "终止状态",
+        "final",
+        "结束",
+        "状态机"
+      ]
+    },
+    {
+      "id": "uml-software/state-box",
+      "name": "状态圆角盒",
+      "en": "State Box",
+      "category": "behavior",
+      "w": 146,
+      "h": 96,
+      "paths": [
+        "M 28 10 H 118 Q 136 10 136 28 V 68 Q 136 86 118 86 H 28 Q 10 86 10 68 V 28 Q 10 10 28 10 Z",
+        "M 22 34 H 124 Q 126 34 126 36 V 36 Q 126 38 124 38 H 22 Q 20 38 20 36 V 36 Q 20 34 22 34 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.44,
+        "w": 0.76,
+        "h": 0.34
+      },
+      "keywords": [
+        "状态",
+        "state",
+        "状态机",
+        "fsm"
+      ]
+    },
+    {
+      "id": "uml-software/fork-join",
+      "name": "分叉汇合条",
+      "en": "Fork / Join Bar",
+      "category": "behavior",
+      "w": 160,
+      "h": 64,
+      "paths": [
+        "M 14 16 H 146 Q 150 16 150 20 V 28 Q 150 32 146 32 H 14 Q 10 32 10 28 V 20 Q 10 16 14 16 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.56,
+        "w": 0.8,
+        "h": 0.34
+      },
+      "keywords": [
+        "并行",
+        "fork",
+        "join",
+        "同步条"
+      ]
+    },
+    {
+      "id": "uml-software/history-state",
+      "name": "历史状态 H",
+      "en": "History State",
+      "category": "behavior",
+      "w": 96,
+      "h": 96,
+      "paths": [
+        "M 24 38 A 24 24 0 1 1 72 38 A 24 24 0 1 1 24 38 Z",
+        "M 37 26 H 42 V 50 H 37 Z",
+        "M 54 26 H 59 V 50 H 54 Z",
+        "M 42 36 H 54 V 41 H 42 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.72,
+        "w": 0.8,
+        "h": 0.22
+      },
+      "keywords": [
+        "历史状态",
+        "history",
+        "状态恢复",
+        "uml"
+      ]
+    },
+    {
+      "id": "uml-software/send-signal",
+      "name": "发送信号",
+      "en": "Send Signal",
+      "category": "behavior",
+      "w": 148,
+      "h": 86,
+      "paths": [
+        "M 10 12 L 112 12 L 138 43 L 112 74 L 10 74 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.34,
+        "w": 0.68,
+        "h": 0.32
+      },
+      "keywords": [
+        "发送信号",
+        "event",
+        "事件发射",
+        "活动图"
+      ]
+    },
+    {
+      "id": "uml-software/receive-signal",
+      "name": "接收信号",
+      "en": "Receive Signal",
+      "category": "behavior",
+      "w": 148,
+      "h": 86,
+      "paths": [
+        "M 10 12 L 138 12 L 138 74 L 10 74 L 36 43 Z"
+      ],
+      "text": {
+        "x": 0.24,
+        "y": 0.34,
+        "w": 0.68,
+        "h": 0.32
+      },
+      "keywords": [
+        "接收信号",
+        "listener",
+        "事件触发",
+        "活动图"
+      ]
+    },
+    {
+      "id": "uml-software/timer-event",
+      "name": "时间沙漏事件",
+      "en": "Timer Event",
+      "category": "behavior",
+      "w": 96,
+      "h": 112,
+      "paths": [
+        "M 20 12 L 76 12 L 48 46 Z",
+        "M 48 46 L 76 80 L 20 80 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.76,
+        "w": 0.84,
+        "h": 0.2
+      },
+      "keywords": [
+        "定时器",
+        "超时",
+        "timer",
+        "沙漏"
+      ]
+    },
+    {
+      "id": "uml-software/lifeline-head",
+      "name": "时序生命线头",
+      "en": "Lifeline Header",
+      "category": "sequence",
+      "w": 136,
+      "h": 112,
+      "paths": [
+        "M 18 10 H 118 Q 124 10 124 16 V 50 Q 124 56 118 56 H 18 Q 12 56 12 50 V 16 Q 12 10 18 10 Z",
+        "M 68 62 H 68 Q 71 62 71 65 V 71 Q 71 74 68 74 H 68 Q 65 74 65 71 V 65 Q 65 62 68 62 Z",
+        "M 68 80 H 68 Q 71 80 71 83 V 89 Q 71 92 68 92 H 68 Q 65 92 65 89 V 83 Q 65 80 68 80 Z",
+        "M 68 98 H 68 Q 71 98 71 101 V 103 Q 71 106 68 106 H 68 Q 65 106 65 103 V 101 Q 65 98 68 98 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.14,
+        "w": 0.76,
+        "h": 0.3
+      },
+      "keywords": [
+        "生命线",
+        "lifeline",
+        "时序图",
+        "对象"
+      ]
+    },
+    {
+      "id": "uml-software/activation-bar",
+      "name": "时序激活条",
+      "en": "Activation Bar",
+      "category": "sequence",
+      "w": 68,
+      "h": 148,
+      "paths": [
+        "M 26 10 H 42 Q 46 10 46 14 V 134 Q 46 138 42 138 H 26 Q 22 138 22 134 V 14 Q 22 10 26 10 Z"
+      ],
+      "text": {
+        "x": 0.06,
+        "y": 0.4,
+        "w": 0.88,
+        "h": 0.2
+      },
+      "keywords": [
+        "激活条",
+        "execution",
+        "调用栈",
+        "时序图"
+      ]
+    },
+    {
+      "id": "uml-software/combined-fragment",
+      "name": "组合片段 alt/loop",
+      "en": "Combined Fragment",
+      "category": "sequence",
+      "w": 164,
+      "h": 112,
+      "paths": [
+        "M 10 10 H 154 V 102 H 10 Z",
+        "M 10 10 L 66 10 L 66 26 L 56 36 L 10 36 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.46,
+        "w": 0.76,
+        "h": 0.34
+      },
+      "keywords": [
+        "组合片段",
+        "alt",
+        "loop",
+        "时序图"
+      ]
+    },
+    {
+      "id": "uml-software/boundary-obj",
+      "name": "边界对象",
+      "en": "Boundary Object",
+      "category": "sequence",
+      "w": 120,
+      "h": 108,
+      "paths": [
+        "M 42 40 A 26 26 0 1 1 94 40 A 26 26 0 1 1 42 40 Z",
+        "M 19.5 18 H 19.5 Q 23 18 23 21.5 V 58.5 Q 23 62 19.5 62 H 19.5 Q 16 62 16 58.5 V 21.5 Q 16 18 19.5 18 Z",
+        "M 26 37 H 40 Q 43 37 43 40 V 40 Q 43 43 40 43 H 26 Q 23 43 23 40 V 40 Q 23 37 26 37 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.7,
+        "w": 0.8,
+        "h": 0.24
+      },
+      "keywords": [
+        "边界类",
+        "boundary",
+        "mvc",
+        "接口层"
+      ]
+    },
+    {
+      "id": "uml-software/control-obj",
+      "name": "控制对象",
+      "en": "Control Object",
+      "category": "sequence",
+      "w": 110,
+      "h": 110,
+      "paths": [
+        "M 29 44 A 26 26 0 1 1 81 44 A 26 26 0 1 1 29 44 Z",
+        "M 44 18 L 58 8 L 58 28 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.72,
+        "w": 0.8,
+        "h": 0.22
+      },
+      "keywords": [
+        "控制类",
+        "control",
+        "调度",
+        "控制器"
+      ]
+    },
+    {
+      "id": "uml-software/entity-obj",
+      "name": "实体对象",
+      "en": "Entity Object",
+      "category": "sequence",
+      "w": 110,
+      "h": 110,
+      "paths": [
+        "M 31 38 A 24 24 0 1 1 79 38 A 24 24 0 1 1 31 38 Z",
+        "M 27.5 65 H 82.5 Q 86 65 86 68.5 V 68.5 Q 86 72 82.5 72 H 27.5 Q 24 72 24 68.5 V 68.5 Q 24 65 27.5 65 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.72,
+        "w": 0.8,
+        "h": 0.22
+      },
+      "keywords": [
+        "实体类",
+        "entity",
+        "领域模型",
+        "ddd"
+      ]
+    },
+    {
+      "id": "uml-software/note-fold",
+      "name": "折角注解",
+      "en": "UML Note",
+      "category": "annotations",
+      "w": 144,
+      "h": 98,
+      "paths": [
+        "M 10 10 L 108 10 L 134 34 L 134 88 L 10 88 Z",
+        "M 108 10 L 134 34 L 108 34 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.36,
+        "w": 0.74,
+        "h": 0.42
+      },
+      "keywords": [
+        "注解",
+        "note",
+        "说明",
+        "折角"
+      ]
+    },
+    {
+      "id": "uml-software/external-system",
+      "name": "外部系统盒",
+      "en": "External System",
+      "category": "annotations",
+      "w": 148,
+      "h": 96,
+      "paths": [
+        "M 10 10 H 138 V 86 H 10 Z",
+        "M 16 16 H 132 V 80 H 16 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.38,
+        "w": 0.76,
+        "h": 0.26
+      },
+      "keywords": [
+        "外部系统",
+        "third-party",
+        "依赖",
+        "c4"
+      ]
+    }
+  ]
+}

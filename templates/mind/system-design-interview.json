@@ -1,0 +1,121 @@
+{
+  "root": {
+    "id": 1,
+    "text": "大型系统架构设计清单",
+    "sticker": {
+      "icon": "Cpu",
+      "color": {
+        "r": 0.3098,
+        "g": 0.2745,
+        "b": 0.898,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "需求与容量估算",
+        "marker": "one",
+        "children": [
+          {
+            "id": 3,
+            "text": "功能边界 & SLA（99.95%）",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "峰值 QPS 与读写比估算",
+            "children": []
+          },
+          {
+            "id": 5,
+            "text": "年存储与带宽容量预测",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "接口与数据建模",
+        "marker": "two",
+        "children": [
+          {
+            "id": 7,
+            "text": "REST / gRPC 契约与幂等键",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "分库分表键与索引设计",
+            "children": []
+          },
+          {
+            "id": 9,
+            "text": "冷热数据分层与归档",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "高并发与扩展性",
+        "marker": "three",
+        "children": [
+          {
+            "id": 11,
+            "text": "CDN + 多级缓存防击穿",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "消息队列削峰填谷",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "无状态服务水平弹性扩缩",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "text": "稳定性与可观测",
+        "marker": "star",
+        "children": [
+          {
+            "id": 15,
+            "text": "限流 / 熔断 / 降级开关",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "多活容灾与定期演练",
+            "children": []
+          },
+          {
+            "id": 17,
+            "text": "Metrics + Logs + Traces",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 4,
+      "to": 11,
+      "label": "缓存容量依据"
+    }
+  ]
+}

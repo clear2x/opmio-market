@@ -1,0 +1,19 @@
+{
+  "id": "samoyed-smile",
+  "name": "微笑萨摩耶",
+  "en": "Smiling Samoyed",
+  "summary": "蓬松雪白毛发配粉嫩耳朵与星星发夹的治愈系萨摩耶，随时点亮创作灵感。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "dog",
+  "colors": {
+    "body": "#fafaf9",
+    "ear_inner": "#fbcfe8",
+    "cheek": "#fda4af",
+    "accent_tint": "#f472b6"
+  },
+  "accessory": "star",
+  "eye_style": "happy",
+  "tail": "dog"
+}

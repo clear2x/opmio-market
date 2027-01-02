@@ -1,0 +1,49 @@
+{
+  "name": "md-multi-export",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "download",
+  "color": "#2563eb",
+  "description": "面向技术写作与团队汇报的 Markdown 多格式导出器：一键输出干净 HTML 片段、邮件/IM 纯文本摘要、带锚点目录树或独立待办清单，支持一键复制或导出本地文件。",
+  "permissions": [
+    "read_markdown",
+    "write_markdown",
+    "clipboard",
+    "write_files"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "md-multi-export.open",
+        "title": "打开文档多格式导出器",
+        "description": "将当前 Markdown 转换为干净 HTML、纯文本邮件、目录树或任务表",
+        "permissions": ["read_markdown"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "md-export-btn",
+        "title": "多格式导出",
+        "description": "一键导出 HTML / 邮件纯文本 / 目录树 / 待办表",
+        "slot": "stage_bottom_right",
+        "editors": ["markdown"],
+        "icon": "download",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "download", "size": 13, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "多格式导出",
+              "tooltip": "把当前 Markdown 转为干净 HTML、纯文本邮件、目录或任务表",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "golden-helper",
+  "name": "金毛助教",
+  "en": "Golden Retriever Tutor",
+  "summary": "温暖蜂蜜金色毛发配温柔豆蓝围巾的忠实搭档，耐心细致，陪伴长文写作与复习。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "dog",
+  "colors": {
+    "body": "#e6b86a",
+    "ear_inner": "#f3d5a5",
+    "cheek": "#f59e8b",
+    "accent_tint": "#2563eb"
+  },
+  "accessory": "scarf",
+  "eye_style": "classic",
+  "tail": "dog"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pixel-chick",
+  "name": "像素小黄鸡",
+  "en": "Pixel Turbo Chick",
+  "summary": "柠檬黄绒毛配亮青天线与电子眼的极客小鸡，反应超快，擅长自动化与快捷键加速。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "chick",
+  "colors": {
+    "body": "#fde047",
+    "cheek": "#fb923c",
+    "visor": "#06b6d4",
+    "accent_tint": "#0891b2"
+  },
+  "accessory": "antenna",
+  "eye_style": "led",
+  "tail": "none"
+}

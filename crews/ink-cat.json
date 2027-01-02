@@ -1,0 +1,19 @@
+{
+  "id": "ink-cat",
+  "name": "水墨玄猫",
+  "en": "Ink Black Cat",
+  "summary": "炭墨毛色配金色星眸与红色围巾的灵动黑猫，冷静犀利，擅长代码评审与除错。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "cat",
+  "colors": {
+    "body": "#27272a",
+    "ear_inner": "#fbbf24",
+    "cheek": "#f87171",
+    "accent_tint": "#ef4444"
+  },
+  "accessory": "scarf",
+  "eye_style": "sparkle",
+  "tail": "cat"
+}

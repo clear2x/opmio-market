@@ -1,0 +1,27 @@
+{
+  "id": "solarized-soft",
+  "name": "暖阳纸韵",
+  "summary": "Solarized 暖米底色配沉稳蓝青橙绿，长时间看图与写笔记更护眼",
+  "author": "opmio-market",
+  "fills": [
+    "#fdf6e3",
+    "#e4eef0",
+    "#e5efe4",
+    "#f7ead6",
+    "#ede6f0",
+    "#f5e4de",
+    "#e2ecec",
+    "#eee8d5"
+  ],
+  "lines": [
+    "#657b83",
+    "#268bd2",
+    "#648500",
+    "#b58900",
+    "#6c71c4",
+    "#cb4b16",
+    "#2aa198",
+    "#586e75"
+  ],
+  "order": 20
+}

@@ -1,0 +1,15 @@
+{
+  "id": "quicksort-partition",
+  "name": "快速排序分区演示",
+  "en": "Quicksort Partitioning",
+  "summary": "动态展示基准元素 Pivot 划分左右区间与双指针扫描交换的分区过程。",
+  "category": "算法与数据结构",
+  "badge": "排序算法",
+  "language": "quicksort-partition",
+  "icon": "code",
+  "color": "#2563eb",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 快速排序 Lomuto 分区与双指针扫描\nbadge: 排序算法\ngrid: false\nloop: 4.0\nparams:\n  pivot: 52 [24..88]\ndraw:\n  - line(56, 206, 584, 206, border, 1.8)\n  - line(56, 206 - pivot * 1.4, 584, 206 - pivot * 1.4, amber, 1.8, dashed)\n  - text(576, 194 - pivot * 1.4, Pivot 基准线, amber, 10.5, center)\nsteps:\n  - caption: 步骤 1：选定最右元素作为 Pivot，扫描指针 j 从左向右遍历数组\n    draw:\n      - repeat(i, 7): rect(76 + i * 68, 206 - (26 + mod(i * 29 + 15, 76)) * 1.4, 46, (26 + mod(i * 29 + 15, 76)) * 1.4, accent, 6)\n      - rect(552, 206 - pivot * 1.4, 46, pivot * 1.4, amber, 6, P)\n      - circle(99 + 408 * t, 224, 6.5, cyan, 0.95)\n      - text(99 + 408 * t, 240, 扫描指针 j, cyan, 10.5, center)\n  - caption: 步骤 2：小于 Pivot 的元素交换到左侧绿色分区，大于等于的留在右侧\n    draw:\n      - repeat(i, 3): rect(76 + i * 68, 206 - (22 + i * 11) * 1.4, 46, (22 + i * 11) * 1.4, emerald, 6)\n      - repeat(i, 4): rect(280 + i * 68, 206 - (62 + i * 8) * 1.4, 46, (62 + i * 8) * 1.4, violet, 6)\n      - rect(552, 206 - pivot * 1.4, 46, pivot * 1.4, amber, 6, P)\n      - line(268, 34, 268, 214, emerald, 2.0, dashed)\n      - text(172, 24, < Pivot 区间, emerald, 11.5, center)\n      - text(420, 24, >= Pivot 区间, violet, 11.5, center)\n  - caption: 步骤 3：Pivot 归位到分界点，左右子数组独立递归排序\n    draw:\n      - repeat(i, 3): rect(76 + i * 68, 206 - (22 + i * 11) * 1.4, 46, (22 + i * 11) * 1.4, emerald, 6)\n      - rect(280 + (552 - 280) * (1 - min(1, t * 1.3)), 206 - pivot * 1.4, 46, pivot * 1.4, amber, 6, P)\n      - repeat(i, 4): rect(348 + i * 62, 206 - (62 + i * 8) * 1.4, 46, (62 + i * 8) * 1.4, violet, 6)\n      - text(320, 240, 平均时间复杂度 O(n log n) · 原地分区, fg, 11.5, center)"
+}

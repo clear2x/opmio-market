@@ -1,0 +1,32 @@
+{
+  "name": "画布转文档大纲",
+  "author": "opmio-market",
+  "category": "导出",
+  "categoryKey": "export",
+  "icon": "file-text",
+  "color": "#0284c7",
+  "license": "MIT",
+  "description": "把画布上的架构图、流程图自动按空间层级（从上到下 / 从左到右）整理为结构化 Markdown 说明文档、步骤清单、节点尺寸坐标表或 CSV 表格，支持一键复制到剪贴板、直接插入当前 Markdown 文档或导出到本地文件。",
+  "permissions": [
+    {
+      "key": "read_diagram",
+      "title": "读取文档内容",
+      "detail": "读取当前画布上的图形文字、位置、尺寸与连线标签"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键把生成的结构化说明追加到当前打开的 Markdown 文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制生成的 Markdown、表格或 CSV 文本"
+    },
+    {
+      "key": "write_files",
+      "title": "写入与删除本地文件",
+      "detail": "将转换后的 .md 或 .csv 文件导出到本插件 data/exports/ 目录"
+    }
+  ]
+}

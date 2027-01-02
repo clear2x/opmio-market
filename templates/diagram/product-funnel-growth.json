@@ -1,0 +1,517 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "rect": {
+        "x": -220,
+        "y": -230,
+        "w": 440,
+        "h": 52
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8588,
+          "g": 0.9176,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.1451,
+            "g": 0.3882,
+            "b": 0.9216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "1. 获客 Acquisition · 内容 SEO / 商店推荐 / 社媒曝光",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": -185,
+        "y": -145,
+        "w": 370,
+        "h": 52
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8118,
+          "g": 0.9804,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0314,
+            "g": 0.5686,
+            "b": 0.698,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "2. 激活 Activation · 3 分钟完成首张作品（Aha 时刻）",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": -150,
+        "y": -60,
+        "w": 300,
+        "h": 52
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.8627,
+          "g": 0.9882,
+          "b": 0.9059,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "3. 留存 Retention · 模板插件生态与高频复访",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": -115,
+        "y": 25,
+        "w": 230,
+        "h": 52
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9961,
+          "g": 0.9529,
+          "b": 0.7804,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.7059,
+            "g": 0.3255,
+            "b": 0.0353,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "4. 变现 Revenue · Pro 会员订阅",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": -85,
+        "y": 110,
+        "w": 170,
+        "h": 52
+      },
+      "shape": "pill",
+      "style": {
+        "fill": {
+          "r": 0.9294,
+          "g": 0.9137,
+          "b": 0.9961,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "5. 推荐 Referral · 分享裂变",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": 260,
+        "y": -60,
+        "w": 165,
+        "h": 58
+      },
+      "shape": {
+        "rounded_rectangle": {
+          "radius": 8
+        }
+      },
+      "style": {
+        "fill": {
+          "r": 0.9882,
+          "g": 0.9059,
+          "b": 0.9529,
+          "a": 1
+        },
+        "stroke": {
+          "color": {
+            "r": 0.7451,
+            "g": 0.0941,
+            "b": 0.3647,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "opacity": 1
+      },
+      "text": {
+        "text": "沉默召回机制\n场景通知 / 模板上新",
+        "align": {
+          "horizontal": "center",
+          "vertical": "middle"
+        },
+        "style": {
+          "font_size": 14,
+          "color": {
+            "r": 0.1216,
+            "g": 0.1608,
+            "b": 0.2,
+            "a": 1
+          },
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "family": null
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": 101,
+      "from": {
+        "node": 1,
+        "port": null
+      },
+      "to": {
+        "node": 2,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.1451,
+            "g": 0.3882,
+            "b": 0.9216,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "转化率 42%",
+      "label_along": null
+    },
+    {
+      "id": 102,
+      "from": {
+        "node": 2,
+        "port": null
+      },
+      "to": {
+        "node": 3,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.0314,
+            "g": 0.5686,
+            "b": 0.698,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "次周留存 38%",
+      "label_along": null
+    },
+    {
+      "id": 103,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 4,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.0863,
+            "g": 0.6392,
+            "b": 0.2902,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "付费转化 8%",
+      "label_along": null
+    },
+    {
+      "id": 104,
+      "from": {
+        "node": 4,
+        "port": null
+      },
+      "to": {
+        "node": 5,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.7059,
+            "g": 0.3255,
+            "b": 0.0353,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "NPS 推荐",
+      "label_along": null
+    },
+    {
+      "id": 105,
+      "from": {
+        "node": 5,
+        "port": null
+      },
+      "to": {
+        "node": 1,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.4863,
+            "g": 0.2275,
+            "b": 0.9294,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": "口碑回流",
+      "label_along": null
+    },
+    {
+      "id": 106,
+      "from": {
+        "node": 3,
+        "port": null
+      },
+      "to": {
+        "node": 6,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.7451,
+            "g": 0.0941,
+            "b": 0.3647,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "solid",
+        "routing": "straight"
+      },
+      "points": null,
+      "label": "流失预警",
+      "label_along": null
+    },
+    {
+      "id": 107,
+      "from": {
+        "node": 6,
+        "port": null
+      },
+      "to": {
+        "node": 2,
+        "port": null
+      },
+      "style": {
+        "stroke": {
+          "color": {
+            "r": 0.7451,
+            "g": 0.0941,
+            "b": 0.3647,
+            "a": 1
+          },
+          "width": 1.5
+        },
+        "start_arrow": null,
+        "end_arrow": "classic",
+        "dash": "dashed",
+        "routing": "orthogonal"
+      },
+      "points": null,
+      "label": "重新激活",
+      "label_along": null
+    }
+  ]
+}

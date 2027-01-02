@@ -1,0 +1,446 @@
+{
+  "format": 1,
+  "id": "education",
+  "name": "教育与数理图符",
+  "en": "Education & STEM Icons",
+  "tagline": "公式、力学、光学与课堂笔记的清晰线稿语言。",
+  "summary": "30 枚原创教育与数理化生教学线稿图符：数学几何、力学光学、课堂教学、考试测评与学术写作。",
+  "description": "专为教师备课课件、学生思维导图、试卷插图与科普长文打造的原创线稿图标包。严格遵循 Atlas 24 × 24 网格与 1.75 描边规范，包含数学几何、物理光学、课堂工具、考试测评与论文写作五大类共 30 枚。",
+  "note": "原创教育与数理线稿，MIT 开源发布。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "square-function",
+  "color": "#2563eb",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "math",
+      "name": "数学几何",
+      "en": "Mathematics",
+      "color": "#2563eb",
+      "description": "积分、求和、矩阵、集合、抛物线与坐标系。"
+    },
+    {
+      "id": "physics-opt",
+      "name": "力学光学",
+      "en": "Mechanics & Optics",
+      "color": "#0891b2",
+      "description": "三棱镜、凸透镜、弹簧、斜面与磁场线。"
+    },
+    {
+      "id": "classroom",
+      "name": "课堂学习",
+      "en": "Classroom & Study",
+      "color": "#16a34a",
+      "description": "黑板、讲台、记忆闪卡、学位帽与课表。"
+    },
+    {
+      "id": "assessment",
+      "name": "考试测评",
+      "en": "Assessment",
+      "color": "#d97706",
+      "description": "试卷、评分量规、计时铃、奖牌与错题本。"
+    },
+    {
+      "id": "academic",
+      "name": "学术写作",
+      "en": "Academic Writing",
+      "color": "#7c3aed",
+      "description": "引文注释、文献书目、同行评审与学位论文。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "integral-sign",
+      "name": "微积分号",
+      "en": "Integral",
+      "category": "math",
+      "summary": "经典积分号 ∫ 与函数微元符号。",
+      "keywords": [
+        "积分",
+        "微积分",
+        "integral",
+        "高数"
+      ]
+    },
+    {
+      "id": "sigma-sum",
+      "name": "西格玛求和",
+      "en": "Sigma Summation",
+      "category": "math",
+      "summary": "数列与级数求和符号 Σ。",
+      "keywords": [
+        "求和",
+        "sigma",
+        "级数",
+        "统计"
+      ]
+    },
+    {
+      "id": "matrix-bracket",
+      "name": "矩阵括号",
+      "en": "Matrix Brackets",
+      "category": "math",
+      "summary": "线性代数二维矩阵方括号与元素网格。",
+      "keywords": [
+        "矩阵",
+        "线代",
+        "matrix",
+        "行列式"
+      ]
+    },
+    {
+      "id": "venn-set",
+      "name": "韦恩集合图",
+      "en": "Venn Diagram",
+      "category": "math",
+      "summary": "交集、并集与离散数学双圆韦恩图。",
+      "keywords": [
+        "集合",
+        "韦恩图",
+        "venn",
+        "交并集"
+      ]
+    },
+    {
+      "id": "parabola-graph",
+      "name": "抛物线函数",
+      "en": "Parabola Graph",
+      "category": "math",
+      "summary": "坐标系中的二次函数开口抛物线。",
+      "keywords": [
+        "抛物线",
+        "二次函数",
+        "parabola",
+        "函数图像"
+      ]
+    },
+    {
+      "id": "angle-arc",
+      "name": "几何角度",
+      "en": "Geometry Angle",
+      "category": "math",
+      "summary": "两条射线张开的夹角与圆弧标记。",
+      "keywords": [
+        "角度",
+        "几何",
+        "angle",
+        "三角函数"
+      ]
+    },
+    {
+      "id": "probability-bell",
+      "name": "钟形分布",
+      "en": "Bell Curve",
+      "category": "math",
+      "summary": "概率统计高斯正态钟形密度曲线。",
+      "keywords": [
+        "正态分布",
+        "概率",
+        "bell-curve",
+        "高斯"
+      ]
+    },
+    {
+      "id": "coordinate-axes",
+      "name": "三维坐标系",
+      "en": "3D Coordinate Axes",
+      "category": "math",
+      "summary": "X、Y、Z 三维空间直角坐标轴。",
+      "keywords": [
+        "坐标系",
+        "三维",
+        "向量空间",
+        "axes"
+      ]
+    },
+    {
+      "id": "prism-ray",
+      "name": "三棱镜色散",
+      "en": "Optical Prism",
+      "category": "physics-opt",
+      "summary": "白光穿过三棱镜折射色散的光路符号。",
+      "keywords": [
+        "三棱镜",
+        "色散",
+        "prism",
+        "光学"
+      ]
+    },
+    {
+      "id": "convex-lens",
+      "name": "凸透镜聚焦",
+      "en": "Convex Lens",
+      "category": "physics-opt",
+      "summary": "平行光经双凸透镜汇聚于焦点的光路。",
+      "keywords": [
+        "凸透镜",
+        "聚焦",
+        "光学",
+        "凸镜"
+      ]
+    },
+    {
+      "id": "spring-coil",
+      "name": "弹簧振子",
+      "en": "Spring Coil",
+      "category": "physics-opt",
+      "summary": "胡克定律与简谐振动螺旋弹簧。",
+      "keywords": [
+        "弹簧",
+        "胡克定律",
+        "简谐振动",
+        "spring"
+      ]
+    },
+    {
+      "id": "inclined-plane",
+      "name": "斜面力学",
+      "en": "Inclined Plane",
+      "category": "physics-opt",
+      "summary": "斜坡上的物块与重力分解受力模型。",
+      "keywords": [
+        "斜面",
+        "受力分析",
+        "力学",
+        "斜坡"
+      ]
+    },
+    {
+      "id": "magnetic-field",
+      "name": "磁感线场",
+      "en": "Magnetic Field",
+      "category": "physics-opt",
+      "summary": "条形磁铁周围闭合磁力线分布。",
+      "keywords": [
+        "磁场",
+        "磁感线",
+        "电磁学",
+        "magnetic"
+      ]
+    },
+    {
+      "id": "gravity-orbit",
+      "name": "天体万有引力",
+      "en": "Gravity Orbit",
+      "category": "physics-opt",
+      "summary": "中心天体与环绕卫星的椭圆引力轨道。",
+      "keywords": [
+        "引力",
+        "天体力学",
+        "开普勒",
+        "gravity"
+      ]
+    },
+    {
+      "id": "blackboard-stand",
+      "name": "教学黑板",
+      "en": "Blackboard",
+      "category": "classroom",
+      "summary": "课堂板书与演示讲解支架黑板。",
+      "keywords": [
+        "黑板",
+        "板书",
+        "课堂",
+        "教学"
+      ]
+    },
+    {
+      "id": "study-flashcard",
+      "name": "记忆闪卡",
+      "en": "Study Flashcard",
+      "category": "classroom",
+      "summary": "间隔重复记忆与背诵双面卡片。",
+      "keywords": [
+        "闪卡",
+        "anki",
+        "背诵",
+        "复习"
+      ]
+    },
+    {
+      "id": "graduation-cap",
+      "name": "学位礼帽",
+      "en": "Graduation Cap",
+      "category": "classroom",
+      "summary": "高等教育、毕业课程与学位认证标志。",
+      "keywords": [
+        "学位",
+        "毕业",
+        "大学",
+        "高校"
+      ]
+    },
+    {
+      "id": "syllabus-list",
+      "name": "课程大纲",
+      "en": "Course Syllabus",
+      "category": "classroom",
+      "summary": "分章节排列的教学进度与大纲清单。",
+      "keywords": [
+        "大纲",
+        "课表",
+        "syllabus",
+        "目录"
+      ]
+    },
+    {
+      "id": "lecture-podium",
+      "name": "演讲讲台",
+      "en": "Lecture Podium",
+      "category": "classroom",
+      "summary": "学术报告、公开课与专题讲座台。",
+      "keywords": [
+        "讲台",
+        "公开课",
+        "报告",
+        "讲座"
+      ]
+    },
+    {
+      "id": "compass-divider",
+      "name": "几何圆规",
+      "en": "Drafting Compass",
+      "category": "classroom",
+      "summary": "尺规作图与几何画圆工具圆规。",
+      "keywords": [
+        "圆规",
+        "尺规作图",
+        "绘图",
+        "几何工具"
+      ]
+    },
+    {
+      "id": "exam-sheet",
+      "name": "标准试卷",
+      "en": "Exam Paper",
+      "category": "assessment",
+      "summary": "含得分栏与答题区域的测验考卷。",
+      "keywords": [
+        "试卷",
+        "考试",
+        "测验",
+        "exam"
+      ]
+    },
+    {
+      "id": "rubric-grid",
+      "name": "评分量规",
+      "en": "Grading Rubric",
+      "category": "assessment",
+      "summary": "多维等级评价矩阵与作业打分标准。",
+      "keywords": [
+        "量规",
+        "评分标准",
+        "rubric",
+        "评估"
+      ]
+    },
+    {
+      "id": "timer-bell",
+      "name": "考试计时铃",
+      "en": "Exam Bell",
+      "category": "assessment",
+      "summary": "限时测验与上下课时间提醒铃。",
+      "keywords": [
+        "计时",
+        "铃声",
+        "倒计时",
+        "测验"
+      ]
+    },
+    {
+      "id": "medal-ribbon",
+      "name": "竞赛奖牌",
+      "en": "Competition Medal",
+      "category": "assessment",
+      "summary": "学科竞赛、荣誉表彰与达成徽章。",
+      "keywords": [
+        "奖牌",
+        "竞赛",
+        "荣誉",
+        "achievement"
+      ]
+    },
+    {
+      "id": "mistake-note",
+      "name": "错题整理本",
+      "en": "Error Logbook",
+      "category": "assessment",
+      "summary": "标记错因并重点复盘的刷题错题本。",
+      "keywords": [
+        "错题本",
+        "复盘",
+        "纠错",
+        "习题"
+      ]
+    },
+    {
+      "id": "citation-quote",
+      "name": "引文注释",
+      "en": "Academic Citation",
+      "category": "academic",
+      "summary": "论文正文引用与参考文献标注符号。",
+      "keywords": [
+        "引用",
+        "参考文献",
+        "citation",
+        "注脚"
+      ]
+    },
+    {
+      "id": "bibliography-book",
+      "name": "文献书目",
+      "en": "Bibliography",
+      "category": "academic",
+      "summary": "系统归档的多本期刊文献与参考书目。",
+      "keywords": [
+        "文献",
+        "书目",
+        "bibtex",
+        "期刊"
+      ]
+    },
+    {
+      "id": "peer-review",
+      "name": "同行评审",
+      "en": "Peer Review",
+      "category": "academic",
+      "summary": "论文双向匿名审稿与修改意见往返。",
+      "keywords": [
+        "审稿",
+        "同行评审",
+        "peer-review",
+        "投稿"
+      ]
+    },
+    {
+      "id": "thesis-scroll",
+      "name": "学位论文卷",
+      "en": "Thesis Scroll",
+      "category": "academic",
+      "summary": "装帧成册的学位论文与答辩报告。",
+      "keywords": [
+        "论文",
+        "开题",
+        "答辩",
+        "thesis"
+      ]
+    },
+    {
+      "id": "mind-bulb",
+      "name": "课题灵感",
+      "en": "Research Insight",
+      "category": "academic",
+      "summary": "从文献阅读中碰撞出的研究假设与灵光。",
+      "keywords": [
+        "选题",
+        "灵感",
+        "假设",
+        "insight"
+      ]
+    }
+  ]
+}

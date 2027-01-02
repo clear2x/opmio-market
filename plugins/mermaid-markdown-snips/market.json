@@ -1,0 +1,22 @@
+{
+  "name": "文档组件与图示速插",
+  "author": "opmio-market",
+  "category": "图标",
+  "categoryKey": "icon",
+  "icon": "sparkles",
+  "color": "#db2777",
+  "license": "MIT",
+  "description": "告别反复手敲 Markdown 表格、LaTeX 矩阵和提示框语法：分类内置提示卡片（NOTE/TIP/IMPORTANT/WARNING/CAUTION）、方案对比矩阵、REST API 文档表、ADR 架构决策模板、LaTeX 高频公式以及 opmio 原生架构图与交互函数块，一键插入正文或复制复用。",
+  "permissions": [
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "一键把选中的提示卡片、表格、公式或图示代码块追加到当前 Markdown 文档"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制任意组件片段到剪贴板"
+    }
+  ]
+}

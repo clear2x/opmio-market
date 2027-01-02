@@ -1,0 +1,15 @@
+{
+  "id": "compound-interest",
+  "name": "复利增长曲线对比",
+  "en": "Compound vs Simple Interest",
+  "summary": "交互调节年化收益率 r，实时对比单利线性增长与复利指数爆炸随年限拉开的差距。",
+  "category": "金融经济",
+  "badge": "金融数学",
+  "language": "compound-interest",
+  "icon": "trophy",
+  "color": "#ca8a04",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 复利指数增长 vs 单利线性增长长期对比\nbadge: 金融数学\ngrid: true\nloop: 4.0\nparams:\n  rate: 0.08 [0.02..0.15]\ndraw:\n  - line(64, 220, 586, 220, border, 1.8)\n  - line(64, 34, 64, 220, border, 1.8)\n  - curve(64 + u * 500, 220 - min(176, 22 * (1 + rate * u * 25)), 0, 1, 80, muted, 2.0)\n  - curve(64 + u * 500, 220 - min(176, 22 * exp(rate * u * 25)), 0, 1, 100, amber, 2.8)\n  - circle(64 + t * 500, 220 - min(176, 22 * exp(rate * t * 25)), 6.5, emerald, 0.95)\n  - circle(64 + t * 500, 220 - min(176, 22 * (1 + rate * t * 25)), 5.5, muted, 0.9)\n  - line(64 + t * 500, 220 - min(176, 22 * exp(rate * t * 25)), 64 + t * 500, 220 - min(176, 22 * (1 + rate * t * 25)), emerald, 1.6, dashed)\n  - text(320, 22, 拖动年化收益率 rate（2%–15%），观察 25 年周期复利剪刀差, fg, 11.5, center)\n  - text(548, 238, 时间 t (0→25年), muted, 10.5, center)"
+}

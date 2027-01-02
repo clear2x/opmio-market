@@ -1,0 +1,22 @@
+{
+  "name": "商业与架构起步库",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "layout-grid",
+  "color": "#0284c7",
+  "license": "MIT",
+  "description": "拒绝面对空白画布发呆：内置 8 套产品、咨询与架构师最常用的原子级起步框架——SWOT 战略矩阵、C4 系统上下文、微服务三层架构、四泳道交互流程、敏捷五列看板、PDCA 闭环、商业模式画布（BMC）与 5-Why 故障根因追问链。每套均一键生成、配色协调、连线完备且一步可撤销。",
+  "permissions": [
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "向当前画布原子批量插入选定框架的所有彩色图形卡片"
+    },
+    {
+      "key": "add_edges",
+      "title": "连接图形",
+      "detail": "自动连接框架内的流程箭头与架构依赖连线"
+    }
+  ]
+}

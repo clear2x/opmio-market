@@ -1,0 +1,85 @@
+{
+  "name": "meeting-action-extractor",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "message-square",
+  "color": "#0891b2",
+  "description": "会议纪要与行动项工作台：自动从 Markdown 纪要中提取结论、负责人行动项与阻塞风险，一键插入标准会议模板、复制群发摘要，或在画布生成按负责人分列的行动看板。",
+  "permissions": [
+    "read_markdown",
+    "write_markdown",
+    "add_nodes",
+    "add_edges",
+    "clipboard"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "meeting-action-extractor.open",
+        "title": "打开会议纪要与行动项提取器",
+        "description": "提取决议、待办负责人与风险，一键生成跟进摘要与画布看板",
+        "permissions": ["read_markdown"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "meeting-kit-rail",
+        "title": "会议纪要助手",
+        "description": "一键插入会议模板并提取行动项与群发摘要",
+        "slot": "left_rail",
+        "editors": ["markdown", "diagram"],
+        "icon": "message-square",
+        "ui": {
+          "type": "column",
+          "gap": 8,
+          "children": [
+            {
+              "type": "card",
+              "title": "会议模板",
+              "compact": true,
+              "children": [
+                {
+                  "type": "row",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "button",
+                      "id": "tpl-weekly",
+                      "label": "周会",
+                      "tooltip": "插入团队周会纪要模板",
+                      "variant": "secondary",
+                      "action": {
+                        "type": "append_markdown",
+                        "text": "\n## 团队周会纪要\n\n- **日期 / 参会人**：\n\n### 核心结论\n- [结论] 本周优先级确认：\n\n### 行动项\n- [ ] @负责人 完成事项说明（截止：周五）\n\n### 风险与阻塞\n- [风险] 需协调资源说明\n\n"
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "id": "tpl-review",
+                      "label": "评审",
+                      "tooltip": "插入需求/方案评审纪要模板",
+                      "variant": "secondary",
+                      "action": {
+                        "type": "append_markdown",
+                        "text": "\n## 方案评审纪要\n\n### 评审结论\n- [决定] 方案通过，按以下修正项推进\n\n### 修改与跟进\n- [ ] @研发 补充边界异常与降级方案\n- [ ] @产品 同步埋点指标与灰度范围\n\n### 遗留风险\n- [阻塞] 外部接口联调排期待确认\n\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "id": "open-meeting",
+              "label": "提取行动项 & 摘要",
+              "icon": "message-square",
+              "tooltip": "自动汇总会议决议、@负责人任务与风险，支持一键复制群发或生成画布看板",
+              "variant": "primary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

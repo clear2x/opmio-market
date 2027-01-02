@@ -1,0 +1,27 @@
+{
+  "name": "导图思维模型速展",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "brain",
+  "color": "#7c3aed",
+  "license": "MIT",
+  "description": "思维导图结构化思考加速器：选中任意主题，一键向下展开 8 套经典商业与分析框架——5W2H、SCQA 麦肯锡表达、SWOT、KPT 敏捷复盘、SMART 目标拆解、六顶思考帽、PEST 宏观分析与 STAR 项目复盘；并支持一键复制完整大纲或展开/折叠全图。",
+  "permissions": [
+    {
+      "key": "read_mindmap",
+      "title": "读取思维导图",
+      "detail": "统计当前导图主题总数并支持一键复制大纲"
+    },
+    {
+      "key": "write_mindmap",
+      "title": "修改思维导图",
+      "detail": "在当前选中的导图主题下批量添加思维模型子分支"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制当前导图大纲或选中思维模型清单"
+    }
+  ]
+}

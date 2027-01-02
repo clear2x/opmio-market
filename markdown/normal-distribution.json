@@ -1,0 +1,15 @@
+{
+  "id": "normal-distribution",
+  "name": "正态分布与 3σ 法则",
+  "en": "Normal Distribution",
+  "summary": "交互调节均值 μ 与标准差 σ，实时观察钟形概率密度曲线平移、胖瘦变化及 ±σ 区间。",
+  "category": "概率统计",
+  "badge": "概率统计",
+  "language": "normal-distribution",
+  "icon": "square-function",
+  "color": "#0ea5e9",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 高斯正态分布曲线与 3σ 区间演示\nbadge: 概率统计\ngrid: true\nloop: 4.0\nparams:\n  mu: 0.0 [-2.0..2.0]\n  sigma: 1.0 [0.45..2.0]\ndraw:\n  - line(50, 218, 590, 218, border, 1.8)\n  - line(320 + mu * 68, 36, 320 + mu * 68, 222, amber, 1.8, dashed)\n  - line(320 + (mu - sigma) * 68, 96, 320 + (mu - sigma) * 68, 218, emerald, 1.5, dashed)\n  - line(320 + (mu + sigma) * 68, 96, 320 + (mu + sigma) * 68, 218, emerald, 1.5, dashed)\n  - curve(50 + u * 540, 218 - (168 / sigma) * exp(-0.5 * (((u - 0.5) * 8 - mu) / sigma)^2), 0, 1, 120, accent, 2.6)\n  - circle(320 + (mu + (t * 2 - 1) * sigma) * 68, 218 - (168 / sigma) * exp(-0.5 * (t * 2 - 1)^2), 6.5, coral, 0.95)\n  - text(320, 24, 拖动均值 μ 与标准差 σ：μ±σ 覆盖 68.27% 概率面积, fg, 12, center)\n  - text(320 + mu * 68, 238, μ 均值中心, amber, 11, center)"
+}

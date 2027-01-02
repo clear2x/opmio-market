@@ -1,0 +1,15 @@
+{
+  "id": "backprop-chain",
+  "name": "反向传播梯度流",
+  "en": "Backpropagation Flow",
+  "summary": "清晰演示前向激活值计算与损失函数经链式法则逐层反向传播更新权重的过程。",
+  "category": "人工智能",
+  "badge": "深度学习",
+  "language": "backprop-chain",
+  "icon": "sparkles",
+  "color": "#9333ea",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 神经网络前向推理与反向传播链式求导\nbadge: 深度学习\ngrid: false\nloop: 3.6\nparams:\n  depth: 3 [2..4]\ndraw:\n  - rect(36, 98, 96, 62, accent, 10, 输入 x)\n  - rect(190, 98, 104, 62, violet, 10, 隐藏层 h₁)\n  - rect(350, 98, 104, 62, cyan, 10, 隐藏层 h₂)\n  - rect(510, 98, 96, 62, coral, 10, Loss L)\nsteps:\n  - caption: 阶段 1（Forward）：输入 x 逐层线性变换 + 非线性激活，前向计算预测误差 Loss\n    draw:\n      - arrow(136, 114, 186, 114, accent, 2.2, W₁)\n      - arrow(298, 114, 346, 114, violet, 2.2, W₂)\n      - arrow(458, 114, 506, 114, cyan, 2.2, W₃)\n      - circle(136 + 370 * t, 114, 6.5, emerald, 0.95)\n      - text(320, 44, Forward Pass: 逐层缓存激活值供反向求导使用, accent, 12, center)\n  - caption: 阶段 2（Backward）：误差梯度 ∂L/∂W 沿链式法则从右向左逐层回传更新参数\n    draw:\n      - arrow(506, 146, 458, 146, coral, 2.2, ∂L/∂W₃)\n      - arrow(346, 146, 298, 146, amber, 2.2, ∂L/∂W₂)\n      - arrow(186, 146, 136, 146, rose, 2.2, ∂L/∂W₁)\n      - circle(506 - 370 * t, 146, 4 + depth * 1.1, coral, 0.95)\n      - text(320, 214, 链式法则 ∂L/∂W₁ = ∂L/∂y · ∂y/∂h₂ · ∂h₂/∂h₁ · ∂h₁/∂W₁, coral, 11.5, center)"
+}

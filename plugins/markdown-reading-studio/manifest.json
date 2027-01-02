@@ -1,0 +1,114 @@
+{
+  "name": "markdown-reading-studio",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "type",
+  "color": "#0d9488",
+  "description": "Markdown 排版与护眼台：底部快捷调节字号、纸张纹路（宣纸/护眼绿/点阵/康奈尔）与字体风格，面板提供六套场景预设（学术论文/深夜写作/技术文档/课堂笔记等）一键联动主题与版式。",
+  "permissions": [
+    "write_markdown",
+    "ui_control",
+    "storage"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "markdown-reading-studio.open",
+        "title": "打开排版与护眼工作台",
+        "description": "一键套用学术、深夜、康奈尔笔记、代码文档等全套排版方案",
+        "permissions": ["write_markdown", "ui_control"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "md-reading-bar",
+        "title": "排版护眼条",
+        "description": "Markdown 字号步进、纸张切换与排版预设入口",
+        "slot": "stage_bottom_center",
+        "editors": ["markdown"],
+        "icon": "type",
+        "initial_state": {
+          "paper": "follow_theme"
+        },
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "type", "size": 13, "tone": "accent" },
+            {
+              "type": "stepper",
+              "id": "font-sz",
+              "bind": "markdown_font_size",
+              "step": 1.0,
+              "min": 12.0,
+              "max": 26.0,
+              "value_suffix": "px",
+              "on_change": { "type": "set_markdown_font_size" }
+            },
+            { "type": "divider" },
+            {
+              "type": "segmented",
+              "id": "paper-pick",
+              "bind": "state.paper",
+              "options": [
+                {
+                  "label": "默认",
+                  "value": "follow_theme",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper", "value": "follow_theme" },
+                      { "type": "set_markdown_paper", "paper": "follow_theme" }
+                    ]
+                  }
+                },
+                {
+                  "label": "护眼",
+                  "value": "sage_eyecare",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper", "value": "sage_eyecare" },
+                      { "type": "set_markdown_paper", "paper": "sage_eyecare" }
+                    ]
+                  }
+                },
+                {
+                  "label": "羊皮",
+                  "value": "warm_parchment",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper", "value": "warm_parchment" },
+                      { "type": "set_markdown_paper", "paper": "warm_parchment" }
+                    ]
+                  }
+                },
+                {
+                  "label": "康奈尔",
+                  "value": "cornell",
+                  "action": {
+                    "type": "batch",
+                    "actions": [
+                      { "type": "set_state", "key": "paper", "value": "cornell" },
+                      { "type": "set_markdown_paper", "paper": "cornell" }
+                    ]
+                  }
+                }
+              ]
+            },
+            { "type": "divider" },
+            {
+              "type": "button",
+              "id": "studio",
+              "label": "场景预设",
+              "tooltip": "打开排版与护眼工作台，一键切换 6 套场景版式",
+              "variant": "secondary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

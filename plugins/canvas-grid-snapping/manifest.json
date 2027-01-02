@@ -1,0 +1,78 @@
+{
+  "name": "canvas-grid-snapping",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "sliders-horizontal",
+  "color": "#4f46e5",
+  "description": "画布顶部居中网格与对齐快控条：一键开关网格、智能吸附、自动整理布局、撤销重做，并实时显示当前画布图形与连线数量。",
+  "permissions": [
+    "viewport_control",
+    "place_nodes"
+  ],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "canvas-grid-hud",
+        "title": "画布快控条",
+        "description": "网格、吸附、一键布局、撤销/重做与图形计数",
+        "slot": "stage_top_center",
+        "editors": ["diagram"],
+        "icon": "sliders-horizontal",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            {
+              "type": "toggle",
+              "id": "grid",
+              "label": "网格",
+              "tooltip": "显示或隐藏画布背景网格",
+              "bind": "grid_shown",
+              "action": { "type": "toggle_grid" }
+            },
+            {
+              "type": "toggle",
+              "id": "snap",
+              "label": "吸附",
+              "tooltip": "开启或关闭智能对齐吸附",
+              "bind": "snap_on",
+              "action": { "type": "toggle_snap" }
+            },
+            { "type": "divider" },
+            {
+              "type": "button",
+              "id": "layout",
+              "label": "自动布局",
+              "icon": "workflow",
+              "tooltip": "一键自动整理当前画布节点布局",
+              "variant": "secondary",
+              "action": { "type": "one_click_layout" }
+            },
+            {
+              "type": "button",
+              "id": "undo",
+              "label": "撤销",
+              "tooltip": "撤销上一步画布编辑",
+              "variant": "ghost",
+              "action": { "type": "undo" }
+            },
+            {
+              "type": "button",
+              "id": "redo",
+              "label": "重做",
+              "tooltip": "重做画布编辑",
+              "variant": "ghost",
+              "action": { "type": "redo" }
+            },
+            { "type": "divider" },
+            {
+              "type": "badge",
+              "text": "{node_count} 图 · {edge_count} 线",
+              "tone": "muted"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

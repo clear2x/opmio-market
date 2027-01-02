@@ -1,0 +1,15 @@
+{
+  "id": "snell-refraction",
+  "name": "光的折射与斯涅耳定律",
+  "en": "Snell Refraction Law",
+  "summary": "交互调节入射角与介质折射率 n₂，直观观察入射光线、反射光线与折射偏折角变化。",
+  "category": "光学物理",
+  "badge": "几何光学",
+  "language": "snell-refraction",
+  "icon": "atom",
+  "color": "#0284c7",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 斯涅耳定律 n₁sinθ₁ = n₂sinθ₂ 折射演示\nbadge: 几何光学\ngrid: false\nloop: 3.6\nparams:\n  theta: 0.72 [0.15..1.35]\n  n2: 1.5 [1.0..2.2]\ndraw:\n  - rect(32, 130, 576, 116, cyan, 4)\n  - line(32, 130, 608, 130, fg, 2.0)\n  - line(320, 22, 320, 242, muted, 1.4, dashed)\n  - arrow(320 - 115 * sin(theta), 130 - 115 * cos(theta), 320, 130, amber, 2.5, 入射光)\n  - arrow(320, 130, 320 + 100 * sin(theta), 130 - 100 * cos(theta), coral, 1.7, 反射光)\n  - arrow(320, 130, 320 + 115 * (sin(theta) / n2), 130 + 115 * sqrt(max(0.05, 1 - (sin(theta) / n2)^2)), accent, 2.5, 折射光)\n  - circle(320 - 115 * sin(theta) * (1 - min(1, t * 2)), 130 - 115 * cos(theta) * (1 - min(1, t * 2)), 5.5, amber, 0.95)\n  - circle(320 + 115 * (sin(theta) / n2) * max(0, t * 2 - 1), 130 + 115 * sqrt(max(0.05, 1 - (sin(theta) / n2)^2)) * max(0, t * 2 - 1), 5.5, accent, 0.95)\n  - text(104, 42, 空气介质 n₁ = 1.0, muted, 11.5, center)\n  - text(104, 220, 光密介质 n₂ 可调, accent, 11.5, center)"
+}

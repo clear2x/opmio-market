@@ -1,0 +1,27 @@
+{
+  "name": "文档大纲与待办看板",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "list-tree",
+  "color": "#7c3aed",
+  "license": "MIT",
+  "description": "写长文档、PRD 或论文时的结构控制台：实时统计每个 H1–H4 章节的字数分布与阅读耗时，汇总全文待办并在面板内点击即可切换完成状态，还支持一键给全文标题加上「1. / 1.1 / 1.1.1」多级编号、一键去编号或复制完整目录。",
+  "permissions": [
+    {
+      "key": "read_markdown",
+      "title": "读取 Markdown 文档",
+      "detail": "解析当前文档的标题树、分节字数与待办清单"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "支持在面板点击直接切换某条待办的勾选状态，或一键给标题加减多级编号"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制生成的文档目录大纲"
+    }
+  ]
+}

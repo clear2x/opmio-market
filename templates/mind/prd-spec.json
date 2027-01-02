@@ -1,0 +1,117 @@
+{
+  "root": {
+    "id": 1,
+    "text": "产品需求文档（PRD）",
+    "note": "先对齐要解决的用户问题与北极星指标，再落功能细节。",
+    "sticker": {
+      "icon": "FileText",
+      "color": {
+        "r": 0.1451,
+        "g": 0.3882,
+        "b": 0.9216,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "1. 背景与目标",
+        "marker": "one",
+        "children": [
+          {
+            "id": 3,
+            "text": "核心痛点与用户反馈",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "北极星指标（留存 / 转化）",
+            "children": []
+          },
+          {
+            "id": 5,
+            "text": "本期不做（Non-Goals）",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "2. 目标用户与场景",
+        "marker": "two",
+        "children": [
+          {
+            "id": 7,
+            "text": "核心画像与使用频率",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "端到端关键旅程",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "3. 核心功能方案",
+        "marker": "three",
+        "children": [
+          {
+            "id": 10,
+            "text": "主链路交互与状态流转",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "权限与配置项设计",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "空态 / 加载 / 错误兜底",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "text": "4. 数据埋点与验收",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 14,
+            "text": "核心漏斗事件定义",
+            "children": []
+          },
+          {
+            "id": 15,
+            "text": "性能与兼容性验收标准",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "灰度放量与回滚预案",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "elbow",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 3,
+      "to": 13,
+      "label": "指标闭环"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "接口调试与文档生成",
+  "author": "opmio-market",
+  "category": "演示",
+  "categoryKey": "demo",
+  "icon": "globe",
+  "color": "#0891b2",
+  "license": "MIT",
+  "description": "写技术方案或接口文档不用切出去开 Postman：在 opmio 内直接请求公开或自配置 HTTP/HTTPS 接口（支持在插件存储中配置自定义接口清单），实时展示状态码、耗时与 JSON 字段类型推断，一键生成标准 Markdown API 字段说明表追加到正文，或在画布一键画出接口与响应实体模型图。",
+  "permissions": [
+    {
+      "key": "network",
+      "title": "访问网络",
+      "detail": "向你选定或配置的 HTTP/HTTPS 接口发送请求并读取响应（受宿主防 SSRF 安全红线保护）"
+    },
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "把推断生成的接口字段表与响应示例一键追加到当前 Markdown 文档"
+    },
+    {
+      "key": "add_nodes",
+      "title": "新建图形",
+      "detail": "将接口地址与响应 JSON 字段作为实体卡片生成到当前画布"
+    },
+    {
+      "key": "add_edges",
+      "title": "连接图形",
+      "detail": "把接口节点与各响应对象卡片自动连线"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "一键复制格式化 JSON 或生成的 Markdown 接口文档"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "保存你自定义的常用调试接口列表与最近请求记录"
+    }
+  ]
+}

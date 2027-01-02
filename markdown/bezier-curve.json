@@ -1,0 +1,15 @@
+{
+  "id": "bezier-curve",
+  "name": "贝塞尔曲线构造",
+  "en": "Cubic Bezier Curve",
+  "summary": "动态展示德卡斯特里奥线性插值递归构造三阶贝塞尔曲线与实时切线演化过程。",
+  "category": "计算几何",
+  "badge": "图形学",
+  "language": "bezier-curve",
+  "icon": "compass",
+  "color": "#ec4899",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 贝塞尔曲线 de Casteljau 线性插值构造\nbadge: 图形学\ngrid: true\nloop: 4.0\nparams:\n  bend: 165 [60..210]\ndraw:\n  - line(78, 210, 210, 210 - bend, border, 1.4, dashed)\n  - line(210, 210 - bend, 430, 210 - bend * 0.85, border, 1.4, dashed)\n  - line(430, 210 - bend * 0.85, 562, 210, border, 1.4, dashed)\n  - circle(78, 210, 6, muted, 0.9, fg, P0)\n  - circle(210, 210 - bend, 6, muted, 0.9, fg, P1)\n  - circle(430, 210 - bend * 0.85, 6, muted, 0.9, fg, P2)\n  - circle(562, 210, 6, muted, 0.9, fg, P3)\n  - curve((1-u)^3*78 + 3*(1-u)^2*u*210 + 3*(1-u)*u^2*430 + u^3*562, (1-u)^3*210 + 3*(1-u)^2*u*(210-bend) + 3*(1-u)*u^2*(210-bend*0.85) + u^3*210, 0, 1, 90, accent, 2.8)\n  - line(78 + (210-78)*t, 210 - bend*t, 210 + (430-210)*t, (210-bend) + bend*0.15*t, cyan, 1.6)\n  - line(210 + (430-210)*t, (210-bend) + bend*0.15*t, 430 + (562-430)*t, (210-bend*0.85) + bend*0.85*t, emerald, 1.6)\n  - circle((1-t)^3*78 + 3*(1-t)^2*t*210 + 3*(1-t)*t^2*430 + t^3*562, (1-t)^3*210 + 3*(1-t)^2*t*(210-bend) + 3*(1-t)*t^2*(210-bend*0.85) + t^3*210, 7.5, coral, 0.95, fg)\n  - text(320, 24, 拖动控制点高度 bend，观察三阶贝塞尔曲线与切点同步移动, fg, 11.5, center)"
+}

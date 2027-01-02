@@ -1,0 +1,19 @@
+{
+  "id": "astro-bot",
+  "name": "星际宇航机",
+  "en": "Astro Explorer Bot",
+  "summary": "乳白太空舱涂装配深邃星蓝面罩与天线，擅长深空级复杂系统拆解与架构推演。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "robot",
+  "colors": {
+    "body": "#eef2f7",
+    "visor": "#1e3a8a",
+    "accent_tint": "#3b82f6",
+    "cheek": "#93c5fd"
+  },
+  "accessory": "antenna",
+  "eye_style": "led",
+  "tail": "none"
+}

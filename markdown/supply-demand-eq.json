@@ -1,0 +1,15 @@
+{
+  "id": "supply-demand-eq",
+  "name": "供需曲线与市场均衡",
+  "en": "Supply & Demand Equilibrium",
+  "summary": "拖动需求冲击 shift 参数，动态演示需求曲线平移后新均衡价格 P* 与均衡产量 Q* 的移动。",
+  "category": "金融经济",
+  "badge": "微观经济学",
+  "language": "supply-demand-eq",
+  "icon": "presentation",
+  "color": "#0f766e",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 供需曲线平移与市场出清均衡点 (P*, Q*)\nbadge: 微观经济学\ngrid: true\nloop: 3.8\nparams:\n  shift: 28 [-45..60]\ndraw:\n  - line(82, 220, 560, 220, border, 1.8)\n  - line(82, 34, 82, 220, border, 1.8)\n  - line(120, 200, 520, 52, emerald, 2.5)\n  - text(526, 48, 供给 S, emerald, 11.5, center)\n  - line(120, 52, 520, 200, muted, 1.4, dashed)\n  - line(120 + shift, 52, 520 + shift, 200, accent, 2.6)\n  - text(520 + shift, 198, 需求 D', accent, 11.5, center)\n  - circle(320 + shift * 0.5, 126 - shift * 0.185, 8, coral, 0.95, fg)\n  - ring(320 + shift * 0.5, 126 - shift * 0.185, 9 + t * 14, coral, 1.6)\n  - line(82, 126 - shift * 0.185, 320 + shift * 0.5, 126 - shift * 0.185, coral, 1.4, dashed)\n  - line(320 + shift * 0.5, 126 - shift * 0.185, 320 + shift * 0.5, 220, coral, 1.4, dashed)\n  - text(62, 126 - shift * 0.185, P*, coral, 11, center)\n  - text(320 + shift * 0.5, 236, Q*, coral, 11, center)\n  - text(320, 22, 拖动需求平移 shift，实时追踪均衡价格 P* 与均衡量 Q*, fg, 11.5, center)"
+}

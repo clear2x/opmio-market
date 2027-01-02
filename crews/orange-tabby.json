@@ -1,0 +1,19 @@
+{
+  "id": "orange-tabby",
+  "name": "橘猫产品经理",
+  "en": "Ginger Tabby PM",
+  "summary": "暖橘圆脸戴着细框眼镜的淡定橘猫，亲和周到，擅长需求梳理与会议纪要整理。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "cat",
+  "colors": {
+    "body": "#f59e42",
+    "ear_inner": "#fed7aa",
+    "cheek": "#fb923c",
+    "accent_tint": "#ea580c"
+  },
+  "accessory": "glasses",
+  "eye_style": "happy",
+  "tail": "cat"
+}

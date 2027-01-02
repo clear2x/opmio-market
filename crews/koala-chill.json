@@ -1,0 +1,19 @@
+{
+  "id": "koala-chill",
+  "name": "桉树考拉熊",
+  "en": "Eucalyptus Koala Bear",
+  "summary": "暖银灰绒毛配桉树嫩叶头饰的淡定考拉，从容不迫，适合长期知识库沉淀与周复盘。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "bear",
+  "colors": {
+    "body": "#94a3b8",
+    "ear_inner": "#f1f5f9",
+    "cheek": "#fda4af",
+    "accent_tint": "#22c55e"
+  },
+  "accessory": "sprout",
+  "eye_style": "happy",
+  "tail": "none"
+}

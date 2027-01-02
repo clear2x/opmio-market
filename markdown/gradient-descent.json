@@ -1,0 +1,15 @@
+{
+  "id": "gradient-descent",
+  "name": "梯度下降与学习率",
+  "en": "Gradient Descent & LR",
+  "summary": "交互调节学习率 lr，直观对比步长过小收敛慢、适中平滑收敛与过大剧烈震荡发散。",
+  "category": "人工智能",
+  "badge": "机器学习",
+  "language": "gradient-descent",
+  "icon": "brain",
+  "color": "#7c3aed",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 梯度下降优化轨迹与学习率 lr 影响演示\nbadge: 机器学习\ngrid: true\nloop: 4.0\nparams:\n  lr: 0.35 [0.08..0.95]\ndraw:\n  - line(60, 224, 580, 224, border, 1.8)\n  - line(320, 28, 320, 228, border, 1.4, dashed)\n  - curve(320 + (u - 0.5) * 440, 214 - 165 * ((u - 0.5) * 2)^2, 0, 1, 90, accent, 2.4)\n  - circle(320, 214, 5.5, emerald, 0.95)\n  - text(320, 240, 最优解 θ* (全局极小值), emerald, 11, center)\n  - circle(320 + 190 * (1 - 2 * lr)^floor(t * 7), 214 - 165 * (0.86 * (1 - 2 * lr)^floor(t * 7))^2, 8.5, coral, 0.95, fg)\n  - ring(320 + 190 * (1 - 2 * lr)^floor(t * 7), 214 - 165 * (0.86 * (1 - 2 * lr)^floor(t * 7))^2, 10 + 12 * mod(t * 7, 1), amber, 1.8)\n  - text(320, 24, 拖动学习率 lr：小值稳步下降，>0.5 出现来回震荡, fg, 12, center)"
+}

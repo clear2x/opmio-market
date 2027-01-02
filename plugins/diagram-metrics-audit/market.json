@@ -1,0 +1,32 @@
+{
+  "name": "图表版面与编号助手",
+  "author": "opmio-market",
+  "category": "分析",
+  "categoryKey": "analyze",
+  "icon": "target",
+  "color": "#059669",
+  "license": "MIT",
+  "description": "汇报出图前的专业版面质检与批量文字整理器：自动测算整张图的外接框宽高比（是否适配 16:9 幻灯片或 A4 打印）、找出 1–10px 肉眼难察的细微对齐错位与过多零散尺寸；还支持一键按阅读顺序给选中或全部节点加上「01. / 02.」序号、一键去序号或清理多余首尾空格。",
+  "permissions": [
+    {
+      "key": "read_diagram",
+      "title": "读取文档内容",
+      "detail": "读取图形坐标、宽高、文字与连线标签用于版面与对齐诊断"
+    },
+    {
+      "key": "read_selection",
+      "title": "读取选中",
+      "detail": "识别当前选中的图形，仅对选中项或全部图形执行批量编号"
+    },
+    {
+      "key": "set_text",
+      "title": "改写文字",
+      "detail": "按阅读顺序一键为图形文字添加/移除序号或修剪多余空白"
+    },
+    {
+      "key": "clipboard",
+      "title": "读写系统剪贴板",
+      "detail": "将版面质检报告复制到剪贴板"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "doc-snapshot-backup",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "folder",
+  "color": "#475569",
+  "description": "面向图表、思维导图与 Markdown 的本地版本快照工具：大改之前一键打快照，随时查看与历史版本的字数/节点变化差异，支持一键复制历史快照或回滚 Markdown 正文。",
+  "permissions": [
+    "read_diagram",
+    "read_mindmap",
+    "read_markdown",
+    "write_markdown",
+    "clipboard",
+    "storage",
+    "read_files",
+    "write_files"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "doc-snapshot-backup.open",
+        "title": "打开本地版本快照面板",
+        "description": "创建、对比、复制与恢复当前文档的历史版本快照",
+        "permissions": ["storage"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "snapshot-bar",
+        "title": "版本快照",
+        "description": "状态栏右侧快捷快照入口",
+        "slot": "status_bar_right",
+        "editors": ["all"],
+        "icon": "folder",
+        "ui": {
+          "type": "row",
+          "gap": 6,
+          "children": [
+            { "type": "icon", "name": "folder", "size": 12, "tone": "accent" },
+            {
+              "type": "button",
+              "id": "open",
+              "label": "版本快照",
+              "tooltip": "保存当前文档快照、查看与历史版本的差异或一键回滚",
+              "variant": "ghost",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

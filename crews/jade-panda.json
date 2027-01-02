@@ -1,0 +1,20 @@
+{
+  "id": "jade-panda",
+  "name": "青竹茶熊猫",
+  "en": "Jade Bamboo Panda",
+  "summary": "素雅玉白配青竹墨绿耳尖与光环的国风熊猫，清净专注，适合国风主题与静心码字。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "panda",
+  "colors": {
+    "body": "#f4f7f2",
+    "ear_tip": "#2f6f5e",
+    "ear_inner": "#bbf7d0",
+    "cheek": "#fca5a5",
+    "accent_tint": "#0d9488"
+  },
+  "accessory": "halo",
+  "eye_style": "classic",
+  "tail": "puff"
+}

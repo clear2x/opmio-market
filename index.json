@@ -150,6 +150,33 @@
       "size": 2314
     },
     {
+      "id": "canvas-grid-snapping",
+      "name": "画布网格与对齐快控",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "着色",
+      "categoryKey": "color",
+      "icon": "sliders-horizontal",
+      "color": "#4f46e5",
+      "license": "MIT",
+      "description": "在画布顶部居中提供极简快控胶囊：一键开关网格、智能吸附对齐、触发一键自动布局、撤销/重做，并实时显示当前页图形数与连线数；右键可拖拽到任意插槽。",
+      "permissions": [
+        {
+          "key": "viewport_control",
+          "title": "控制视图与缩放",
+          "detail": "一键开关画布背景网格与智能对齐吸附"
+        },
+        {
+          "key": "place_nodes",
+          "title": "摆放图形",
+          "detail": "点击「自动布局」或「撤销/重做」时整理画布节点位置"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/canvas-grid-snapping/canvas-grid-snapping.opmio-plugin?v=8a947e53c126",
+      "sha256": "8a947e53c126ca4bc1136c862fffef919ba508ac9439f41bd89213965b365f7b",
+      "size": 2640
+    },
+    {
       "id": "canvas-zoom-slider",
       "name": "画布缩放进度条",
       "author": "opmio-market",
@@ -199,6 +226,107 @@
       "size": 2572
     },
     {
+      "id": "diagram-legend-badges",
+      "name": "图例与状态徽章工坊",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "图标",
+      "categoryKey": "icon",
+      "icon": "shapes",
+      "color": "#ea580c",
+      "license": "MIT",
+      "description": "架构评审图和产品流程图总是缺清晰的图例与状态标注？一键插入高辨识度语义状态胶囊（P0 紧急、进行中、已完成、已阻塞、待评审、核心链路、外部依赖、已废弃）、四层架构泳道横幅或完整状态图例组，全部原子一步插入且支持撤销。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "向当前画布插入彩色状态胶囊、便签注释、架构分层横幅或图例组"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "在插入连线图例（同步调用 / 异步事件 / 告警链路）时自动绘制示例箭头"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/diagram-legend-badges/diagram-legend-badges.opmio-plugin?v=e4f2a19fde4f",
+      "sha256": "e4f2a19fde4fb7515058cefcae9b223180a1053595fb6700376066210fbb5bd2",
+      "size": 4440
+    },
+    {
+      "id": "diagram-metrics-audit",
+      "name": "图表版面与编号助手",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "target",
+      "color": "#059669",
+      "license": "MIT",
+      "description": "汇报出图前的专业版面质检与批量文字整理器：自动测算整张图的外接框宽高比（是否适配 16:9 幻灯片或 A4 打印）、找出 1–10px 肉眼难察的细微对齐错位与过多零散尺寸；还支持一键按阅读顺序给选中或全部节点加上「01. / 02.」序号、一键去序号或清理多余首尾空格。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取图形坐标、宽高、文字与连线标签用于版面与对齐诊断"
+        },
+        {
+          "key": "read_selection",
+          "title": "读取选中",
+          "detail": "识别当前选中的图形，仅对选中项或全部图形执行批量编号"
+        },
+        {
+          "key": "set_text",
+          "title": "改写文字",
+          "detail": "按阅读顺序一键为图形文字添加/移除序号或修剪多余空白"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "将版面质检报告复制到剪贴板"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/diagram-metrics-audit/diagram-metrics-audit.opmio-plugin?v=c9acb10a5559",
+      "sha256": "c9acb10a555946bed3eba698ab72ee06b79562b40797a0ede1edf7fb2d7a64ee",
+      "size": 6049
+    },
+    {
+      "id": "diagram-to-markdown",
+      "name": "画布转文档大纲",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "导出",
+      "categoryKey": "export",
+      "icon": "file-text",
+      "color": "#0284c7",
+      "license": "MIT",
+      "description": "把画布上的架构图、流程图自动按空间层级（从上到下 / 从左到右）整理为结构化 Markdown 说明文档、步骤清单、节点尺寸坐标表或 CSV 表格，支持一键复制到剪贴板、直接插入当前 Markdown 文档或导出到本地文件。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取当前画布上的图形文字、位置、尺寸与连线标签"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键把生成的结构化说明追加到当前打开的 Markdown 文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制生成的 Markdown、表格或 CSV 文本"
+        },
+        {
+          "key": "write_files",
+          "title": "写入与删除本地文件",
+          "detail": "将转换后的 .md 或 .csv 文件导出到本插件 data/exports/ 目录"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/diagram-to-markdown/diagram-to-markdown.opmio-plugin?v=7bb340d03abd",
+      "sha256": "7bb340d03abd387774bede84549ae10e6993b72fd6380a26d87346f745bbefe3",
+      "size": 5756
+    },
+    {
       "id": "doc-checkup",
       "name": "文档体检",
       "author": "opmio-market",
@@ -231,6 +359,63 @@
       "size": 7469
     },
     {
+      "id": "doc-snapshot-backup",
+      "name": "本地快照与版本备份",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "导出",
+      "categoryKey": "export",
+      "icon": "folder",
+      "color": "#475569",
+      "license": "MIT",
+      "description": "大幅修改重要架构图、导图或长文前一键存档：把当前内容保存到插件隔离目录，记录字数/节点数与时间戳；随时对比当前内容与任意历史快照的新增/删减行数差异，支持一键复制快照或把 Markdown 回滚到指定快照。",
+      "permissions": [
+        {
+          "key": "read_diagram",
+          "title": "读取文档内容",
+          "detail": "读取当前图表节点与连线以生成 JSON 快照"
+        },
+        {
+          "key": "read_mindmap",
+          "title": "读取思维导图",
+          "detail": "读取当前导图大纲以生成文本快照"
+        },
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "读取当前 Markdown 全文用于创建快照与差异对比"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "当你点击「恢复到此快照」时，将选中的历史快照写回当前 Markdown（支持撤销）"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制任意历史快照内容到剪贴板"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "保存快照索引列表（时间、编辑器类型、摘要指标）"
+        },
+        {
+          "key": "read_files",
+          "title": "读取本地文件",
+          "detail": "从插件 data/snapshots/ 目录读回历史快照内容用于对比与恢复"
+        },
+        {
+          "key": "write_files",
+          "title": "写入与删除本地文件",
+          "detail": "将新创建的版本快照写入插件 data/snapshots/ 目录"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/doc-snapshot-backup/doc-snapshot-backup.opmio-plugin?v=3662a2817806",
+      "sha256": "3662a28178066658b663e51f14b3cd2a3c9283cb073259549424f4dce0aa7ef3",
+      "size": 5170
+    },
+    {
       "id": "grid-3x3-layout",
       "name": "九宫格",
       "author": "opmio-market",
@@ -258,6 +443,255 @@
       "size": 2315
     },
     {
+      "id": "http-api-inspector",
+      "name": "接口调试与文档生成",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "globe",
+      "color": "#0891b2",
+      "license": "MIT",
+      "description": "写技术方案或接口文档不用切出去开 Postman：在 opmio 内直接请求公开或自配置 HTTP/HTTPS 接口（支持在插件存储中配置自定义接口清单），实时展示状态码、耗时与 JSON 字段类型推断，一键生成标准 Markdown API 字段说明表追加到正文，或在画布一键画出接口与响应实体模型图。",
+      "permissions": [
+        {
+          "key": "network",
+          "title": "访问网络",
+          "detail": "向你选定或配置的 HTTP/HTTPS 接口发送请求并读取响应（受宿主防 SSRF 安全红线保护）"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "把推断生成的接口字段表与响应示例一键追加到当前 Markdown 文档"
+        },
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "将接口地址与响应 JSON 字段作为实体卡片生成到当前画布"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "把接口节点与各响应对象卡片自动连线"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制格式化 JSON 或生成的 Markdown 接口文档"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "保存你自定义的常用调试接口列表与最近请求记录"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/http-api-inspector/http-api-inspector.opmio-plugin?v=0dce2ac3bf01",
+      "sha256": "0dce2ac3bf015a8be4d271980bd9891dc8fc744bd3219a31fdcee89e57ecf9ba",
+      "size": 5744
+    },
+    {
+      "id": "markdown-outline-toc",
+      "name": "文档大纲与待办看板",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "list-tree",
+      "color": "#7c3aed",
+      "license": "MIT",
+      "description": "写长文档、PRD 或论文时的结构控制台：实时统计每个 H1–H4 章节的字数分布与阅读耗时，汇总全文待办并在面板内点击即可切换完成状态，还支持一键给全文标题加上「1. / 1.1 / 1.1.1」多级编号、一键去编号或复制完整目录。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "解析当前文档的标题树、分节字数与待办清单"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "支持在面板点击直接切换某条待办的勾选状态，或一键给标题加减多级编号"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制生成的文档目录大纲"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/markdown-outline-toc/markdown-outline-toc.opmio-plugin?v=2af90699e625",
+      "sha256": "2af90699e6259c7df6132360d73e7b51da1f9dbacf2125f6235655c7f150a3e4",
+      "size": 4968
+    },
+    {
+      "id": "markdown-reading-studio",
+      "name": "文档排版与护眼台",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "着色",
+      "categoryKey": "color",
+      "icon": "type",
+      "color": "#0d9488",
+      "license": "MIT",
+      "description": "在 Markdown 底部居中提供紧凑的字号步进与纸张纹路快切，并在工作台内置 6 套高频阅读写作预设（学术精校、深夜沉浸、康奈尔课堂笔记、技术代码文档、杂志书稿、极简演示），一键联动切换主题、纸张、排版字体与字号。",
+      "permissions": [
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "切换当前 Markdown 文档的背景纸张纹路与排版字体风格"
+        },
+        {
+          "key": "ui_control",
+          "title": "控制界面与主题",
+          "detail": "套用场景预设时联动切换应用浅色/深色主题"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "记住你最近使用的排版场景预设"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/markdown-reading-studio/markdown-reading-studio.opmio-plugin?v=3245880dd35f",
+      "sha256": "3245880dd35f90cfa8a686e263df984bc9916a4b3a7d87e4b959c5cd3a086970",
+      "size": 4850
+    },
+    {
+      "id": "md-multi-export",
+      "name": "文档多格式导出器",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "导出",
+      "categoryKey": "export",
+      "icon": "download",
+      "color": "#2563eb",
+      "license": "MIT",
+      "description": "写完 Markdown 要贴到邮件、飞书、公众号后台或博客？一键转换为语义干净的 HTML 片段、剥离语法符号的邮件/IM 纯文本、自动编号目录树或独立待办清单，支持一键复制到剪贴板、写回文档目录或保存本地文件。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "读取当前 Markdown 正文用于格式转换与提取"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "可选：一键将生成的目录树插入当前 Markdown 文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制转换后的 HTML、纯文本、目录或任务表"
+        },
+        {
+          "key": "write_files",
+          "title": "写入与删除本地文件",
+          "detail": "将导出结果保存为本地 .html / .txt / .md 文件"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/md-multi-export/md-multi-export.opmio-plugin?v=e24044e40689",
+      "sha256": "e24044e40689f3771ec8ffb493b3ba32e96c866d78fdcbef70989f38e74a0ee7",
+      "size": 5998
+    },
+    {
+      "id": "meeting-action-extractor",
+      "name": "会议纪要与行动项提取",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "message-square",
+      "color": "#0891b2",
+      "license": "MIT",
+      "description": "开完会不用手工整理纪要发群：自动解析 Markdown 中的 [结论]/[决定]、带 @负责人 的行动项待办以及 [风险]/[阻塞] 条目，按负责人统计任务数；支持一键复制飞书/钉钉/企微群发摘要、插入周会/评审模板，以及在画布一键生成任务推进看板。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "解析当前会议纪要中的结论、行动项、@负责人与风险"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键插入标准周会、评审或复盘会议模板"
+        },
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "将提取出的行动项一键生成画布任务看板卡片"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "在画布看板中连接会议议题与各负责人任务列"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制整理好的会议结论与行动项群发摘要"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/meeting-action-extractor/meeting-action-extractor.opmio-plugin?v=eba35522752a",
+      "sha256": "eba35522752a062826c12fe302d7e9f24bb71e8d8ec2bc3576ec2cd382d3ef0b",
+      "size": 5584
+    },
+    {
+      "id": "mermaid-markdown-snips",
+      "name": "文档组件与图示速插",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "图标",
+      "categoryKey": "icon",
+      "icon": "sparkles",
+      "color": "#db2777",
+      "license": "MIT",
+      "description": "告别反复手敲 Markdown 表格、LaTeX 矩阵和提示框语法：分类内置提示卡片（NOTE/TIP/IMPORTANT/WARNING/CAUTION）、方案对比矩阵、REST API 文档表、ADR 架构决策模板、LaTeX 高频公式以及 opmio 原生架构图与交互函数块，一键插入正文或复制复用。",
+      "permissions": [
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键把选中的提示卡片、表格、公式或图示代码块追加到当前 Markdown 文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制任意组件片段到剪贴板"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/mermaid-markdown-snips/mermaid-markdown-snips.opmio-plugin?v=78303e143e3e",
+      "sha256": "78303e143e3e4bd9af9fd6783bdafded331d2c5b29468ca9416c30e5c238ff76",
+      "size": 5534
+    },
+    {
+      "id": "mind-brainstorm-kit",
+      "name": "导图思维模型速展",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "brain",
+      "color": "#7c3aed",
+      "license": "MIT",
+      "description": "思维导图结构化思考加速器：选中任意主题，一键向下展开 8 套经典商业与分析框架——5W2H、SCQA 麦肯锡表达、SWOT、KPT 敏捷复盘、SMART 目标拆解、六顶思考帽、PEST 宏观分析与 STAR 项目复盘；并支持一键复制完整大纲或展开/折叠全图。",
+      "permissions": [
+        {
+          "key": "read_mindmap",
+          "title": "读取思维导图",
+          "detail": "统计当前导图主题总数并支持一键复制大纲"
+        },
+        {
+          "key": "write_mindmap",
+          "title": "修改思维导图",
+          "detail": "在当前选中的导图主题下批量添加思维模型子分支"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制当前导图大纲或选中思维模型清单"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/mind-brainstorm-kit/mind-brainstorm-kit.opmio-plugin?v=69ce8805139f",
+      "sha256": "69ce8805139f7fdafc95a2785565bcf8d25d79eb83db1bb635dd46e3ee34eb3e",
+      "size": 5100
+    },
+    {
       "id": "mind-structure-bar",
       "name": "导图结构切换条",
       "author": "opmio-market",
@@ -278,6 +712,43 @@
       "download": "https://market.opmio.app/plugins/mind-structure-bar/mind-structure-bar.opmio-plugin?v=b2d4a6414f59",
       "sha256": "b2d4a6414f59ae260c9d071fabf5d2da3ea94b57f9b6713e4c3dd8616c3194ca",
       "size": 2204
+    },
+    {
+      "id": "mind-to-markdown",
+      "name": "导图转结构化文稿",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "导出",
+      "categoryKey": "export",
+      "icon": "list-tree",
+      "color": "#0d9488",
+      "license": "MIT",
+      "description": "头脑风暴画完导图，不用手动抄写文档：一键把思维导图树转换成「多级标题长文框架」「带缩进的行动待办树」「分页 PPT 演讲提纲」或「层级路径 CSV 表格」，支持一键复制、插入当前 Markdown 或导出本地文件。",
+      "permissions": [
+        {
+          "key": "read_mindmap",
+          "title": "读取思维导图",
+          "detail": "读取当前思维导图的主题层级与大纲内容"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "将转换后的结构化大纲一键追加到当前 Markdown 文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制转换后的文稿、待办清单或 CSV 表格"
+        },
+        {
+          "key": "write_files",
+          "title": "写入与删除本地文件",
+          "detail": "将转换后的 .md 或 .csv 文件保存到本插件 data/exports/ 目录"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/mind-to-markdown/mind-to-markdown.opmio-plugin?v=5731ba339f92",
+      "sha256": "5731ba339f92262ea5f725531b1c54e43dc2d357fee36b0b95da51e6ace414d9",
+      "size": 4935
     },
     {
       "id": "novel-focus-bar",
@@ -485,6 +956,75 @@
       "size": 7129
     },
     {
+      "id": "palette-contrast-studio",
+      "name": "配色方案与对比度工坊",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "着色",
+      "categoryKey": "color",
+      "icon": "paintbrush",
+      "color": "#9333ea",
+      "license": "MIT",
+      "description": "做图表和演示不再靠感觉挑颜色：内置 8 套专业场景配色方案（商务蓝、色盲友好 Okabe-Ito、Nature 期刊、莫兰迪柔雾、云架构分层、看板语义等），实时计算每块颜色在深/浅文字下的 WCAG 2.1 对比度等级（AA / AAA），支持一键复制 Hex、复制 CSS 变量、插入 Markdown 色卡表或直接往画布放一整条彩色图例。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "一键把选中配色方案作为彩色图例色块条插入当前画布"
+        },
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键将配色方案与对比度表插入当前 Markdown 设计文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制单个 Hex 色值或整套 CSS Custom Properties 变量"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "记住你最近选用的配色方案"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/palette-contrast-studio/palette-contrast-studio.opmio-plugin?v=54bc6194351c",
+      "sha256": "54bc6194351c87959995851c2ea5c630ec929c627ec24b845052825dc20b4f53",
+      "size": 5836
+    },
+    {
+      "id": "pomodoro-worklog",
+      "name": "番茄专注与工作日志",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "分析",
+      "categoryKey": "analyze",
+      "icon": "clock",
+      "color": "#dc2626",
+      "license": "MIT",
+      "description": "在画架构图、理思维导图或写技术文档时保持深度专注：支持 15/25/50 分钟番茄专注段与任务场景标签（架构设计、文档写作、导图梳理、论文科研、评审复盘），自动持久化最近 14 天每日专注记录，并可一键生成站会工作日志插入 Markdown 或复制到剪贴板。",
+      "permissions": [
+        {
+          "key": "write_markdown",
+          "title": "修改 Markdown 文档",
+          "detail": "一键把今日番茄专注工作日志追加到当前 Markdown 文档"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "一键复制今日专注日报用于团队站会或周报"
+        },
+        {
+          "key": "storage",
+          "title": "本地持久化存储",
+          "detail": "持久化保存每日完成的番茄钟数量、专注时长与分类标签统计"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/pomodoro-worklog/pomodoro-worklog.opmio-plugin?v=f2c31e24754d",
+      "sha256": "f2c31e24754dd5629c0d3dcd8e190112fcf9585b6d0ccc35caf13bec6beee620",
+      "size": 4941
+    },
+    {
       "id": "present-bar",
       "name": "演示条",
       "author": "opmio-market",
@@ -526,6 +1066,70 @@
       "download": "https://market.opmio.app/plugins/single-row-layout/single-row-layout.opmio-plugin?v=c27103422218",
       "sha256": "c271034222185ccf739ca370ed12d866051dbd092efe8314cf39595770912510",
       "size": 2258
+    },
+    {
+      "id": "starter-frameworks",
+      "name": "商业与架构起步库",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "layout-grid",
+      "color": "#0284c7",
+      "license": "MIT",
+      "description": "拒绝面对空白画布发呆：内置 8 套产品、咨询与架构师最常用的原子级起步框架——SWOT 战略矩阵、C4 系统上下文、微服务三层架构、四泳道交互流程、敏捷五列看板、PDCA 闭环、商业模式画布（BMC）与 5-Why 故障根因追问链。每套均一键生成、配色协调、连线完备且一步可撤销。",
+      "permissions": [
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "向当前画布原子批量插入选定框架的所有彩色图形卡片"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "自动连接框架内的流程箭头与架构依赖连线"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/starter-frameworks/starter-frameworks.opmio-plugin?v=836b9f3e69e6",
+      "sha256": "836b9f3e69e61c7fdb745c13210bcf96e7e113f077cfa6f8b848b2eec725ba43",
+      "size": 6409
+    },
+    {
+      "id": "text-to-diagram",
+      "name": "文本大纲一键生图",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "category": "演示",
+      "categoryKey": "demo",
+      "icon": "workflow",
+      "color": "#2563eb",
+      "license": "MIT",
+      "description": "复制一段流程描述或打开一篇 Markdown 文档，直接变成整齐连好线的画布图表！自动识别箭头链语法（如「用户 -> 网关 --鉴权--> 服务 -> 数据库」）、Markdown 标题树（`# / ## / ###`）和有序步骤列表，支持横向流水线、纵向流程与分层树三种排布，全部通过原子批处理一次落图且支持撤销。",
+      "permissions": [
+        {
+          "key": "read_markdown",
+          "title": "读取 Markdown 文档",
+          "detail": "将当前打开的 Markdown 标题大纲或流程行解析为画布图形"
+        },
+        {
+          "key": "clipboard",
+          "title": "读写系统剪贴板",
+          "detail": "读取剪贴板里的箭头语法（A -> B）或缩进大纲一键生图"
+        },
+        {
+          "key": "add_nodes",
+          "title": "新建图形",
+          "detail": "把解析出的模块与步骤作为配色整齐的节点插入画布"
+        },
+        {
+          "key": "add_edges",
+          "title": "连接图形",
+          "detail": "自动按箭头关系或父子层级连线并保留标签"
+        }
+      ],
+      "download": "https://market.opmio.app/plugins/text-to-diagram/text-to-diagram.opmio-plugin?v=2bd31e58b410",
+      "sha256": "2bd31e58b410749297e8643397b4e30ef6a230bb9413bdf135d48afc86c42561",
+      "size": 5748
     },
     {
       "id": "theme-quick-switch",
@@ -718,6 +1322,38 @@
       "size": 1014300
     },
     {
+      "id": "nordic-frost",
+      "name": "北境霜雪",
+      "summary": "冰川霜白 · 毛玻璃 · 极简扁平",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "plain",
+      "interface": "glass",
+      "canvas": "dots",
+      "shape": "flat",
+      "font": "Inter",
+      "download": "https://market.opmio.app/themes/nordic-frost.json?v=85f585e75021",
+      "sha256": "85f585e75021a93bd6221544dd1e5c95c39b0463eae16ffa518351d7635251fb",
+      "size": 1013453
+    },
+    {
+      "id": "obsidian-code",
+      "name": "黑曜终端",
+      "summary": "黑曜深底 · 拉丝金属 · 极客方格",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": true,
+      "tint": "plain",
+      "interface": "brushed",
+      "canvas": "grid",
+      "shape": "flat",
+      "font": "JetBrains Mono",
+      "download": "https://market.opmio.app/themes/obsidian-code.json?v=49950d133d7e",
+      "sha256": "49950d133d7eb1fe34ccc6130882354e19ab8e5b63f5f104f12bc95bbc5d9e3d",
+      "size": 1031893
+    },
+    {
       "id": "office",
       "name": "Office",
       "summary": "微软 Office 风 · Fluent 扁平 · Arial",
@@ -796,6 +1432,38 @@
       "download": "https://market.opmio.app/themes/sea-salt.json?v=7ca25f797683",
       "sha256": "7ca25f797683476966556b59876cac22e51aa6ae8560f5c6af384360e6271e1d",
       "size": 1013442
+    },
+    {
+      "id": "tea-parchment",
+      "name": "焙茶宣纸",
+      "summary": "暖茶宣纸 · 亚麻质感 · 书卷纸片",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": false,
+      "tint": "linen",
+      "interface": "linen",
+      "canvas": "blank",
+      "shape": "paper",
+      "font": "Songti SC",
+      "download": "https://market.opmio.app/themes/tea-parchment.json?v=331a9c3507a7",
+      "sha256": "331a9c3507a7fa8834c3d7bf0e63ecf6ccd80a1c0419cf67b9e5a621c03f03ef",
+      "size": 1014512
+    },
+    {
+      "id": "violet-nebula",
+      "name": "星云暮紫",
+      "summary": "暮紫星夜 · 液态流光 · 霓虹轮廓",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "dark": true,
+      "tint": "navy",
+      "interface": "liquid",
+      "canvas": "dots",
+      "shape": "neon",
+      "font": null,
+      "download": "https://market.opmio.app/themes/violet-nebula.json?v=4c690187757d",
+      "sha256": "4c690187757d1b89ae39ad6ab694bc4b20297b719cae9fd5bf0441f83c4bdd1e",
+      "size": 1059882
     },
     {
       "id": "windy-hill",
@@ -1174,6 +1842,246 @@
       "download": "https://market.opmio.app/palettes/terminal.json?v=3c5bb2dfc31b",
       "sha256": "3c5bb2dfc31b0be4d1c8c0eb7009ce68f960438ce0349731f2ceb57e452030fc",
       "size": 398
+    },
+    {
+      "id": "nordic",
+      "name": "北欧极简",
+      "summary": "冰川蓝、桦木米、苔藓绿与冷灰，克制清透，适合极简产品与流程",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#e1edf5",
+        "#ece7de",
+        "#ddeae2",
+        "#e5e8ee",
+        "#dde3f0",
+        "#efe4dc",
+        "#dcebe9",
+        "#e8e6ec"
+      ],
+      "lines": [
+        "#3b6b8c",
+        "#7c6a52",
+        "#447259",
+        "#535f73",
+        "#495b84",
+        "#8f5d42",
+        "#35736e",
+        "#655c78"
+      ],
+      "download": "https://market.opmio.app/palettes/nordic.json?v=aff22e6e6207",
+      "sha256": "aff22e6e62070927ef52103852d1272a084fb17779abfe3fb8ea058991c683dd",
+      "size": 468
+    },
+    {
+      "id": "morandi",
+      "name": "莫兰迪柔雾",
+      "summary": "低饱和雾蓝、豆绿、燕麦与烟粉，高级柔和，适合汇报与咨询方案",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#dde6ed",
+        "#e1eae2",
+        "#efe7da",
+        "#efe0e2",
+        "#e6e1ec",
+        "#e5e8e1",
+        "#ecdcd4",
+        "#dfe5e7"
+      ],
+      "lines": [
+        "#526d82",
+        "#5c7c63",
+        "#8c7456",
+        "#94616b",
+        "#6c5c80",
+        "#637059",
+        "#91634e",
+        "#566d73"
+      ],
+      "download": "https://market.opmio.app/palettes/morandi.json?v=d75cf3b01051",
+      "sha256": "d75cf3b010516246ebbab6f67ed515dfca21673a7ef2a26f0dcc9547bd87ecb8",
+      "size": 472
+    },
+    {
+      "id": "cyber-neon",
+      "name": "赛博深空",
+      "summary": "深靛夜底配高对比霓虹青、电光紫与琥珀，专为深色主题架构图打造",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#152538",
+        "#231938",
+        "#132c2d",
+        "#2e2214",
+        "#2d1828",
+        "#1a2736",
+        "#1e2c1b",
+        "#222430"
+      ],
+      "lines": [
+        "#38bdf8",
+        "#a78bfa",
+        "#2dd4bf",
+        "#fbbf24",
+        "#f472b6",
+        "#60a5fa",
+        "#4ade80",
+        "#94a3b8"
+      ],
+      "download": "https://market.opmio.app/palettes/cyber-neon.json?v=eb6bac94384d",
+      "sha256": "eb6bac94384df2d5f001c5679dac31ea9be6eae562c633e2ecc8ecaca9d29b58",
+      "size": 475
+    },
+    {
+      "id": "pastel-candy",
+      "name": "柔和马卡龙",
+      "summary": "轻盈明快的奶油黄、薄荷青、薰衣草与蜜桃粉，适合脑暴与导图",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#fff2cc",
+        "#d7f3eb",
+        "#ebe0fa",
+        "#fde0e7",
+        "#dcedff",
+        "#e4f4d4",
+        "#ffe5d4",
+        "#ece8f2"
+      ],
+      "lines": [
+        "#b28412",
+        "#268872",
+        "#7751b5",
+        "#b84b6b",
+        "#3874b8",
+        "#568d31",
+        "#bf6430",
+        "#6e6087"
+      ],
+      "download": "https://market.opmio.app/palettes/pastel-candy.json?v=0a2b53b5daca",
+      "sha256": "0a2b53b5dacae58e7cda3d666682a69f056d53d98a19b6b2d90daafbe8d964e1",
+      "size": 474
+    },
+    {
+      "id": "solarized-soft",
+      "name": "暖阳纸韵",
+      "summary": "Solarized 暖米底色配沉稳蓝青橙绿，长时间看图与写笔记更护眼",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#fdf6e3",
+        "#e4eef0",
+        "#e5efe4",
+        "#f7ead6",
+        "#ede6f0",
+        "#f5e4de",
+        "#e2ecec",
+        "#eee8d5"
+      ],
+      "lines": [
+        "#657b83",
+        "#268bd2",
+        "#648500",
+        "#b58900",
+        "#6c71c4",
+        "#cb4b16",
+        "#2aa198",
+        "#586e75"
+      ],
+      "download": "https://market.opmio.app/palettes/solarized-soft.json?v=0c487f208850",
+      "sha256": "0c487f20885099df21814cfc671073d0be538ea504e1e39108637512d0a01e0a",
+      "size": 471
+    },
+    {
+      "id": "finance-trust",
+      "name": "金融投研",
+      "summary": "沉稳海军蓝、墨玉绿、香槟金与石板灰，适合财报、投研与商业画布",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#dce5f0",
+        "#d8eae2",
+        "#f2ead8",
+        "#e3e7ec",
+        "#d9e7ec",
+        "#ece2dc",
+        "#e2e2ee",
+        "#e6e8e4"
+      ],
+      "lines": [
+        "#1e3a5f",
+        "#24634b",
+        "#8d6c28",
+        "#465466",
+        "#285e73",
+        "#7f4d37",
+        "#434575",
+        "#555d53"
+      ],
+      "download": "https://market.opmio.app/palettes/finance-trust.json?v=a1fde9214e92",
+      "sha256": "a1fde9214e92fecdfa6f49c97a02e4ebd19c8ae21994b300fa505f880d3b74ad",
+      "size": 478
+    },
+    {
+      "id": "autumn-maple",
+      "name": "秋林暖枫",
+      "summary": "枫叶红、银杏黄、松针绿与栗木棕，温暖有层次，适合年度复盘与时间线",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#f7dfd9",
+        "#f7ebc8",
+        "#dce8db",
+        "#eee2d5",
+        "#e4e3ee",
+        "#f5e2cf",
+        "#dde7e6",
+        "#ebe6df"
+      ],
+      "lines": [
+        "#a84432",
+        "#a87d1a",
+        "#436e47",
+        "#7d5636",
+        "#565180",
+        "#b56124",
+        "#3f6e6b",
+        "#6d6255"
+      ],
+      "download": "https://market.opmio.app/palettes/autumn-maple.json?v=64c68151d3d6",
+      "sha256": "64c68151d3d6a5f065bda0fc3df01cc97eb4de1dc252830bbed6e14b18229754",
+      "size": 483
+    },
+    {
+      "id": "botanical",
+      "name": "植物标本",
+      "summary": "鼠尾草绿、矢车菊蓝、雏菊黄与亚麻米，自然清雅，适合教学与科普",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "fills": [
+        "#ddebe0",
+        "#dce8f5",
+        "#f5f0cf",
+        "#f0e9dc",
+        "#e9e2f0",
+        "#f4e1de",
+        "#d8ebe8",
+        "#e6eadb"
+      ],
+      "lines": [
+        "#3c754d",
+        "#3a669c",
+        "#99821e",
+        "#7c6a4d",
+        "#6e578c",
+        "#a35147",
+        "#2f756e",
+        "#5d6e3f"
+      ],
+      "download": "https://market.opmio.app/palettes/botanical.json?v=83bd38adfc0e",
+      "sha256": "83bd38adfc0e84cff72aaaef0bb07cc775aef9b31e04689bf2d0d5573f568db7",
+      "size": 474
     }
   ],
   "templates": [
@@ -1386,9 +2294,249 @@
       "download": "https://market.opmio.app/templates/mind/annual-review.json?v=6ddcaabbda00",
       "sha256": "6ddcaabbda00adae1e0a0d3ba15b324721b79e3d324ef8c7e77a26c3d59c703b",
       "size": 3379
+    },
+    {
+      "id": "microservices-mesh",
+      "name": "微服务事件架构",
+      "kind": "diagram",
+      "summary": "网关、鉴权、业务微服务、消息队列与读写分离存储的典型云原生架构",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "cloud",
+      "color": "#2563eb",
+      "nodes": 10,
+      "download": "https://market.opmio.app/templates/diagram/microservices-mesh.json?v=5db9a626eed9",
+      "sha256": "5db9a626eed9f6bccfc4181d42482f02003599270cf94f08381cad05ba31b217",
+      "size": 15438
+    },
+    {
+      "id": "ai-agent-workflow",
+      "name": "AI Agent 编排回路",
+      "kind": "diagram",
+      "summary": "意图理解、记忆检索、ReAct 规划、工具执行与反思评估的智能体闭环",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "sparkles",
+      "color": "#7c3aed",
+      "nodes": 8,
+      "download": "https://market.opmio.app/templates/diagram/ai-agent-workflow.json?v=c8f077e63e0b",
+      "sha256": "c8f077e63e0b899bb7b6ad60d002b00671188ece1c7fe8af57049e65636ca626",
+      "size": 12250
+    },
+    {
+      "id": "swot-analysis",
+      "name": "SWOT 战略矩阵",
+      "kind": "diagram",
+      "summary": "优势、劣势、机会与威胁四象限战略分析框架，适合产品立项与竞品评估",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "layout-grid",
+      "color": "#059669",
+      "nodes": 6,
+      "download": "https://market.opmio.app/templates/diagram/swot-analysis.json?v=bd00ea423729",
+      "sha256": "bd00ea42372907a6d595da3aa2a28415aea39588c06bc787319b048184967fca",
+      "size": 8684
+    },
+    {
+      "id": "c4-container-map",
+      "name": "C4 容器架构图",
+      "kind": "diagram",
+      "summary": "以 C4 模型呈现前端应用、API 网关、核心服务、存储与外部依赖的容器边界",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "layers",
+      "color": "#0284c7",
+      "nodes": 8,
+      "download": "https://market.opmio.app/templates/diagram/c4-container-map.json?v=65a3fff6f246",
+      "sha256": "65a3fff6f24635bebc0dfb3f3853f15bd3b1a62e09c6e657a1e37fc55f80983e",
+      "size": 11814
+    },
+    {
+      "id": "data-lakehouse",
+      "name": "湖仓一体数据管道",
+      "kind": "diagram",
+      "summary": "从业务埋点与 CDC 采集、实时计算到 ODS/DWD/ADS 分层与 BI 看板的全链路",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "database",
+      "color": "#0891b2",
+      "nodes": 8,
+      "download": "https://market.opmio.app/templates/diagram/data-lakehouse.json?v=19be159d95c8",
+      "sha256": "19be159d95c8e38348b1714326048131029f0c446dde2b8b84a76017e2675eac",
+      "size": 12397
+    },
+    {
+      "id": "product-funnel-growth",
+      "name": "AARRR 增长漏斗",
+      "kind": "diagram",
+      "summary": "获客、激活、留存、变现到口碑推荐五阶段漏斗及召回闭环",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "presentation",
+      "color": "#ea580c",
+      "nodes": 6,
+      "download": "https://market.opmio.app/templates/diagram/product-funnel-growth.json?v=f18fe4c9d0fa",
+      "sha256": "f18fe4c9d0fa8d4e97de3bb9b76f76cbf85c080dc2395e6ab1e91de892d735cb",
+      "size": 10111
+    },
+    {
+      "id": "cicd-gitops-pipeline",
+      "name": "CI/CD GitOps 流水线",
+      "kind": "diagram",
+      "summary": "代码提交、自动化测试、安全扫描、镜像推送到 GitOps 金丝雀发布的完整交付链",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "workflow",
+      "color": "#16a34a",
+      "nodes": 8,
+      "download": "https://market.opmio.app/templates/diagram/cicd-gitops-pipeline.json?v=2411f9860823",
+      "sha256": "2411f98608236ce267a94147a22c1df81dc2691759cdb45d9fcb1353e8b4959e",
+      "size": 12393
+    },
+    {
+      "id": "business-model-canvas",
+      "name": "商业模式画布 BMC",
+      "kind": "diagram",
+      "summary": "一页纸讲清重要伙伴、关键业务、价值主张、渠道、客户细分、成本与收入结构",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "layout-grid",
+      "color": "#8764b8",
+      "nodes": 9,
+      "download": "https://market.opmio.app/templates/diagram/business-model-canvas.json?v=ad5bf788078b",
+      "sha256": "ad5bf788078b5a9b4fcd61ef73cfaf5535cb4379d51e90d7c7965ef768d4f246",
+      "size": 11144
+    },
+    {
+      "id": "prd-spec",
+      "name": "产品需求 PRD 结构",
+      "kind": "mind",
+      "summary": "背景目标、用户场景、核心功能流、边界异常与数据验收指标的完整 PRD 导图",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "file-text",
+      "color": "#2563eb",
+      "nodes": 16,
+      "download": "https://market.opmio.app/templates/mind/prd-spec.json?v=7fafcd177848",
+      "sha256": "7fafcd1778483d41ffa55063b93b606ce14ce92058746df9f82f6e9a71df346e",
+      "size": 2515
+    },
+    {
+      "id": "system-design-interview",
+      "name": "系统架构设计清单",
+      "kind": "mind",
+      "summary": "需求估算、API 与数据模型、高并发扩展、容灾与可观测性的架构评审全清单",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "cpu",
+      "color": "#4f46e5",
+      "nodes": 17,
+      "download": "https://market.opmio.app/templates/mind/system-design-interview.json?v=5cca0c84b402",
+      "sha256": "5cca0c84b402b711db452010886875d49facb1cc798f8e08e18de9c5f8287da3",
+      "size": 2559
+    },
+    {
+      "id": "paper-writing-outline",
+      "name": "学术论文写作框架",
+      "kind": "mind",
+      "summary": "研究动机、相关工作、方法设计、消融实验与讨论展望的 IMRaD 论文全结构",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "bookmark",
+      "color": "#0f766e",
+      "nodes": 19,
+      "download": "https://market.opmio.app/templates/mind/paper-writing-outline.json?v=8f90c57b0f74",
+      "sha256": "8f90c57b0f7444f260f7102280c3db9b745f62baf635ee799ce831f9ba9dcd2e",
+      "size": 2844
+    },
+    {
+      "id": "novel-story-outline",
+      "name": "长篇小说大纲与设定",
+      "kind": "mind",
+      "summary": "世界观规则、主线起承转合、核心角色弧光、势力博弈与伏笔回收总控图",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "feather",
+      "color": "#d97706",
+      "nodes": 17,
+      "download": "https://market.opmio.app/templates/mind/novel-story-outline.json?v=b4b805346764",
+      "sha256": "b4b80534676402f0995fa3083435afe9c4a52232f123945b77398514b3c49440",
+      "size": 2568
+    },
+    {
+      "id": "career-growth-plan",
+      "name": "个人成长与技能树",
+      "kind": "mind",
+      "summary": "专业纵深、跨界广度、代表作品沉淀、影响力建设与季度复盘路径",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "trophy",
+      "color": "#ca8a04",
+      "nodes": 13,
+      "download": "https://market.opmio.app/templates/mind/career-growth-plan.json?v=97d83d0c81e4",
+      "sha256": "97d83d0c81e4dfde086cf6fc6f9d4e59eaf57ff16bfe675dfdab5266259427bf",
+      "size": 2085
+    },
+    {
+      "id": "project-kickoff",
+      "name": "项目立项与风险管理",
+      "kind": "mind",
+      "summary": "范围边界、里程碑排期、RACI 角色分工、关键依赖风险与沟通节奏",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "rocket",
+      "color": "#0284c7",
+      "nodes": 14,
+      "download": "https://market.opmio.app/templates/mind/project-kickoff.json?v=5674d9fe8c3e",
+      "sha256": "5674d9fe8c3e8893b13f6067c356e670b1f37fb3d52f96a963848d92e4eabfef",
+      "size": 2135
+    },
+    {
+      "id": "knowledge-base-map",
+      "name": "第二大脑知识体系",
+      "kind": "mind",
+      "summary": "参考 PARA 方法构建输入收集、项目实战、领域沉淀与定期整理闭环",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "brain",
+      "color": "#7c3aed",
+      "nodes": 15,
+      "download": "https://market.opmio.app/templates/mind/knowledge-base-map.json?v=961447cd37e9",
+      "sha256": "961447cd37e99818997bbc03c82e11874690adc18675fc1a961ec25337dd92e4",
+      "size": 2249
+    },
+    {
+      "id": "product-launch-checklist",
+      "name": "产品发布上线全清单",
+      "kind": "mind",
+      "summary": "研发封版、监控告警、官网与商店物料、客服预案及发布后指标复盘",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "icon": "rocket",
+      "color": "#16a34a",
+      "nodes": 15,
+      "download": "https://market.opmio.app/templates/mind/product-launch-checklist.json?v=5abc59ed3fc8",
+      "sha256": "5abc59ed3fc8380081ea8bd3c1fdf8fbee4a0eb77bcbd2fae079b9eb9c95e178",
+      "size": 2369
     }
   ],
   "icons": [
+    {
+      "id": "ai-ml",
+      "name": "AI 与机器学习图符",
+      "english": "AI & Machine Learning Icons",
+      "summary": "30 枚原创 AI 与机器学习线稿图符：神经网络、注意力头、向量检索、微调训练、Agent 工具链与推理评测。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "sparkles",
+      "color": "#7c3aed",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/ai-ml.json?v=8de303467303",
+      "sha256": "8de303467303a6ca73be45b01cbe8911889b77be96f9e4ef720a505f75603237",
+      "size": 23444
+    },
     {
       "id": "atlas",
       "name": "Atlas 架构图标",
@@ -1454,6 +2602,54 @@
       "size": 24773
     },
     {
+      "id": "education",
+      "name": "教育与数理图符",
+      "english": "Education & STEM Icons",
+      "summary": "30 枚原创教育与数理化生教学线稿图符：数学几何、力学光学、课堂教学、考试测评与学术写作。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "square-function",
+      "color": "#2563eb",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/education.json?v=1006a087fb69",
+      "sha256": "1006a087fb691d36385a7301fbc1997a6023c0778cdfd9b039f24501666e4efc",
+      "size": 20968
+    },
+    {
+      "id": "finance",
+      "name": "金融与商业图符",
+      "english": "Finance & Business Icons",
+      "summary": "30 枚原创金融与商业分析线稿图符：交易行情、财务报表、支付银行、风控合规与商业增长指标。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "trophy",
+      "color": "#0f766e",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/finance.json?v=8a15268632ec",
+      "sha256": "8a15268632ec79b1f55f143857f596f00dc15fbdb97e747b5fe9543c07ad067f",
+      "size": 21198
+    },
+    {
+      "id": "product-ux",
+      "name": "产品与交互设计图符",
+      "english": "Product & UX Design Icons",
+      "summary": "30 枚原创产品经理与交互设计师线稿图符：触控手势、界面组件、用户研究、增长转化与设计研发交付。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "smartphone",
+      "color": "#db2777",
+      "count": 30,
+      "categories": 5,
+      "download": "https://market.opmio.app/icons/product-ux.json?v=c5a6de802c15",
+      "sha256": "c5a6de802c150bac3d25c0f5774fe9bcbda0ca0d3f5db74476635089916042a5",
+      "size": 21671
+    },
+    {
       "id": "research",
       "name": "科研图符",
       "english": "Research & Science Icons",
@@ -1487,6 +2683,38 @@
     }
   ],
   "shapes": [
+    {
+      "id": "ai-architecture",
+      "name": "AI 与大模型架构图形",
+      "english": "AI & LLM Architecture Shapes",
+      "summary": "28 个原创 AI 与大模型架构图形，涵盖推理引擎、向量检索、智能体编排、微调算力与安全护栏，适合画 AI 系统方案与技术架构图。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "sparkles",
+      "color": "#7c3aed",
+      "count": 28,
+      "categories": 5,
+      "download": "https://market.opmio.app/shapes/ai-architecture.json?v=a279274e8058",
+      "sha256": "a279274e8058a35c804782002ba8932aac0e506b207a63512083c04216bb99dd",
+      "size": 22045
+    },
+    {
+      "id": "aws-k8s-infra",
+      "name": "云原生与 K8s 架构图形",
+      "english": "Cloud Native & K8s Shapes",
+      "summary": "26 个原创云原生与 Kubernetes 架构节点图形，覆盖工作负载、服务网格、存储配置、边缘安全与弹性观测。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "server",
+      "color": "#0284c7",
+      "count": 26,
+      "categories": 5,
+      "download": "https://market.opmio.app/shapes/aws-k8s-infra.json?v=42c20a74d136",
+      "sha256": "42c20a74d136417a7934a5553995def98a79f324ed32ce6172396943a8bfc477",
+      "size": 20149
+    },
     {
       "id": "bpmn-core",
       "name": "BPMN 核心图形",
@@ -1632,6 +2860,22 @@
       "size": 9611
     },
     {
+      "id": "physics-mechanics",
+      "name": "物理力学与光学图形",
+      "english": "Physics & Optics Shapes",
+      "summary": "26 个原创物理教学与实验矢量图形，涵盖经典力学、几何光学、电磁场与热学测量装置，适合课件、试卷与科普绘图。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "atom",
+      "color": "#0891b2",
+      "count": 26,
+      "categories": 4,
+      "download": "https://market.opmio.app/shapes/physics-mechanics.json?v=7c00c6de3da3",
+      "sha256": "7c00c6de3da348101fa7ce2d8d20b5f939a442dbbbbd2635a916b05584466092",
+      "size": 16856
+    },
+    {
       "id": "science-figures",
       "name": "科研图形",
       "english": "Research Figure Shapes",
@@ -1662,9 +2906,53 @@
       "download": "https://market.opmio.app/shapes/ui-wireframe.json?v=643549934204",
       "sha256": "643549934204fd30eea97f30a8d2aff4a2aeae88455be4367594bd5476195632",
       "size": 32963
+    },
+    {
+      "id": "uml-software",
+      "name": "UML 与软件工程图形",
+      "english": "UML & Software Engineering Shapes",
+      "summary": "26 个原创 UML 与软件工程节点图形，覆盖用例、部署节点、组件接口、活动状态机、时序生命线与架构注解。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "icon": "code",
+      "color": "#2563eb",
+      "count": 26,
+      "categories": 5,
+      "download": "https://market.opmio.app/shapes/uml-software.json?v=61aa0dc7da57",
+      "sha256": "61aa0dc7da57576893d44bf55a6cb2f8cdd5f68a9f4f7ca560863ec2132cec2f",
+      "size": 16358
     }
   ],
   "crews": [
+    {
+      "id": "arctic-fox",
+      "name": "极光银狐",
+      "english": "Aurora Silver Fox",
+      "summary": "冰蓝银白毛色配极光紫耳尖与星徽的灵巧银狐，思维敏捷，擅长方案推演与头脑风暴。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "fox",
+      "color": "#e2ecf5",
+      "download": "https://market.opmio.app/crews/arctic-fox.json?v=3202ba5960c5",
+      "sha256": "3202ba5960c520eb56e57e447692830ed1dcb4a486bb3ba3c0e534c3b65e0514",
+      "size": 518
+    },
+    {
+      "id": "astro-bot",
+      "name": "星际宇航机",
+      "english": "Astro Explorer Bot",
+      "summary": "乳白太空舱涂装配深邃星蓝面罩与天线，擅长深空级复杂系统拆解与架构推演。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "robot",
+      "color": "#eef2f7",
+      "download": "https://market.opmio.app/crews/astro-bot.json?v=53e658b096e1",
+      "sha256": "53e658b096e15c5249f7d0ec68ef60764db77fb582975c5ea57793dc6a73019f",
+      "size": 484
+    },
     {
       "id": "bamboo-panda",
       "name": "竹林大熊猫",
@@ -1692,6 +2980,20 @@
       "download": "https://market.opmio.app/crews/bunny-crew.json?v=7a95d1e5d300",
       "sha256": "7a95d1e5d3007a40ed90f0c0ea8c2ad5189c3333616a1935369bd2efa8790dda",
       "size": 440
+    },
+    {
+      "id": "cloud-bunny",
+      "name": "云朵垂耳兔",
+      "english": "Cloud Lop Bunny",
+      "summary": "晴空浅蓝绒毛配小皇冠的软萌云朵兔，轻松明快，适合产品体验地图与创意演示。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "bunny",
+      "color": "#e0f2fe",
+      "download": "https://market.opmio.app/crews/cloud-bunny.json?v=fc78a9280597",
+      "sha256": "fc78a928059708fca1e26b31b85e566812b6ddf31d9880eea6b16af368a1321f",
+      "size": 490
     },
     {
       "id": "corgi-crew",
@@ -1722,6 +3024,48 @@
       "size": 477
     },
     {
+      "id": "emperor-penguin",
+      "name": "帝企鹅架构师",
+      "english": "Emperor Penguin Architect",
+      "summary": "深海蓝羽配暖金颈环与小皇冠的沉稳帝企鹅，稳健可靠，擅长云原生与分布式系统设计。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "penguin",
+      "color": "#1e293b",
+      "download": "https://market.opmio.app/crews/emperor-penguin.json?v=c6b8a29062ae",
+      "sha256": "c6b8a29062ae7e1495b6407d5a6467e88d28284c14843719df56c8b177fc58a4",
+      "size": 520
+    },
+    {
+      "id": "espresso-bear",
+      "name": "拿铁咖啡熊",
+      "english": "Espresso Latte Bear",
+      "summary": "烘焙深棕配奶泡耳廓与圆框眼镜的稳重咖啡熊，条理清晰，擅长财务投研与商业分析。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "bear",
+      "color": "#8c6244",
+      "download": "https://market.opmio.app/crews/espresso-bear.json?v=7873b5debb54",
+      "sha256": "7873b5debb5407de6586b5028e17e0316d5681d7c5e84dd9a503c965339a7141",
+      "size": 505
+    },
+    {
+      "id": "golden-helper",
+      "name": "金毛助教",
+      "english": "Golden Retriever Tutor",
+      "summary": "温暖蜂蜜金色毛发配温柔豆蓝围巾的忠实搭档，耐心细致，陪伴长文写作与复习。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "dog",
+      "color": "#e6b86a",
+      "download": "https://market.opmio.app/crews/golden-helper.json?v=8fb54e93dcd0",
+      "sha256": "8fb54e93dcd006ddfb8f1a713c7d9d3d25b17cdc8bd050f6c03acfad41060967",
+      "size": 495
+    },
+    {
       "id": "honey-bear",
       "name": "蜂蜜小熊",
       "english": "Honey Bear",
@@ -1750,6 +3094,34 @@
       "size": 505
     },
     {
+      "id": "ink-cat",
+      "name": "水墨玄猫",
+      "english": "Ink Black Cat",
+      "summary": "炭墨毛色配金色星眸与红色围巾的灵动黑猫，冷静犀利，擅长代码评审与除错。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "cat",
+      "color": "#27272a",
+      "download": "https://market.opmio.app/crews/ink-cat.json?v=45a9d6424645",
+      "sha256": "45a9d642464588c36e95a452d5970b27ffbdfe248b675f0fe24d3597da5a051d",
+      "size": 477
+    },
+    {
+      "id": "jade-panda",
+      "name": "青竹茶熊猫",
+      "english": "Jade Bamboo Panda",
+      "summary": "素雅玉白配青竹墨绿耳尖与光环的国风熊猫，清净专注，适合国风主题与静心码字。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "panda",
+      "color": "#f4f7f2",
+      "download": "https://market.opmio.app/crews/jade-panda.json?v=4f6a1cb9a3fe",
+      "sha256": "4f6a1cb9a3fea03a5975f5d291124d762ca7e0d9ccbe85d40e42f3697432dd6d",
+      "size": 521
+    },
+    {
       "id": "kitsune-fox",
       "name": "赤狐灵师",
       "english": "Kitsune Fox",
@@ -1762,6 +3134,34 @@
       "download": "https://market.opmio.app/crews/kitsune-fox.json?v=ad8da2237dae",
       "sha256": "ad8da2237dae481fc169551f70d9b31157bf3a72cfa654b34563762145fa0eb1",
       "size": 498
+    },
+    {
+      "id": "koala-chill",
+      "name": "桉树考拉熊",
+      "english": "Eucalyptus Koala Bear",
+      "summary": "暖银灰绒毛配桉树嫩叶头饰的淡定考拉，从容不迫，适合长期知识库沉淀与周复盘。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "bear",
+      "color": "#94a3b8",
+      "download": "https://market.opmio.app/crews/koala-chill.json?v=15e2badc8428",
+      "sha256": "15e2badc842894021cbeff49c061ea523607f0f4a44832b6d9e480b287500d44",
+      "size": 499
+    },
+    {
+      "id": "lantern-ghost",
+      "name": "灯笼书生灵",
+      "english": "Lantern Scholar Ghost",
+      "summary": "暖杏萤光配柔金光环的古风书卷小幽灵，夜读不孤单，擅长深夜码字与灵感伴写。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "ghost",
+      "color": "#fef3c7",
+      "download": "https://market.opmio.app/crews/lantern-ghost.json?v=5d5d1fca7605",
+      "sha256": "5d5d1fca760574dfb6a9d70402d8f9b2814d9253177361f64abfb0dc74ffdd42",
+      "size": 471
     },
     {
       "id": "matcha-calico",
@@ -1792,6 +3192,34 @@
       "size": 501
     },
     {
+      "id": "moon-bunny",
+      "name": "玉兔诗童",
+      "english": "Moonlit Jade Bunny",
+      "summary": "月白绒毛配桂花金蝴蝶结的温柔玉兔，文采斐然，擅长散文、故事与长篇小说创作。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "bunny",
+      "color": "#fdfbf7",
+      "download": "https://market.opmio.app/crews/moon-bunny.json?v=8ef28aace09a",
+      "sha256": "8ef28aace09a4d0e62e97349dbd6bef7c01f22ee67762b7d3163187ba863a841",
+      "size": 492
+    },
+    {
+      "id": "orange-tabby",
+      "name": "橘猫产品经理",
+      "english": "Ginger Tabby PM",
+      "summary": "暖橘圆脸戴着细框眼镜的淡定橘猫，亲和周到，擅长需求梳理与会议纪要整理。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "cat",
+      "color": "#f59e42",
+      "download": "https://market.opmio.app/crews/orange-tabby.json?v=32f99d71e6d3",
+      "sha256": "32f99d71e6d34b4ada3aaab323d440707fed5d2b619e355920a24013b0bfaeca",
+      "size": 490
+    },
+    {
       "id": "penguin-crew",
       "name": "冰川企鹅",
       "english": "Glacier Penguin",
@@ -1806,6 +3234,20 @@
       "size": 413
     },
     {
+      "id": "pixel-chick",
+      "name": "像素小黄鸡",
+      "english": "Pixel Turbo Chick",
+      "summary": "柠檬黄绒毛配亮青天线与电子眼的极客小鸡，反应超快，擅长自动化与快捷键加速。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "chick",
+      "color": "#fde047",
+      "download": "https://market.opmio.app/crews/pixel-chick.json?v=3bcbbce41cef",
+      "sha256": "3bcbbce41cefe55dcdf0571e5ca70cae31620ace3bd5332d7c800c874c740286",
+      "size": 491
+    },
+    {
       "id": "polar-bear",
       "name": "极地白熊",
       "english": "Polar Bear",
@@ -1818,6 +3260,20 @@
       "download": "https://market.opmio.app/crews/polar-bear.json?v=c73c90715ee5",
       "sha256": "c73c90715ee566929a742a9b2982d8533286efd6ede0c106890d3f301c080a9e",
       "size": 479
+    },
+    {
+      "id": "red-panda",
+      "name": "小熊猫研究员",
+      "english": "Red Panda Researcher",
+      "summary": "栗红毛色配奶油脸颊与嫩绿小芽的活力小熊猫，好奇心满格，擅长论文研读与实验设计。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "panda",
+      "color": "#c25934",
+      "download": "https://market.opmio.app/crews/red-panda.json?v=befbcbcd5d51",
+      "sha256": "befbcbcd5d51b0aa01dd42af9f8744fcd93fc41c42b1c66486a6e7e762502546",
+      "size": 507
     },
     {
       "id": "retro-pixelbot",
@@ -1860,6 +3316,20 @@
       "download": "https://market.opmio.app/crews/sakura-kitty.json?v=5090085f1b95",
       "sha256": "5090085f1b9559459ee654b6c051eae10d957c46c114caa5fa53c6631327f9e6",
       "size": 477
+    },
+    {
+      "id": "samoyed-smile",
+      "name": "微笑萨摩耶",
+      "english": "Smiling Samoyed",
+      "summary": "蓬松雪白毛发配粉嫩耳朵与星星发夹的治愈系萨摩耶，随时点亮创作灵感。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "dog",
+      "color": "#fafaf9",
+      "download": "https://market.opmio.app/crews/samoyed-smile.json?v=d69cda4527ea",
+      "sha256": "d69cda4527ea1cbb4e89cbb8ffbad559c6280937edd4fc70350933c7bb0d865d",
+      "size": 479
     },
     {
       "id": "scholar-duck",
@@ -1932,6 +3402,20 @@
       "size": 461
     },
     {
+      "id": "steamy-mech",
+      "name": "蒸汽铜甲",
+      "english": "Steampunk Copper Mech",
+      "summary": "复古黄铜装甲与琥珀色光学目镜的机械小队，严谨沉稳，适合工业与电路设计。",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "archetype": "robot",
+      "color": "#b47b44",
+      "download": "https://market.opmio.app/crews/steamy-mech.json?v=25b6ad419874",
+      "sha256": "25b6ad4198748ed598567dbdc5a3b2f6f7c1e596d13185825cf4d8d5de43e1dc",
+      "size": 486
+    },
+    {
       "id": "sunny-chick",
       "name": "阳光小黄鸡",
       "english": "Sunny Chick",
@@ -1947,6 +3431,23 @@
     }
   ],
   "markdown": [
+    {
+      "id": "backprop-chain",
+      "name": "反向传播梯度流",
+      "english": "Backpropagation Flow",
+      "summary": "清晰演示前向激活值计算与损失函数经链式法则逐层反向传播更新权重的过程。",
+      "category": "人工智能",
+      "badge": "深度学习",
+      "language": "backprop-chain",
+      "icon": "sparkles",
+      "color": "#9333ea",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/backprop-chain.json?v=1c31b2ffd85f",
+      "sha256": "1c31b2ffd85f4e328d514feb8cfe3c781dab56cd8352837fa3bbc327a26d2b5d",
+      "size": 1744
+    },
     {
       "id": "balance-equation",
       "name": "天平解一元一次方程",
@@ -1965,6 +3466,57 @@
       "size": 1765
     },
     {
+      "id": "bezier-curve",
+      "name": "贝塞尔曲线构造",
+      "english": "Cubic Bezier Curve",
+      "summary": "动态展示德卡斯特里奥线性插值递归构造三阶贝塞尔曲线与实时切线演化过程。",
+      "category": "计算几何",
+      "badge": "图形学",
+      "language": "bezier-curve",
+      "icon": "compass",
+      "color": "#ec4899",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/bezier-curve.json?v=9a39ff7afa23",
+      "sha256": "9a39ff7afa239d407e9046a40eadc695e556610d2bea1402d860ec5598db55a4",
+      "size": 1629
+    },
+    {
+      "id": "binary-search-trace",
+      "name": "二分查找区间收敛",
+      "english": "Binary Search Convergence",
+      "summary": "交互调节目标索引位置，观察 low、mid、high 三指针每轮折半收敛到目标值。",
+      "category": "算法与数据结构",
+      "badge": "查找算法",
+      "language": "binary-search-trace",
+      "icon": "target",
+      "color": "#0d9488",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/binary-search-trace.json?v=ab74554f27ce",
+      "sha256": "ab74554f27ce7be73c9d246f23df3475f2e49bc0ab0eb5ba918c09000ebe6b29",
+      "size": 2034
+    },
+    {
+      "id": "btree-index-lookup",
+      "name": "B+ 树索引检索路径",
+      "english": "B+ Tree Index Lookup",
+      "summary": "动态演示数据库查询如何从根节点经内部索引页精准命中叶子页并顺序范围扫描。",
+      "category": "数据库原理",
+      "badge": "存储引擎",
+      "language": "btree-index-lookup",
+      "icon": "database",
+      "color": "#0284c7",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/btree-index-lookup.json?v=96690f10af59",
+      "sha256": "96690f10af5973587cea962ef721ff5b687871276049948710f93884790c0fb0",
+      "size": 1746
+    },
+    {
       "id": "circle-unroll",
       "name": "圆的周长滚动展开",
       "english": "Circle Circumference Unroll",
@@ -1980,6 +3532,57 @@
       "download": "https://market.opmio.app/markdown/circle-unroll.json?v=07759619dfed",
       "sha256": "07759619dfed8a41e746b047f9f0c7fa4dbe5cf3dd3d45cb47bd63e74dd692ee",
       "size": 1076
+    },
+    {
+      "id": "circuit-breaker-fsm",
+      "name": "微服务熔断器状态机",
+      "english": "Circuit Breaker FSM",
+      "summary": "分步演示微服务熔断器在 Closed、Open、Half-Open 三态间自动保护下游与探测恢复。",
+      "category": "分布式系统",
+      "badge": "稳定性治理",
+      "language": "circuit-breaker-fsm",
+      "icon": "zap",
+      "color": "#d97706",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/circuit-breaker-fsm.json?v=e57ff8322467",
+      "sha256": "e57ff8322467157f84616323da54a311a66d4c2e70ee321709d621104df14b66",
+      "size": 1989
+    },
+    {
+      "id": "cnn-convolution",
+      "name": "卷积核滑窗提取",
+      "english": "CNN Convolution Kernel",
+      "summary": "动态演示 3×3 卷积核在输入特征图上滑动执行点积运算并生成输出特征图。",
+      "category": "人工智能",
+      "badge": "计算机视觉",
+      "language": "cnn-convolution",
+      "icon": "layout-grid",
+      "color": "#db2777",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/cnn-convolution.json?v=89d2ba31243a",
+      "sha256": "89d2ba31243ab09f722b5e40fc03bfb8d906f7fffc2ace5985e21d26cd5a0796",
+      "size": 1498
+    },
+    {
+      "id": "compound-interest",
+      "name": "复利增长曲线对比",
+      "english": "Compound vs Simple Interest",
+      "summary": "交互调节年化收益率 r，实时对比单利线性增长与复利指数爆炸随年限拉开的差距。",
+      "category": "金融经济",
+      "badge": "金融数学",
+      "language": "compound-interest",
+      "icon": "trophy",
+      "color": "#ca8a04",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/compound-interest.json?v=9f622047a200",
+      "sha256": "9f622047a200c176662c6ded6e57f903180bfe7b1bb81e38368183d7b06413ce",
+      "size": 1358
     },
     {
       "id": "conversion-funnel",
@@ -2016,6 +3619,23 @@
       "size": 1612
     },
     {
+      "id": "damped-oscillator",
+      "name": "阻尼简谐振动曲线",
+      "english": "Damped Harmonic Oscillator",
+      "summary": "同步演示弹簧振子往复运动、实时位移衰减波形与指数衰减上下包络线。",
+      "category": "经典力学",
+      "badge": "振动与波",
+      "language": "damped-oscillator",
+      "icon": "waves-horizontal",
+      "color": "#0891b2",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/damped-oscillator.json?v=445ce9892b19",
+      "sha256": "445ce9892b19b1d736ba06e741471b01daea586bf6d37f7fdbc5768453dea440",
+      "size": 1536
+    },
+    {
       "id": "dna-helix",
       "name": "DNA 双螺旋碱基配对",
       "english": "DNA Double Helix",
@@ -2048,6 +3668,23 @@
       "download": "https://market.opmio.app/markdown/doppler-effect.json?v=88db01d0d165",
       "sha256": "88db01d0d165e5d92d819ea760092e2637534cfcc5cf3be95aaea02e794b1c75",
       "size": 986
+    },
+    {
+      "id": "enzyme-kinetics",
+      "name": "酶促反应米氏方程",
+      "english": "Michaelis-Menten Kinetics",
+      "summary": "交互调节 Vmax 与 Km，直观理解底物浓度升高时反应速率由线性走向饱和的过程。",
+      "category": "生命科学",
+      "badge": "生物化学",
+      "language": "enzyme-kinetics",
+      "icon": "dna",
+      "color": "#10b981",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/enzyme-kinetics.json?v=39608ded0454",
+      "sha256": "39608ded045477bc5ac4ba9a800c3557491cd5c38172f81cfa8c1a2bebc4bf41",
+      "size": 1365
     },
     {
       "id": "faraday-induction",
@@ -2084,6 +3721,23 @@
       "size": 1397
     },
     {
+      "id": "gradient-descent",
+      "name": "梯度下降与学习率",
+      "english": "Gradient Descent & LR",
+      "summary": "交互调节学习率 lr，直观对比步长过小收敛慢、适中平滑收敛与过大剧烈震荡发散。",
+      "category": "人工智能",
+      "badge": "机器学习",
+      "language": "gradient-descent",
+      "icon": "brain",
+      "color": "#7c3aed",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/gradient-descent.json?v=b8ead12ad4c3",
+      "sha256": "b8ead12ad4c3aec37c0e33411f4c7837eabc8c61da6f993cd1e6dd6ed500f04f",
+      "size": 1251
+    },
+    {
       "id": "http-cache-flow",
       "name": "HTTP 缓存与 CDN 链路",
       "english": "HTTP Cache & CDN Flow",
@@ -2099,6 +3753,40 @@
       "download": "https://market.opmio.app/markdown/http-cache-flow.json?v=f5b523de8a89",
       "sha256": "f5b523de8a893bbf31a8907cc6955f7f176f294ce662043cae8d93201652e569",
       "size": 1239
+    },
+    {
+      "id": "ideal-gas-piston",
+      "name": "理想气体等温压缩",
+      "english": "Ideal Gas Isothermal Piston",
+      "summary": "调节活塞体积 V，直观演示波义耳定律 PV = nRT 下分子碰撞频率与压强同步变化。",
+      "category": "热力学物理",
+      "badge": "热学仿真",
+      "language": "ideal-gas-piston",
+      "icon": "flame",
+      "color": "#ea580c",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/ideal-gas-piston.json?v=bc6b5747cdcd",
+      "sha256": "bc6b5747cdcd3a98662365f895395cad0f7bd7a263cf1691b2e18b7a28938d9f",
+      "size": 1308
+    },
+    {
+      "id": "load-balancer-rr",
+      "name": "负载均衡流量分发",
+      "english": "Load Balancer Distribution",
+      "summary": "动态演示加权轮询流量调度器将并发请求分发到三台后端实例并实时应对权重变化。",
+      "category": "分布式系统",
+      "badge": "高可用架构",
+      "language": "load-balancer-rr",
+      "icon": "server",
+      "color": "#4f46e5",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/load-balancer-rr.json?v=7a99322cb243",
+      "sha256": "7a99322cb243a59e1df240bd4124f7b2b10f9c05a86fdcee0dd1ac96650abc69",
+      "size": 1560
     },
     {
       "id": "lru-cache-demo",
@@ -2118,6 +3806,57 @@
       "size": 2050
     },
     {
+      "id": "neuron-action-potential",
+      "name": "神经元动作电位波形",
+      "english": "Action Potential Spike",
+      "summary": "动态呈现静息电位、Na⁺ 内流去极化峰、K⁺ 外流复极化与不应期的膜电位波形传导。",
+      "category": "生命科学",
+      "badge": "神经科学",
+      "language": "neuron-action-potential",
+      "icon": "zap",
+      "color": "#8b5cf6",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/neuron-action-potential.json?v=ac3e391e0076",
+      "sha256": "ac3e391e00769c1c8918e1f3febae0118d722f1011f3c3297587d832cd3d1447",
+      "size": 1228
+    },
+    {
+      "id": "normal-distribution",
+      "name": "正态分布与 3σ 法则",
+      "english": "Normal Distribution",
+      "summary": "交互调节均值 μ 与标准差 σ，实时观察钟形概率密度曲线平移、胖瘦变化及 ±σ 区间。",
+      "category": "概率统计",
+      "badge": "概率统计",
+      "language": "normal-distribution",
+      "icon": "square-function",
+      "color": "#0ea5e9",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/normal-distribution.json?v=82777595461d",
+      "sha256": "82777595461d7d04d6c71376893030383afc166ceb3e295d84e1714d2341de9f",
+      "size": 1328
+    },
+    {
+      "id": "projectile-motion",
+      "name": "抛体运动轨迹演示",
+      "english": "Projectile Motion",
+      "summary": "交互调节发射仰角与初速度，实时观察抛物线轨迹、最大射高与 45° 最大射程规律。",
+      "category": "经典力学",
+      "badge": "物理力学",
+      "language": "projectile-motion",
+      "icon": "rocket",
+      "color": "#ea580c",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/projectile-motion.json?v=c6ef73b5ec62",
+      "sha256": "c6ef73b5ec629e0bc2ab54c0c2b2472496da61a99e209ab9edee198ae106b078",
+      "size": 1326
+    },
+    {
       "id": "pythagorean-proof",
       "name": "勾股定理面积拼接",
       "english": "Pythagorean Proof",
@@ -2133,6 +3872,23 @@
       "download": "https://market.opmio.app/markdown/pythagorean-proof.json?v=cff7a50cd408",
       "sha256": "cff7a50cd408ffbf76b334fe729c7b27ee2155990b8d3bc57bbf27559151ad82",
       "size": 1027
+    },
+    {
+      "id": "quicksort-partition",
+      "name": "快速排序分区演示",
+      "english": "Quicksort Partitioning",
+      "summary": "动态展示基准元素 Pivot 划分左右区间与双指针扫描交换的分区过程。",
+      "category": "算法与数据结构",
+      "badge": "排序算法",
+      "language": "quicksort-partition",
+      "icon": "code",
+      "color": "#2563eb",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/quicksort-partition.json?v=08d0aeb54f27",
+      "sha256": "08d0aeb54f27c40752e97a0114d442a70f89a750fd7a11ff58dc24cd41f3d1df",
+      "size": 2282
     },
     {
       "id": "raft-consensus",
@@ -2152,6 +3908,40 @@
       "size": 1476
     },
     {
+      "id": "rc-charging-curve",
+      "name": "RC 充放电指数响应",
+      "english": "RC Circuit Response",
+      "summary": "交互调节时间常数 τ = RC，实时对比电容充电电压 Vc(t) 与充电电流 I(t) 变化曲线。",
+      "category": "模拟电路",
+      "badge": "电路分析",
+      "language": "rc-charging-curve",
+      "icon": "circuit-board",
+      "color": "#16a34a",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/rc-charging-curve.json?v=5ef347967db9",
+      "sha256": "5ef347967db914c52b6f777d5174b051095e6e49534de41966809998700d2e14",
+      "size": 1415
+    },
+    {
+      "id": "snell-refraction",
+      "name": "光的折射与斯涅耳定律",
+      "english": "Snell Refraction Law",
+      "summary": "交互调节入射角与介质折射率 n₂，直观观察入射光线、反射光线与折射偏折角变化。",
+      "category": "光学物理",
+      "badge": "几何光学",
+      "language": "snell-refraction",
+      "icon": "atom",
+      "color": "#0284c7",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/snell-refraction.json?v=5b30e0528a7d",
+      "sha256": "5b30e0528a7df734da56fff682ec2223ff8eaf8b06a33c52dc9177788094ee59",
+      "size": 1480
+    },
+    {
       "id": "solar-orbit",
       "name": "开普勒行星椭圆轨道",
       "english": "Kepler Elliptical Orbit",
@@ -2169,6 +3959,23 @@
       "size": 1065
     },
     {
+      "id": "supply-demand-eq",
+      "name": "供需曲线与市场均衡",
+      "english": "Supply & Demand Equilibrium",
+      "summary": "拖动需求冲击 shift 参数，动态演示需求曲线平移后新均衡价格 P* 与均衡产量 Q* 的移动。",
+      "category": "金融经济",
+      "badge": "微观经济学",
+      "language": "supply-demand-eq",
+      "icon": "presentation",
+      "color": "#0f766e",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/supply-demand-eq.json?v=acef05f957c6",
+      "sha256": "acef05f957c6f233232e2112fc177fbf10bd5ba918d1979ab2d0263d1f2ba363",
+      "size": 1523
+    },
+    {
       "id": "tcp-handshake",
       "name": "TCP 三次握手演示",
       "english": "TCP 3-Way Handshake",
@@ -2184,6 +3991,23 @@
       "download": "https://market.opmio.app/markdown/tcp-handshake.json?v=c3b3788b7a92",
       "sha256": "c3b3788b7a92ad07042f6efe64e20ad40109f21bdf32b110db64e06a21024b2e",
       "size": 1286
+    },
+    {
+      "id": "tls-handshake",
+      "name": "TLS 1.3 加密握手",
+      "english": "TLS 1.3 Handshake",
+      "summary": "分步演示 TLS 1.3 1-RTT 密钥协商、证书校验与对称加密通信建立过程。",
+      "category": "计算机网络",
+      "badge": "网络安全",
+      "language": "tls-handshake",
+      "icon": "shield",
+      "color": "#059669",
+      "author": "opmio-market",
+      "version": "1.0.0",
+      "license": "MIT",
+      "download": "https://market.opmio.app/markdown/tls-handshake.json?v=6995380ad3cb",
+      "sha256": "6995380ad3cb7a5098e960d351acf2bcad7c9e534b846fcbae63f3918e2de0c1",
+      "size": 1990
     },
     {
       "id": "token-bucket",

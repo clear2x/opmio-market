@@ -169,7 +169,7 @@ function validate(value, schema, at, root) {
 }
 
 const schemas = {};
-for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index', 'icon-pack', 'shape-pack']) {
+for (const name of ['catalog', 'theme', 'palette', 'diagram-template', 'mind-template', 'sticker-index', 'icon-pack', 'shape-pack', 'crew-pack', 'markdown-pack']) {
   const relative = `schema/${name}.schema.json`;
   const schema = readJson(relative);
   if (!schema) continue;

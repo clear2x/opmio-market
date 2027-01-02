@@ -1,0 +1,446 @@
+{
+  "format": 1,
+  "id": "ai-ml",
+  "name": "AI 与机器学习图符",
+  "en": "AI & Machine Learning Icons",
+  "tagline": "从大模型注意力到智能体工具链，一笔勾勒 AI 系统。",
+  "summary": "30 枚原创 AI 与机器学习线稿图符：神经网络、注意力头、向量检索、微调训练、Agent 工具链与推理评测。",
+  "description": "面向大模型架构图、AI Agent 编排流程、机器学习论文插图与数据管道的原创线稿图标包。遵循 Atlas 24 × 24 网格与 1.75 描边规范，覆盖模型架构、训练优化、向量与知识库、Agent 与推理、评测与安全五大类共 30 枚高频 AI 概念符号。",
+  "note": "原创 AI 与机器学习线稿，MIT 开源发布，与 Atlas 架构图标无缝衔接。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "sparkles",
+  "color": "#7c3aed",
+  "grid": 24,
+  "stroke": 1.75,
+  "categories": [
+    {
+      "id": "architecture",
+      "name": "模型架构",
+      "en": "Model Architecture",
+      "color": "#7c3aed",
+      "description": "神经网络、注意力头、多模态与扩散模型。"
+    },
+    {
+      "id": "training",
+      "name": "训练优化",
+      "en": "Training & Tuning",
+      "color": "#2563eb",
+      "description": "梯度下降、损失曲线、LoRA 微调与算力集群。"
+    },
+    {
+      "id": "retrieval",
+      "name": "向量与记忆",
+      "en": "Vectors & Memory",
+      "color": "#0891b2",
+      "description": "词元切分、嵌入向量、RAG 检索与长期记忆。"
+    },
+    {
+      "id": "agents",
+      "name": "Agent 推理",
+      "en": "Agents & Inference",
+      "color": "#059669",
+      "description": "智能体回路、工具调用、MCP 桥接与模型路由。"
+    },
+    {
+      "id": "eval",
+      "name": "评测与安全",
+      "en": "Eval & Safety",
+      "color": "#d97706",
+      "description": "安全护栏、基准评测、幻觉检测与量化压缩。"
+    }
+  ],
+  "icons": [
+    {
+      "id": "neural-network",
+      "name": "神经网络",
+      "en": "Neural Network",
+      "category": "architecture",
+      "summary": "多层全连接神经元节点与权重连接。",
+      "keywords": [
+        "神经网络",
+        "neural",
+        "mlp",
+        "深度学习"
+      ]
+    },
+    {
+      "id": "attention-head",
+      "name": "注意力头",
+      "en": "Attention Head",
+      "category": "architecture",
+      "summary": "Q/K/V 汇聚的多头自注意力机制符号。",
+      "keywords": [
+        "注意力",
+        "attention",
+        "transformer",
+        "qkv"
+      ]
+    },
+    {
+      "id": "llm-block",
+      "name": "大模型块",
+      "en": "LLM Block",
+      "category": "architecture",
+      "summary": "堆叠式大语言模型解码器块。",
+      "keywords": [
+        "大模型",
+        "llm",
+        "decoder",
+        "foundation"
+      ]
+    },
+    {
+      "id": "diffusion-noise",
+      "name": "扩散去噪",
+      "en": "Diffusion Denoise",
+      "category": "architecture",
+      "summary": "由随机噪声逐步去噪生成清晰图像的过程。",
+      "keywords": [
+        "扩散模型",
+        "diffusion",
+        "文生图",
+        "denoise"
+      ]
+    },
+    {
+      "id": "multimodal-io",
+      "name": "多模态融合",
+      "en": "Multimodal Fusion",
+      "category": "architecture",
+      "summary": "文本、图像与音频汇聚至统一编码空间。",
+      "keywords": [
+        "多模态",
+        "multimodal",
+        "视觉语言",
+        "vlm"
+      ]
+    },
+    {
+      "id": "tensor-cube",
+      "name": "张量立方",
+      "en": "Tensor Cube",
+      "category": "architecture",
+      "summary": "高维张量阵列与矩阵运算表示。",
+      "keywords": [
+        "张量",
+        "tensor",
+        "矩阵",
+        "ndarray"
+      ]
+    },
+    {
+      "id": "gradient-descent",
+      "name": "梯度下降",
+      "en": "Gradient Descent",
+      "category": "training",
+      "summary": "沿损失曲面坡度迭代步进至极小值。",
+      "keywords": [
+        "梯度下降",
+        "gradient",
+        "优化器",
+        "sgd"
+      ]
+    },
+    {
+      "id": "loss-curve",
+      "name": "损失曲线",
+      "en": "Loss Curve",
+      "category": "training",
+      "summary": "训练步数增加时误差指数收敛曲线。",
+      "keywords": [
+        "损失曲线",
+        "loss",
+        "收敛",
+        "训练监控"
+      ]
+    },
+    {
+      "id": "lora-adapter",
+      "name": "LoRA 适配器",
+      "en": "LoRA Adapter",
+      "category": "training",
+      "summary": "低秩分解旁路矩阵微调插件结构。",
+      "keywords": [
+        "微调",
+        "lora",
+        "adapter",
+        "peft"
+      ]
+    },
+    {
+      "id": "gpu-cluster",
+      "name": "GPU 算力池",
+      "en": "GPU Cluster",
+      "category": "training",
+      "summary": "多卡并行训练加速集群模块。",
+      "keywords": [
+        "算力",
+        "gpu集群",
+        "cuda",
+        "并行训练"
+      ]
+    },
+    {
+      "id": "dataset-shard",
+      "name": "数据集分片",
+      "en": "Dataset Shard",
+      "category": "training",
+      "summary": "用于分布式训练的语料数据分片。",
+      "keywords": [
+        "数据集",
+        "语料",
+        "shard",
+        "corpus"
+      ]
+    },
+    {
+      "id": "synthetic-data",
+      "name": "合成数据",
+      "en": "Synthetic Data",
+      "category": "training",
+      "summary": "由模型蒸馏与自举生成的高质量合成语料。",
+      "keywords": [
+        "合成数据",
+        "蒸馏",
+        "synthetic",
+        "数据增强"
+      ]
+    },
+    {
+      "id": "tokenizer-split",
+      "name": "词元切分器",
+      "en": "Tokenizer",
+      "category": "retrieval",
+      "summary": "将自然语言切分为离散 Token 序列的编码器。",
+      "keywords": [
+        "词元",
+        "tokenizer",
+        "bpe",
+        "分词"
+      ]
+    },
+    {
+      "id": "embedding-vec",
+      "name": "嵌入向量",
+      "en": "Embedding Vector",
+      "category": "retrieval",
+      "summary": "把语义映射到高维连续向量空间的方向箭头。",
+      "keywords": [
+        "向量",
+        "embedding",
+        "语义空间",
+        "表征"
+      ]
+    },
+    {
+      "id": "rag-retriever",
+      "name": "RAG 检索增强",
+      "en": "RAG Retriever",
+      "category": "retrieval",
+      "summary": "检索外部文档片段并与生成模型融合的链路。",
+      "keywords": [
+        "rag",
+        "检索增强",
+        "知识检索",
+        "retriever"
+      ]
+    },
+    {
+      "id": "memory-bank",
+      "name": "长期记忆库",
+      "en": "Memory Bank",
+      "category": "retrieval",
+      "summary": "跨会话沉淀用户偏好与历史经验的记忆存储。",
+      "keywords": [
+        "记忆",
+        "memory",
+        "上下文",
+        "长期记忆"
+      ]
+    },
+    {
+      "id": "knowledge-graph",
+      "name": "知识图谱",
+      "en": "Knowledge Graph",
+      "category": "retrieval",
+      "summary": "实体与三元组关系构成的语义网状图谱。",
+      "keywords": [
+        "知识图谱",
+        "kg",
+        "实体关系",
+        "graphrag"
+      ]
+    },
+    {
+      "id": "kv-cache",
+      "name": "KV 缓存",
+      "en": "KV Cache",
+      "category": "retrieval",
+      "summary": "加速长上下文自回归推理的键值缓存槽。",
+      "keywords": [
+        "kv缓存",
+        "kv-cache",
+        "推理加速",
+        "prefix"
+      ]
+    },
+    {
+      "id": "agent-loop",
+      "name": "Agent 自主回路",
+      "en": "Agent Loop",
+      "category": "agents",
+      "summary": "规划、行动、观察与反思的持续智能体闭环。",
+      "keywords": [
+        "agent",
+        "智能体",
+        "react",
+        "自主循环"
+      ]
+    },
+    {
+      "id": "tool-call",
+      "name": "工具调用",
+      "en": "Tool Call",
+      "category": "agents",
+      "summary": "模型按结构化契约触发外部函数与工具。",
+      "keywords": [
+        "工具调用",
+        "function-calling",
+        "tool",
+        "插件调用"
+      ]
+    },
+    {
+      "id": "mcp-bridge",
+      "name": "MCP 协议桥",
+      "en": "MCP Bridge",
+      "category": "agents",
+      "summary": "连接大模型与外部数据源/工具的标准上下文协议。",
+      "keywords": [
+        "mcp",
+        "协议桥",
+        "上下文协议",
+        "连接器"
+      ]
+    },
+    {
+      "id": "prompt-card",
+      "name": "提示词模板",
+      "en": "Prompt Template",
+      "category": "agents",
+      "summary": "带变量占位与系统角色约束的结构化 Prompt。",
+      "keywords": [
+        "提示词",
+        "prompt",
+        "模板",
+        "system-prompt"
+      ]
+    },
+    {
+      "id": "reasoning-chain",
+      "name": "思维链推理",
+      "en": "Chain of Thought",
+      "category": "agents",
+      "summary": "多步分解推理与中间验证步骤链条。",
+      "keywords": [
+        "思维链",
+        "cot",
+        "推理",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "model-router",
+      "name": "模型路由器",
+      "en": "Model Router",
+      "category": "agents",
+      "summary": "按任务难度与成本动态路由至大小模型。",
+      "keywords": [
+        "模型路由",
+        "router",
+        "moe",
+        "动态分流"
+      ]
+    },
+    {
+      "id": "guardrail-shield",
+      "name": "安全护栏",
+      "en": "AI Guardrail",
+      "category": "eval",
+      "summary": "拦截越狱注入与不当输出的内容安全护栏。",
+      "keywords": [
+        "护栏",
+        "guardrail",
+        "安全对齐",
+        "内容审核"
+      ]
+    },
+    {
+      "id": "eval-bench",
+      "name": "基准评测",
+      "en": "Eval Benchmark",
+      "category": "eval",
+      "summary": "多维度指标打分与模型能力排行榜评测。",
+      "keywords": [
+        "评测",
+        "eval",
+        "benchmark",
+        "打分"
+      ]
+    },
+    {
+      "id": "hallucination-check",
+      "name": "事实核查",
+      "en": "Fact Check",
+      "category": "eval",
+      "summary": "校验模型陈述与引用来源一致性的核验器。",
+      "keywords": [
+        "幻觉检测",
+        "事实核查",
+        "grounding",
+        "verify"
+      ]
+    },
+    {
+      "id": "quantization-bit",
+      "name": "量化压缩",
+      "en": "Model Quantization",
+      "category": "eval",
+      "summary": "将 FP16 权重压缩为 INT8/INT4 低比特部署。",
+      "keywords": [
+        "量化",
+        "quantization",
+        "int4",
+        "模型压缩"
+      ]
+    },
+    {
+      "id": "latency-meter",
+      "name": "首字延迟表",
+      "en": "TTFT Latency Meter",
+      "category": "eval",
+      "summary": "监控首字响应延迟 TTFT 与吞吐速率仪表。",
+      "keywords": [
+        "延迟",
+        "ttft",
+        "吞吐",
+        "性能监控"
+      ]
+    },
+    {
+      "id": "human-in-loop",
+      "name": "人工审核环",
+      "en": "Human in the Loop",
+      "category": "eval",
+      "summary": "在关键节点引入人工复核与反馈强化。",
+      "keywords": [
+        "人工审核",
+        "hitl",
+        "rlhf",
+        "反馈回路"
+      ]
+    }
+  ]
+}

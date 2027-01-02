@@ -1,0 +1,48 @@
+{
+  "name": "starter-frameworks",
+  "version": "1.0.0",
+  "api": 4,
+  "icon": "layout-grid",
+  "color": "#0284c7",
+  "description": "商业与工程架构起步库：一键在画布原子生成 SWOT 矩阵、C4 上下文架构、微服务三层架构、四泳道交互流程、敏捷五列看板、PDCA 闭环、商业模式画布 BMC 与 5-Why 根因链。",
+  "permissions": [
+    "add_nodes",
+    "add_edges"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "starter-frameworks.open",
+        "title": "打开商业与架构起步库",
+        "description": "一键向当前画布插入 8 套高频商业策略与系统架构起步框架",
+        "permissions": ["add_nodes", "add_edges"]
+      }
+    ],
+    "widgets": [
+      {
+        "id": "starter-frameworks-rail",
+        "title": "架构起步库",
+        "description": "左侧栏一键打开 8 套高频商业与工程框架生成器",
+        "slot": "left_rail",
+        "editors": ["diagram"],
+        "icon": "layout-grid",
+        "ui": {
+          "type": "card",
+          "title": "高频起步框架",
+          "compact": true,
+          "children": [
+            {
+              "type": "button",
+              "id": "open-fw",
+              "label": "8 套商业/架构起步图",
+              "icon": "layout-grid",
+              "tooltip": "SWOT、C4、微服务、泳道图、敏捷看板、PDCA、BMC 与 5-Why 根因链",
+              "variant": "primary",
+              "action": { "type": "run_script_panel" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "root": {
+    "id": 1,
+    "text": "学术论文写作大纲",
+    "note": "先搭骨架与图表清单，再逐节填正文。",
+    "sticker": {
+      "icon": "BookOpen",
+      "color": {
+        "r": 0.0588,
+        "g": 0.4627,
+        "b": 0.4314,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "Abstract & Introduction",
+        "marker": "one",
+        "children": [
+          {
+            "id": 3,
+            "text": "研究痛点与现有局限",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "本文核心洞察（Insight）",
+            "children": []
+          },
+          {
+            "id": 5,
+            "text": "三点主要贡献列表",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "Related Work",
+        "children": [
+          {
+            "id": 7,
+            "text": "方向 A 演进脉络",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "方向 B 对比与差异定位",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "Methodology 方法论",
+        "marker": "two",
+        "children": [
+          {
+            "id": 10,
+            "text": "问题形式化定义与符号表",
+            "children": []
+          },
+          {
+            "id": 11,
+            "text": "核心架构与算法伪代码",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "复杂度与理论分析",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "text": "Experiments 实验验证",
+        "marker": "three",
+        "children": [
+          {
+            "id": 14,
+            "text": "数据集、基线与评测指标",
+            "children": []
+          },
+          {
+            "id": 15,
+            "text": "主实验性能对比表",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "消融实验（Ablation）与案例",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "text": "Conclusion & Limitations",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 18,
+            "text": "核心结论总结",
+            "children": []
+          },
+          {
+            "id": 19,
+            "text": "局限性与未来工作",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "rounded",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 4,
+      "to": 14,
+      "label": "实验验证贡献"
+    }
+  ]
+}

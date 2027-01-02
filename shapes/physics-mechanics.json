@@ -1,0 +1,691 @@
+{
+  "format": 1,
+  "id": "physics-mechanics",
+  "name": "物理力学与光学图形",
+  "en": "Physics & Optics Shapes",
+  "tagline": "斜面、滑轮、透镜与磁场：一键画规范物理题图。",
+  "summary": "26 个原创物理教学与实验矢量图形，涵盖经典力学、几何光学、电磁场与热学测量装置，适合课件、试卷与科普绘图。",
+  "description": "面向中学与大学物理教学、实验报告、试卷插图与科普笔记打造的 26 个原创节点轮廓图形。包含光滑斜面、滑轮、弹簧、单摆、小车、凸凹透镜、三棱镜、双缝、极板、气缸活塞与天平等常用物理模型。",
+  "note": "全部轮廓为原创通用物理示意图语汇，MIT 许可发布。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "atom",
+  "color": "#0891b2",
+  "categories": [
+    {
+      "id": "mechanics",
+      "name": "经典力学",
+      "en": "Classical Mechanics",
+      "color": "#2563eb",
+      "description": "斜面、滑块、滑轮、弹簧、单摆、杠杆与小车。"
+    },
+    {
+      "id": "optics",
+      "name": "几何光学",
+      "en": "Optics & Waves",
+      "color": "#0891b2",
+      "description": "凸凹透镜、平面镜、三棱镜、光源、光屏与双缝。"
+    },
+    {
+      "id": "em",
+      "name": "电磁与场",
+      "en": "Electromagnetism",
+      "color": "#7c3aed",
+      "description": "条形磁铁、平行极板、线圈螺线管与粒子场区。"
+    },
+    {
+      "id": "thermo-meas",
+      "name": "热学与测量",
+      "en": "Thermo & Lab",
+      "color": "#d97706",
+      "description": "气缸活塞、U 形管、天平、量尺与坐标系。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "physics-mechanics/block-mass",
+      "name": "物块滑块",
+      "en": "Mass Block",
+      "category": "mechanics",
+      "w": 116,
+      "h": 90,
+      "paths": [
+        "M 18 12 H 98 Q 104 12 104 18 V 72 Q 104 78 98 78 H 18 Q 12 78 12 72 V 18 Q 12 12 18 12 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.38,
+        "w": 0.76,
+        "h": 0.26
+      },
+      "keywords": [
+        "物块",
+        "滑块",
+        "质量m",
+        "力学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/inclined-ramp",
+      "name": "光滑斜面",
+      "en": "Inclined Plane",
+      "category": "mechanics",
+      "w": 160,
+      "h": 108,
+      "paths": [
+        "M 12 96 L 148 96 L 148 16 Z"
+      ],
+      "text": {
+        "x": 0.45,
+        "y": 0.62,
+        "w": 0.42,
+        "h": 0.24
+      },
+      "keywords": [
+        "斜面",
+        "倾角",
+        "力学",
+        "斜坡"
+      ]
+    },
+    {
+      "id": "physics-mechanics/fixed-pulley",
+      "name": "定滑轮",
+      "en": "Fixed Pulley",
+      "category": "mechanics",
+      "w": 104,
+      "h": 112,
+      "paths": [
+        "M 28 8 H 76 V 18 H 28 Z",
+        "M 52 18 H 52 Q 56 18 56 22 V 44 Q 56 48 52 48 H 52 Q 48 48 48 44 V 22 Q 48 18 52 18 Z",
+        "M 26 54 A 26 26 0 1 1 78 54 A 26 26 0 1 1 26 54 Z",
+        "M 45 54 A 7 7 0 1 1 59 54 A 7 7 0 1 1 45 54 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.76,
+        "w": 0.8,
+        "h": 0.2
+      },
+      "keywords": [
+        "定滑轮",
+        "滑轮",
+        "绳子",
+        "拉力"
+      ]
+    },
+    {
+      "id": "physics-mechanics/movable-pulley",
+      "name": "动滑轮",
+      "en": "Movable Pulley",
+      "category": "mechanics",
+      "w": 104,
+      "h": 116,
+      "paths": [
+        "M 26 44 A 26 26 0 1 1 78 44 A 26 26 0 1 1 26 44 Z",
+        "M 45 44 A 7 7 0 1 1 59 44 A 7 7 0 1 1 45 44 Z",
+        "M 52 44 H 52 Q 56 44 56 48 V 72 Q 56 76 52 76 H 52 Q 48 76 48 72 V 48 Q 48 44 52 44 Z",
+        "M 36 74 H 68 V 90 H 36 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.78,
+        "w": 0.8,
+        "h": 0.18
+      },
+      "keywords": [
+        "动滑轮",
+        "滑轮组",
+        "省力",
+        "力学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/spring-oscillator",
+      "name": "弹簧振子",
+      "en": "Spring Oscillator",
+      "category": "mechanics",
+      "w": 168,
+      "h": 86,
+      "paths": [
+        "M 8 14 H 22 V 72 H 8 Z",
+        "M 22 43 L 36 22 L 50 64 L 64 22 L 78 64 L 92 22 L 106 43 L 92 30 L 78 56 L 64 30 L 50 56 L 36 30 Z",
+        "M 112 20 H 152 Q 158 20 158 26 V 60 Q 158 66 152 66 H 112 Q 106 66 106 60 V 26 Q 106 20 112 20 Z"
+      ],
+      "text": {
+        "x": 0.65,
+        "y": 0.34,
+        "w": 0.28,
+        "h": 0.32
+      },
+      "keywords": [
+        "弹簧",
+        "振子",
+        "简谐振动",
+        "胡克定律"
+      ]
+    },
+    {
+      "id": "physics-mechanics/pendulum",
+      "name": "单摆球",
+      "en": "Simple Pendulum",
+      "category": "mechanics",
+      "w": 110,
+      "h": 126,
+      "paths": [
+        "M 22 8 H 88 V 18 H 22 Z",
+        "M 52 18 L 58 18 L 76 76 L 70 78 Z",
+        "M 60 86 A 16 16 0 1 1 92 86 A 16 16 0 1 1 60 86 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.78,
+        "w": 0.56,
+        "h": 0.18
+      },
+      "keywords": [
+        "单摆",
+        "周期",
+        "摆球",
+        "重力"
+      ]
+    },
+    {
+      "id": "physics-mechanics/lever-fulcrum",
+      "name": "杠杆与支点",
+      "en": "Lever & Fulcrum",
+      "category": "mechanics",
+      "w": 168,
+      "h": 96,
+      "paths": [
+        "M 16 26 H 152 Q 156 26 156 30 V 34 Q 156 38 152 38 H 16 Q 12 38 12 34 V 30 Q 12 26 16 26 Z",
+        "M 84 38 L 102 72 L 66 72 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.74,
+        "w": 0.8,
+        "h": 0.22
+      },
+      "keywords": [
+        "杠杆",
+        "力矩",
+        "支点",
+        "平衡"
+      ]
+    },
+    {
+      "id": "physics-mechanics/lab-cart",
+      "name": "力学小车",
+      "en": "Dynamics Cart",
+      "category": "mechanics",
+      "w": 152,
+      "h": 96,
+      "paths": [
+        "M 22 16 H 130 Q 138 16 138 24 V 52 Q 138 60 130 60 H 22 Q 14 60 14 52 V 24 Q 14 16 22 16 Z",
+        "M 28 68 A 14 14 0 1 1 56 68 A 14 14 0 1 1 28 68 Z",
+        "M 96 68 A 14 14 0 1 1 124 68 A 14 14 0 1 1 96 68 Z"
+      ],
+      "text": {
+        "x": 0.14,
+        "y": 0.22,
+        "w": 0.72,
+        "h": 0.32
+      },
+      "keywords": [
+        "小车",
+        "牛顿第二定律",
+        "碰撞",
+        "动量"
+      ]
+    },
+    {
+      "id": "physics-mechanics/convex-lens",
+      "name": "凸透镜",
+      "en": "Convex Lens",
+      "category": "optics",
+      "w": 96,
+      "h": 148,
+      "paths": [
+        "M 48 12 C 74 44 74 104 48 136 C 22 104 22 44 48 12 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.4,
+        "w": 0.8,
+        "h": 0.2
+      },
+      "keywords": [
+        "凸透镜",
+        "会聚透镜",
+        "成像",
+        "光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/concave-lens",
+      "name": "凹透镜",
+      "en": "Concave Lens",
+      "category": "optics",
+      "w": 96,
+      "h": 148,
+      "paths": [
+        "M 24 12 H 72 C 56 48 56 100 72 136 H 24 C 40 100 40 48 24 12 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.4,
+        "w": 0.8,
+        "h": 0.2
+      },
+      "keywords": [
+        "凹透镜",
+        "发散透镜",
+        "折射",
+        "光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/plane-mirror",
+      "name": "平面镜",
+      "en": "Plane Mirror",
+      "category": "optics",
+      "w": 72,
+      "h": 144,
+      "paths": [
+        "M 24 10 H 38 V 134 H 24 Z",
+        "M 38 16 H 50 V 128 H 38 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.42,
+        "w": 0.84,
+        "h": 0.18
+      },
+      "keywords": [
+        "平面镜",
+        "反射",
+        "虚像",
+        "光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/optical-prism",
+      "name": "三棱镜",
+      "en": "Optical Prism",
+      "category": "optics",
+      "w": 136,
+      "h": 120,
+      "paths": [
+        "M 68 12 L 124 106 L 12 106 Z"
+      ],
+      "text": {
+        "x": 0.22,
+        "y": 0.62,
+        "w": 0.56,
+        "h": 0.24
+      },
+      "keywords": [
+        "三棱镜",
+        "色散",
+        "折射率",
+        "光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/light-source",
+      "name": "平行光源",
+      "en": "Light Source",
+      "category": "optics",
+      "w": 132,
+      "h": 90,
+      "paths": [
+        "M 20 22 H 66 Q 74 22 74 30 V 60 Q 74 68 66 68 H 20 Q 12 68 12 60 V 30 Q 12 22 20 22 Z",
+        "M 74 28 L 116 16 L 116 74 L 74 62 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.34,
+        "w": 0.42,
+        "h": 0.32
+      },
+      "keywords": [
+        "光源",
+        "激光器",
+        "平行光",
+        "光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/optical-screen",
+      "name": "光屏接收板",
+      "en": "Optical Screen",
+      "category": "optics",
+      "w": 92,
+      "h": 140,
+      "paths": [
+        "M 34 10 H 58 V 112 H 34 Z",
+        "M 16 112 H 76 V 126 H 16 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.36,
+        "w": 0.8,
+        "h": 0.24
+      },
+      "keywords": [
+        "光屏",
+        "实像",
+        "干涉条纹",
+        "光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/double-slit",
+      "name": "双缝挡板",
+      "en": "Double Slit Barrier",
+      "category": "optics",
+      "w": 80,
+      "h": 148,
+      "paths": [
+        "M 30 10 H 50 V 50 H 30 Z",
+        "M 30 62 H 50 V 86 H 30 Z",
+        "M 30 98 H 50 V 138 H 30 Z"
+      ],
+      "text": {
+        "x": 0.08,
+        "y": 0.44,
+        "w": 0.84,
+        "h": 0.14
+      },
+      "keywords": [
+        "双缝",
+        "杨氏干涉",
+        "衍射",
+        "波动光学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/bar-magnet",
+      "name": "条形磁铁 N/S",
+      "en": "Bar Magnet",
+      "category": "em",
+      "w": 160,
+      "h": 72,
+      "paths": [
+        "M 10 14 H 80 V 58 H 10 Z",
+        "M 80 14 H 150 V 58 H 80 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.38,
+        "w": 0.76,
+        "h": 0.26
+      },
+      "keywords": [
+        "磁铁",
+        "南北极",
+        "磁场",
+        "电磁"
+      ]
+    },
+    {
+      "id": "physics-mechanics/capacitor-plates",
+      "name": "平行板电场",
+      "en": "Parallel Plate Field",
+      "category": "em",
+      "w": 152,
+      "h": 108,
+      "paths": [
+        "M 16 14 H 136 V 28 H 16 Z",
+        "M 16 80 H 136 V 94 H 16 Z",
+        "M 44 34 L 52 34 L 52 62 L 58 62 L 48 74 L 38 62 L 44 62 Z",
+        "M 100 34 L 108 34 L 108 62 L 114 62 L 104 74 L 94 62 L 100 62 Z"
+      ],
+      "text": {
+        "x": 0.2,
+        "y": 0.4,
+        "w": 0.6,
+        "h": 0.22
+      },
+      "keywords": [
+        "匀强电场",
+        "平行极板",
+        "带电粒子",
+        "静电场"
+      ]
+    },
+    {
+      "id": "physics-mechanics/solenoid-coil",
+      "name": "螺线管线圈",
+      "en": "Solenoid Coil",
+      "category": "em",
+      "w": 164,
+      "h": 88,
+      "paths": [
+        "M 26 22 H 138 Q 148 22 148 32 V 56 Q 148 66 138 66 H 26 Q 16 66 16 56 V 32 Q 16 22 26 22 Z",
+        "M 40 12 H 40 Q 46 12 46 18 V 70 Q 46 76 40 76 H 40 Q 34 76 34 70 V 18 Q 34 12 40 12 Z",
+        "M 66 12 H 66 Q 72 12 72 18 V 70 Q 72 76 66 76 H 66 Q 60 76 60 70 V 18 Q 60 12 66 12 Z",
+        "M 92 12 H 92 Q 98 12 98 18 V 70 Q 98 76 92 76 H 92 Q 86 76 86 70 V 18 Q 86 12 92 12 Z",
+        "M 118 12 H 118 Q 124 12 124 18 V 70 Q 124 76 118 76 H 118 Q 112 76 112 70 V 18 Q 112 12 118 12 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.38,
+        "w": 0.76,
+        "h": 0.26
+      },
+      "keywords": [
+        "螺线管",
+        "电磁感应",
+        "法拉第",
+        "线圈"
+      ]
+    },
+    {
+      "id": "physics-mechanics/magnetic-zone",
+      "name": "匀强磁场区域",
+      "en": "Magnetic Field Region",
+      "category": "em",
+      "w": 152,
+      "h": 108,
+      "paths": [
+        "M 20 10 H 132 Q 142 10 142 20 V 88 Q 142 98 132 98 H 20 Q 10 98 10 88 V 20 Q 10 10 20 10 Z",
+        "M 36 34 A 6 6 0 1 1 48 34 A 6 6 0 1 1 36 34 Z",
+        "M 104 34 A 6 6 0 1 1 116 34 A 6 6 0 1 1 104 34 Z",
+        "M 36 74 A 6 6 0 1 1 48 74 A 6 6 0 1 1 36 74 Z",
+        "M 104 74 A 6 6 0 1 1 116 74 A 6 6 0 1 1 104 74 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.38,
+        "w": 0.76,
+        "h": 0.26
+      },
+      "keywords": [
+        "匀强磁场",
+        "洛伦兹力",
+        "磁感应强度",
+        "磁场区"
+      ]
+    },
+    {
+      "id": "physics-mechanics/charged-particle",
+      "name": "带电粒子",
+      "en": "Charged Particle",
+      "category": "em",
+      "w": 96,
+      "h": 96,
+      "paths": [
+        "M 24 38 A 24 24 0 1 1 72 38 A 24 24 0 1 1 24 38 Z",
+        "M 44 24 H 52 V 52 H 44 Z",
+        "M 34 34 H 62 V 42 H 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.72,
+        "w": 0.8,
+        "h": 0.22
+      },
+      "keywords": [
+        "正电荷",
+        "离子",
+        "粒子",
+        "电场"
+      ]
+    },
+    {
+      "id": "physics-mechanics/gas-piston",
+      "name": "气缸与活塞",
+      "en": "Gas Cylinder & Piston",
+      "category": "thermo-meas",
+      "w": 148,
+      "h": 104,
+      "paths": [
+        "M 12 16 H 120 V 88 H 12 Z",
+        "M 82 22 H 98 V 82 H 82 Z",
+        "M 98 46 H 138 V 58 H 98 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.36,
+        "w": 0.44,
+        "h": 0.3
+      },
+      "keywords": [
+        "气缸",
+        "活塞",
+        "理想气体",
+        "热力学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/u-manometer",
+      "name": "U 形压强计",
+      "en": "U-Tube Manometer",
+      "category": "thermo-meas",
+      "w": 112,
+      "h": 132,
+      "paths": [
+        "M 20 14 H 38 V 88 C 38 102 74 102 74 88 V 14 H 92 V 88 C 92 120 20 120 20 88 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.4,
+        "w": 0.76,
+        "h": 0.24
+      },
+      "keywords": [
+        "u形管",
+        "压强计",
+        "液柱",
+        "流体力学"
+      ]
+    },
+    {
+      "id": "physics-mechanics/balance-scale",
+      "name": "托盘天平",
+      "en": "Balance Scale",
+      "category": "thermo-meas",
+      "w": 152,
+      "h": 108,
+      "paths": [
+        "M 46 86 H 106 V 98 H 46 Z",
+        "M 72 24 H 80 V 86 H 72 Z",
+        "M 24 26 H 128 Q 132 26 132 30 V 30 Q 132 34 128 34 H 24 Q 20 34 20 30 V 30 Q 20 26 24 26 Z",
+        "M 14 52 L 50 52 L 44 64 L 20 64 Z",
+        "M 102 52 L 138 52 L 132 64 L 108 64 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.68,
+        "w": 0.76,
+        "h": 0.2
+      },
+      "keywords": [
+        "天平",
+        "称量",
+        "质量",
+        "实验仪器"
+      ]
+    },
+    {
+      "id": "physics-mechanics/ruler-scale",
+      "name": "刻度直尺",
+      "en": "Graduated Ruler",
+      "category": "thermo-meas",
+      "w": 168,
+      "h": 64,
+      "paths": [
+        "M 14 14 H 154 Q 158 14 158 18 V 46 Q 158 50 154 50 H 14 Q 10 50 10 46 V 18 Q 10 14 14 14 Z",
+        "M 30 14 H 34 V 28 H 30 Z",
+        "M 54 14 H 58 V 24 H 54 Z",
+        "M 78 14 H 82 V 30 H 78 Z",
+        "M 102 14 H 106 V 24 H 102 Z",
+        "M 126 14 H 130 V 28 H 126 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.5,
+        "w": 0.76,
+        "h": 0.34
+      },
+      "keywords": [
+        "刻度尺",
+        "测量",
+        "长度",
+        "位移"
+      ]
+    },
+    {
+      "id": "physics-mechanics/wave-generator",
+      "name": "波形发生器",
+      "en": "Wave Generator",
+      "category": "thermo-meas",
+      "w": 148,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 128 Q 138 10 138 20 V 80 Q 138 90 128 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 28 20 H 90 Q 96 20 96 26 V 48 Q 96 54 90 54 H 28 Q 22 54 22 48 V 26 Q 22 20 28 20 Z",
+        "M 106 29 A 8 8 0 1 1 122 29 A 8 8 0 1 1 106 29 Z",
+        "M 108 47 A 6 6 0 1 1 120 47 A 6 6 0 1 1 108 47 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "信号源",
+        "示波器",
+        "波形",
+        "频率"
+      ]
+    },
+    {
+      "id": "physics-mechanics/coord-axis",
+      "name": "直角坐标系",
+      "en": "Cartesian Axes",
+      "category": "thermo-meas",
+      "w": 132,
+      "h": 116,
+      "paths": [
+        "M 24 96 L 24 22 L 16 22 L 28 8 L 40 22 L 32 22 L 32 88 L 108 88 L 108 80 L 122 92 L 108 104 L 108 96 Z"
+      ],
+      "text": {
+        "x": 0.32,
+        "y": 0.32,
+        "w": 0.56,
+        "h": 0.34
+      },
+      "keywords": [
+        "坐标系",
+        "x轴",
+        "y轴",
+        "受力分解"
+      ]
+    }
+  ]
+}

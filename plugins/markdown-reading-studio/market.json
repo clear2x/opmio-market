@@ -1,0 +1,27 @@
+{
+  "name": "文档排版与护眼台",
+  "author": "opmio-market",
+  "category": "着色",
+  "categoryKey": "color",
+  "icon": "type",
+  "color": "#0d9488",
+  "license": "MIT",
+  "description": "在 Markdown 底部居中提供紧凑的字号步进与纸张纹路快切，并在工作台内置 6 套高频阅读写作预设（学术精校、深夜沉浸、康奈尔课堂笔记、技术代码文档、杂志书稿、极简演示），一键联动切换主题、纸张、排版字体与字号。",
+  "permissions": [
+    {
+      "key": "write_markdown",
+      "title": "修改 Markdown 文档",
+      "detail": "切换当前 Markdown 文档的背景纸张纹路与排版字体风格"
+    },
+    {
+      "key": "ui_control",
+      "title": "控制界面与主题",
+      "detail": "套用场景预设时联动切换应用浅色/深色主题"
+    },
+    {
+      "key": "storage",
+      "title": "本地持久化存储",
+      "detail": "记住你最近使用的排版场景预设"
+    }
+  ]
+}

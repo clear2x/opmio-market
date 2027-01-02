@@ -1,0 +1,121 @@
+{
+  "root": {
+    "id": 1,
+    "text": "长篇小说创作总纲",
+    "sticker": {
+      "icon": "Feather",
+      "color": {
+        "r": 0.851,
+        "g": 0.4667,
+        "b": 0.0235,
+        "a": 1
+      }
+    },
+    "children": [
+      {
+        "id": 2,
+        "text": "世界观与核心规则",
+        "marker": "star",
+        "children": [
+          {
+            "id": 3,
+            "text": "时代背景与力量体系",
+            "children": []
+          },
+          {
+            "id": 4,
+            "text": "核心社会矛盾与代价法则",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "主线四幕剧情",
+        "marker": "one",
+        "children": [
+          {
+            "id": 6,
+            "text": "起 · 打破日常的激励事件",
+            "children": []
+          },
+          {
+            "id": 7,
+            "text": "承 · 试炼升级与盟友结识",
+            "children": []
+          },
+          {
+            "id": 8,
+            "text": "转 · 至暗时刻与真相反转",
+            "children": []
+          },
+          {
+            "id": 9,
+            "text": "合 · 终局对决与余韵回收",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "核心角色群像",
+        "marker": "two",
+        "children": [
+          {
+            "id": 11,
+            "text": "主角：欲望、缺陷与成长弧",
+            "children": []
+          },
+          {
+            "id": 12,
+            "text": "宿敌：镜像立场与动机",
+            "children": []
+          },
+          {
+            "id": 13,
+            "text": "关键配角与情感羁绊",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "text": "伏笔与爽点节奏",
+        "marker": "flag",
+        "children": [
+          {
+            "id": 15,
+            "text": "前三章黄金钩子",
+            "children": []
+          },
+          {
+            "id": 16,
+            "text": "中期伏笔埋设与回收表",
+            "children": []
+          },
+          {
+            "id": 17,
+            "text": "分卷高潮节点",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "frame": "pill",
+    "routing": "curve",
+    "width": 2,
+    "font_size": 14,
+    "bold": false,
+    "italic": false,
+    "background": "dots"
+  },
+  "relations": [
+    {
+      "from": 11,
+      "to": 8,
+      "label": "终局矛盾爆发"
+    }
+  ]
+}

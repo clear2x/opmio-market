@@ -32,6 +32,7 @@ function readJson(file) {
 // Curated gallery order; packs outside this list follow alphabetically.
 const PACK_ORDER = [
   'cloud-basic', 'flowchart', 'network-topology', 'devops-data', 'bpmn-core', 'science-figures',
+  'ai-architecture', 'aws-k8s-infra', 'uml-software', 'physics-mechanics',
   'circuit-symbols', 'home-plan', 'chemistry-lab', 'industry-scenes', 'ui-wireframe',
 ];
 

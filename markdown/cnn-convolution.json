@@ -1,0 +1,15 @@
+{
+  "id": "cnn-convolution",
+  "name": "卷积核滑窗提取",
+  "en": "CNN Convolution Kernel",
+  "summary": "动态演示 3×3 卷积核在输入特征图上滑动执行点积运算并生成输出特征图。",
+  "category": "人工智能",
+  "badge": "计算机视觉",
+  "language": "cnn-convolution",
+  "icon": "layout-grid",
+  "color": "#db2777",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: CNN 二维卷积核滑窗与特征图生成演示\nbadge: 计算机视觉\ngrid: false\nloop: 4.0\nparams:\n  stride: 1 [1..2]\ndraw:\n  - repeat(i, 5): rect(54 + i * 32, 54, 30, 30, surface, 4)\n  - repeat(i, 5): rect(54 + i * 32, 86, 30, 30, surface, 4)\n  - repeat(i, 5): rect(54 + i * 32, 118, 30, 30, surface, 4)\n  - repeat(i, 5): rect(54 + i * 32, 150, 30, 30, surface, 4)\n  - repeat(i, 5): rect(54 + i * 32, 182, 30, 30, surface, 4)\n  - rect(54 + mod(floor(t * 9), 3) * 32 * min(1, stride), 54 + floor(mod(floor(t * 9), 9) / 3) * 32, 94, 94, accent, 6)\n  - arrow(236, 130, 368, 130, violet, 2.2, 3×3 卷积点积)\n  - repeat(i, 3): rect(408 + i * 44, 72, 40, 40, emerald, 6)\n  - repeat(i, 3): rect(408 + i * 44, 116, 40, 40, emerald, 6)\n  - repeat(i, 3): rect(408 + i * 44, 160, 40, 40, emerald, 6)\n  - rect(408 + mod(floor(t * 9), 3) * 44, 72 + floor(mod(floor(t * 9), 9) / 3) * 44, 40, 40, amber, 6, Out)\n  - text(134, 232, 输入特征图 5×5, muted, 11.5, center)\n  - text(474, 232, 输出特征图 3×3, muted, 11.5, center)"
+}

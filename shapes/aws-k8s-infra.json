@@ -1,0 +1,717 @@
+{
+  "format": 1,
+  "id": "aws-k8s-infra",
+  "name": "云原生与 K8s 架构图形",
+  "en": "Cloud Native & K8s Shapes",
+  "tagline": "Pod、Ingress、Mesh 与可观测：画清现代云原生集群。",
+  "summary": "26 个原创云原生与 Kubernetes 架构节点图形，覆盖工作负载、服务网格、存储配置、边缘安全与弹性观测。",
+  "description": "面向 Kubernetes 集群拓扑、微服务部署方案、多区域容灾架构与 DevOps 运维文档的 26 个原创矢量节点图形。遵循闭合路径与底部标签区规范，与 Atlas 架构图标和云服务基础图形天然互补。",
+  "note": "全部轮廓为原创通用云原生与容器编排图形语汇，非任何厂商商标图标。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "server",
+  "color": "#0284c7",
+  "categories": [
+    {
+      "id": "workloads",
+      "name": "K8s 工作负载",
+      "en": "Workloads",
+      "color": "#0284c7",
+      "description": "Cluster、Pod、Deployment、StatefulSet 与 CronJob。"
+    },
+    {
+      "id": "networking",
+      "name": "服务与网络",
+      "en": "Networking & Mesh",
+      "color": "#7c3aed",
+      "description": "Service、Ingress、Mesh、VPC、子网与 NAT。"
+    },
+    {
+      "id": "storage-cfg",
+      "name": "存储与配置",
+      "en": "Storage & Config",
+      "color": "#059669",
+      "description": "PVC、ConfigMap、Secret、对象桶与镜像库。"
+    },
+    {
+      "id": "edge-sec",
+      "name": "边缘与安全",
+      "en": "Edge & Security",
+      "color": "#d97706",
+      "description": "CDN、WAF、DNS、Serverless 与事件总线。"
+    },
+    {
+      "id": "ops",
+      "name": "弹性与观测",
+      "en": "Scaling & Observability",
+      "color": "#e11d48",
+      "description": "HPA 自动扩缩、时序监控、日志与链路追踪。"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "aws-k8s-infra/k8s-cluster",
+      "name": "K8s 集群",
+      "en": "K8s Cluster",
+      "category": "workloads",
+      "w": 148,
+      "h": 104,
+      "paths": [
+        "M 39.68 8 L 108.32 8 L 140 52 L 108.32 96 L 39.68 96 L 8 52 Z",
+        "M 61 36 A 13 13 0 1 1 87 36 A 13 13 0 1 1 61 36 Z",
+        "M 69 36 A 5 5 0 1 1 79 36 A 5 5 0 1 1 69 36 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "k8s",
+        "集群",
+        "cluster",
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-pod",
+      "name": "Pod 胶囊",
+      "en": "Kubernetes Pod",
+      "category": "workloads",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 32 10 H 104 Q 126 10 126 32 V 66 Q 126 88 104 88 H 32 Q 10 88 10 66 V 32 Q 10 10 32 10 Z",
+        "M 34 24 H 58 V 46 H 34 Z",
+        "M 78 24 H 102 V 46 H 78 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "pod",
+        "容器组",
+        "工作负载",
+        "k8s"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-deployment",
+      "name": "Deployment 副本",
+      "en": "Deployment",
+      "category": "workloads",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 30 20 H 48 Q 52 20 52 24 V 40 Q 52 44 48 44 H 30 Q 26 44 26 40 V 24 Q 26 20 30 20 Z",
+        "M 61 20 H 79 Q 83 20 83 24 V 40 Q 83 44 79 44 H 61 Q 57 44 57 40 V 24 Q 57 20 61 20 Z",
+        "M 92 20 H 110 Q 114 20 114 24 V 40 Q 114 44 110 44 H 92 Q 88 44 88 40 V 24 Q 88 20 92 20 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "deployment",
+        "副本集",
+        "滚动更新",
+        "k8s"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-statefulset",
+      "name": "StatefulSet 有状态",
+      "en": "StatefulSet",
+      "category": "workloads",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 28 22 H 44 Q 48 22 48 26 V 42 Q 48 46 44 46 H 28 Q 24 46 24 42 V 26 Q 24 22 28 22 Z",
+        "M 62 22 H 78 Q 82 22 82 26 V 42 Q 82 46 78 46 H 62 Q 58 46 58 42 V 26 Q 58 22 62 22 Z",
+        "M 96 22 H 112 Q 116 22 116 26 V 42 Q 116 46 112 46 H 96 Q 92 46 92 42 V 26 Q 92 22 96 22 Z",
+        "M 26.5 50 H 113.5 Q 116 50 116 52.5 V 52.5 Q 116 55 113.5 55 H 26.5 Q 24 55 24 52.5 V 52.5 Q 24 50 26.5 50 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "statefulset",
+        "有状态",
+        "主从",
+        "k8s"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-daemonset",
+      "name": "DaemonSet 守护集",
+      "en": "DaemonSet",
+      "category": "workloads",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 32 34 A 10 10 0 1 1 52 34 A 10 10 0 1 1 32 34 Z",
+        "M 60 34 A 10 10 0 1 1 80 34 A 10 10 0 1 1 60 34 Z",
+        "M 88 34 A 10 10 0 1 1 108 34 A 10 10 0 1 1 88 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "daemonset",
+        "守护进程",
+        "节点代理",
+        "k8s"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-cronjob",
+      "name": "CronJob 定时任务",
+      "en": "CronJob",
+      "category": "workloads",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 78 Q 126 90 114 90 H 22 Q 10 90 10 78 V 22 Q 10 10 22 10 Z",
+        "M 52 35 A 16 16 0 1 1 84 35 A 16 16 0 1 1 52 35 Z",
+        "M 68 24 H 68 Q 70 24 70 26 V 35 Q 70 37 68 37 H 68 Q 66 37 66 35 V 26 Q 66 24 68 24 Z",
+        "M 68 33 H 76 Q 78 33 78 35 V 35 Q 78 37 76 37 H 68 Q 66 37 66 35 V 35 Q 66 33 68 33 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "cronjob",
+        "定时任务",
+        "批处理",
+        "job"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-service",
+      "name": "K8s Service",
+      "en": "Kubernetes Service",
+      "category": "networking",
+      "w": 140,
+      "h": 98,
+      "paths": [
+        "M 24 10 L 116 10 L 130 24 L 130 74 L 116 88 L 24 88 L 10 74 L 10 24 Z",
+        "M 37 34 A 7 7 0 1 1 51 34 A 7 7 0 1 1 37 34 Z",
+        "M 59 31 H 81 Q 84 31 84 34 V 34 Q 84 37 81 37 H 59 Q 56 37 56 34 V 34 Q 56 31 59 31 Z",
+        "M 89 34 A 7 7 0 1 1 103 34 A 7 7 0 1 1 89 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "service",
+        "服务发现",
+        "clusterip",
+        "k8s"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-ingress",
+      "name": "Ingress 入口网关",
+      "en": "Ingress Controller",
+      "category": "networking",
+      "w": 144,
+      "h": 98,
+      "paths": [
+        "M 20 10 H 124 Q 134 10 134 20 V 78 Q 134 88 124 88 H 20 Q 10 88 10 78 V 20 Q 10 10 20 10 Z",
+        "M 28 28 L 56 28 L 56 21 L 74 34 L 56 47 L 56 40 L 28 40 Z",
+        "M 84 20 H 116 V 48 H 84 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "ingress",
+        "入口",
+        "反向代理",
+        "nginx"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/service-mesh",
+      "name": "Service Mesh 边车",
+      "en": "Service Mesh Sidecar",
+      "category": "networking",
+      "w": 144,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 122 Q 134 10 134 22 V 76 Q 134 88 122 88 H 22 Q 10 88 10 76 V 22 Q 10 10 22 10 Z",
+        "M 28 20 H 78 Q 84 20 84 26 V 46 Q 84 52 78 52 H 28 Q 22 52 22 46 V 26 Q 22 20 28 20 Z",
+        "M 96 20 H 114 Q 120 20 120 26 V 46 Q 120 52 114 52 H 96 Q 90 52 90 46 V 26 Q 90 20 96 20 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "service-mesh",
+        "istio",
+        "envoy",
+        "sidecar"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/vpc-network",
+      "name": "VPC 专有网络",
+      "en": "VPC Network",
+      "category": "networking",
+      "w": 148,
+      "h": 100,
+      "paths": [
+        "M 24 10 H 124 Q 138 10 138 24 V 76 Q 138 90 124 90 H 24 Q 10 90 10 76 V 24 Q 10 10 24 10 Z",
+        "M 28 20 H 64 Q 70 20 70 26 V 44 Q 70 50 64 50 H 28 Q 22 50 22 44 V 26 Q 22 20 28 20 Z",
+        "M 84 20 H 120 Q 126 20 126 26 V 44 Q 126 50 120 50 H 84 Q 78 50 78 44 V 26 Q 78 20 84 20 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "vpc",
+        "专有网络",
+        "隔离网段",
+        "云网络"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/subnet-zone",
+      "name": "可用区子网",
+      "en": "Availability Subnet",
+      "category": "networking",
+      "w": 144,
+      "h": 98,
+      "paths": [
+        "M 18 10 H 126 Q 134 10 134 18 V 80 Q 134 88 126 88 H 18 Q 10 88 10 80 V 18 Q 10 10 18 10 Z",
+        "M 22 20 H 122 V 50 H 22 Z",
+        "M 34 31 H 110 Q 114 31 114 35 V 35 Q 114 39 110 39 H 34 Q 30 39 30 35 V 35 Q 30 31 34 31 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "子网",
+        "subnet",
+        "可用区",
+        "az"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/nat-gateway",
+      "name": "NAT 网关",
+      "en": "NAT Gateway",
+      "category": "networking",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 76 Q 126 88 114 88 H 22 Q 10 88 10 76 V 22 Q 10 10 22 10 Z",
+        "M 30 30 L 72 30 L 72 24 L 86 33 L 72 42 L 72 36 L 30 36 Z",
+        "M 106 46 L 64 46 L 64 40 L 50 49 L 64 58 L 64 52 L 106 52 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "nat",
+        "出网网关",
+        "地址转换",
+        "云网络"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-pvc",
+      "name": "PVC 持久卷",
+      "en": "Persistent Volume",
+      "category": "storage-cfg",
+      "w": 128,
+      "h": 108,
+      "paths": [
+        "M 14 22 V 86 C 14 102.2 114 102.2 114 86 V 22 C 114 32.8 14 32.8 14 22 Z",
+        "M 14 22 A 50 12 0 1 1 114 22 A 50 12 0 1 1 14 22 Z",
+        "M 48 42 H 80 Q 84 42 84 46 V 54 Q 84 58 80 58 H 48 Q 44 58 44 54 V 46 Q 44 42 48 42 Z"
+      ],
+      "text": {
+        "x": 0.12,
+        "y": 0.65,
+        "w": 0.76,
+        "h": 0.24
+      },
+      "keywords": [
+        "pvc",
+        "pv",
+        "持久卷",
+        "云盘"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-configmap",
+      "name": "ConfigMap 配置",
+      "en": "ConfigMap",
+      "category": "storage-cfg",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 116 Q 126 10 126 20 V 80 Q 126 90 116 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 29.5 24 H 56.5 Q 60 24 60 27.5 V 27.5 Q 60 31 56.5 31 H 29.5 Q 26 31 26 27.5 V 27.5 Q 26 24 29.5 24 Z",
+        "M 71.5 24 H 106.5 Q 110 24 110 27.5 V 27.5 Q 110 31 106.5 31 H 71.5 Q 68 31 68 27.5 V 27.5 Q 68 24 71.5 24 Z",
+        "M 29.5 38 H 48.5 Q 52 38 52 41.5 V 41.5 Q 52 45 48.5 45 H 29.5 Q 26 45 26 41.5 V 41.5 Q 26 38 29.5 38 Z",
+        "M 63.5 38 H 106.5 Q 110 38 110 41.5 V 41.5 Q 110 45 106.5 45 H 63.5 Q 60 45 60 41.5 V 41.5 Q 60 38 63.5 38 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "configmap",
+        "配置中心",
+        "yaml",
+        "环境变量"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/k8s-secret",
+      "name": "Secret 密钥库",
+      "en": "Secret Vault",
+      "category": "storage-cfg",
+      "w": 132,
+      "h": 102,
+      "paths": [
+        "M 24 10 H 108 Q 120 10 120 22 V 80 Q 120 92 108 92 H 24 Q 12 92 12 80 V 22 Q 12 10 24 10 Z",
+        "M 49 32 H 83 Q 88 32 88 37 V 51 Q 88 56 83 56 H 49 Q 44 56 44 51 V 37 Q 44 32 49 32 Z",
+        "M 62 18 H 70 Q 78 18 78 26 V 26 Q 78 34 70 34 H 62 Q 54 34 54 26 V 26 Q 54 18 62 18 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "secret",
+        "密钥",
+        "kms",
+        "凭据"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/object-bucket",
+      "name": "对象存储桶",
+      "en": "Object Bucket",
+      "category": "storage-cfg",
+      "w": 128,
+      "h": 104,
+      "paths": [
+        "M 20 22 L 108 22 L 96 92 L 32 92 Z",
+        "M 20 22 A 44 10 0 1 1 108 22 A 44 10 0 1 1 20 22 Z"
+      ],
+      "text": {
+        "x": 0.18,
+        "y": 0.54,
+        "w": 0.64,
+        "h": 0.28
+      },
+      "keywords": [
+        "对象存储",
+        "s3",
+        "r2",
+        "oss"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/container-registry",
+      "name": "镜像仓库",
+      "en": "Container Registry",
+      "category": "storage-cfg",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 120 Q 130 10 130 20 V 80 Q 130 90 120 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 26 28 H 50 V 48 H 26 Z",
+        "M 58 28 H 82 V 48 H 58 Z",
+        "M 90 28 H 114 V 48 H 90 Z",
+        "M 42 16 H 66 V 28 H 42 Z",
+        "M 74 16 H 98 V 28 H 74 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "镜像仓库",
+        "docker",
+        "harbor",
+        "oci"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/cdn-edge",
+      "name": "CDN 边缘节点",
+      "en": "CDN Edge PoP",
+      "category": "edge-sec",
+      "w": 140,
+      "h": 100,
+      "paths": [
+        "M 24 10 H 116 Q 130 10 130 24 V 76 Q 130 90 116 90 H 24 Q 10 90 10 76 V 24 Q 10 10 24 10 Z",
+        "M 55 35 A 15 15 0 1 1 85 35 A 15 15 0 1 1 55 35 Z",
+        "M 30 35 A 6 6 0 1 1 42 35 A 6 6 0 1 1 30 35 Z",
+        "M 98 35 A 6 6 0 1 1 110 35 A 6 6 0 1 1 98 35 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "cdn",
+        "边缘计算",
+        "cloudflare",
+        "加速"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/waf-firewall",
+      "name": "WAF 防火墙",
+      "en": "WAF Shield",
+      "category": "edge-sec",
+      "w": 124,
+      "h": 112,
+      "paths": [
+        "M 62 8 L 112 23.36 V 59.84 C 112 84.80000000000001 82 98.24 62 104 C 42 98.24 12 84.80000000000001 12 59.84 V 23.36 Z",
+        "M 36 32 H 88 V 42 H 36 Z",
+        "M 36 46 H 60 V 56 H 36 Z",
+        "M 64 46 H 88 V 56 H 64 Z"
+      ],
+      "text": {
+        "x": 0.14,
+        "y": 0.62,
+        "w": 0.72,
+        "h": 0.24
+      },
+      "keywords": [
+        "waf",
+        "防火墙",
+        "安全防护",
+        "ddos"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/dns-resolver",
+      "name": "DNS 域名解析",
+      "en": "DNS Resolver",
+      "category": "edge-sec",
+      "w": 136,
+      "h": 98,
+      "paths": [
+        "M 22 10 H 114 Q 126 10 126 22 V 76 Q 126 88 114 88 H 22 Q 10 88 10 76 V 22 Q 10 10 22 10 Z",
+        "M 46 35 A 22 14 0 1 1 90 35 A 22 14 0 1 1 46 35 Z",
+        "M 48 33 H 88 Q 90 33 90 35 V 35 Q 90 37 88 37 H 48 Q 46 37 46 35 V 35 Q 46 33 48 33 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "dns",
+        "域名解析",
+        "route53",
+        "流量入口"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/serverless-fn",
+      "name": "Serverless 函数",
+      "en": "Serverless Function",
+      "category": "edge-sec",
+      "w": 132,
+      "h": 102,
+      "paths": [
+        "M 26 10 H 106 Q 120 10 120 24 V 78 Q 120 92 106 92 H 26 Q 12 92 12 78 V 24 Q 12 10 26 10 Z",
+        "M 72 18 L 50 40 L 64 40 L 58 58 L 82 34 L 68 34 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "serverless",
+        "lambda",
+        "workers",
+        "无服务器"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/event-bus",
+      "name": "云事件总线",
+      "en": "Cloud Event Bus",
+      "category": "edge-sec",
+      "w": 148,
+      "h": 96,
+      "paths": [
+        "M 22 10 H 126 Q 138 10 138 22 V 74 Q 138 86 126 86 H 22 Q 10 86 10 74 V 22 Q 10 10 22 10 Z",
+        "M 30 30 H 118 Q 124 30 124 36 V 36 Q 124 42 118 42 H 30 Q 24 42 24 36 V 36 Q 24 30 30 30 Z",
+        "M 35 36 A 7 7 0 1 1 49 36 A 7 7 0 1 1 35 36 Z",
+        "M 67 36 A 7 7 0 1 1 81 36 A 7 7 0 1 1 67 36 Z",
+        "M 99 36 A 7 7 0 1 1 113 36 A 7 7 0 1 1 99 36 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "事件总线",
+        "eventbridge",
+        "pubsub",
+        "消息"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/hpa-autoscaler",
+      "name": "HPA 弹性伸缩",
+      "en": "HPA Autoscaler",
+      "category": "ops",
+      "w": 144,
+      "h": 98,
+      "paths": [
+        "M 20 10 H 124 Q 134 10 134 20 V 78 Q 134 88 124 88 H 20 Q 10 88 10 78 V 20 Q 10 10 20 10 Z",
+        "M 24 36 L 42 24 L 42 31 L 102 31 L 102 24 L 120 36 L 102 48 L 102 41 L 42 41 L 42 48 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "hpa",
+        "自动扩缩",
+        "弹性伸缩",
+        "autoscaling"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/metrics-tsdb",
+      "name": "时序监控库",
+      "en": "Metrics TSDB",
+      "category": "ops",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 116 Q 126 10 126 20 V 80 Q 126 90 116 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 24 48 L 44 32 L 62 42 L 86 20 L 108 34 L 108 52 L 24 52 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "prometheus",
+        "时序库",
+        "指标监控",
+        "metrics"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/log-aggregator",
+      "name": "日志聚合检索",
+      "en": "Log Aggregator",
+      "category": "ops",
+      "w": 136,
+      "h": 100,
+      "paths": [
+        "M 20 10 H 116 Q 126 10 126 20 V 80 Q 126 90 116 90 H 20 Q 10 90 10 80 V 20 Q 10 10 20 10 Z",
+        "M 27.5 22 H 108.5 Q 112 22 112 25.5 V 25.5 Q 112 29 108.5 29 H 27.5 Q 24 29 24 25.5 V 25.5 Q 24 22 27.5 22 Z",
+        "M 27.5 34 H 90.5 Q 94 34 94 37.5 V 37.5 Q 94 41 90.5 41 H 27.5 Q 24 41 24 37.5 V 37.5 Q 24 34 27.5 34 Z",
+        "M 27.5 46 H 100.5 Q 104 46 104 49.5 V 49.5 Q 104 53 100.5 53 H 27.5 Q 24 53 24 49.5 V 49.5 Q 24 46 27.5 46 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "日志",
+        "elk",
+        "loki",
+        "审计日志"
+      ]
+    },
+    {
+      "id": "aws-k8s-infra/distributed-trace",
+      "name": "分布式链路追踪",
+      "en": "Distributed Tracing",
+      "category": "ops",
+      "w": 144,
+      "h": 98,
+      "paths": [
+        "M 20 10 H 124 Q 134 10 134 20 V 78 Q 134 88 124 88 H 20 Q 10 88 10 78 V 20 Q 10 10 20 10 Z",
+        "M 25.5 22 H 116.5 Q 120 22 120 25.5 V 25.5 Q 120 29 116.5 29 H 25.5 Q 22 29 22 25.5 V 25.5 Q 22 22 25.5 22 Z",
+        "M 41.5 34 H 80.5 Q 84 34 84 37.5 V 37.5 Q 84 41 80.5 41 H 41.5 Q 38 41 38 37.5 V 37.5 Q 38 34 41.5 34 Z",
+        "M 69.5 46 H 114.5 Q 118 46 118 49.5 V 49.5 Q 118 53 114.5 53 H 69.5 Q 66 53 66 49.5 V 49.5 Q 66 46 69.5 46 Z"
+      ],
+      "text": {
+        "x": 0.1,
+        "y": 0.62,
+        "w": 0.8,
+        "h": 0.28
+      },
+      "keywords": [
+        "tracing",
+        "otel",
+        "jaeger",
+        "调用链"
+      ]
+    }
+  ]
+}

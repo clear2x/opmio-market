@@ -1,0 +1,18 @@
+{
+  "id": "lantern-ghost",
+  "name": "灯笼书生灵",
+  "en": "Lantern Scholar Ghost",
+  "summary": "暖杏萤光配柔金光环的古风书卷小幽灵，夜读不孤单，擅长深夜码字与灵感伴写。",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "archetype": "ghost",
+  "colors": {
+    "body": "#fef3c7",
+    "cheek": "#fb7185",
+    "accent_tint": "#d97706"
+  },
+  "accessory": "halo",
+  "eye_style": "sparkle",
+  "tail": "none"
+}

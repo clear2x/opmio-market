@@ -1,0 +1,15 @@
+{
+  "id": "neuron-action-potential",
+  "name": "神经元动作电位波形",
+  "en": "Action Potential Spike",
+  "summary": "动态呈现静息电位、Na⁺ 内流去极化峰、K⁺ 外流复极化与不应期的膜电位波形传导。",
+  "category": "生命科学",
+  "badge": "神经科学",
+  "language": "neuron-action-potential",
+  "icon": "zap",
+  "color": "#8b5cf6",
+  "author": "opmio-market",
+  "version": "1.0.0",
+  "license": "MIT",
+  "template": "title: 神经元动作电位去极化与复极化膜电位变化\nbadge: 神经科学\ngrid: true\nloop: 3.8\nparams:\n  peak: 1.0 [0.6..1.35]\ndraw:\n  - line(54, 196, 594, 196, border, 1.5, dashed)\n  - text(96, 184, -70mV 静息, muted, 10, center)\n  - line(54, 166, 594, 166, amber, 1.3, dashed)\n  - text(96, 154, -55mV 阈电位, amber, 10, center)\n  - curve(64 + u * 520, 196 - 148 * peak * exp(-((u - 0.34) * 12)^2) + 28 * exp(-((u - 0.56) * 7.5)^2), 0, 1, 130, violet, 2.7)\n  - circle(64 + t * 520, 196 - 148 * peak * exp(-((t - 0.34) * 12)^2) + 28 * exp(-((t - 0.56) * 7.5)^2), 7, coral, 0.95, fg)\n  - text(240, 34, Na⁺ 内流去极化 (+30mV), coral, 11, center)\n  - text(392, 232, K⁺ 外流复极化与超极化不应期, cyan, 11, center)"
+}
